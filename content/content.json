@@ -81,6 +81,7 @@
     ],
     "practical": [
       "Fiber internet and Wi-Fi, with places to work",
+      "Air conditioning and heating",
       "Two washers and two dryers",
       "Parking for 4 cars",
       "Pet friendly",
@@ -288,7 +289,8 @@
     "seo: one title and one meta description for the page, short enough not to be cut.",
     "faq: seven questions and answers written only from facts in this file. Show them in real HTML and mirror them with kit/faq-jsonld.json.",
     "media.tour_video: added tablet cut and text_equivalent. media.poster: added tablet_3x4.",
-    "kit/jsonld.json was rewritten (no grill, check-in and check-out times, beds, booking action, twelve photos). The page's VacationRental JSON-LD must equal that file."
+    "kit/jsonld.json was rewritten (no grill, check-in and check-out times, beds, booking action, twelve photos). The page's VacationRental JSON-LD must equal that file.",
+    "ADDED 08:32 UTC: amenities.practical now includes 'Air conditioning and heating' (on the Airbnb amenity list, read 2026-11-28). kit/jsonld.json gained the matching tokens (ac, heating, crib, microwave, ovenStove, parkingType Free). Amenity names in the structured data follow Google's vacation rental list where one exists."
   ],
   "seo": {
     "title": "Swannanoa Sanctuary at Hope Views | Sleeps 19 near Asheville",

@@ -107,8 +107,43 @@
       },
       {
         "@type": "LocationFeatureSpecification",
+        "name": "ac",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "heating",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "crib",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "microwave",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "ovenStove",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
         "name": "petsAllowed",
         "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "smokingAllowed",
+        "value": false
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "parkingType",
+        "value": "Free"
       },
       {
         "@type": "LocationFeatureSpecification",
@@ -134,11 +169,6 @@
         "@type": "LocationFeatureSpecification",
         "name": "Two full kitchens",
         "value": true
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        "name": "smokingAllowed",
-        "value": false
       }
     ]
   }
