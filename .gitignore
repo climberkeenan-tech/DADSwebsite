@@ -1,6 +1,17 @@
+# Original media from the owner's Drive (too large, not for the repository)
 source/
 Swananoa.mp4
 *.mov
+
+# Design candidates being compared, before one is chosen
+candidates/
+
+# Web versions of the owner's photos and tour video. Held back until the owner
+# confirms they may be published in this public repository. Rebuild them with
+# tools/build_photos.py and tools/build_tour.py.
+assets/img/photos/
+assets/video/
+
 node_modules/
 __pycache__/
 .DS_Store
