@@ -7,9 +7,15 @@ keep it). It is warmed a little and dips to the site's night blue at both ends
 so the loop is smooth.
 Three files are written:
 
-    assets/video/tour-1080.mp4      large screens
+    assets/video/tour-1080.mp4      large screens (H.264, about 45 MB)
     assets/video/tour-720.mp4       small landscape screens, slow connections
     assets/video/tour-portrait.mp4  upright phones (9:16 crop that follows each room)
+
+Optional smaller 1080p files for hosts that cap file size at 25 MB
+(--only av1,hevc):
+
+    assets/video/tour-1080-av1.mp4   Chrome, Edge, Firefox, recent Apple devices
+    assets/video/tour-1080-hevc.mp4  Safari and other Apple devices
 
 Usage:
     python3 tools/build_tour.py --video source/Swananoa.mp4 [--only portrait,720,1080]
@@ -95,6 +101,21 @@ def encode(src, out, vf, crf, maxrate, preset, head=HEAD, limit=()):
     print(os.path.basename(out), f"{os.path.getsize(out) / 1e6:.1f} MB", flush=True)
 
 
+def encode_small(src, out, vf, codec, bitrate, head=HEAD, limit=()):
+    """1080p at a fixed average bitrate, for hosts with a per-file size cap."""
+    if codec == "av1":
+        venc = ["-c:v", "libsvtav1", "-preset", "5", "-b:v", bitrate, "-g", "96", "-svtav1-params", "tune=0"]
+    else:
+        venc = ["-c:v", "libx265", "-preset", "medium", "-b:v", bitrate, "-tag:v", "hvc1",
+                "-x265-params", "log-level=error:keyint=96:min-keyint=24"]
+    cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", str(head), "-i", src, *limit,
+           "-vf", vf, "-an", *venc, "-pix_fmt", "yuv420p",
+           "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+           "-movflags", "+faststart", out]
+    subprocess.run(cmd, check=True)
+    print(os.path.basename(out), f"{os.path.getsize(out) / 1e6:.1f} MB", flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--video", required=True)
@@ -122,6 +143,10 @@ def main():
     if "1080" in want:
         vf = f"{GRADE},{fades}"
         encode(a.video, os.path.join(a.out, "tour-1080.mp4"), vf, 26, "3600k", a.preset, a.head, limit)
+    if "av1" in want:
+        encode_small(a.video, os.path.join(a.out, "tour-1080-av1.mp4"), f"{GRADE},{fades}", "av1", "1650k", a.head, limit)
+    if "hevc" in want:
+        encode_small(a.video, os.path.join(a.out, "tour-1080-hevc.mp4"), f"{GRADE},{fades}", "hevc", "1650k", a.head, limit)
 
 
 if __name__ == "__main__":
