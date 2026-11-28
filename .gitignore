@@ -1,0 +1,6 @@
+source/
+Swananoa.mp4
+*.mov
+node_modules/
+__pycache__/
+.DS_Store
