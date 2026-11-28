@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VacationRental",
+  "@id": "https://www.ashevilleviews.com/#rental",
+  "identifier": "bTCCEKX8ukpIbAfwTucW",
+  "additionalType": "House",
+  "name": "Swannanoa Sanctuary at Hope Views",
+  "description": "A seven-bedroom mountain lodge in Swannanoa, North Carolina, between Asheville and Black Mountain. Sleeps 19, with a movie theater, arcade, game room, cedar sauna, hot tub, two full kitchens and mountain views. Pets welcome.",
+  "url": "https://www.ashevilleviews.com/",
+  "image": [
+    "https://www.ashevilleviews.com/assets/img/photos/front-twilight-2400.jpg",
+    "https://www.ashevilleviews.com/assets/img/photos/back-dusk-2400.jpg",
+    "https://www.ashevilleviews.com/assets/img/photos/living-sunrise-2400.jpg",
+    "https://www.ashevilleviews.com/assets/img/photos/main-level-movie-theater-1-2400.jpg",
+    "https://www.ashevilleviews.com/assets/img/photos/upstairs-bedroom-game-room-2-2400.jpg",
+    "https://www.ashevilleviews.com/assets/img/photos/downstairs-game-room-1-2400.jpg",
+    "https://www.ashevilleviews.com/assets/img/photos/exterior-27-2400.jpg",
+    "https://www.ashevilleviews.com/assets/img/photos/downstairs-sauna-1-2400.jpg",
+    "https://www.ashevilleviews.com/assets/img/photos/main-level-living-area-13-2400.jpg",
+    "https://www.ashevilleviews.com/assets/img/photos/main-level-dining-room-4-2400.jpg",
+    "https://www.ashevilleviews.com/assets/img/photos/main-level-master-bed-bath-1-2400.jpg",
+    "https://www.ashevilleviews.com/assets/img/photos/main-level-master-bed-bath-5-2400.jpg"
+  ],
+  "email": "5seasonshomestays@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "29 Hope View Road",
+    "addressLocality": "Swannanoa",
+    "addressRegion": "NC",
+    "postalCode": "28778",
+    "addressCountry": "US"
+  },
+  "checkinTime": "16:00:00",
+  "checkoutTime": "10:00:00",
+  "sameAs": [
+    "https://www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW",
+    "https://www.airbnb.com/rooms/1359742922987854130"
+  ],
+  "potentialAction": {
+    "@type": "ReserveAction",
+    "name": "Book direct",
+    "target": "https://www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW"
+  },
+  "containsPlace": {
+    "@type": "Accommodation",
+    "additionalType": "EntirePlace",
+    "numberOfBedrooms": 7,
+    "numberOfBathroomsTotal": 4,
+    "occupancy": {
+      "@type": "QuantitativeValue",
+      "value": 19
+    },
+    "bed": [
+      {
+        "@type": "BedDetails",
+        "typeOfBed": "King",
+        "numberOfBeds": 6
+      },
+      {
+        "@type": "BedDetails",
+        "typeOfBed": "Queen",
+        "numberOfBeds": 3
+      },
+      {
+        "@type": "BedDetails",
+        "typeOfBed": "Day bed",
+        "numberOfBeds": 1
+      }
+    ],
+    "yearBuilt": 2006,
+    "petsAllowed": true,
+    "floorSize": {
+      "@type": "QuantitativeValue",
+      "value": 4869,
+      "unitCode": "FTK"
+    },
+    "amenityFeature": [
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "hotTub",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "wifi",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "kitchen",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "washerDryer",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "tv",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "fireplace",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "petsAllowed",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "Cedar sauna",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "Movie theater",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "Arcade room",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "Game room with pool table",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "Two full kitchens",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "smokingAllowed",
+        "value": false
+      }
+    ]
+  }
+}

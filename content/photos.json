@@ -1,0 +1,1666 @@
+{
+ "_about": "Photo catalog written after viewing every photo. score 5 = hero quality, 4 = strong, 3 = usable, 1-2 = skip. Do not use photos flagged shows-upper-deck-furniture or shows-fire-table. Photos flagged brand-or-logo show product brands; prefer others.",
+ "photos": [
+  {
+   "file": "back-dusk",
+   "width": 5254,
+   "height": 3500,
+   "ratio": 1.5011,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/back-dusk-<width>.avif and .jpg",
+   "area": "exterior-back",
+   "time_of_day": "twilight",
+   "score": 5,
+   "flags": [],
+   "description": "Close aerial of the back of the house at dusk: both decks with string lights, the lit hot tub on the lower deck, every window glowing."
+  },
+  {
+   "file": "best-exterior-10",
+   "width": 5812,
+   "height": 3875,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/best-exterior-10-<width>.avif and .jpg",
+   "area": "deck-upper",
+   "time_of_day": "sunrise",
+   "score": 5,
+   "flags": [
+    "shows-upper-deck-furniture"
+   ],
+   "description": "Upper deck dining table and striped umbrella at sunrise with the valley view."
+  },
+  {
+   "file": "best-exterior-20",
+   "width": 5788,
+   "height": 3859,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/best-exterior-20-<width>.avif and .jpg",
+   "area": "deck-upper",
+   "time_of_day": "night",
+   "score": 4,
+   "flags": [
+    "shows-upper-deck-furniture",
+    "shows-fire-table"
+   ],
+   "description": "Fire table lit at night with a teal bench."
+  },
+  {
+   "file": "best-exterior-6",
+   "width": 5142,
+   "height": 3425,
+   "ratio": 1.5013,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/best-exterior-6-<width>.avif and .jpg",
+   "area": "deck-lower-hot-tub",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Covered lower deck in daylight seen from the yard: hot tub, string lights, red chairs, hanging egg chair."
+  },
+  {
+   "file": "best-living-sunrise-2",
+   "width": 5965,
+   "height": 3977,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/best-living-sunrise-2-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "sunrise",
+   "score": 5,
+   "flags": [],
+   "description": "Wide view of the great room at sunrise with the navy vaulted ceiling, ring chandelier and a wall of windows."
+  },
+  {
+   "file": "charcuterie-board-5",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/charcuterie-board-5-<width>.avif and .jpg",
+   "area": "detail",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Charcuterie board and wine on the coffee table in the great room, mountains through the window."
+  },
+  {
+   "file": "downstairs-1",
+   "width": 5628,
+   "height": 3752,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-1-<width>.avif and .jpg",
+   "area": "detail",
+   "time_of_day": "day",
+   "score": 2,
+   "flags": [
+    "brand-or-logo"
+   ],
+   "description": "Jars of coffee beans and syrup bottles."
+  },
+  {
+   "file": "downstairs-6",
+   "width": 5504,
+   "height": 3669,
+   "ratio": 1.5001,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-6-<width>.avif and .jpg",
+   "area": "game-room",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Card table with green chairs in a window bay, the game room beyond."
+  },
+  {
+   "file": "downstairs-7",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-7-<width>.avif and .jpg",
+   "area": "game-room",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Card table close up with the game room and lower kitchen behind."
+  },
+  {
+   "file": "downstairs-bath",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-bath-<width>.avif and .jpg",
+   "area": "bathroom",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Bathroom with a navy vanity, round mirror and blue chevron-tiled shower."
+  },
+  {
+   "file": "downstairs-bedroom-1-1",
+   "width": 5835,
+   "height": 3890,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-bedroom-1-1-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Lower-level bedroom with two beds in rust quilts under a gray botanical mural."
+  },
+  {
+   "file": "downstairs-bedroom-2-5",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-bedroom-2-5-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 3,
+   "flags": [],
+   "description": "Lower-level bedroom with one bed, an orange chair and landscape art."
+  },
+  {
+   "file": "downstairs-game-room-1",
+   "width": 5835,
+   "height": 3890,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-game-room-1-<width>.avif and .jpg",
+   "area": "game-room",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "Game room wide: pool table with red felt, record-wall mural, bar stools at the lower kitchen counter, windows to the deck."
+  },
+  {
+   "file": "downstairs-game-room-13",
+   "width": 5927,
+   "height": 3951,
+   "ratio": 1.5001,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-game-room-13-<width>.avif and .jpg",
+   "area": "game-room",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "Pool table close-up with the balls racked, lounge and lower kitchen behind."
+  },
+  {
+   "file": "downstairs-game-room-3",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-game-room-3-<width>.avif and .jpg",
+   "area": "game-room",
+   "time_of_day": "day",
+   "score": 3,
+   "flags": [],
+   "description": "Red bar stools and an acoustic guitar against the record mural."
+  },
+  {
+   "file": "downstairs-game-room-6",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-game-room-6-<width>.avif and .jpg",
+   "area": "game-room",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Game room from the other side with a music mural, the pool table and the foosball table."
+  },
+  {
+   "file": "downstairs-kitchen-1",
+   "width": 5894,
+   "height": 3929,
+   "ratio": 1.5001,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-kitchen-1-<width>.avif and .jpg",
+   "area": "kitchen-lower",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Lower-level kitchen with navy cabinets, stainless appliances and red stools at the counter."
+  },
+  {
+   "file": "downstairs-kitchen-closeups-2",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-kitchen-closeups-2-<width>.avif and .jpg",
+   "area": "detail",
+   "time_of_day": "day",
+   "score": 2,
+   "flags": [],
+   "description": "Lower kitchen with cabinets and drawers open to show the supplies."
+  },
+  {
+   "file": "downstairs-kitchen-closeups-6",
+   "width": 5770,
+   "height": 3847,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-kitchen-closeups-6-<width>.avif and .jpg",
+   "area": "detail",
+   "time_of_day": "day",
+   "score": 1,
+   "flags": [
+    "brand-or-logo"
+   ],
+   "description": "Open drawer of kitchen supplies."
+  },
+  {
+   "file": "downstairs-master-bed-bath-1",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-master-bed-bath-1-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Lower-level suite from the door with desk and landscape art."
+  },
+  {
+   "file": "downstairs-master-bed-bath-10",
+   "width": 5917,
+   "height": 3945,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-master-bed-bath-10-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Lower-level suite bed with the mountain mural and a window to the trees."
+  },
+  {
+   "file": "downstairs-master-bed-bath-2",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-master-bed-bath-2-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Lower-level suite wide with desk and ceiling fan."
+  },
+  {
+   "file": "downstairs-master-bed-bath-3",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-master-bed-bath-3-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "Lower-level suite: bed with green bedding in front of a soft mountain mural, bench at its foot."
+  },
+  {
+   "file": "downstairs-master-bed-bath-6",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-master-bed-bath-6-<width>.avif and .jpg",
+   "area": "bathroom",
+   "time_of_day": "day",
+   "score": 3,
+   "flags": [],
+   "description": "Bathroom with patterned floor tile and navy vanity."
+  },
+  {
+   "file": "downstairs-mural",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-mural-<width>.avif and .jpg",
+   "area": "detail",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "Hallway with a large hand-painted mural spelling SWANNANOA in blues and greens."
+  },
+  {
+   "file": "downstairs-sauna-1",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-sauna-1-<width>.avif and .jpg",
+   "area": "sauna",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "The cedar sauna behind a glass door, with two organic-shaped mirrors beside it."
+  },
+  {
+   "file": "downstairs-sauna-2",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/downstairs-sauna-2-<width>.avif and .jpg",
+   "area": "sauna",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Inside the cedar sauna: benches, wood walls and the heater guard."
+  },
+  {
+   "file": "exterior-10",
+   "width": 5812,
+   "height": 3875,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-10-<width>.avif and .jpg",
+   "area": "deck-upper",
+   "time_of_day": "sunrise",
+   "score": 5,
+   "flags": [
+    "shows-upper-deck-furniture",
+    "duplicate-of:best-exterior-10"
+   ],
+   "description": "Same photo as best-exterior-10."
+  },
+  {
+   "file": "exterior-13",
+   "width": 5832,
+   "height": 3888,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-13-<width>.avif and .jpg",
+   "area": "deck-lower-hot-tub",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Covered lower deck seating area with red wire chairs, string lights and potted palms."
+  },
+  {
+   "file": "exterior-15",
+   "width": 5814,
+   "height": 3876,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-15-<width>.avif and .jpg",
+   "area": "deck-lower-hot-tub",
+   "time_of_day": "twilight",
+   "score": 4,
+   "flags": [],
+   "description": "Corner of the covered deck with a hanging egg chair and a sunset valley view."
+  },
+  {
+   "file": "exterior-17",
+   "width": 5257,
+   "height": 3505,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-17-<width>.avif and .jpg",
+   "area": "view",
+   "time_of_day": "twilight",
+   "score": 4,
+   "flags": [],
+   "description": "Sunset over the valley and ridgelines seen through the trees from the house. No building in frame."
+  },
+  {
+   "file": "exterior-18",
+   "width": 5752,
+   "height": 3835,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-18-<width>.avif and .jpg",
+   "area": "deck-upper",
+   "time_of_day": "twilight",
+   "score": 3,
+   "flags": [
+    "shows-upper-deck-furniture"
+   ],
+   "description": "Gas grill on the upper deck with a mountain view."
+  },
+  {
+   "file": "exterior-19",
+   "width": 5818,
+   "height": 3879,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-19-<width>.avif and .jpg",
+   "area": "deck-upper",
+   "time_of_day": "twilight",
+   "score": 4,
+   "flags": [
+    "shows-upper-deck-furniture",
+    "shows-fire-table"
+   ],
+   "description": "Upper deck at dusk with the fire table lit and the dining table behind."
+  },
+  {
+   "file": "exterior-26",
+   "width": 5818,
+   "height": 3879,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-26-<width>.avif and .jpg",
+   "area": "deck-lower-hot-tub",
+   "time_of_day": "twilight",
+   "score": 5,
+   "flags": [],
+   "description": "Lower deck at dusk with string lights on, the hot tub with its cover folded back, red chairs and palms."
+  },
+  {
+   "file": "exterior-27",
+   "width": 5934,
+   "height": 3956,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-27-<width>.avif and .jpg",
+   "area": "deck-lower-hot-tub",
+   "time_of_day": "night",
+   "score": 5,
+   "flags": [],
+   "description": "The hot tub glowing blue at night under string lights on the covered deck."
+  },
+  {
+   "file": "exterior-30",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-30-<width>.avif and .jpg",
+   "area": "deck-lower-hot-tub",
+   "time_of_day": "day",
+   "score": 3,
+   "flags": [],
+   "description": "Close view of the bubbling hot tub with a charcuterie board on its edge."
+  },
+  {
+   "file": "exterior-8",
+   "width": 5464,
+   "height": 3640,
+   "ratio": 1.5011,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-8-<width>.avif and .jpg",
+   "area": "view",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [
+    "graphic-pin-overlay"
+   ],
+   "description": "High summer aerial of the wooded hillside with a red map pin marking the house, the Swannanoa valley and mountain ridges beyond. Made for a location section."
+  },
+  {
+   "file": "exterior-twilight-1",
+   "width": 5383,
+   "height": 3586,
+   "ratio": 1.5011,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-twilight-1-<width>.avif and .jpg",
+   "area": "exterior-back",
+   "time_of_day": "night",
+   "score": 5,
+   "flags": [],
+   "description": "The back of the house lit up at night under a starry sky, both decks glowing."
+  },
+  {
+   "file": "exterior-twilight-12",
+   "width": 5145,
+   "height": 3427,
+   "ratio": 1.5013,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-twilight-12-<width>.avif and .jpg",
+   "area": "exterior-back",
+   "time_of_day": "twilight",
+   "score": 5,
+   "flags": [],
+   "description": "The back of the house at twilight seen straight on from the yard below, both decks lit."
+  },
+  {
+   "file": "exterior-twilight-3",
+   "width": 5464,
+   "height": 3640,
+   "ratio": 1.5011,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-twilight-3-<width>.avif and .jpg",
+   "area": "exterior-front",
+   "time_of_day": "twilight",
+   "score": 5,
+   "flags": [],
+   "description": "The front of the house from the driveway at dusk under a pink sky, garage and porch lights on."
+  },
+  {
+   "file": "exterior-twilight-5",
+   "width": 5158,
+   "height": 3436,
+   "ratio": 1.5012,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/exterior-twilight-5-<width>.avif and .jpg",
+   "area": "exterior-back",
+   "time_of_day": "twilight",
+   "score": 5,
+   "flags": [],
+   "description": "Wider aerial of the whole back of the house at dusk, three levels of red siding and white railings set in trees."
+  },
+  {
+   "file": "front-twilight",
+   "width": 5460,
+   "height": 3637,
+   "ratio": 1.5012,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/front-twilight-<width>.avif and .jpg",
+   "area": "exterior-front",
+   "time_of_day": "twilight",
+   "score": 5,
+   "flags": [],
+   "description": "Aerial view of the front of the house at dusk: dark roof, barn-red siding, lit porch, valley fog and mountains behind under a sunset sky."
+  },
+  {
+   "file": "front-twilight-tall",
+   "width": 2046,
+   "height": 3637,
+   "ratio": 0.5626,
+   "widths": [
+    720,
+    1080
+   ],
+   "paths": "assets/img/photos/front-twilight-tall-<width>.avif and .jpg",
+   "area": "exterior-front",
+   "time_of_day": "twilight",
+   "score": 5,
+   "flags": [],
+   "description": "Tall 9:16 crop of front-twilight, made for phone posters."
+  },
+  {
+   "file": "living-sunrise",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/living-sunrise-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "sunrise",
+   "score": 5,
+   "flags": [],
+   "description": "Great room at sunrise: sun flaring through the windows, fog in the valley, green and tan sofas, cane chairs."
+  },
+  {
+   "file": "main-level-bath",
+   "width": 5876,
+   "height": 3917,
+   "ratio": 1.5001,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-bath-<width>.avif and .jpg",
+   "area": "bathroom",
+   "time_of_day": "day",
+   "score": 3,
+   "flags": [],
+   "description": "Bathroom with a round mirror and navy vanity."
+  },
+  {
+   "file": "main-level-bathroom-1",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-bathroom-1-<width>.avif and .jpg",
+   "area": "bathroom",
+   "time_of_day": "day",
+   "score": 3,
+   "flags": [],
+   "description": "Looking from the tree-mural bedroom into its bathroom."
+  },
+  {
+   "file": "main-level-bedroom-1-1",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-bedroom-1-1-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Bedroom with a bare-tree mural wall and a wood-framed bed."
+  },
+  {
+   "file": "main-level-bedroom-2-1",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-bedroom-2-1-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "Bedroom with a navy and gold line mural, a bed with a rust quilt and a blue bench."
+  },
+  {
+   "file": "main-level-bedroom-2-3",
+   "width": 5858,
+   "height": 3905,
+   "ratio": 1.5001,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-bedroom-2-3-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Close view of the bed against the navy and gold mural."
+  },
+  {
+   "file": "main-level-bedroom-2-4",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-bedroom-2-4-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Corner of a bed with a window looking out to the mountains."
+  },
+  {
+   "file": "main-level-dining-room-4",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-dining-room-4-<width>.avif and .jpg",
+   "area": "dining",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "Dining table set with plates and napkins in front of a hand-painted forest mural over navy wainscot."
+  },
+  {
+   "file": "main-level-kitchen-closeups-19",
+   "width": 5894,
+   "height": 3929,
+   "ratio": 1.5001,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-kitchen-closeups-19-<width>.avif and .jpg",
+   "area": "kitchen-main",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [
+    "brand-or-logo"
+   ],
+   "description": "Coffee bar with shelves of mugs and several coffee makers."
+  },
+  {
+   "file": "main-level-kitchen-closeups-2",
+   "width": 5662,
+   "height": 3775,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-kitchen-closeups-2-<width>.avif and .jpg",
+   "area": "detail",
+   "time_of_day": "day",
+   "score": 2,
+   "flags": [
+    "brand-or-logo"
+   ],
+   "description": "Close-up of coffee pods and jars of beans."
+  },
+  {
+   "file": "main-level-laundry",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-laundry-<width>.avif and .jpg",
+   "area": "laundry",
+   "time_of_day": "day",
+   "score": 3,
+   "flags": [],
+   "description": "Laundry room with stacked washer and dryer and navy cabinets."
+  },
+  {
+   "file": "main-level-living-area",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Front hall with a console table, looking through to the great room."
+  },
+  {
+   "file": "main-level-living-area-1",
+   "width": 5912,
+   "height": 3941,
+   "ratio": 1.5001,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-1-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "Great room wide: stone fireplace with built-in shelves, ring chandelier, navy vaulted ceiling, tan leather sofa and cane chairs."
+  },
+  {
+   "file": "main-level-living-area-10",
+   "width": 5876,
+   "height": 3917,
+   "ratio": 1.5001,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-10-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "Great room seating in front of a wall of windows with the mountain view and striped umbrella outside."
+  },
+  {
+   "file": "main-level-living-area-12",
+   "width": 5945,
+   "height": 3963,
+   "ratio": 1.5001,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-12-<width>.avif and .jpg",
+   "area": "kitchen-main",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Breakfast table with the main kitchen behind."
+  },
+  {
+   "file": "main-level-living-area-13",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-13-<width>.avif and .jpg",
+   "area": "kitchen-main",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Main kitchen with granite island, wood cabinets and the coffee shelves, open to the great room."
+  },
+  {
+   "file": "main-level-living-area-14",
+   "width": 5823,
+   "height": 3882,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-14-<width>.avif and .jpg",
+   "area": "kitchen-main",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Main kitchen galley with wood cabinets, stainless refrigerator and wall ovens."
+  },
+  {
+   "file": "main-level-living-area-15",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-15-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "sunrise",
+   "score": 5,
+   "flags": [],
+   "description": "Green sofa with patterned pillows under a window looking out to fog in the valley."
+  },
+  {
+   "file": "main-level-living-area-3",
+   "width": 5805,
+   "height": 3870,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-3-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "Great room from a high corner: fireplace wall on the right, kitchen pass-through on the left, seating group on a patterned rug."
+  },
+  {
+   "file": "main-level-living-area-5",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-5-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Great room looking toward the kitchen pass-through, tan sofa in front."
+  },
+  {
+   "file": "main-level-living-area-6",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-6-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Great room looking toward the stone fireplace and built-ins."
+  },
+  {
+   "file": "main-level-living-area-7",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-7-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Fireplace wall with built-in shelves and a sofa with a faux-fur throw."
+  },
+  {
+   "file": "main-level-living-area-8",
+   "width": 5929,
+   "height": 3953,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-8-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Great room seating and stone fireplace from behind the cane chairs."
+  },
+  {
+   "file": "main-level-living-area-9",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-9-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Great room looking toward the dining room mural and kitchen."
+  },
+  {
+   "file": "main-level-living-area-closeups-1",
+   "width": 5917,
+   "height": 3945,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-closeups-1-<width>.avif and .jpg",
+   "area": "detail",
+   "time_of_day": "day",
+   "score": 3,
+   "flags": [
+    "brand-or-logo"
+   ],
+   "description": "Shelf styling with records and a red turntable."
+  },
+  {
+   "file": "main-level-living-area-closeups-4",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-living-area-closeups-4-<width>.avif and .jpg",
+   "area": "detail",
+   "time_of_day": "day",
+   "score": 3,
+   "flags": [
+    "brand-or-logo"
+   ],
+   "description": "Close-up of a red record player with a white record."
+  },
+  {
+   "file": "main-level-master-bed-bath-1",
+   "width": 5894,
+   "height": 3929,
+   "ratio": 1.5001,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-master-bed-bath-1-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "King suite wide: black canopy bed against a navy wall, two rust armchairs by the windows."
+  },
+  {
+   "file": "main-level-master-bed-bath-11",
+   "width": 5752,
+   "height": 3835,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-master-bed-bath-11-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Two rust armchairs and a small table in a window bay."
+  },
+  {
+   "file": "main-level-master-bed-bath-12",
+   "width": 5929,
+   "height": 3953,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-master-bed-bath-12-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "Canopy bed front on with green bedding and a faux-fur throw."
+  },
+  {
+   "file": "main-level-master-bed-bath-2",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-master-bed-bath-2-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Canopy bed from the side with a bench at its foot."
+  },
+  {
+   "file": "main-level-master-bed-bath-5",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-master-bed-bath-5-<width>.avif and .jpg",
+   "area": "bathroom",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Bathroom with a soaking tub, slate-tiled glass shower and white robes."
+  },
+  {
+   "file": "main-level-movie-theater-1",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-movie-theater-1-<width>.avif and .jpg",
+   "area": "theater",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "Movie theater wide: two tiers of red reclining seats facing the screen wall with lit movie posters, air hockey and shuffleboard at the sides."
+  },
+  {
+   "file": "main-level-movie-theater-4",
+   "width": 5633,
+   "height": 3755,
+   "ratio": 1.5001,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-movie-theater-4-<width>.avif and .jpg",
+   "area": "theater",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Shuffleboard table along the theater wall with a white hand-drawn movie mural and the red recliners."
+  },
+  {
+   "file": "main-level-movie-theater-6",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-movie-theater-6-<width>.avif and .jpg",
+   "area": "theater",
+   "time_of_day": "day",
+   "score": 4,
+   "flags": [],
+   "description": "Air hockey table under the black-and-white movie doodle mural."
+  },
+  {
+   "file": "main-level-movie-theater-7",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-level-movie-theater-7-<width>.avif and .jpg",
+   "area": "theater",
+   "time_of_day": "night",
+   "score": 5,
+   "flags": [],
+   "description": "The theater in blue and purple light with the popcorn machine in front and the recliners behind."
+  },
+  {
+   "file": "main-living-area-sunrise-1",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-living-area-sunrise-1-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "sunrise",
+   "score": 5,
+   "flags": [
+    "duplicate-of:living-sunrise"
+   ],
+   "description": "Same photo as living-sunrise."
+  },
+  {
+   "file": "main-living-area-sunrise-2",
+   "width": 5965,
+   "height": 3977,
+   "ratio": 1.4999,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/main-living-area-sunrise-2-<width>.avif and .jpg",
+   "area": "living",
+   "time_of_day": "sunrise",
+   "score": 5,
+   "flags": [
+    "duplicate-of:best-living-sunrise-2"
+   ],
+   "description": "Same photo as best-living-sunrise-2."
+  },
+  {
+   "file": "plan-2d-floor-plan-all-floors",
+   "width": 4000,
+   "height": 3000,
+   "ratio": 1.3333,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/plan-2d-floor-plan-all-floors-<width>.avif and .jpg",
+   "area": "floor-plan",
+   "time_of_day": "n/a",
+   "score": 3,
+   "flags": [
+    "text-in-image",
+    "brand-or-logo"
+   ],
+   "description": "Floor plan image from the photographer, with room labels and logo baked in. Keep the logo visible and uncropped if you use it."
+  },
+  {
+   "file": "plan-2d-floor-plan-downstairs",
+   "width": 4000,
+   "height": 3000,
+   "ratio": 1.3333,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/plan-2d-floor-plan-downstairs-<width>.avif and .jpg",
+   "area": "floor-plan",
+   "time_of_day": "n/a",
+   "score": 3,
+   "flags": [
+    "text-in-image",
+    "brand-or-logo"
+   ],
+   "description": "Floor plan image from the photographer, with room labels and logo baked in. Keep the logo visible and uncropped if you use it."
+  },
+  {
+   "file": "plan-2d-floor-plan-main-level",
+   "width": 4000,
+   "height": 3000,
+   "ratio": 1.3333,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/plan-2d-floor-plan-main-level-<width>.avif and .jpg",
+   "area": "floor-plan",
+   "time_of_day": "n/a",
+   "score": 3,
+   "flags": [
+    "text-in-image",
+    "brand-or-logo"
+   ],
+   "description": "Floor plan image from the photographer, with room labels and logo baked in. Keep the logo visible and uncropped if you use it."
+  },
+  {
+   "file": "plan-2d-floor-plan-upstairs",
+   "width": 4000,
+   "height": 3000,
+   "ratio": 1.3333,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/plan-2d-floor-plan-upstairs-<width>.avif and .jpg",
+   "area": "floor-plan",
+   "time_of_day": "n/a",
+   "score": 3,
+   "flags": [
+    "text-in-image",
+    "brand-or-logo"
+   ],
+   "description": "Floor plan image from the photographer, with room labels and logo baked in. Keep the logo visible and uncropped if you use it."
+  },
+  {
+   "file": "plan-3d-all-levels",
+   "width": 3146,
+   "height": 2283,
+   "ratio": 1.378,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/plan-3d-all-levels-<width>.avif and .jpg",
+   "area": "floor-plan",
+   "time_of_day": "n/a",
+   "score": 3,
+   "flags": [
+    "text-in-image",
+    "brand-or-logo"
+   ],
+   "description": "Floor plan image from the photographer, with room labels and logo baked in. Keep the logo visible and uncropped if you use it."
+  },
+  {
+   "file": "plan-3d-plans-1-of-3",
+   "width": 3146,
+   "height": 2097,
+   "ratio": 1.5002,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/plan-3d-plans-1-of-3-<width>.avif and .jpg",
+   "area": "floor-plan",
+   "time_of_day": "n/a",
+   "score": 3,
+   "flags": [
+    "text-in-image",
+    "brand-or-logo"
+   ],
+   "description": "Floor plan image from the photographer, with room labels and logo baked in. Keep the logo visible and uncropped if you use it."
+  },
+  {
+   "file": "plan-3d-plans-2-of-3",
+   "width": 3140,
+   "height": 2094,
+   "ratio": 1.4995,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/plan-3d-plans-2-of-3-<width>.avif and .jpg",
+   "area": "floor-plan",
+   "time_of_day": "n/a",
+   "score": 3,
+   "flags": [
+    "text-in-image",
+    "brand-or-logo"
+   ],
+   "description": "Floor plan image from the photographer, with room labels and logo baked in. Keep the logo visible and uncropped if you use it."
+  },
+  {
+   "file": "plan-3d-plans-3-of-3",
+   "width": 3156,
+   "height": 2104,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/plan-3d-plans-3-of-3-<width>.avif and .jpg",
+   "area": "floor-plan",
+   "time_of_day": "n/a",
+   "score": 3,
+   "flags": [
+    "text-in-image",
+    "brand-or-logo"
+   ],
+   "description": "Floor plan image from the photographer, with room labels and logo baked in. Keep the logo visible and uncropped if you use it."
+  },
+  {
+   "file": "plan-swannanoa-downstairs-3d-copy",
+   "width": 3230,
+   "height": 2229,
+   "ratio": 1.4491,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/plan-swannanoa-downstairs-3d-copy-<width>.avif and .jpg",
+   "area": "floor-plan",
+   "time_of_day": "n/a",
+   "score": 3,
+   "flags": [
+    "text-in-image",
+    "brand-or-logo"
+   ],
+   "description": "Floor plan image from the photographer, with room labels and logo baked in. Keep the logo visible and uncropped if you use it."
+  },
+  {
+   "file": "plan-swannanoa-main-level-3d-copy",
+   "width": 3140,
+   "height": 2094,
+   "ratio": 1.4995,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/plan-swannanoa-main-level-3d-copy-<width>.avif and .jpg",
+   "area": "floor-plan",
+   "time_of_day": "n/a",
+   "score": 3,
+   "flags": [
+    "text-in-image",
+    "brand-or-logo"
+   ],
+   "description": "Floor plan image from the photographer, with room labels and logo baked in. Keep the logo visible and uncropped if you use it."
+  },
+  {
+   "file": "plan-swannanoa-upstairs-3d-copy",
+   "width": 3156,
+   "height": 2104,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/plan-swannanoa-upstairs-3d-copy-<width>.avif and .jpg",
+   "area": "floor-plan",
+   "time_of_day": "n/a",
+   "score": 3,
+   "flags": [
+    "text-in-image",
+    "brand-or-logo"
+   ],
+   "description": "Floor plan image from the photographer, with room labels and logo baked in. Keep the logo visible and uncropped if you use it."
+  },
+  {
+   "file": "upstairs-bedroom-game-room-2",
+   "width": 5487,
+   "height": 3658,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/upstairs-bedroom-game-room-2-<width>.avif and .jpg",
+   "area": "arcade",
+   "time_of_day": "night",
+   "score": 5,
+   "flags": [],
+   "description": "Arcade room glowing in blue neon: arcade cabinets, yellow stools and a ball-roll game."
+  },
+  {
+   "file": "upstairs-bedroom-game-room-5",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/upstairs-bedroom-game-room-5-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 5,
+   "flags": [],
+   "description": "Upstairs room with a bright hand-painted mountain mural, daybeds with orange bedding and floor poufs."
+  },
+  {
+   "file": "upstairs-bedroom-game-room-8",
+   "width": 6000,
+   "height": 4000,
+   "ratio": 1.5,
+   "widths": [
+    800,
+    1600,
+    2400
+   ],
+   "paths": "assets/img/photos/upstairs-bedroom-game-room-8-<width>.avif and .jpg",
+   "area": "bedroom",
+   "time_of_day": "day",
+   "score": 3,
+   "flags": [],
+   "description": "Built-in window daybed with yellow cushions."
+  }
+ ]
+}

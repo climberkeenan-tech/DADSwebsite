@@ -1,0 +1,336 @@
+{
+  "_about": "Verified content for the Hope Views homepage. Use only what is here. If a field is an empty list or null, leave that thing off the page. Never print placeholders. UPDATED 2026-11-28 08:30 UTC for the fix pass: good_to_know has a new Decks item, the gas grill is no longer listed, the mountain-view line no longer mentions the decks, and there are new blocks: seo, faq, and media.tour_video.text_equivalent, plus a tablet film cut and a tablet poster. See _changes_0830.",
+  "property": {
+    "name": "Swannanoa Sanctuary at Hope Views",
+    "short_name": "Hope Views",
+    "kind": "Seven-bedroom mountain lodge, the whole house, on three levels",
+    "address": {
+      "street": "29 Hope View Road",
+      "city": "Swannanoa",
+      "state": "NC",
+      "zip": "28778",
+      "country": "US"
+    },
+    "where_line": "Between Asheville and Black Mountain, North Carolina",
+    "manager": "5 Seasons Homestays",
+    "email": "5seasonshomestays@gmail.com",
+    "built": 2006,
+    "lot": "about 1.4 acres",
+    "spelling_note": "The town is spelled Swannanoa (two n's in the middle, one at the end). The old site misspelled it."
+  },
+  "key_facts": [
+    {
+      "label": "Bedrooms",
+      "value": "7",
+      "source": "owner's current site and Airbnb listing"
+    },
+    {
+      "label": "Sleeps",
+      "value": "19",
+      "source": "owner's current site and Airbnb listing"
+    },
+    {
+      "label": "Beds",
+      "value": "10",
+      "source": "Airbnb listing"
+    },
+    {
+      "label": "Bathrooms",
+      "value": "4",
+      "source": "owner's current site and Airbnb listing"
+    },
+    {
+      "label": "Full kitchens",
+      "value": "2",
+      "source": "owner's current site and Airbnb listing"
+    },
+    {
+      "label": "Square feet",
+      "value": "4,869",
+      "source": "owner"
+    },
+    {
+      "label": "Pets",
+      "value": "Welcome",
+      "source": "owner's current site and Airbnb listing"
+    }
+  ],
+  "amenities": {
+    "play": [
+      "Movie theater with tiered reclining seats and a popcorn machine",
+      "Air hockey and shuffleboard",
+      "Arcade room with arcade cabinets",
+      "Game room with a pool table and bar seating",
+      "Foosball table",
+      "Infinity Game Table and board games",
+      "Smart TVs throughout"
+    ],
+    "unwind": [
+      "Custom cedar sauna",
+      "8-person hot tub on the covered lower deck",
+      "Mountain views from the great room",
+      "Indoor stone fireplace",
+      "String-lit deck seating"
+    ],
+    "gather": [
+      "Two fully stocked kitchens",
+      "Coffee bar",
+      "Dining room that seats ten",
+      "Great room with vaulted ceiling and a wall of windows",
+      "High chair, Pack-n-Play and kids' cutlery"
+    ],
+    "practical": [
+      "Fiber internet and Wi-Fi, with places to work",
+      "Two washers and two dryers",
+      "Parking for 4 cars",
+      "Pet friendly",
+      "Towels, linens and bathrobes provided"
+    ]
+  },
+  "do_not_promise": [
+    "The UPPER deck (outdoor dining table, striped umbrella, fire table) is listed as temporarily unavailable to guests. Do not describe upper-deck dining or the fire table as amenities, and do not use close-up photos of the upper deck furniture or fire table. Exterior aerial photos that happen to show the decks are fine. The lower deck with the hot tub is open.",
+    "No prices, no nightly rates, no 'from $X'.",
+    "No claim that booking direct is cheaper or saves money (not yet verified).",
+    "No reviews except those in reviews_verified.",
+    "No seat counts, screen sizes or other numbers that are not in this file.",
+    "No gas grill, BBQ or outdoor cooking. Every photo and the film show the grill on the closed upper deck, and the owner has not confirmed guests can use it.",
+    "No 'sunset' in captions or alt text. The valley side faces the sunrise. Say 'at dusk', 'at twilight', or leave the time of day out.",
+    "No map coordinates, no Vrbo link, no upload date for the film: none of these is verified yet."
+  ],
+  "drive_times": [
+    {
+      "place": "Black Mountain",
+      "time": "about 15 minutes",
+      "source": "listing"
+    },
+    {
+      "place": "Downtown Asheville",
+      "time": "about 20 minutes",
+      "source": "listing"
+    },
+    {
+      "place": "Biltmore House",
+      "time": "about 30 minutes",
+      "source": "listing"
+    }
+  ],
+  "good_to_know": [
+    {
+      "topic": "Check-in and check-out",
+      "text": "Check-in is after 4:00 pm and check-out is by 10:00 am.",
+      "source": "listings"
+    },
+    {
+      "topic": "Parking and driveway",
+      "text": "There is parking for 4 cars. The driveway is steep, and four-wheel or all-wheel drive may be needed in snow or ice.",
+      "source": "listings"
+    },
+    {
+      "topic": "Getting around",
+      "text": "You will want a car. Rideshare is scarce in the area.",
+      "source": "Airbnb listing"
+    },
+    {
+      "topic": "Stairs",
+      "text": "The house is on three levels joined by stairs.",
+      "source": "Airbnb listing"
+    },
+    {
+      "topic": "Pets",
+      "text": "Pets are welcome. A pet fee and a limit on the number of pets apply. See the booking page for current details.",
+      "source": "listings"
+    },
+    {
+      "topic": "Smoking",
+      "text": "No smoking inside the house.",
+      "source": "listings"
+    },
+    {
+      "topic": "Events",
+      "text": "Parties and events need approval in advance.",
+      "source": "listings"
+    },
+    {
+      "topic": "Wildlife",
+      "text": "This is the mountains. Black bears are seen on the property from time to time.",
+      "source": "listings"
+    },
+    {
+      "topic": "Decks",
+      "text": "The upper deck is temporarily unavailable to guests. The lower deck with the hot tub is open.",
+      "source": "Airbnb and 5 Seasons listings, read 2026-11-28"
+    }
+  ],
+  "check_in_out": {
+    "check_in": "after 4:00 pm",
+    "check_out": "by 10:00 am",
+    "source": "Airbnb and 5 Seasons listings"
+  },
+  "rating": {
+    "text": "Rated 4.94 out of 5 from 48 reviews on Airbnb, where it is a Guest favorite.",
+    "as_of": "November 2026",
+    "link": "https://www.airbnb.com/rooms/1359742922987854130"
+  },
+  "reviews_verified": {
+    "how_to_show": "Real guest reviews from the Airbnb listing, read 2026-11-28. Show each one in full exactly as written (do not shorten, correct or re-punctuate), with the first name, the month and year, and the words 'Airbnb guest'. Show the first three; the fourth is optional. Place the rating line and a 'Read all 48 reviews on Airbnb' link with them.",
+    "reviews": [
+      {
+        "name": "Thomas",
+        "date": "June 2025",
+        "text": "Our family had a great time here. We had 6 adults and 4 kids under 8 and it was more than enough room. The kids loved the movie theater and the game room upstairs. The views are great and the hosts were always very responsive and helpful. We would certainly stay here again."
+      },
+      {
+        "name": "Andrea",
+        "date": "June 2026",
+        "text": "Great spot for a large family gathering, with plenty of space for everyone to be together and apart. Beautiful views. Enjoyed a movie with popcorn from the popcorn machine, using the sauna and hot tub, and playing pool. We had a slight appliance hiccup that was resolved and truly appreciated the amazing and courteous communication from our host. Overall, a great stay."
+      },
+      {
+        "name": "Vicki",
+        "date": "December 2025",
+        "text": "We had so much fun and appreciate all the beauty and creativity and attention to detail. The grandkids did not want to leave!"
+      },
+      {
+        "name": "Bryan",
+        "date": "October 2025",
+        "text": "We really enjoyed our stay. All 13 of us never felt crowded and everyone had enough room."
+      }
+    ]
+  },
+  "bedrooms": [
+    {
+      "level": "Main level",
+      "rooms": [
+        {
+          "name": "Primary bedroom",
+          "beds": "King bed",
+          "notes": "Walk-in closet and its own full bathroom with shower"
+        },
+        {
+          "name": "Bedroom 2",
+          "beds": "King bed",
+          "notes": "Shares a full bathroom with Bedroom 3"
+        },
+        {
+          "name": "Bedroom 3",
+          "beds": "Queen bed",
+          "notes": "Shares a full bathroom with Bedroom 2"
+        }
+      ]
+    },
+    {
+      "level": "Upper level",
+      "rooms": [
+        {
+          "name": "Bedroom 4",
+          "beds": "Two king beds and a day bed",
+          "notes": "The room under the eaves with the hand-painted mountain mural, next to the arcade"
+        }
+      ]
+    },
+    {
+      "level": "Lower level",
+      "rooms": [
+        {
+          "name": "Lower suite",
+          "beds": "King bed",
+          "notes": "Bathroom with walk-in shower"
+        },
+        {
+          "name": "Bedroom 6",
+          "beds": "Two queen beds",
+          "notes": ""
+        },
+        {
+          "name": "Bedroom 7",
+          "beds": "King bed",
+          "notes": ""
+        }
+      ]
+    }
+  ],
+  "links": {
+    "book_direct": "https://www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW",
+    "airbnb": "https://www.airbnb.com/rooms/1359742922987854130",
+    "vrbo": null,
+    "canonical": "https://www.ashevilleviews.com/"
+  },
+  "media": {
+    "tour_video": {
+      "note": "The real fly-through tour as filmed, uncut, starting as the camera comes in through the front door. About 115 seconds, no audio track, loops. The first 0.6 s fades in from night blue #0B1626 and the last 0.6 s fades out to it.",
+      "landscape_1080": "assets/video/tour-1080.mp4",
+      "landscape_720": "assets/video/tour-720.mp4",
+      "portrait_608x1080": "assets/video/tour-portrait.mp4",
+      "order_of_rooms": "front hall, great room, upper deck and view, main kitchen, breakfast nook, movie theater, two main-level bedrooms, stairs up, upstairs bedroom, play tent nook, arcade, dining room, king suite and bath, bedroom, bath, game room with pool table, record-wall lounge, lower kitchen, poker nook, hot tub deck, bath, sauna, two lower-level bedrooms",
+      "tablet_810x1080": "assets/video/tour-tablet.mp4",
+      "files_note": "Four files: tour-1080.mp4 (1920x1080, large landscape screens), tour-720.mp4 (1280x720, small landscape screens and slow connections), tour-portrait.mp4 (608x1080, upright phones), tour-tablet.mp4 (810x1080, upright tablets, added 2026-11-28 08:22 UTC). Every file is the same uncut tour with the same timing.",
+      "text_equivalent": "The tour film runs about two minutes with no sound. It comes in through the front hall to the great room and steps out to the mountain view, then passes the main kitchen and breakfast nook, the movie theater, two main-level bedrooms, the upstairs bedroom and the arcade, the dining room, the game room with the pool table, the lower kitchen, the hot tub deck and the sauna, and ends in two lower-level bedrooms.",
+      "text_equivalent_note": "Put this in the HTML once, either visible near the top of the page or visually hidden and tied to the film controls with aria-describedby. Also give visitors without JavaScript a plain link to tour-720.mp4 (noscript)."
+    },
+    "poster": {
+      "note": "Shown before the film plays and whenever it cannot play. The dusk aerial of the front of the house. Three shapes exist: landscape (3:2), tablet (3:4 upright) and portrait (9:16 upright). Do not re-crop the phone poster tighter: the sky and mountains matter more than the porch. Keep the text block on phones short instead.",
+      "landscape": "assets/img/photos/front-twilight-{800,1600,2400}.{avif,jpg}",
+      "portrait_9x16": "assets/img/photos/front-twilight-tall-{720,1080}.{avif,jpg}",
+      "tablet_3x4": "assets/img/photos/front-twilight-tablet-{900,1350,1800}.{avif,jpg}"
+    },
+    "photos_manifest": "assets/img/photos/manifest.json",
+    "photos_catalog": "/tmp/claude-0/-home-user-DADSwebsite/076d5a1d-ef62-51eb-a242-30127134b1be/scratchpad/kit/photos.json"
+  },
+  "bedrooms_summary": {
+    "text": "Seven bedrooms and ten beds on three levels: six kings, three queens and a day bed. Sleeps 19.",
+    "source": "Airbnb and 5 Seasons listings, read 2026-11-28",
+    "caution": "Do not caption a bedroom photo with a specific bedroom name or bed size unless you are sure. The photos are from 2023 and some rooms have since been re-arranged. Keep photo captions general (for example 'A main-level bedroom')."
+  },
+  "_changes_0830": [
+    "good_to_know: added 'Decks' (the upper deck is temporarily unavailable, the lower deck with the hot tub is open). Both listings say this as of 2026-11-28. The film walks across the upper deck, so the page must say it.",
+    "amenities.gather: 'Gas grill' removed. Every photo and the film show the grill on the closed upper deck and the owner has not confirmed guests can use it. Do not mention a grill anywhere, including JSON-LD.",
+    "amenities.unwind: 'Mountain views from the great room and decks' is now 'Mountain views from the great room'.",
+    "Do not call any photo a sunset. The valley side of the house faces the sunrise. Use 'at dusk', 'at twilight' or no time of day, as the photo catalog says.",
+    "seo: one title and one meta description for the page, short enough not to be cut.",
+    "faq: seven questions and answers written only from facts in this file. Show them in real HTML and mirror them with kit/faq-jsonld.json.",
+    "media.tour_video: added tablet cut and text_equivalent. media.poster: added tablet_3x4.",
+    "kit/jsonld.json was rewritten (no grill, check-in and check-out times, beds, booking action, twelve photos). The page's VacationRental JSON-LD must equal that file."
+  ],
+  "seo": {
+    "title": "Swannanoa Sanctuary at Hope Views | Sleeps 19 near Asheville",
+    "description": "Seven-bedroom lodge between Asheville and Black Mountain, NC. Sleeps 19. Movie theater, arcade, cedar sauna and hot tub. Pets welcome. Book direct.",
+    "plain_sentence": "The whole house is yours: room for up to 19 guests, about 20 minutes from downtown Asheville, with a movie theater, an arcade, an 8-person hot tub and a cedar sauna.",
+    "plain_sentence_note": "Use this sentence once in the Welcome text (or word your own from the same facts) so group size, place and the big amenities sit together in one sentence. The words 'vacation rental' should appear once in visible text as well, for example 'a seven-bedroom vacation rental'."
+  },
+  "faq": {
+    "how_to_show": "A short 'Questions guests ask' block near the end of the page, after Good to know and before the booking section. All answers are in the HTML (native details/summary rows or a plain list, never loaded by script). Wording exactly as written here.",
+    "items": [
+      {
+        "q": "How many guests can stay?",
+        "a": "Up to 19. The house has seven bedrooms and ten beds: six kings, three queens and a day bed."
+      },
+      {
+        "q": "Do we get the whole house?",
+        "a": "Yes. You rent the whole house, all three levels."
+      },
+      {
+        "q": "Is there a movie theater?",
+        "a": "Yes. The house has its own movie theater with tiered reclining seats and a popcorn machine."
+      },
+      {
+        "q": "Is there a hot tub or a sauna?",
+        "a": "Both. There is an 8-person hot tub on the covered lower deck and a custom cedar sauna."
+      },
+      {
+        "q": "How far is the house from Asheville?",
+        "a": "Downtown Asheville is about 20 minutes away by car. Black Mountain is about 15 minutes and Biltmore House about 30."
+      },
+      {
+        "q": "Are pets welcome?",
+        "a": "Yes. A pet fee and a limit on the number of pets apply. See the booking page for current details."
+      },
+      {
+        "q": "When are check-in and check-out?",
+        "a": "Check-in is after 4:00 pm and check-out is by 10:00 am."
+      },
+      {
+        "q": "How do I book?",
+        "a": "Book direct with 5 Seasons Homestays, the company that manages the house."
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.ashevilleviews.com/#questions",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many guests can stay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Up to 19. The house has seven bedrooms and ten beds: six kings, three queens and a day bed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we get the whole house?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You rent the whole house, all three levels."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a movie theater?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The house has its own movie theater with tiered reclining seats and a popcorn machine."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a hot tub or a sauna?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both. There is an 8-person hot tub on the covered lower deck and a custom cedar sauna."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How far is the house from Asheville?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Downtown Asheville is about 20 minutes away by car. Black Mountain is about 15 minutes and Biltmore House about 30."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are pets welcome?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A pet fee and a limit on the number of pets apply. See the booking page for current details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When are check-in and check-out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check-in is after 4:00 pm and check-out is by 10:00 am."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I book?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Book direct with 5 Seasons Homestays, the company that manages the house."
+      }
+    }
+  ]
+}
