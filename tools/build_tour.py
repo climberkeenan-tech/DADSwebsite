@@ -5,11 +5,12 @@ The tour plays as filmed, uncut, starting as the camera comes through the
 front door (the winter drone shot before it is left off; pass --head 2.4 to
 keep it). It is warmed a little and dips to the site's night blue at both ends
 so the loop is smooth.
-Three files are written:
+Four files are written:
 
     assets/video/tour-1080.mp4      large screens (H.264, about 45 MB)
     assets/video/tour-720.mp4       small landscape screens, slow connections
     assets/video/tour-portrait.mp4  upright phones (9:16 crop that follows each room)
+    assets/video/tour-tablet.mp4    upright tablets (3:4 crop that follows each room)
 
 Optional smaller 1080p files for hosts that cap file size at 25 MB
 (--only av1,hevc):
@@ -18,7 +19,7 @@ Optional smaller 1080p files for hosts that cap file size at 25 MB
     assets/video/tour-1080-hevc.mp4  Safari and other Apple devices
 
 Usage:
-    python3 tools/build_tour.py --video source/Swananoa.mp4 [--only portrait,720,1080]
+    python3 tools/build_tour.py --video source/Swananoa.mp4 [--only portrait,tablet,720,1080]
 
 Source media is not kept in the repository.
 """
@@ -34,8 +35,9 @@ NIGHT = "0x0B1626"
 GRADE = ("eq=contrast=1.05:saturation=1.12:gamma=0.98,"
          "colorbalance=rm=0.035:bm=-0.045:rh=0.02:bh=-0.03:rs=0.01:bs=-0.02")
 
-# Portrait crop: where the centre of the 9:16 window sits (fraction of frame
-# width) from each source time onward. The window glides between values.
+# Upright crops (9:16 for phones, 3:4 for tablets): where the centre of the
+# window sits (fraction of frame width) from each source time onward. The
+# window glides between values.
 PAN = [
     (0.0, 0.50),    # drone
     (6.7, 0.50),    # front door and hall
@@ -90,9 +92,11 @@ def duration(path):
     return float(out.strip())
 
 
-def encode(src, out, vf, crf, maxrate, preset, head=HEAD, limit=()):
+def encode(src, out, vf, crf, maxrate, preset, head=HEAD, limit=(), refs=None):
+    # refs=4 keeps a 1080p stream inside H.264 level 4.0, which older hardware decoders need
+    extra = ["-refs", str(refs)] if refs else []
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", str(head), "-i", src, *limit,
-           "-vf", vf, "-an", "-c:v", "libx264", "-preset", preset, "-crf", str(crf),
+           "-vf", vf, "-an", "-c:v", "libx264", "-preset", preset, "-crf", str(crf), *extra,
            "-maxrate", maxrate, "-bufsize", str(int(maxrate[:-1]) * 2) + "k",
            "-profile:v", "high", "-pix_fmt", "yuv420p", "-g", "96", "-keyint_min", "24",
            "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
@@ -120,7 +124,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--video", required=True)
     ap.add_argument("--out", default="assets/video")
-    ap.add_argument("--only", default="portrait,720,1080")
+    ap.add_argument("--only", default="portrait,tablet,720,1080")
     ap.add_argument("--preset", default="slow")
     ap.add_argument("--head", type=float, default=HEAD)
     ap.add_argument("--seconds", type=float, default=0, help="only encode this many seconds (for size-limited previews)")
@@ -137,12 +141,16 @@ def main():
     if "portrait" in want:
         vf = f"{GRADE},crop=608:1080:'{pan_expr(608, head=a.head)}':0,{fades}"
         encode(a.video, os.path.join(a.out, "tour-portrait.mp4"), vf, 27, "1500k", a.preset, a.head, limit)
+    if "tablet" in want:
+        # the cap keeps the whole file under the 25 MiB limit some static hosts set
+        vf = f"{GRADE},crop=810:1080:'{pan_expr(810, head=a.head)}':0,{fades}"
+        encode(a.video, os.path.join(a.out, "tour-tablet.mp4"), vf, 27, "1750k", a.preset, a.head, limit)
     if "720" in want:
         vf = f"{GRADE},scale=1280:720:flags=lanczos,{fades}"
         encode(a.video, os.path.join(a.out, "tour-720.mp4"), vf, 27, "1800k", a.preset, a.head, limit)
     if "1080" in want:
         vf = f"{GRADE},{fades}"
-        encode(a.video, os.path.join(a.out, "tour-1080.mp4"), vf, 26, "3600k", a.preset, a.head, limit)
+        encode(a.video, os.path.join(a.out, "tour-1080.mp4"), vf, 26, "3600k", a.preset, a.head, limit, refs=4)
     if "av1" in want:
         encode_small(a.video, os.path.join(a.out, "tour-1080-av1.mp4"), f"{GRADE},{fades}", "av1", "1650k", a.head, limit)
     if "hevc" in want:
