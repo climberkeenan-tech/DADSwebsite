@@ -7,6 +7,10 @@
   var root = doc.documentElement;
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
+  // The page head falls back to the no-script layout if this file is slow or missing. It is here now.
+  if (window.hvBoot) clearTimeout(window.hvBoot);
+  root.classList.add('js');
+
   function on(el, type, fn, opts) {
     if (el) el.addEventListener(type, fn, opts || false);
   }
@@ -24,36 +28,50 @@
     var video = hero.querySelector('video');
     var btn = hero.querySelector('[data-film-toggle]');
     var label = hero.querySelector('[data-film-label]');
+    var poster = hero.querySelector('.hero__poster');
     if (!video || !btn || typeof video.play !== 'function') return;
 
     var base = video.getAttribute('data-base') || '';
-    var files = { portrait: 'tour-portrait.mp4', '720': 'tour-720.mp4', '1080': 'tour-1080.mp4' };
+    var files = { portrait: 'tour-portrait.mp4', tablet: 'tour-tablet.mp4', '720': 'tour-720.mp4', '1080': 'tour-1080.mp4' };
     var FADE = 0.6; // each file fades in from night blue over its first 0.6 s
-    var portrait = window.matchMedia('(max-aspect-ratio: 4/5)');
+    // The same two questions the poster's <source media> rules ask, so the film and the photo always match
+    var upright = window.matchMedia('(orientation: portrait)');
+    var phone = window.matchMedia('(orientation: portrait) and (max-width: 600px)');
     var conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection || {};
+    var canWatch = 'IntersectionObserver' in window;
 
     var current = '';       // which file is loaded
+    var currentShape = '';  // and for which shape of screen
     var tried = {};
     var started = false;    // a source has been set
     var live = false;       // the film is showing over the poster
     var userPaused = false; // paused with the button
-    var inView = true;
+    var auto = false;       // the film may start by itself
+    var inView = !canWatch; // with an observer, wait for its first report
+    var posterReady = !poster || poster.complete;
+    var labeled = false;    // the control shows its words
     var revealAt = FADE;
     var seekTo = 0;         // where to pick the film up after a change of file
     var frameWatch = false;
 
+    // Three shapes of film: upright phone, upright tablet, landscape
+    function shape() {
+      if (!upright.matches) return 'wide';
+      return phone.matches ? 'portrait' : 'tablet';
+    }
     function pick() {
-      var w = window.innerWidth;
-      var dpr = Math.min(window.devicePixelRatio || 1, 3);
-      var slow = /(^|-)(2g|3g)$/.test(conn.effectiveType || '') ||
+      var s = shape();
+      if (s !== 'wide') return s;
+      var slow = conn.saveData === true || /(^|-)(2g|3g)$/.test(conn.effectiveType || '') ||
         (typeof conn.downlink === 'number' && conn.downlink > 0 && conn.downlink < 5);
-      // Upright phones get the portrait file. An upright tablet is wide enough that the
-      // wide film shows more of each room, and shows it sharper.
-      if (portrait.matches) return w >= 700 && !slow ? '1080' : 'portrait';
-      return w >= 1100 && w * dpr >= 1400 && !slow ? '1080' : '720';
+      // 1080p where the screen has the pixels for it (a landscape iPad does) and the connection is not slow
+      return window.innerWidth * (window.devicePixelRatio || 1) >= 1600 && !slow ? '1080' : '720';
     }
 
     function setState(state) {
+      // Once a tap has been needed, the control keeps its words and its place: "Play the tour" / "Pause the tour"
+      if (state === 'waiting') labeled = true;
+      hero.classList.toggle('has-film-label', labeled);
       hero.setAttribute('data-film', state);
       label.textContent = state === 'playing' ? 'Pause the tour' : 'Play the tour';
       btn.hidden = state === 'off' || state === 'loading';
@@ -87,6 +105,7 @@
 
     function load(which, at) {
       current = which;
+      currentShape = shape();
       tried[which] = true;
       live = false;
       hero.classList.remove('is-live');
@@ -149,6 +168,24 @@
       play();
     }
 
+    // The film starts by itself only when the opening is on screen and its photo has arrived.
+    // A page opened further down (a link to a section, a restored scroll position) does not fetch it,
+    // and on a slow connection the photo is not left waiting behind the film.
+    function autoStart() {
+      if (started || !auto || userPaused || !inView || !posterReady || doc.hidden) return;
+      begin();
+    }
+    if (!posterReady) {
+      var photoIn = function () {
+        if (posterReady) return;
+        posterReady = true;
+        autoStart();
+      };
+      on(poster, 'load', photoIn);
+      on(poster, 'error', photoIn);
+      setTimeout(photoIn, 2500);
+    }
+
     on(btn, 'click', function () {
       if (!started || video.paused) {
         begin();
@@ -182,31 +219,39 @@
     });
 
     // Pause when the hero is scrolled out of view, resume when it returns
-    if ('IntersectionObserver' in window) {
+    if (canWatch) {
       new IntersectionObserver(function (entries) {
         var e = entries[entries.length - 1];
         inView = e.isIntersecting && e.intersectionRatio >= 0.15;
-        sync();
+        if (started) sync();
+        else autoStart();
       }, { threshold: [0, 0.15, 0.3] }).observe(hero);
     }
-    on(doc, 'visibilitychange', sync);
-
-    // Phone turned on its side (or a window reshaped): switch between the upright and wide files
-    onMediaChange(portrait, function () {
-      if (!started) return;
-      var next = pick();
-      if ((next === 'portrait') === (current === 'portrait')) return;
-      var at = video.currentTime || 0;
-      tried = {};
-      load(next, at);
-      if (!userPaused && inView) play();
+    on(doc, 'visibilitychange', function () {
+      if (started) sync();
+      else autoStart();
     });
 
+    // Phone or tablet turned on its side (or a window reshaped): switch to the film cut for the new shape
+    function reshape() {
+      if (!started || shape() === currentShape) return;
+      var at = video.currentTime || 0;
+      tried = {};
+      load(pick(), at);
+      if (!userPaused && inView) play();
+    }
+    onMediaChange(upright, reshape);
+    onMediaChange(phone, reshape);
+
     onMediaChange(reduceMotion, function () {
-      if (reduceMotion.matches && started && !video.paused) {
+      if (!reduceMotion.matches) return;
+      auto = false;
+      if (started && !video.paused) {
         userPaused = true;
         video.pause();
         setState('paused');
+      } else if (!started) {
+        setState('waiting');
       }
     });
 
@@ -214,7 +259,8 @@
     if (reduceMotion.matches || conn.saveData === true) {
       setState('waiting');
     } else {
-      begin();
+      auto = true;
+      autoStart(); // without an observer this starts now; with one, its first report does
     }
   })();
 
@@ -246,14 +292,18 @@
 
     function isOpen() { return header.classList.contains('is-open'); }
     function setOpen(open, returnFocus) {
+      // If the panel closes while focus is on one of its links, focus goes back to the button
+      var focusInside = !open && nav.contains(doc.activeElement);
       header.classList.toggle('is-open', open);
+      // While the panel is open the page behind it does not scroll (the panel scrolls inside itself)
+      root.classList.toggle('is-menu-open', open);
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
       toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
       if (toggleLabel) toggleLabel.textContent = open ? 'Close' : 'Menu';
       if (open) {
         var first = nav.querySelector('a');
         if (first) first.focus({ preventScroll: true });
-      } else if (returnFocus) {
+      } else if (returnFocus || (focusInside && !desktop.matches)) {
         toggle.focus({ preventScroll: true });
       }
     }
@@ -266,11 +316,11 @@
       if (e.key === 'Escape' && isOpen()) setOpen(false, true);
     });
     on(doc, 'click', function (e) {
-      if (isOpen() && !header.contains(e.target)) setOpen(false, false);
+      if (isOpen() && !header.contains(e.target)) setOpen(false, doc.activeElement === doc.body);
     });
     on(header, 'click', function (e) {
-      // a tap on the dimmed page behind the panel
-      if (isOpen() && e.target === header) setOpen(false, false);
+      // a tap on the dimmed page behind the panel: close, and hand focus back to the button
+      if (isOpen() && e.target === header) setOpen(false, true);
     });
     on(header, 'focusout', function (e) {
       if (isOpen() && e.relatedTarget && !header.contains(e.relatedTarget)) setOpen(false, false);
@@ -289,8 +339,10 @@
     var target = id ? doc.getElementById(id) : null;
     if (!target) return;
     e.preventDefault();
-    target.scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'start' });
+    // The address changes before the page moves, so the browser files the old position with the old entry
+    // and Back returns to it. (With reduced motion the jump is instant, and the other order loses the place.)
     if (window.history && history.pushState) history.pushState(null, '', '#' + id);
+    target.scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'start' });
     if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
     target.focus({ preventScroll: true });
   });
@@ -335,14 +387,20 @@
   })();
 
   /* ------------------------------------------------------------------
-     5. Gallery: photos open in a viewer (they are plain links without it)
+     5. Photo viewer: every photo on the page opens in it.
+        (Without the script each photo is a plain link to its large file.)
      ------------------------------------------------------------------ */
-  (function gallery() {
+  (function viewer() {
     var dialog = doc.getElementById('lightbox');
-    var links = [].slice.call(doc.querySelectorAll('[data-gallery] a'));
+    var links = [].slice.call(doc.querySelectorAll('a[data-stem]'));
     if (!dialog || typeof dialog.showModal !== 'function' || !links.length) return;
 
     var stage = dialog.querySelector('[data-lb-stage]');
+    var caption = dialog.querySelector('[data-lb-caption]');
+    var count = dialog.querySelector('[data-lb-count]');
+    var status = dialog.querySelector('[data-lb-status]');
+    var zoomBtn = dialog.querySelector('[data-lb-zoom]');
+    var closeBtn = dialog.querySelector('[data-lb-close]');
     var picture = doc.createElement('picture');
     var avif = doc.createElement('source');
     var img = doc.createElement('img');
@@ -356,30 +414,71 @@
     picture.appendChild(avif);
     picture.appendChild(img);
     stage.insertBefore(picture, stage.firstChild);
-    var caption = dialog.querySelector('[data-lb-caption]');
-    var count = dialog.querySelector('[data-lb-count]');
     var index = 0;
     var opener = null;
-    var startX = null;
+    var touch = null;     // where a one-finger touch began
+    var ratio = 1.5;      // width over height of the photo on show
+    var zoomed = false;
     var loadTimer = 0;
 
     function srcset(stem, ext) {
       return [800, 1600, 2400].map(function (w) { return stem + '-' + w + '.' + ext + ' ' + w + 'w'; }).join(', ');
     }
+    function setSizes(value) {
+      avif.sizes = value;
+      img.sizes = value;
+    }
+
+    // On an upright screen a wide photo can only fill the width. It may then be enlarged to the full height
+    // of the stage and moved sideways. This is worth offering when it makes the photo at least a quarter larger.
+    function zoomRoom() {
+      return stage.clientHeight * ratio > stage.clientWidth * 1.25;
+    }
+    function setZoom(want) {
+      zoomed = !!want && zoomRoom();
+      stage.classList.toggle('is-zoomed', zoomed);
+      if (zoomBtn) zoomBtn.setAttribute('aria-pressed', zoomed ? 'true' : 'false');
+      if (zoomed) {
+        var full = Math.round(stage.clientHeight * ratio);
+        setSizes(full + 'px'); // the larger file, if this screen has the pixels for it
+        stage.scrollLeft = (full - stage.clientWidth) / 2;
+      } else {
+        setSizes('100vw');
+        stage.scrollLeft = 0;
+      }
+    }
+    function fit() {
+      var room = zoomRoom();
+      dialog.classList.toggle('can-zoom', room);
+      if (zoomBtn) {
+        if (!room && doc.activeElement === zoomBtn) closeBtn.focus();
+        zoomBtn.hidden = !room;
+      }
+      if (zoomed) setZoom(room);
+    }
+
     function show(i) {
       index = (i + links.length) % links.length;
       var link = links[index];
       var thumb = link.querySelector('img');
       var stem = link.getAttribute('data-stem');
+      var w = thumb ? +thumb.getAttribute('width') || 1600 : 1600;
+      var h = thumb ? +thumb.getAttribute('height') || 1067 : 1067;
+      var text = link.getAttribute('data-caption') || '';
+      setZoom(false);
+      ratio = w / h;
       img.classList.add('is-loading');
       avif.srcset = srcset(stem, 'avif');
       img.srcset = srcset(stem, 'jpg');
       img.src = link.href;
       img.alt = thumb ? thumb.alt : '';
-      img.width = thumb ? thumb.getAttribute('width') : 1600;
-      img.height = thumb ? thumb.getAttribute('height') : 1067;
-      caption.textContent = link.getAttribute('data-caption') || '';
+      img.width = w;
+      img.height = h;
+      caption.textContent = text;
       count.textContent = (index + 1) + ' / ' + links.length;
+      // What a screen reader hears when the viewer opens and each time the photo changes
+      if (status) status.textContent = 'Photo ' + (index + 1) + ' of ' + links.length + (text ? '. ' + text : '') + '.';
+      fit();
       clearTimeout(loadTimer);
       loadTimer = setTimeout(shown, 4000); // never leave the photo hidden if no load event arrives
     }
@@ -398,12 +497,16 @@
         show(i);
         root.classList.add('is-locked');
         dialog.showModal();
+        fit(); // the stage has its size only now
+        closeBtn.focus();
       });
     });
 
-    on(dialog.querySelector('[data-lb-close]'), 'click', function () { dialog.close(); });
+    on(closeBtn, 'click', function () { dialog.close(); });
     on(dialog.querySelector('[data-lb-prev]'), 'click', function () { show(index - 1); });
     on(dialog.querySelector('[data-lb-next]'), 'click', function () { show(index + 1); });
+    on(zoomBtn, 'click', function () { setZoom(!zoomed); });
+    on(img, 'click', function () { if (zoomed || zoomRoom()) setZoom(!zoomed); });
     on(dialog, 'keydown', function (e) {
       if (e.key === 'ArrowLeft') show(index - 1);
       if (e.key === 'ArrowRight') show(index + 1);
@@ -412,16 +515,98 @@
       // a click on the dark area around the photo closes the viewer
       if (e.target === dialog || e.target === stage) dialog.close();
     });
-    on(dialog, 'touchstart', function (e) { startX = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
-    on(dialog, 'touchend', function (e) {
-      if (startX === null) return;
-      var dx = e.changedTouches[0].clientX - startX;
-      startX = null;
-      if (Math.abs(dx) > 48) show(index + (dx < 0 ? 1 : -1));
+
+    // A swipe changes the photo only when it is clearly sideways and made with one finger.
+    // A mostly vertical drag, a pinch, or a drag across an enlarged photo does not.
+    on(dialog, 'touchstart', function (e) {
+      touch = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null;
     }, { passive: true });
+    on(dialog, 'touchmove', function (e) { if (e.touches.length > 1) touch = null; }, { passive: true });
+    on(dialog, 'touchcancel', function () { touch = null; }, { passive: true });
+    on(dialog, 'touchend', function (e) {
+      if (!touch) return;
+      var dx = e.changedTouches[0].clientX - touch.x;
+      var dy = e.changedTouches[0].clientY - touch.y;
+      touch = null;
+      if (zoomed || (window.visualViewport && window.visualViewport.scale > 1.01)) return;
+      if (Math.abs(dx) > 48 && Math.abs(dx) > 1.5 * Math.abs(dy)) show(index + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+
+    on(window, 'resize', function () { if (dialog.open) fit(); });
     on(dialog, 'close', function () {
       root.classList.remove('is-locked');
+      setZoom(false);
       if (opener) opener.focus({ preventScroll: true });
     });
+
+    // A photo taller than the free part of the window (a large photo in a short laptop window) cannot be wholly
+    // in view. When it gets keyboard focus it is lined up under the header, never behind it.
+    on(doc, 'focusin', function (e) {
+      var link = e.target;
+      if (links.indexOf(link) < 0 || !window.requestAnimationFrame) return;
+      requestAnimationFrame(function () {
+        var byKeyboard = true;
+        try { byKeyboard = link.matches(':focus-visible'); } catch (err) { /* an older browser: treat every focus alike */ }
+        if (doc.activeElement !== link || !byKeyboard) return;
+        var top = (header ? header.getBoundingClientRect().bottom : 0) + 12;
+        var box = link.getBoundingClientRect();
+        if (box.height > window.innerHeight - top - 16 && Math.abs(box.top - top) > 1) {
+          window.scrollBy({ top: box.top - top, behavior: 'instant' });
+        }
+      });
+    });
+  })();
+
+  /* ------------------------------------------------------------------
+     6. Lists that fold on phones. In the HTML every amenity group is open, so the page reads in full
+        without the script. On a phone the script closes them into rows that open on a tap.
+     ------------------------------------------------------------------ */
+  (function folds() {
+    var groups = [].slice.call(doc.querySelectorAll('[data-fold-on-phones] details'));
+    if (groups.length) {
+      var phone = window.matchMedia('(max-width: 39.99em)');
+      var apply = function () {
+        groups.forEach(function (group) {
+          var name = group.querySelector('summary');
+          group.open = !phone.matches;
+          // Wider than a phone the lists stay open and their names are not buttons
+          if (phone.matches) name.removeAttribute('tabindex');
+          else name.setAttribute('tabindex', '-1');
+        });
+      };
+      groups.forEach(function (group) {
+        on(group.querySelector('summary'), 'click', function (e) { if (!phone.matches) e.preventDefault(); });
+      });
+      apply();
+      onMediaChange(phone, apply);
+    }
+    // On paper every list and every answer is open
+    on(window, 'beforeprint', function () {
+      [].forEach.call(doc.querySelectorAll('details'), function (d) { d.open = true; });
+    });
+  })();
+
+  /* ------------------------------------------------------------------
+     7. A row that scrolls sideways (the reviews on phones) can be reached and moved with the keyboard
+     ------------------------------------------------------------------ */
+  (function scrollRows() {
+    var rows = [].slice.call(doc.querySelectorAll('[data-scroll-row]'));
+    if (!rows.length) return;
+    function check() {
+      rows.forEach(function (row) {
+        if (row.scrollWidth > row.clientWidth + 1) {
+          row.setAttribute('tabindex', '0');
+          row.setAttribute('role', 'group');
+          row.setAttribute('aria-label', row.getAttribute('data-scroll-row'));
+        } else {
+          row.removeAttribute('tabindex');
+          row.removeAttribute('role');
+          row.removeAttribute('aria-label');
+        }
+      });
+    }
+    check();
+    on(window, 'resize', check);
+    on(window, 'load', check);
   })();
 })();

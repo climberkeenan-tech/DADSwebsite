@@ -57,7 +57,7 @@
   --font:"Manrope","Manrope Fallback",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 
   /* type scale */
-  --fs-hero:clamp(1.625rem,min(7.7vw,7.4vh),3.75rem);
+  --fs-hero:clamp(min(1.625rem,8vw),min(7.7vw,7.4vh),3.75rem);
   --fs-h2:clamp(1.75rem,1.3rem + 1.9vw,2.75rem);
   --fs-h3:clamp(1.125rem,1.05rem + .35vw,1.3125rem);
   --fs-lead:clamp(1.0625rem,1rem + .3vw,1.25rem);
@@ -81,6 +81,7 @@
   --ease:cubic-bezier(.2,.7,.2,1);
   --focus:var(--blue-500);
 }
+@media (min-width:40rem){:root{--fs-hero:clamp(1.625rem,min(6.8vw,6.4vh),3.75rem)}}
 @media (min-width:64rem){:root{--header-h:4.5rem}}
 
 /* ---------- Base ---------- */
@@ -113,6 +114,11 @@ a{color:inherit}
 address{font-style:normal}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+/* When the keyboard moves focus and the page scrolls to follow it, the control
+   stops clear of the fixed header and of the bottom edge, in both directions */
+a,button,summary,[tabindex]{scroll-margin-block:1.25rem}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
 
 .nw{white-space:nowrap}
 .vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
@@ -154,11 +160,28 @@ address{font-style:normal}
 .on-dark .link{color:#fff}
 .on-dark .link:hover{color:var(--gold-400)}
 
+/* ---------- Photos that open larger ---------- */
+/* Each photo is a plain link to its large file, and the script opens it in a
+   viewer instead. The round mark in the corner says it can be opened. */
+.zoom{position:relative;display:block;overflow:hidden;border-radius:var(--r-l);color:inherit;text-decoration:none;cursor:zoom-in}
+.zoom picture{position:absolute;inset:0;display:block}
+.zoom img{width:100%;height:100%;object-fit:cover}
+.zoom::after{
+  content:"";position:absolute;top:.75rem;right:.75rem;z-index:1;width:2.25rem;height:2.25rem;border-radius:999px;pointer-events:none;
+  background:rgba(6,12,23,.6) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 5h5v5M19 5l-6.5 6.5M10 19H5v-5M5 19l6.5-6.5'/%3E%3C/svg%3E") center/1.125rem no-repeat;
+  transition:background-color .2s ease,transform .2s var(--ease);
+}
+.zoom:hover::after{background-color:var(--navy-900);transform:scale(1.08)}
+/* The focus ring is drawn on top of the photo, inside its edge, in gold and navy, so it
+   shows on any picture. The clear outline is what high contrast modes turn into their own ring. */
+.zoom:focus-visible{outline:3px solid transparent;outline-offset:-3px;border-radius:var(--r-l)}
+.zoom:focus-visible::before{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;pointer-events:none;outline:3px solid transparent;outline-offset:-3px;box-shadow:inset 0 0 0 3px var(--gold-400),inset 0 0 0 6px var(--navy-900)}
+
 /* ---------- Header ---------- */
 /* The backdrop sits under the hero and over everything else, so with no
    script at all the bar still turns solid once the film scrolls away. */
 .header-backdrop{position:fixed;inset:0 0 auto;height:var(--header-h);z-index:10;background:var(--navy-900)}
-.site-header{position:fixed;inset:0 0 auto;z-index:30;height:var(--header-h);color:#fff;--focus:var(--gold-400)}
+.site-header{position:fixed;inset:0 0 auto;z-index:30;height:var(--header-h);color:#fff;--focus:var(--gold-400);--gutter:clamp(min(1.25rem,5.2vw),5vw,3rem)}
 .site-header::before{
   content:"";position:absolute;inset:0;
   background:var(--navy-900);box-shadow:0 1px 0 rgba(255,255,255,.08);
@@ -170,43 +193,54 @@ address{font-style:normal}
   background:rgba(6,12,23,.66);visibility:hidden;opacity:0;
 }
 .site-header.nav-open::after{visibility:visible;opacity:1;transition:opacity .2s ease}
+.site-header.nav-open{touch-action:none}
 .site-header__bar{position:relative;display:flex;align-items:center;gap:.5rem;height:100%}
+/* The page behind an open menu stays where it is */
+html.menu-open{overflow:hidden}
 
 .brand{display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;margin-right:auto;color:#fff;text-decoration:none}
-.brand__mark{display:none;width:1.5rem;height:1.5rem;color:var(--gold-500)}
+.brand__mark{display:none;flex:none;width:1.5rem;height:1.5rem;color:var(--gold-500)}
 .brand__text{display:flex;flex-direction:column;gap:.1875rem;line-height:1}
-.brand__over{font-size:.5625rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;color:rgba(255,255,255,.82)}
-.brand__name{font-size:1.1875rem;font-weight:800;letter-spacing:-.025em}
+.brand__over{font-size:.6875rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;color:#fff}
+.brand__name{font-size:1.1875rem;font-weight:800;letter-spacing:-.025em;white-space:nowrap}
 @media (min-width:23.75rem){.brand__mark{display:block}}
-@media (max-width:21.49rem){
-  .brand__over{font-size:.5rem;letter-spacing:.06em}
-  .brand__name{font-size:1.0625rem}
-  .site-header__book.btn{padding:0 .625rem;font-size:.875rem}
+/* Phones: the bar shows the mark and "Hope Views". The full name is the title
+   right below it, and it stays in the link for screen readers. */
+@media (max-width:29.99rem){
+  .site-header .brand__over{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%)}
+  .site-header .brand__name{font-size:min(1.25rem,6.2vw)}
 }
 @media (min-width:64rem){
   .brand{gap:.75rem}
   .brand__mark{width:2rem;height:2rem}
-  .brand__over{font-size:.6875rem;letter-spacing:.13em}
+  .brand__over{letter-spacing:.13em}
   .brand__name{font-size:1.375rem}
 }
 
+/* Sizes in the bar are capped by the screen width, so the bar still fits on
+   very narrow screens and with enlarged text. */
 .menu-btn{
-  order:3;display:inline-flex;align-items:center;justify-content:center;
-  width:2.75rem;height:2.75rem;padding:0;margin-right:-.5rem;
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  width:max(44px,min(2.75rem,14vw));height:max(44px,min(2.75rem,14vw));padding:0;margin-right:max(-.5rem,-2vw);
   border:0;border-radius:var(--r-s);background:none;color:#fff;cursor:pointer;
 }
-.menu-btn .icon{width:1.5rem;height:1.5rem;stroke-width:2}
+.menu-btn .icon{width:min(1.5rem,32px);height:min(1.5rem,32px);stroke-width:2}
 .menu-toggle .i-close{display:none}
 .nav-open .menu-toggle .i-close{display:block}
 .nav-open .menu-toggle .i-open{display:none}
+/* Without the script the menu button is a plain link to the list in the footer */
 .js .menu-fallback{display:none}
-.site-header__book{order:2}
-.site-header__book.btn{padding:0 .8125rem}
+html:not(.js) .menu-toggle{display:none}
+.site-header__book{flex:0 1 auto;min-width:0}
+.site-header__book > span:first-child{display:flex;flex-wrap:wrap;justify-content:center;column-gap:.28em;max-height:1.3em;overflow:hidden;line-height:1.3}
+.site-header__book.btn{min-height:max(44px,min(2.75rem,13vw));padding:0 min(.8125rem,3.4vw);font-size:max(12px,min(.9375rem,4.4vw))}
 .site-header__book .icon{display:none}
 
 .site-nav{
   position:absolute;top:100%;left:0;right:0;
-  padding:.25rem var(--gutter) 1.5rem;
+  max-height:calc(100vh - var(--header-h));max-height:calc(100dvh - var(--header-h));
+  overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+  padding:.25rem max(var(--gutter),env(safe-area-inset-right)) 1.5rem max(var(--gutter),env(safe-area-inset-left));
   background:var(--navy-900);box-shadow:0 24px 40px -12px rgba(6,12,23,.55);
   visibility:hidden;opacity:0;transform:translateY(-.5rem);
 }
@@ -215,7 +249,15 @@ address{font-style:normal}
 .site-nav li{border-bottom:1px solid rgba(255,255,255,.1)}
 .site-nav a{display:flex;align-items:center;min-height:3.5rem;font-size:1.125rem;font-weight:700;letter-spacing:-.01em;color:#fff;text-decoration:none}
 .site-nav__contact{margin:.5rem 0 0;font-size:var(--fs-small);color:var(--blue-200)}
-.site-nav__contact a{display:inline-flex;min-height:2.75rem;font-size:inherit;font-weight:600;color:#fff;text-decoration:underline;text-underline-offset:.25em}
+.site-nav__contact a{display:inline-flex;align-items:center;min-height:2.75rem;font-size:inherit;font-weight:600;color:#fff;text-decoration:underline;text-underline-offset:.25em}
+/* Short screens (a phone on its side, a zoomed laptop): two columns and
+   shorter rows, and the panel scrolls inside itself when it still does not fit */
+@media (max-height:32.5rem) and (max-width:71.99rem){
+  .site-nav{padding-bottom:.75rem}
+  .site-nav ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.5rem}
+  .site-nav a{min-height:2.75rem;font-size:1rem}
+  .site-nav__contact{margin-top:.25rem}
+}
 
 @media (min-width:64rem){
   .site-header__book.btn{padding:0 1rem}
@@ -225,7 +267,7 @@ address{font-style:normal}
   .site-header__bar{gap:1.25rem}
   .site-header::after{display:none}
   .menu-btn{display:none}
-  .site-nav{position:static;padding:0;background:none;box-shadow:none;visibility:visible;opacity:1;transform:none}
+  .site-nav{position:static;max-height:none;overflow:visible;padding:0;background:none;box-shadow:none;visibility:visible;opacity:1;transform:none}
   .site-nav ul{display:flex;gap:.25rem}
   .site-nav li{border:0}
   .site-nav a{position:relative;min-height:2.75rem;padding:0 .75rem;font-size:.9375rem;font-weight:600;letter-spacing:0}
@@ -235,34 +277,57 @@ address{font-style:normal}
 }
 
 /* ---------- Hero ---------- */
+/* At least one full screen. It only grows when the words need more room
+   (enlarged text, heavy zoom), so they never run under the header. */
 .hero{
   position:relative;z-index:20;display:flex;
-  height:100vh;height:100svh;min-height:22.5rem;
+  min-height:100vh;min-height:100svh;
   overflow:hidden;color:#fff;background:#0B1626;--focus:var(--gold-400);
+  --gutter:clamp(min(1.25rem,5.2vw),5vw,3rem);
 }
-.hero__media,.hero__scrim{position:absolute;inset:0}
+.hero__media{position:absolute;inset:0}
 .hero__poster,.hero__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero__video{opacity:0;transition:opacity .9s ease}
 .hero.is-live .hero__video{opacity:1}
-/* Scrim only where words sit: a short band behind the header and a
-   gradient behind the text block. The middle of the film stays clear. */
+/* Two scrims, each tied to the words it sits behind. This one is a short
+   band behind the header that fades out just below the bar. */
 .hero__scrim{
-  pointer-events:none;
-  background:
-    linear-gradient(to bottom,rgba(6,12,23,.74) 0,rgba(6,12,23,.4) 4rem,rgba(6,12,23,0) 8.5rem),
-    linear-gradient(to top,rgba(6,12,23,.94) 0,rgba(6,12,23,.86) 9rem,rgba(6,12,23,.62) 15.5rem,rgba(6,12,23,0) 23rem);
+  position:absolute;inset:0 0 auto;height:calc(var(--header-h) + 3rem);pointer-events:none;
+  background:linear-gradient(to bottom,
+    rgba(6,12,23,.72) 0,
+    rgba(6,12,23,.6) calc(var(--header-h)*.64),
+    rgba(6,12,23,.45) calc(var(--header-h)*.8),
+    rgba(6,12,23,.25) calc(var(--header-h)*.96),
+    rgba(6,12,23,.12) calc(var(--header-h) + .625rem),
+    rgba(6,12,23,.04) calc(var(--header-h) + 1.75rem),
+    rgba(6,12,23,0) 100%);
 }
 .hero__inner{
   position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;
   padding-top:calc(var(--header-h) + 1rem);
-  padding-bottom:max(1.25rem,env(safe-area-inset-bottom));
+  padding-bottom:max(1rem,env(safe-area-inset-bottom));
 }
-.hero__copy{max-width:43rem}
-.hero__eyebrow{margin:0 0 .75rem;font-size:clamp(.6875rem,3.1vw,.8125rem);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-400);text-shadow:0 1px 2px rgba(6,12,23,.7),0 0 14px rgba(6,12,23,.6)}
-.hero h1{font-size:var(--fs-hero);line-height:1.04;letter-spacing:-.035em;color:#fff;text-shadow:0 1px 2px rgba(6,12,23,.35),0 4px 28px rgba(6,12,23,.5)}
+/* The second scrim belongs to the text block: it starts a little above the
+   title, runs off the bottom and sides of the frame and has no edge of its
+   own. Everything above it is clear film. */
+.hero__copy{position:relative;max-width:40rem}
+.hero__copy::before{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  top:-4.5rem;bottom:-100vh;left:-100vw;right:-100vw;
+  background:linear-gradient(to bottom,
+    rgba(6,12,23,0) 0,
+    rgba(6,12,23,.1) 1.5rem,
+    rgba(6,12,23,.24) 2.875rem,
+    rgba(6,12,23,.5) 3.875rem,
+    rgba(6,12,23,.6) 4.5rem,
+    rgba(6,12,23,.68) 7.5rem,
+    rgba(6,12,23,.75) 12rem,
+    rgba(6,12,23,.8) 100%);
+}
+.hero h1{font-size:var(--fs-hero);line-height:1.04;letter-spacing:-.035em;color:#fff;text-shadow:0 1px 2px rgba(6,12,23,.4),0 2px 22px rgba(6,12,23,.45)}
 .hero h1 span{white-space:nowrap}
-.hero__lead{display:none;max-width:40rem;margin:1rem 0 0;font-size:var(--fs-lead);line-height:1.5;font-weight:500;color:#fff;text-wrap:balance;text-shadow:0 1px 2px rgba(6,12,23,.45),0 2px 18px rgba(6,12,23,.55)}
-.hero__bar{display:flex;align-items:center;gap:.5rem;margin-top:1.25rem}
+.hero__lead{display:none;margin:.75rem 0 0;font-size:1.125rem;line-height:1.45;font-weight:500;color:#fff;text-wrap:balance;text-shadow:0 1px 2px rgba(6,12,23,.5),0 1px 14px rgba(6,12,23,.5)}
+.hero__bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:.875rem}
 .hero__bar .btn{padding:0 1rem}
 .hero__more{
   display:inline-flex;align-items:center;gap:.375rem;min-height:2.75rem;padding:0 .25rem;
@@ -271,67 +336,89 @@ address{font-style:normal}
 .hero__more:hover{text-decoration-color:var(--gold-400)}
 .hero__more .icon{width:1rem;height:1rem;stroke-width:2;transition:transform .2s var(--ease)}
 .hero__more:hover .icon{transform:translateY(2px)}
+/* A plain link to the film file. It shows only when the script is off or
+   did not load, or when this browser cannot play the film in the page. */
+.hero__watch{display:none}
+html:not(.js) .hero__watch,.hero.no-film .hero__watch{display:inline-flex}
+.hero__watch .icon{fill:currentColor;stroke:none}
+.hero__watch:hover .icon{transform:none}
 .hero__toggle{
-  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
-  min-width:2.75rem;height:2.75rem;margin-left:auto;padding:0;
-  border:1.5px solid rgba(255,255,255,.6);border-radius:999px;
-  background:rgba(6,12,23,.5);color:#fff;
+  flex:none;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  min-width:clamp(44px,2.75rem,56px);height:clamp(44px,2.75rem,56px);margin-left:auto;padding:0;
+  border:1.5px solid rgba(255,255,255,.7);border-radius:999px;
+  background:rgba(6,12,23,.6);color:#fff;
   font:inherit;font-size:.875rem;font-weight:700;white-space:nowrap;cursor:pointer;
 }
-.hero__toggle:hover{border-color:#fff;background:rgba(6,12,23,.72)}
+.hero__toggle:hover{border-color:#fff;background:rgba(6,12,23,.78)}
 .hero__toggle .icon{width:1.125rem;height:1.125rem;fill:currentColor;stroke:none}
 .hero__toggle .i-play,.hero__toggle-label{display:none}
 .hero.is-paused .hero__toggle .i-play{display:block}
 .hero.is-paused .hero__toggle .i-pause{display:none}
 /* Film not started (reduced motion, Save-Data or autoplay refused): a labelled button */
-.hero.is-idle .hero__toggle{padding:0 1.125rem 0 .875rem;border-color:#fff;background:rgba(6,12,23,.66)}
+.hero.is-idle .hero__toggle{padding:0 1.125rem 0 .875rem;border-color:#fff;background:rgba(6,12,23,.72)}
 .hero.is-idle .hero__toggle-label{display:block}
-@media (max-width:29.99rem){.hero.is-idle .hero__more{display:none}}
-@media (max-width:23.74rem){.hero__more .icon{display:none}}
-@media (max-width:22.49rem){
-  .hero__more{display:none}
-  .hero__strip{grid-template-columns:repeat(2,1fr)}
-}
 
+/* Facts strip. Phones show the first three on one line, wider screens all six. */
 .hero__strip{
-  display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:.5rem .75rem;
-  margin:1.25rem 0 0;padding:1rem 0 0;border-top:1px solid rgba(255,255,255,.26);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.375rem .75rem;
+  margin:.75rem 0 0;padding:.625rem 0 0;border-top:1px solid rgba(255,255,255,.3);
   list-style:none;font-size:var(--fs-xs);font-weight:600;line-height:1.3;color:#fff;
 }
 .hero__strip li{display:flex;align-items:center;gap:.5rem;white-space:nowrap}
 .hero__strip li::before{content:"";flex:none;width:.3125rem;height:.3125rem;border-radius:1px;background:var(--gold-500)}
+.hero__strip li:nth-child(n+4){display:none}
+
+@media (max-width:29.99rem){.hero.is-idle .hero__more{display:none}}
+@media (max-width:23.74rem){.hero__bar .btn .icon,.hero__more .icon{display:none}}
+@media (max-width:19.99rem){.site-header__book-more{display:none}}
+@media (max-width:22.49rem){
+  .hero__bar{gap:.375rem}
+  .hero__bar .btn{padding:0 .875rem}
+  .hero__more{padding:0 .125rem;font-size:.875rem}
+  .hero__strip{gap:.375rem .5rem;font-size:.75rem}
+}
+html:not(.js) .hero__watch .icon,.hero.no-film .hero__watch .icon{display:block}
+/* Very narrow screens and heavily enlarged text: the bar button says "Book" and the facts strip steps aside */
+@media (max-width:14.99rem){
+  .site-header__book-more,.hero__strip{display:none}
+}
 
 @media (min-width:40rem){
+  .hero__inner{padding-bottom:1.5rem}
   .hero__lead{display:block}
-  .hero__bar{margin-top:1.75rem;gap:1.25rem}
+  .hero__bar{margin-top:1.5rem;gap:1.25rem}
   .hero__bar .btn{padding:0 1.375rem}
   .hero__more{padding:0 .5rem}
-  .hero__strip{grid-template-columns:repeat(6,auto);margin-top:1.75rem;padding-top:1.125rem;font-size:.875rem}
-  .hero__inner{padding-bottom:1.5rem}
+  .hero__strip{max-width:40rem;margin-top:1.375rem;padding-top:.9375rem;font-size:.875rem}
+  .hero__strip li:nth-child(n+4){display:flex}
 }
 @media (min-width:64rem){
-  .hero__scrim{
-    background:
-      linear-gradient(to bottom,rgba(6,12,23,.76) 0,rgba(6,12,23,.44) 4.5rem,rgba(6,12,23,0) 10rem),
-      linear-gradient(to top,rgba(6,12,23,.86) 0,rgba(6,12,23,.6) 5rem,rgba(6,12,23,0) 11rem),
-      radial-gradient(ellipse 70% 86% at 0% 100%,rgba(6,12,23,.92) 0,rgba(6,12,23,.8) 34%,rgba(6,12,23,.5) 62%,rgba(6,12,23,0) 100%);
-  }
-  .hero__strip{grid-template-columns:repeat(6,1fr);justify-content:stretch;gap:1.5rem;font-size:.9375rem;padding-top:1.25rem}
   .hero__inner{padding-bottom:1.75rem}
-}
-/* Short landscape screens (phones on their side) */
-@media (max-height:32.5rem) and (orientation:landscape){
-  .hero__scrim{
-    background:
-      linear-gradient(to bottom,rgba(6,12,23,.7) 0,rgba(6,12,23,.3) 3.5rem,rgba(6,12,23,0) 6rem),
-      linear-gradient(to top,rgba(6,12,23,.9) 0,rgba(6,12,23,.66) 4rem,rgba(6,12,23,0) 8.5rem),
-      radial-gradient(ellipse 70% 78% at 0% 100%,rgba(6,12,23,.86) 0,rgba(6,12,23,.6) 45%,rgba(6,12,23,0) 100%);
+  /* The words sit bottom left, so the scrim also fades out to the right
+     and the rest of the frame stays clear. */
+  .hero__copy::before{
+    right:-8rem;
+    -webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 8rem),rgba(0,0,0,.84) calc(100% - 6.75rem),rgba(0,0,0,.55) calc(100% - 4.75rem),rgba(0,0,0,.24) calc(100% - 2.5rem),rgba(0,0,0,.07) calc(100% - 1rem),transparent 100%);
+    mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 8rem),rgba(0,0,0,.84) calc(100% - 6.75rem),rgba(0,0,0,.55) calc(100% - 4.75rem),rgba(0,0,0,.24) calc(100% - 2.5rem),rgba(0,0,0,.07) calc(100% - 1rem),transparent 100%);
   }
+  .hero__toggle{position:absolute;right:max(var(--gutter),env(safe-area-inset-right));bottom:1.75rem;margin:0}
+}
+/* Short laptop windows: the sentence gives its room to the film */
+@media (min-width:40rem) and (max-height:45.99rem) and (orientation:landscape){
   .hero__lead{display:none}
-  .hero__eyebrow{margin-bottom:.5rem}
-  .hero__bar{margin-top:.875rem}
-  .hero__strip{margin-top:.875rem;padding-top:.75rem}
-  .hero__inner{padding-bottom:.875rem}
+}
+/* Short landscape screens (phones on their side): title and buttons only */
+@media (max-height:32.5rem) and (orientation:landscape){
+  .hero__inner{padding-bottom:max(.875rem,env(safe-area-inset-bottom))}
+  .hero__copy{width:-moz-fit-content;width:fit-content;max-width:100%}
+  .hero__copy::before{
+    right:-8rem;
+    -webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 8rem),rgba(0,0,0,.84) calc(100% - 6.75rem),rgba(0,0,0,.55) calc(100% - 4.75rem),rgba(0,0,0,.24) calc(100% - 2.5rem),rgba(0,0,0,.07) calc(100% - 1rem),transparent 100%);
+    mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 8rem),rgba(0,0,0,.84) calc(100% - 6.75rem),rgba(0,0,0,.55) calc(100% - 4.75rem),rgba(0,0,0,.24) calc(100% - 2.5rem),rgba(0,0,0,.07) calc(100% - 1rem),transparent 100%);
+  }
+  .hero__lead,.hero__strip{display:none}
+  .hero__bar{margin-top:.75rem}
+  .hero__toggle{bottom:.875rem}
 }
 
 /* ---------- Sections ---------- */
@@ -344,15 +431,15 @@ address{font-style:normal}
 .eyebrow{display:flex;align-items:center;gap:.625rem;margin:0 0 1rem;font-size:var(--fs-xs);font-weight:700;line-height:1.2;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-500)}
 .eyebrow::before{content:"";flex:none;width:1.5rem;height:3px;border-radius:2px;background:var(--gold-500)}
 .section--navy .eyebrow,.on-dark .eyebrow{color:var(--gold-400)}
-.lead{font-size:var(--fs-lead);line-height:1.55;color:var(--ink);font-weight:500}
+.lead{font-size:var(--fs-lead);line-height:1.55;color:var(--ink);font-weight:500;text-wrap:balance}
 .prose{max-width:36rem}
 
 /* ---------- Welcome ---------- */
 .welcome__grid{display:grid;gap:1.75rem}
 .welcome__intro h2{margin-bottom:1.25rem}
 .welcome__more .link{margin-top:.5rem}
-.frame{position:relative;overflow:hidden;border-radius:var(--r-l);background:var(--mist-100)}
-.frame img{width:100%;height:100%;object-fit:cover}
+.frame{position:relative;border-radius:var(--r-l);background:var(--mist-100)}
+.frame .zoom{position:absolute;inset:0}
 .frame--3x2{aspect-ratio:3/2}
 @media (min-width:64rem){
   .welcome__grid{grid-template-columns:repeat(12,1fr);grid-template-rows:auto auto;gap:1.25rem 1.5rem;align-content:center}
@@ -379,6 +466,12 @@ address{font-style:normal}
 }
 .glance__notes li{display:flex;align-items:center;gap:.5rem}
 .glance__notes .icon{width:1.125rem;height:1.125rem;stroke-width:2.25;color:var(--gold-500)}
+/* Most phones: three numbers to a row, so the panel is two rows, not three */
+@media (min-width:24rem) and (max-width:39.99rem){
+  .stats{grid-template-columns:repeat(3,1fr);gap:1.5rem .75rem}
+  .stat dd{font-size:1.875rem}
+  .stat dt{font-size:.8125rem}
+}
 @media (min-width:40rem){
   .stats{grid-template-columns:repeat(3,1fr);gap:2.25rem 1.5rem}
   .glance__notes{display:flex;flex-wrap:wrap;gap:.75rem 2.25rem}
@@ -394,41 +487,75 @@ address{font-style:normal}
 }
 
 /* ---------- Highlights ---------- */
-.bento{display:grid;grid-template-columns:1fr;gap:.75rem;margin:0;padding:0;list-style:none}
-.tile{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:4/3;border-radius:var(--r-l);background:var(--navy-800)}
-.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%)}
+/* Phones: the first and last tile run the full width and the six between sit two up,
+   with the name only. Tablets: two columns. Desktop: three columns around one large tile. */
+.bento{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin:0;padding:0;list-style:none}
+.tile{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1;border-radius:var(--r-l);background:var(--navy-800)}
+.tile--big,.tile--wide{grid-column:1/-1;aspect-ratio:3/2}
+.tile__zoom{position:absolute;inset:0;border-radius:inherit}
+.tile__zoom::after{top:.5rem;right:.5rem;width:2rem;height:2rem;background-size:1rem}
+.tile img{object-position:var(--pos,50% 50%)}
 .tile::after{
   content:"";position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(to top,rgba(6,12,23,.92) 0,rgba(6,12,23,.8) 4.5rem,rgba(6,12,23,.4) 7.5rem,rgba(6,12,23,0) 11rem);
+  background:linear-gradient(to top,rgba(6,12,23,.92) 0,rgba(6,12,23,.78) 2.75rem,rgba(6,12,23,.4) 4.75rem,rgba(6,12,23,0) 7rem);
 }
-.tile__text{position:absolute;inset:auto 0 0;z-index:1;padding:1.25rem}
-.tile h3{color:#fff}
-.tile p{max-width:27rem;margin:.375rem 0 0;font-size:var(--fs-small);line-height:1.45;color:rgba(255,255,255,.9);text-wrap:balance}
+.tile__text{position:absolute;inset:auto 0 0;z-index:1;padding:.875rem;pointer-events:none}
+.tile h3{font-size:1rem;color:#fff}
+.tile p{display:none;max-width:27rem;margin:.375rem 0 0;font-size:var(--fs-small);line-height:1.45;color:rgba(255,255,255,.9);text-wrap:balance}
+.tile--big .tile__text,.tile--wide .tile__text{padding:1.125rem}
+.tile--big h3,.tile--wide h3{font-size:var(--fs-h3)}
+.tile--big p,.tile--wide p{display:block}
+.tile--big::after,.tile--wide::after{background:linear-gradient(to top,rgba(6,12,23,.92) 0,rgba(6,12,23,.8) 4.5rem,rgba(6,12,23,.4) 7.5rem,rgba(6,12,23,0) 11rem)}
 @media (min-width:40rem){
-  .bento{grid-template-columns:repeat(2,1fr);gap:1rem}
-  .tile{aspect-ratio:auto;height:20rem}
-  .tile--t2{grid-column:span 2;height:24rem}
-  .tile__text{padding:1.5rem}
+  .bento{gap:1rem}
+  .tile{aspect-ratio:auto;height:17rem}
+  .tile--big,.tile--wide{aspect-ratio:auto;height:22rem}
+  .tile::after{background:linear-gradient(to top,rgba(6,12,23,.92) 0,rgba(6,12,23,.8) 4.5rem,rgba(6,12,23,.4) 7.5rem,rgba(6,12,23,0) 11rem)}
+  .tile__zoom::after{top:.75rem;right:.75rem;width:2.25rem;height:2.25rem;background-size:1.125rem}
+  .tile__text,.tile--big .tile__text,.tile--wide .tile__text{padding:1.5rem}
+  .tile h3{font-size:var(--fs-h3)}
+  .tile p{display:block}
 }
 @media (min-width:64rem){
-  .bento{grid-template-columns:repeat(3,1fr);gap:1.25rem}
-  .tile,.tile--t2{grid-column:auto;height:23.5rem}
-  .tile--d2{grid-column:span 2}
-  .tile__text{padding:1.75rem}
+  /* Rows shrink with the window height, so the large tile (two rows) fits under the bar on a short laptop screen */
+  .bento{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(13.5rem,calc((100vh - var(--header-h) - 4rem)/2 - .625rem),18.5rem);gap:1.25rem}
+  .tile,.tile--big,.tile--wide{grid-column:auto;height:auto}
+  .tile--big{grid-column:span 2;grid-row:span 2}
+  .tile--wide{grid-column:span 2}
+  .tile__text,.tile--big .tile__text,.tile--wide .tile__text{padding:1.75rem}
+  .tile--big h3{font-size:clamp(1.3125rem,1.1rem + .6vw,1.625rem)}
 }
 
-.amenities{margin-top:clamp(3rem,2.25rem + 3vw,5rem)}
-.amenities > h3{margin-bottom:1.75rem;font-size:clamp(1.25rem,1.1rem + .6vw,1.625rem);font-weight:800;letter-spacing:-.025em}
-.amenities__grid{display:grid;gap:1.75rem 1.5rem}
-.amenities__group{padding-top:1.25rem;border-top:2px solid var(--ink)}
-.amenities__group h4{margin:0 0 .75rem;font-size:var(--fs-xs);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-500)}
+/* The full list. It is one native details block: open by default, and the script
+   folds it shut on phones. Without the script it simply stays open. */
+.amenities{margin-top:clamp(1.25rem,.75rem + 2.5vw,3.5rem)}
+.amenities summary{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.5rem;
+  padding:.375rem .375rem .375rem 1.125rem;border:1px solid var(--mist-200);border-radius:var(--r-l);background:var(--white);
+}
+.amenities summary:focus-visible{border-radius:var(--r-l)}
+.amenities summary h3{font-size:1.125rem;font-weight:800;letter-spacing:-.02em}
+.amenities__toggle{display:flex;flex:none;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;border-radius:999px;background:var(--mist-50);color:var(--blue-500)}
+.amenities__toggle .icon{stroke-width:2;transition:transform .2s var(--ease)}
+.amenities[open] .amenities__toggle .icon{transform:rotate(180deg)}
+.amenities__grid{display:grid;gap:1.5rem;padding:1.5rem .25rem 0}
+.amenities__group{padding-top:1.125rem;border-top:2px solid var(--ink)}
+.amenities__group h4{margin:0 0 .625rem;font-size:var(--fs-xs);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-500)}
 .checklist{margin:0;padding:0;list-style:none}
-.checklist li{position:relative;padding:.3125rem 0 .3125rem 1.75rem;font-size:var(--fs-small);line-height:1.45;color:var(--text)}
+.checklist li{position:relative;padding:.3125rem 0 .3125rem 1.75rem;font-size:var(--fs-small);line-height:1.45;color:var(--text);text-wrap:balance}
 .checklist li::before{
   content:"";position:absolute;left:0;top:.5rem;width:1.125rem;height:1.125rem;
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B5DA8' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat;
 }
-@media (min-width:40rem){.amenities__grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:40rem){
+  .amenities summary{min-height:2.75rem;padding:0;border:0;border-radius:0;background:none}
+  .amenities summary:focus-visible{border-radius:4px}
+  .amenities summary h3{font-size:clamp(1.25rem,1.1rem + .6vw,1.625rem);letter-spacing:-.025em}
+  .amenities__toggle{border:1px solid var(--mist-200);background:var(--white)}
+  .amenities__grid{grid-template-columns:repeat(2,1fr);gap:1.75rem 1.5rem;padding:1.5rem 0 0}
+  .amenities__group{padding-top:1.25rem}
+  .amenities__group h4{margin-bottom:.75rem}
+}
 @media (min-width:64rem){.amenities__grid{grid-template-columns:repeat(4,1fr);gap:1.25rem}}
 
 /* ---------- Gallery ---------- */
@@ -441,29 +568,41 @@ address{font-style:normal}
 .round-btn{
   display:inline-flex;align-items:center;justify-content:center;width:3rem;height:3rem;padding:0;
   border:1.5px solid rgba(255,255,255,.4);border-radius:999px;background:none;color:#fff;cursor:pointer;
-  transition:transform .2s var(--ease),opacity .2s ease;
+  transition:transform .2s var(--ease);
 }
 .round-btn:hover{border-color:var(--gold-400);color:var(--gold-400)}
 .round-btn:active{transform:scale(.96)}
-.round-btn[disabled]{opacity:.35;cursor:default;border-color:rgba(255,255,255,.4);color:#fff}
+/* At either end the arrow is dimmed, not disabled, so it keeps keyboard focus and its ring */
+.round-btn[aria-disabled="true"],.round-btn[aria-disabled="true"]:hover{border-color:rgba(255,255,255,.16);color:rgba(255,255,255,.34);cursor:default;transform:none}
 .round-btn .icon{stroke-width:2}
+/* --slide is the width of one photo. The empty box after the last photo is as wide
+   as the room left beside one photo, so every photo, the last one too, can line up
+   at the left edge and the counter is always exact. */
 .gallery__track{
-  display:flex;gap:.75rem;margin:0;
-  padding:0 max(var(--gutter),calc((100% - var(--max))/2)) 1.25rem;
+  --pad:max(var(--gutter),calc((100% - var(--max))/2));--slide:min(86vw,54rem);--gap:.75rem;
+  display:flex;gap:var(--gap);margin:-.5rem 0 0;
+  padding:.5rem var(--pad) 1.25rem;
   overflow-x:auto;overscroll-behavior-x:contain;
   scroll-snap-type:x mandatory;
-  scroll-padding-inline:max(var(--gutter),calc((100% - var(--max))/2));
-  scrollbar-width:thin;scrollbar-color:var(--navy-600) transparent;
+  scroll-padding-inline:var(--pad);
+  scrollbar-width:thin;scrollbar-color:#4F6FA3 transparent;
 }
 .gallery__track::-webkit-scrollbar{height:6px}
-.gallery__track::-webkit-scrollbar-thumb{border-radius:3px;background:var(--navy-600)}
-.gallery__track:focus-visible{outline-offset:-3px}
-.slide{flex:0 0 min(86vw,54rem);margin:0;scroll-snap-align:start}
-.slide picture{display:block;overflow:hidden;aspect-ratio:3/2;border-radius:var(--r-l);background:var(--navy-800)}
-.slide img{width:100%;height:100%;object-fit:cover}
+.gallery__track::-webkit-scrollbar-thumb{border-radius:3px;background:#4F6FA3}
+.gallery__track::after{content:"";flex:none;width:max(0px,calc(100% - var(--slide) - var(--gap)))}
+.slide{flex:0 0 var(--slide);margin:0;scroll-snap-align:start}
+.slide .zoom{aspect-ratio:3/2;background:var(--navy-800)}
 .slide figcaption{margin-top:.875rem;font-size:var(--fs-small);line-height:1.4;color:var(--blue-200)}
-/* On wider screens a slide is also limited by the screen height, so the photo and its caption fit together */
-@media (min-width:40rem){.gallery__track{gap:1.25rem}.slide{flex-basis:min(72vw,54rem,max(30rem,calc((100vh - 24rem)*1.5)))}}
+/* On wider screens a photo is also limited by the window height, so it fits on screen with its caption */
+@media (min-width:40rem){.gallery__track{--gap:1.25rem;--slide:min(72vw,54rem,max(34rem,calc((100vh - 17rem)*1.5)))}}
+/* Short laptop windows: less air above and below, more room for the photo */
+@media (min-width:40rem) and (max-height:50rem){.gallery{padding-block:4rem}}
+/* A phone on its side: one whole photo with its caption under the bar */
+@media (max-height:32.5rem) and (orientation:landscape){
+  .gallery{padding-block:2.5rem}
+  .gallery__head{margin-bottom:1.25rem}
+  .gallery__track{--slide:min(72vw,calc((100vh - var(--header-h) - 4.5rem)*1.5))}
+}
 @media (max-width:39.99rem){
   .gallery__head{align-items:center}
   .gallery__head .eyebrow{margin-bottom:.75rem}
@@ -473,28 +612,44 @@ address{font-style:normal}
 }
 
 /* ---------- Sleeping arrangements ---------- */
-.levels{display:grid;gap:2.75rem 1.25rem;margin:0;padding:0;list-style:none}
-.level{display:flex;flex-direction:column}
-/* Floor plans are shown whole, never cropped, so the photographer's labels and mark stay in view */
-.level__plan{display:block;overflow:hidden;border:1px solid var(--mist-200);border-radius:var(--r-l);background:var(--white);color:var(--blue-500);text-decoration:none}
-.level__plan picture{display:block;aspect-ratio:4/3;background:var(--white)}
-.level__plan img{width:100%;height:100%;object-fit:contain}
-.level__zoom{display:flex;align-items:center;justify-content:flex-end;gap:.25rem;min-height:2.75rem;padding:0 1.25rem;border-top:1px solid var(--mist-100);font-size:var(--fs-xs);font-weight:700;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.3em}
-.level__plan:hover{border-color:var(--blue-500)}
-.level__plan:hover .level__zoom{color:var(--ink)}
-.level__zoom .icon{width:1rem;height:1rem;stroke-width:2}
-.level__body{padding-top:1.5rem}
+/* Each level leads with its rooms. Its floor plan is a small picture that opens
+   in the viewer: under the list on phones and desktop, beside it on tablets. */
+.levels{display:grid;gap:2.25rem 1.25rem;margin:0;padding:0;list-style:none}
+.level{display:flex;flex-direction:column;gap:1.25rem;min-width:0}
 .level__head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding-bottom:.875rem;border-bottom:2px solid var(--ink)}
 .level__head p{margin:0;font-size:var(--fs-xs);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-500)}
 .rooms{margin:0;padding:0;list-style:none}
-.room{padding:1rem 0;border-bottom:1px solid var(--mist-200)}
+.room{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.125rem 1rem;padding:.8125rem 0;border-bottom:1px solid var(--mist-200)}
 .room h4{margin:0;font-size:1.0625rem;font-weight:700;line-height:1.3;letter-spacing:-.01em;color:var(--ink)}
-.room__beds{display:flex;align-items:center;gap:.5rem;margin:.375rem 0 0;font-size:var(--fs-small);font-weight:600;line-height:1.4;color:var(--ink)}
-.room__beds .icon{color:var(--blue-500)}
-.room__note{margin:.25rem 0 0;font-size:var(--fs-small);line-height:1.5;color:var(--muted)}
-.level__also{margin:1.125rem 0 0;font-size:var(--fs-small);line-height:1.5;color:var(--text)}
+.room__beds{display:flex;align-items:center;gap:.5rem;margin:0;font-size:var(--fs-small);font-weight:600;line-height:1.4;color:var(--ink)}
+.room__beds .icon{align-self:center;color:var(--blue-500)}
+.room__note{flex-basis:100%;margin:.125rem 0 0;font-size:var(--fs-small);line-height:1.5;color:var(--muted)}
+.level__also{margin:1rem 0 0;font-size:var(--fs-small);line-height:1.5;color:var(--text)}
 .level__also span{display:block;margin-bottom:.25rem;font-size:var(--fs-xs);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-@media (min-width:64rem){.levels{grid-template-columns:repeat(3,1fr)}}
+/* Floor plans are shown whole, never cropped, so the photographer's labels and mark stay in view */
+.plan{display:flex;align-items:center;gap:1rem;margin-top:auto;padding:.625rem;border:1px solid var(--mist-200);background:var(--white);color:var(--blue-500)}
+.plan::after{content:none}
+.plan:focus-visible{outline-color:var(--focus);outline-offset:3px}
+.plan:focus-visible::before{content:none}
+.plan:hover{border-color:var(--blue-500)}
+.plan picture{position:relative;inset:auto;flex:none;width:7.5rem;aspect-ratio:4/3;overflow:hidden;border-radius:.625rem;background:var(--white)}
+.plan img{object-fit:contain}
+.plan__label{display:flex;flex-direction:column;gap:.125rem;min-width:0}
+.plan__kind{font-size:var(--fs-xs);font-weight:700;line-height:1.3;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.plan__open{display:inline-flex;align-items:center;gap:.375rem;font-size:var(--fs-small);font-weight:700;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.3em}
+.plan__open .icon{width:1rem;height:1rem;stroke-width:2}
+.plan:hover .plan__open{color:var(--ink)}
+.levels__note{max-width:44rem;margin:1.75rem 0 0;font-size:var(--fs-small);line-height:1.5;color:var(--muted)}
+@media (min-width:40rem) and (max-width:63.99rem){
+  .level{display:grid;grid-template-columns:minmax(0,1fr) 15rem;gap:2rem;align-items:start}
+  .plan{flex-direction:column;align-items:stretch;gap:.5rem;margin-top:0}
+  .plan picture{width:100%}
+  .plan__label{flex-direction:row;align-items:baseline;justify-content:space-between;padding:0 .375rem .125rem}
+}
+@media (min-width:64rem){
+  .levels{grid-template-columns:repeat(3,1fr)}
+  .plan picture{width:9.5rem}
+}
 
 /* ---------- Location ---------- */
 .location__grid{display:grid;gap:2rem}
@@ -503,7 +658,7 @@ address{font-style:normal}
 .drive{margin:0;border-top:2px solid var(--ink)}
 .drive__row{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:.8125rem 0;border-bottom:1px solid var(--mist-200)}
 .drive__row dt{font-weight:600;color:var(--ink)}
-.drive__row dd{display:flex;align-items:baseline;gap:.375rem;margin:0;font-size:var(--fs-small);white-space:nowrap;color:var(--muted)}
+.drive__row dd{position:relative;display:flex;align-items:baseline;gap:.375rem;margin:0;font-size:var(--fs-small);white-space:nowrap;color:var(--muted)}
 .drive__time{font-size:clamp(1.5rem,1.3rem + .9vw,2rem);font-weight:800;line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums lining-nums;color:var(--ink)}
 .drive__unit{font-weight:600;color:var(--ink)}
 .place{display:flex;gap:.75rem;align-items:flex-start;margin-top:1.75rem}
@@ -515,26 +670,33 @@ address{font-style:normal}
   .location__media{grid-column:1/span 6}
   .location__copy{grid-column:8/span 5}
 }
+/* A phone on its side: the words come first, so a link to this section lands on its heading */
+@media (max-height:32.5rem) and (orientation:landscape) and (max-width:63.99rem){
+  .location__media{order:2}
+}
 
 /* ---------- Rating and reviews ---------- */
 .reviews{display:grid;gap:1rem}
+.reviews > *{min-width:0}
 .rating{
-  display:flex;flex-direction:column;align-items:flex-start;
-  padding:clamp(1.75rem,1.25rem + 2.2vw,2.75rem);
+  display:flex;flex-direction:column;gap:1.25rem;
+  padding:clamp(1.5rem,1.25rem + 1.6vw,2.5rem);
   border-radius:var(--r-l);
   background:linear-gradient(150deg,var(--navy-800) 0,var(--navy-900) 100%);
   color:var(--blue-100);--focus:var(--gold-400);
 }
-.rating .eyebrow{margin-bottom:1.5rem}
+.rating__main{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.875rem 1rem}
 .rating__score{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .625rem;margin:0;color:#fff}
-.rating__num{font-size:clamp(4rem,3rem + 4.4vw,6rem);font-weight:800;line-height:.86;letter-spacing:-.055em;font-variant-numeric:tabular-nums lining-nums}
+.rating__num{font-size:clamp(3.5rem,2.9rem + 3vw,5rem);font-weight:800;line-height:.86;letter-spacing:-.055em;font-variant-numeric:tabular-nums lining-nums}
 .rating__of{font-size:1rem;font-weight:700;color:var(--blue-200);white-space:nowrap}
-.rating__stars{display:flex;gap:.25rem;margin-top:1.125rem;color:var(--gold-500)}
+.rating__stars{display:flex;gap:.25rem;color:var(--gold-500)}
 .rating__stars .icon{width:1.375rem;height:1.375rem;fill:currentColor;stroke:none}
-.rating h2{margin-top:2rem;font-size:clamp(1.375rem,1.2rem + .8vw,1.75rem);color:#fff}
-.rating h2 + p{margin:.75rem 0 0;line-height:1.55;color:var(--blue-100)}
-.rating__asof{margin:.5rem 0 0;font-size:var(--fs-small);color:var(--blue-200)}
-.rating .link{margin-top:auto;padding-top:1.75rem}
+.rating__line{margin:0;font-weight:500;line-height:1.55;color:#fff}
+.rating__asof{margin:.5rem 0 0;font-size:.875rem;line-height:1.5;color:var(--blue-200)}
+/* A plain text link, smaller than the reviews beside it */
+.rating__more{margin:0;font-size:.875rem}
+.rating__more a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:400;color:var(--blue-100);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+.rating__more a:hover{color:#fff}
 .reviews__list{display:grid;gap:1rem;margin:0;padding:0;list-style:none}
 .review{display:flex;padding:1.5rem;border-radius:var(--r-l);background:var(--mist-50);border:1px solid var(--mist-100)}
 .review figure{display:flex;flex-direction:column;width:100%;margin:0}
@@ -544,36 +706,81 @@ address{font-style:normal}
 .review figcaption{display:flex;flex-direction:column;gap:.125rem;margin-top:auto;padding-top:1.25rem;line-height:1.4}
 .review__name{font-weight:800;color:var(--ink)}
 .review__meta{font-size:var(--fs-small);color:var(--muted)}
+.reviews__cta{margin:.5rem 0 0}
+/* Phones: the reviews sit in one row that scrolls sideways, each one in full */
+@media (max-width:39.99rem){
+  .reviews__list{
+    display:flex;gap:.75rem;margin-inline:calc(-1*var(--gutter));padding:.25rem var(--gutter) .875rem;
+    overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gutter);
+    scrollbar-width:thin;scrollbar-color:#7D8EAB transparent;
+  }
+  .reviews__list:focus-visible{outline-offset:-3px}
+  .review{flex:0 0 min(82vw,21rem);padding:1.25rem;scroll-snap-align:start}
+  .reviews__cta{margin-top:.25rem}
+}
 @media (min-width:40rem){
   .reviews__list{grid-template-columns:repeat(2,1fr)}
   .review{padding:1.75rem}
 }
+@media (min-width:40rem) and (max-width:63.99rem){
+  .rating{flex-direction:row;align-items:center;gap:2.5rem}
+  .rating__main{flex:none;flex-direction:column;align-items:flex-start}
+}
 @media (min-width:64rem){
-  .rating__num{font-size:clamp(4rem,7vw,6rem)}
-  .reviews--list{grid-template-columns:repeat(12,1fr);gap:1.25rem}
-  .reviews--list .rating{grid-column:span 4}
-  .reviews__list{grid-column:span 8;gap:1.25rem}
+  .rating__num{font-size:clamp(4rem,6.4vw,5.5rem)}
+  .rating__main{flex-direction:column;align-items:flex-start}
+  .reviews{grid-template-columns:repeat(12,1fr);grid-template-rows:auto 1fr;gap:1.25rem}
+  .rating{grid-column:1/span 4;grid-row:1;gap:1.5rem}
+  .reviews__list{grid-column:5/span 8;grid-row:1/span 2;gap:1.25rem}
+  .reviews__cta{grid-column:1/span 4;grid-row:2;margin:.25rem 0 0}
 }
 
 /* ---------- Good to know ---------- */
-.cards{display:grid;gap:.75rem;margin:0;padding:0;list-style:none}
-.card{display:flex;align-items:flex-start;gap:1rem;padding:1.25rem;border:1px solid var(--mist-200);border-radius:var(--r-l);background:var(--white)}
-.card__icon{display:flex;flex:none;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;border-radius:var(--r-m);background:var(--navy-900);color:var(--gold-400)}
-.card__icon .icon{width:1.5rem;height:1.5rem;stroke-width:1.9}
-.card h3{margin:.125rem 0 .375rem;font-size:1.0625rem}
+/* Phones: one divided list. Tablets: two columns, the ninth card full width.
+   Desktop: three by three. Cards are as tall as their words need. */
+.cards{margin:0;padding:0;list-style:none;border:1px solid var(--mist-200);border-radius:var(--r-l);background:var(--white);overflow:hidden}
+.card{display:flex;align-items:flex-start;gap:.875rem;padding:1rem 1.125rem;border-bottom:1px solid var(--mist-100)}
+.card:last-child{border-bottom:0}
+.card__icon{display:flex;flex:none;align-items:center;justify-content:center;width:2.5rem;height:2.5rem;border-radius:var(--r-m);background:var(--navy-900);color:var(--gold-400)}
+.card__icon .icon{width:1.375rem;height:1.375rem;stroke-width:1.9}
+.card h3{margin:.0625rem 0 .25rem;font-size:1.0625rem}
 .card p{font-size:var(--fs-small);line-height:1.55}
-@media (min-width:40rem){.cards{grid-template-columns:repeat(2,1fr);gap:1rem}.card{padding:1.5rem}}
-@media (min-width:72rem){
-  .cards{grid-template-columns:repeat(4,1fr);gap:1.25rem}
-  .card{flex-direction:column;gap:1.25rem}
-  .card h3{margin-top:0}
+@media (min-width:40rem){
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;border:0;border-radius:0;background:none;overflow:visible}
+  .card,.card:last-child{gap:1rem;padding:1.5rem;border:1px solid var(--mist-200);border-radius:var(--r-l);background:var(--white)}
+  .card:last-child:nth-child(odd){grid-column:1/-1}
+  .card__icon{width:2.75rem;height:2.75rem}
+  .card__icon .icon{width:1.5rem;height:1.5rem}
+  .card h3{margin:.125rem 0 .375rem}
+}
+@media (min-width:64rem){
+  .cards{grid-template-columns:repeat(3,1fr);gap:1.25rem}
+  .card:last-child:nth-child(odd){grid-column:auto}
+}
+
+/* ---------- Questions guests ask ---------- */
+/* Native details rows: every answer is in the page and opens without the script */
+.faq .section-head{margin-bottom:clamp(1.5rem,1.25rem + 1.5vw,2.5rem)}
+.faq__list{border-top:2px solid var(--ink)}
+.qa{border-bottom:1px solid var(--mist-200)}
+.qa summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.5rem;padding:.75rem 0}
+.qa h3{font-size:1.0625rem;line-height:1.35;letter-spacing:-.01em}
+.qa summary .icon{color:var(--blue-500);stroke-width:2;transition:transform .2s var(--ease)}
+.qa[open] summary .icon{transform:rotate(180deg)}
+.qa summary:hover h3{color:var(--blue-500)}
+.qa p{max-width:40rem;margin:0;padding:0 2.25rem 1.125rem 0;font-size:1rem;line-height:1.6}
+@media (min-width:64rem){
+  .faq{display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem;align-items:start}
+  .faq .section-head{grid-column:1/span 4;margin-bottom:0}
+  .faq__list{grid-column:6/span 7}
 }
 
 /* ---------- Book ---------- */
 .book{position:relative;overflow:hidden;background:var(--navy-800);color:var(--blue-100);--focus:var(--gold-400)}
 .book__media{position:relative;aspect-ratio:3/2;background:var(--navy-900)}
-.book__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.book__media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--navy-800) 0,rgba(15,30,54,0) 38%)}
+.book__zoom{position:absolute;inset:0;border-radius:0}
+.book__zoom:focus-visible{border-radius:0}
+.book__media::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,var(--navy-800) 0,rgba(15,30,54,0) 38%)}
 .book__body{padding-block:clamp(2rem,1.5rem + 3vw,3rem) var(--section)}
 .book h2{color:#fff;margin-bottom:1.25rem}
 .book__body > p:not(.eyebrow){max-width:33rem;font-size:var(--fs-lead);line-height:1.55}
@@ -583,11 +790,24 @@ address{font-style:normal}
 .book__alt p + p{margin-top:.25rem}
 .book__alt a{font-weight:700;color:#fff;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.3em}
 .book__alt a:hover{color:var(--gold-400)}
-.book__alt .tap{display:inline-flex;align-items:center;min-height:2.75rem}
+.book__alt .tap{display:inline-flex;align-items:center;min-height:2.75rem;overflow-wrap:anywhere}
+/* The one line for guests who would rather use Airbnb: small and plain */
+.book__alt .book__other{font-size:.875rem}
+.book__alt .book__other a{font-weight:400;color:var(--blue-100);text-decoration-thickness:1px}
+.book__alt .book__other a:hover{color:#fff}
+/* Phones: a shallower photo, so a link to this section shows the heading and the button together */
+@media (max-width:39.99rem){.book__media{aspect-ratio:16/9}}
+/* A phone on its side: the words and the button come first, the photo after them */
+@media (max-height:32.5rem) and (orientation:landscape) and (max-width:63.99rem){
+  .book{display:flex;flex-direction:column}
+  .book__media{order:2}
+  .book__media::after{background:linear-gradient(to bottom,var(--navy-800) 0,rgba(15,30,54,0) 38%)}
+  .book__body{padding-block:var(--section) 2rem}
+}
 @media (min-width:64rem){
   .book__media{position:absolute;inset:0 0 0 auto;width:50%;aspect-ratio:auto}
   .book__media::after{background:linear-gradient(to right,var(--navy-800) 0,rgba(15,30,54,.5) 14%,rgba(15,30,54,0) 36%)}
-  .book__body{position:relative;padding-block:var(--section)}
+  .book__body{position:relative;max-width:calc(50% - 1.5rem);padding-block:var(--section)}
   .book__body > *{max-width:31rem}
 }
 
@@ -598,6 +818,7 @@ address{font-style:normal}
 .footer__grid{display:grid;gap:2.5rem 1.5rem;padding-block:clamp(3rem,2.5rem + 3vw,5rem) 2.5rem}
 .footer__brand .brand{margin:0 0 1rem}
 .footer__brand .brand__mark{display:block}
+.footer__brand .brand__over{white-space:normal}
 .footer__brand p{max-width:22rem;line-height:1.55}
 .footer__col h2{margin:0 0 .875rem;font-size:var(--fs-xs);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-400)}
 .footer__col ul{margin:0;padding:0;list-style:none}
@@ -612,8 +833,88 @@ address{font-style:normal}
 .footer__bottom a{display:inline-flex;align-items:center;gap:.375rem;min-height:2.75rem;font-weight:700}
 .footer__bottom .icon{width:1rem;height:1rem;stroke-width:2}
 @media (hover:hover) and (pointer:fine){.footer__col li a,.footer__col p a{min-height:2.125rem}}
+/* Very narrow screens and enlarged text: these two would otherwise push the page, and the fixed header with it, wider than the screen */
+@media (max-width:17.49rem){
+  .drive__row{flex-wrap:wrap}
+  .drive__row dd{flex-wrap:wrap;white-space:normal}
+}
+.footer__col p a[href^="mailto:"]{overflow-wrap:anywhere}
 @media (min-width:40rem){.footer__grid{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:64rem){.footer__grid{grid-template-columns:4.4fr 3.2fr 3fr 2.2fr;gap:2rem}}
+
+/* ---------- Very narrow screens and heavily enlarged text ---------- */
+/* Under 15rem of width (a 390px phone at 165 percent text and up, or a screen
+   under 240px) the boxes below the hero go to one column with tighter padding.
+   Without this they push the page, and the fixed header with it, wider than the screen. */
+@media (max-width:14.99rem){
+  .stats,.glance__notes{grid-template-columns:minmax(0,1fr)}
+  .glance,.rating,.review,.card{padding:1rem}
+  .card{flex-direction:column}
+  .level__head,.gallery__head{flex-wrap:wrap}
+  .eyebrow{font-size:min(.8125rem,6vw);letter-spacing:.04em;overflow-wrap:anywhere}
+  .eyebrow::before{width:.5rem}
+  .rating__num{font-size:min(4rem,28vw)}
+  .rating__stars{flex-wrap:wrap}
+  .rating__line,.review blockquote p,.qa h3,.amenities summary h3{overflow-wrap:anywhere}
+  .bento{grid-template-columns:minmax(0,1fr)}
+  .plan{flex-direction:column;align-items:flex-start}
+  .plan picture{width:100%}
+  .amenities summary{padding-left:.75rem}
+  .review{flex-basis:88vw}
+  .qa p{padding-right:0}
+  .reviews__cta .btn,.book__actions .btn{max-width:100%;min-height:3rem;padding:.625rem .875rem;white-space:normal;line-height:1.2}
+  .footer__nav ul{columns:1}
+  .site-footer .btn{white-space:normal;padding:.5rem .75rem;line-height:1.2}
+}
+
+/* ---------- Photo viewer ---------- */
+/* A native modal dialog, made by the script. The page behind it does not scroll. */
+html.viewer-open{overflow:hidden}
+.viewer{
+  position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;overflow:hidden;
+  background:var(--navy-950);color:#fff;--focus:var(--gold-400);touch-action:manipulation;
+}
+.viewer::backdrop{background:var(--navy-950)}
+/* Upright screens: the photo runs edge to edge, with the counter and Close above it
+   and the arrows and caption below */
+.viewer__stage{position:absolute;inset:4rem 0 4.75rem}
+.viewer__img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:center/contain no-repeat;color:transparent}
+.viewer__count,.viewer__caption{position:absolute;display:flex;align-items:center;min-height:2.75rem;margin:0;font-size:.9375rem;line-height:1.35}
+.viewer__count{top:max(.625rem,env(safe-area-inset-top));left:max(.75rem,env(safe-area-inset-left));padding:0 .875rem;border-radius:999px;background:rgba(6,12,23,.66);font-weight:700;font-variant-numeric:tabular-nums}
+.viewer__caption{left:4.25rem;right:4.25rem;bottom:max(.875rem,env(safe-area-inset-bottom));justify-content:center;text-align:center;text-wrap:balance;color:var(--blue-100)}
+.viewer__btn{
+  position:absolute;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;width:2.75rem;height:2.75rem;padding:0;
+  border:1.5px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(6,12,23,.66);color:#fff;
+  font:inherit;font-size:.9375rem;font-weight:700;line-height:1;cursor:pointer;
+}
+.viewer__btn:hover{border-color:var(--gold-400);color:var(--gold-400)}
+.viewer__btn:focus-visible{border-radius:999px}
+.viewer__btn .icon{stroke-width:2}
+.viewer__close{top:max(.625rem,env(safe-area-inset-top));right:max(.75rem,env(safe-area-inset-right));width:auto;padding:0 1.125rem 0 .875rem}
+.viewer__prev{left:max(.75rem,env(safe-area-inset-left));bottom:max(.875rem,env(safe-area-inset-bottom))}
+.viewer__next{right:max(.75rem,env(safe-area-inset-right));bottom:max(.875rem,env(safe-area-inset-bottom))}
+/* Wide screens: the arrows sit beside the photo */
+@media (min-aspect-ratio:1/1){
+  .viewer__stage{inset:4rem 4.75rem 3.75rem}
+  .viewer__prev,.viewer__next{top:50%;bottom:auto;width:3rem;height:3rem;margin-top:-1.5rem}
+  .viewer__caption{left:1.25rem;right:1.25rem;bottom:.5rem}
+}
+/* A phone on its side: the photo takes the whole screen and the controls sit on top of it */
+@media (max-height:32.5rem) and (orientation:landscape){
+  .viewer__stage{inset:0}
+  .viewer__caption{left:50%;right:auto;bottom:max(.5rem,env(safe-area-inset-bottom));max-width:calc(100% - 9rem);min-height:2rem;padding:.25rem .875rem;border-radius:999px;background:rgba(6,12,23,.72);color:#fff;transform:translateX(-50%)}
+  .viewer__caption:empty{display:none}
+}
+
+/* ---------- High contrast (forced colors) ---------- */
+/* Icons drawn over the film or a photo have no backplate of their own there, so the
+   bar turns solid and the round controls get a face and an edge. */
+@media (forced-colors:active){
+  .site-header::before{opacity:1}
+  .menu-btn,.hero__toggle,.round-btn,.viewer__btn{border:1px solid ButtonText;background:ButtonFace}
+  .zoom::after,.checklist li::before{forced-color-adjust:none}
+  .amenities__toggle{border:1px solid ButtonText}
+}
 
 /* ---------- Entry motion: one short fade and rise, once ---------- */
 .reveal-on [data-reveal]{opacity:0;transform:translateY(1rem);transition:opacity .6s ease,transform .7s var(--ease);transition-delay:calc(var(--d,0)*70ms)}
@@ -625,7 +926,7 @@ address{font-style:normal}
   .reveal-on [data-reveal]{opacity:1;transform:none}
 }
 @media print{
-  .site-header,.header-backdrop,.hero__video,.hero__toggle,.gallery__nav{display:none!important}
+  .site-header,.header-backdrop,.hero__video,.hero__toggle,.gallery__nav,.viewer,.zoom::after,.amenities__toggle{display:none!important}
   .reveal-on [data-reveal]{opacity:1!important;transform:none!important}
   .hero{height:auto;min-height:0}
 }
