@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Check the built pages the way a crawler that runs no script would read them.
 
-Reads the raw HTML of index.html and facts/index.html (no browser) and checks that
-every fact in content/content.json is there as plain text, that the structured data
-matches the fact file, that nothing tells search or AI crawlers to stay away, that
-every local file the pages point at exists, that the two files the host reads
-(_redirects, _headers) point at pages and sections that exist, and that the contact
-address stays readable on a host that hides email addresses.
+Reads the raw HTML of every page (no browser) and checks that every fact in
+content/content.json is on the homepage and the fact sheet as plain text, that the
+structured data matches the fact file, that nothing tells search or AI crawlers to
+stay away, that every local file and every section a page links to exists, that the
+two files the host reads (_redirects, _headers) point at pages and sections that
+exist, that the contact address stays readable on a host that hides email addresses,
+and that each local guide prints what its data file holds, in the agreed plain style.
 
 Usage: python3 tools/check_site.py        exit code 1 when a check fails
 """
@@ -42,6 +43,31 @@ def visible(raw):
     return norm(re.sub(r'<[^>]+>', ' ', body))
 
 
+def spoken(raw):
+    """Every word a crawler takes from a page, not only the text on screen: the body text with its noscript parts,
+    the title, the text attributes (alt, title, aria-label, data-caption, content) and each string in the structured data."""
+    parts = []
+    body = raw[raw.index('<body'):]
+    body = re.sub(r'<(script|style)\b.*?</\1>', ' ', body, flags=re.S)
+    body = re.sub(r'<!--.*?-->', ' ', body, flags=re.S)
+    parts.append(re.sub(r'<[^>]+>', ' ', body))
+    parts += re.findall(r'<title>(.*?)</title>', raw, re.S)
+    parts += re.findall(r'\b(?:alt|title|aria-label|data-caption|content)="([^"]*)"', raw)
+
+    def walk(node):
+        if isinstance(node, dict):
+            for value in node.values():
+                walk(value)
+        elif isinstance(node, list):
+            for value in node:
+                walk(value)
+        elif isinstance(node, str):
+            parts.append(node)
+    for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S):
+        walk(json.loads(block))
+    return norm(' '.join(parts))
+
+
 def glue(s):
     """Text with spacing and punctuation spacing ignored, for 'is this sentence on the page' checks."""
     return re.sub(r'\s+', '', norm(s))
@@ -51,6 +77,17 @@ pages = {'index.html': (REPO / 'index.html').read_text(encoding='utf-8'),
          'facts/index.html': (REPO / 'facts' / 'index.html').read_text(encoding='utf-8')}
 text = {k: visible(v) for k, v in pages.items()}
 glued = {k: glue(v) for k, v in text.items()}
+
+# The local guides: content/guides/index.json names them, and each has a data file and a page
+GUIDES = REPO / 'content' / 'guides'
+gindex = json.loads((GUIDES / 'index.json').read_text(encoding='utf-8')) if (GUIDES / 'index.json').exists() else None
+guides = [json.loads((GUIDES / f'{slug}.json').read_text(encoding='utf-8')) for slug in gindex['order']] if gindex else []
+guide_files = (['guides/index.html'] + [f"guides/{g['slug']}/index.html" for g in guides]) if gindex else []
+guide_pages = {f: (REPO / f).read_text(encoding='utf-8') if (REPO / f).exists() else '' for f in guide_files}
+for f, raw in guide_pages.items():
+    check(bool(raw), f'{f}: the page is missing (run tools/build_site.py)')
+guide_pages = {f: raw for f, raw in guide_pages.items() if raw}
+every_page = {**pages, '404.html': (REPO / '404.html').read_text(encoding='utf-8'), **guide_pages}
 
 
 def on(page, sentence):
@@ -89,17 +126,17 @@ for r in kit['reviews_verified']['reviews']:
             check(on('index.html', para), f'index.html: review by {r["name"]} is not word for word')
 
 # ---- 2. Nothing that must not be said
-for page in pages:
-    t = text[page]
+for page in list(pages) + ['404.html']:
+    t = spoken(every_page[page])
     for bad, why in (('—', 'an em dash'), ('$', 'a price'), ('sunset', 'the word sunset'), ('grill', 'a grill'),
                      ('BBQ', 'a BBQ'), ('fire pit', 'a fire pit'), ('fire table', 'a fire table'),
                      ('discount', 'a discount'), ('save ', 'a saving'), ('best rate', 'a best rate claim'),
                      ('lowest', 'a lowest price claim'), ('price match', 'a price match claim'), ('[', 'a placeholder')):
-        check(bad.lower() not in t.lower(), f'{page}: the visible text has {why}')
-    check(not re.search(r'per night|\ba night\b|from \$|\d dollars', t, re.I), f'{page}: the visible text hints at an amount')
+        check(bad.lower() not in t.lower(), f'{page}: the text, a text attribute or the structured data has {why}')
+    check(not re.search(r'per night|\ba night\b|from \$|\d dollars', t, re.I), f'{page}: the text, a text attribute or the structured data hints at an amount')
 
 # ---- 3. Nothing that tells crawlers to stay away
-for page, raw in pages.items():
+for page, raw in {**pages, **guide_pages}.items():
     # Each of these removes a page, or its text, from search results or from AI answers (Google and Bing)
     check(not re.search(r'nosnippet|noindex|noarchive|nocache|max-snippet|data-nosnippet|ai-grounding|ai-training', raw, re.I), f'{page}: has a robots, snippet or AI limit')
 check('noindex' in (REPO / '404.html').read_text(encoding='utf-8'), '404.html: should carry noindex')
@@ -130,6 +167,33 @@ occ = rental['containsPlace']
 check(occ['numberOfBedrooms'] == int([f for f in kit['key_facts'] if f['label'] == 'Bedrooms'][0]['value']), 'rental data: bedrooms differ')
 check(occ['occupancy']['value'] == int([f for f in kit['key_facts'] if f['label'] == 'Sleeps'][0]['value']), 'rental data: guests differ')
 check(sum(b['numberOfBeds'] for b in occ['bed']) == int([f for f in kit['key_facts'] if f['label'] == 'Beds'][0]['value']), 'rental data: beds differ')
+key = {f['label']: f['value'] for f in kit['key_facts']}
+check(occ['numberOfBathroomsTotal'] == int(key['Bathrooms']), 'rental data: bathrooms differ')
+check(occ['floorSize']['value'] == int(key['Square feet'].replace(',', '')), 'rental data: floor size differs')
+check(occ['yearBuilt'] == kit['property']['built'], 'rental data: year built differs')
+
+
+def clock(words):
+    """'after 4:00 pm' as 16:00:00"""
+    m = re.search(r'(\d{1,2}):(\d\d) (am|pm)', words)
+    return f"{int(m.group(1)) % 12 + (12 if m.group(3) == 'pm' else 0):02d}:{m.group(2)}:00"
+
+
+check(rental['checkinTime'] == clock(kit['check_in_out']['check_in']), 'rental data: check-in time differs')
+check(rental['checkoutTime'] == clock(kit['check_in_out']['check_out']), 'rental data: check-out time differs')
+a = kit['property']['address']
+check([rental['address'][k] for k in ('streetAddress', 'addressLocality', 'addressRegion', 'postalCode', 'addressCountry')]
+      == [a['street'], a['city'], a['state'], a['zip'], a['country']], 'rental data: address differs')
+check(rental['name'] == kit['property']['name'] and rental['email'] == kit['property']['email'], 'rental data: name or email differs')
+check(rental['potentialAction']['target'] == kit['links']['book_direct'], 'rental data: booking link differs')
+WORDS = {1: 'a', 3: 'three', 6: 'six'}
+beds = {b['typeOfBed']: b['numberOfBeds'] for b in occ['bed']}
+check(f"{WORDS.get(beds.get('King'))} kings, {WORDS.get(beds.get('Queen'))} queens and {WORDS.get(beds.get('Day bed'))} day bed" in kit['bedrooms_summary']['text'],
+      'rental data: the kinds of bed differ from the bedrooms summary')
+for label, shown in (('Bedrooms', 'Bedrooms'), ('Sleeps', 'Guests'), ('Beds', 'Beds'), ('Bathrooms', 'Bathrooms'),
+                     ('Full kitchens', 'Full kitchens'), ('Square feet', 'Square feet')):
+    check(re.search(r'<dt>' + shown + r'</dt>\s*<dd>' + re.escape(key[label]) + r'</dd>', pages['index.html']) is not None,
+          f'index.html: the at-a-glance panel does not show {shown} {key[label]}')
 VISIBLE_FOR = {'hotTub': 'hot tub', 'wifi': 'Wi-Fi', 'kitchen': 'kitchens', 'washerDryer': 'washers', 'tv': 'TVs', 'fireplace': 'fireplace',
                'ac': 'Air conditioning', 'heating': 'heating', 'crib': 'travel crib', 'microwave': 'microwave', 'ovenStove': 'oven, stove',
                'petsAllowed': 'Pets are welcome', 'smokingAllowed': 'No smoking', 'parkingType': 'Free parking'}
@@ -150,34 +214,42 @@ home = pages['index.html']
 check(f'<title>{html.escape(kit["seo"]["title"])}</title>' in home, 'index.html: title differs from the fact file')
 check(len(re.findall(r'<meta (?:name|property)="(?:description|og:description|twitter:description)" content="' + re.escape(html.escape(kit['seo']['description'], quote=True)) + '">', home)) == 3, 'index.html: description differs from the fact file')
 check('<link rel="canonical" href="https://www.ashevilleviews.com/">' in home, 'index.html: canonical')
+check(f'<meta name="google-site-verification" content="{kit["seo"]["google_site_verification"]["value"]}">' in home, 'index.html: the Search Console verification tag of the previous site is gone')
 check('<link rel="canonical" href="https://www.ashevilleviews.com/facts/">' in pages['facts/index.html'], 'facts: canonical')
-for page, raw in pages.items():
+for page, raw in {**pages, **guide_pages}.items():
     # Airbnb's trademark guidelines: the name may appear in body text only, never in a title or a heading
     titles = re.findall(r'<title>(.*?)</title>', raw, re.S) + re.findall(r'<h[1-6]\b[^>]*>(.*?)</h[1-6]>', raw, re.S)
     check(not any('airbnb' in t.lower() for t in titles), f'{page}: the word Airbnb is in a title or heading')
     check(len(re.findall(r'<h1\b', raw)) == 1, f'{page}: should have exactly one h1')
     check('lang="en-US"' in raw, f'{page}: no language')
 sm = (REPO / 'sitemap.xml').read_text(encoding='utf-8')
-check(sm.count('<loc>') == 2 and '<loc>https://www.ashevilleviews.com/facts/</loc>' in sm and sm.count(f'<lastmod>{kit["updated"]["time"]}</lastmod>') == 2, 'sitemap.xml: pages or dates are wrong')
+check(sm.count('<loc>') == 2 + len(guide_files) and '<loc>https://www.ashevilleviews.com/</loc>' in sm and '<loc>https://www.ashevilleviews.com/facts/</loc>' in sm
+      and sm.count(f'<lastmod>{kit["updated"]["time"]}</lastmod>') >= 2, 'sitemap.xml: pages or dates are wrong')
 check(re.fullmatch(re.escape(kit['updated']['date']) + r'T\d\d:\d\d:\d\d\+00:00', kit['updated']['time']) is not None, 'fact file: updated.time is not on updated.date with a UTC offset')
 check('changefreq' not in sm and 'priority' not in sm, 'sitemap.xml: has changefreq or priority (ignored by Google and Bing)')
 
-# ---- 6. Every local file a page points at exists
-for page, raw in pages.items():
+# ---- 6. Every local file and every section a page links to exists
+ids = {page: set(re.findall(r'\bid="([^"]+)"', raw)) for page, raw in every_page.items()}
+for page, raw in every_page.items():
     base = (REPO / page).parent
-    refs = set(re.findall(r'(?:href|src)="([^"#]+)', raw))
+    refs = set(re.findall(r'(?:href|src|poster)="([^"]+)"', raw))
     for srcset in re.findall(r'(?:srcset|imagesrcset)="([^"]+)"', raw):
         refs |= {part.strip().split(' ')[0] for part in srcset.split(',')}
     for ref in sorted(refs):
         if re.match(r'(https?:|mailto:|data:|tel:)', ref):
             continue
-        target = (base / ref.split('?')[0]).resolve()
+        path, _, frag = ref.partition('#')
+        path = path.split('?')[0]
+        target = REPO / page if not path else (REPO / path.lstrip('/') if path.startswith('/') else base / path).resolve()
         if target.is_dir():
             target = target / 'index.html'
         check(target.exists(), f'{page}: missing file {ref}')
+        if frag and target.exists():
+            where = str(target.relative_to(REPO))
+            check(frag in ids.get(where, ()), f'{page}: the link {ref} leads to a section that does not exist')
 
 # ---- 7. The two files the host reads
-ids = {page: set(re.findall(r'\bid="([^"]+)"', raw)) for page, raw in pages.items()}
+real = {'/': 'index.html', '/facts/': 'facts/index.html', **{'/' + f[:-len('index.html')]: f for f in guide_files}}
 rules = [line.split() for line in (REPO / '_redirects').read_text(encoding='utf-8').splitlines()
          if line.strip() and not line.startswith('#')]
 check(len(rules) >= 6, '_redirects: the old addresses are missing')
@@ -187,9 +259,9 @@ for rule in rules:
     if len(rule) != 3:
         continue
     old, new = rule[0], rule[1]
-    check(old.startswith('/') and old not in ('/', '/facts/', '/facts') and not old.startswith('/assets'), f'_redirects: would forward a real page: {line}')
+    check(old.startswith('/') and old.rstrip('/') + '/' not in real and not old.startswith(('/assets', '/guides')), f'_redirects: would forward a real page: {line}')
     path, _, frag = new.partition('#')
-    page = {'/': 'index.html', '/facts/': 'facts/index.html'}.get(path)
+    page = real.get(path)
     check(page is not None, f'_redirects: forwards to a page that does not exist: {line}')
     if page and frag:
         check(frag in ids[page], f'_redirects: no section "{frag}" on {page}: {line}')
@@ -202,13 +274,118 @@ check(len(re.findall(r'X-Robots-Tag', headers, re.I)) == 2 and not re.search(r'a
 # ---- 8. The contact address stays readable where the host hides email addresses
 # Cloudflare swaps an address in the page text, or in a link, for a code that only script can read.
 # Text between <!--email_off--> and <!--/email_off--> is left alone, and so are <head> and <script>.
-for page, raw in pages.items():
+for page, raw in every_page.items():
     body = raw[raw.index('<body'):]
     body = re.sub(r'<script\b.*?</script>', ' ', body, flags=re.S)
     kept = re.findall(r'<!--email_off-->(.*?)<!--/email_off-->', body, flags=re.S)
     rest = re.sub(r'<!--email_off-->.*?<!--/email_off-->', ' ', body, flags=re.S)
-    check(any(kit['property']['email'] in k for k in kept), f'{page}: the contact address is not marked to stay readable')
+    if page in pages:
+        check(any(kit['property']['email'] in k for k in kept), f'{page}: the contact address is not marked to stay readable')
     check(not re.search(r'[\w.+-]+@[\w-]+\.[\w.-]+', rest), f'{page}: an email address the host would hide')
+
+# ---- 9. The local guides print what their data files hold, in the plain style agreed for them
+SITE = 'https://www.ashevilleviews.com/'
+PRAISE = ('amazing', 'awesome', 'stunning', 'breathtaking', 'world-class', 'world class', 'must-see', 'must-visit', 'must see', 'must visit',
+          'hidden gem', 'unforgettable', 'incredible', 'gorgeous', 'legendary', 'top-rated', 'top rated', 'mouthwatering', 'delicious',
+          'perfect', 'the best', 'best-kept', 'iconic', 'charming', 'cozy', 'vibrant', 'nestled', 'boasts')
+
+
+def prose_faults(words):
+    """What the guide text must not hold. Returns the list of faults found in one piece of text."""
+    out = []
+    low = words.lower()
+    for bad, why in (('—', 'an em dash'), ('–', 'an en dash'), (';', 'a semicolon'), ('!', 'an exclamation mark'), ('$', 'an amount'), ('[', 'a placeholder')):
+        if bad in words:
+            out.append(why)
+    out += [f'the praise word "{w}"' for w in PRAISE if re.search(r'\b' + re.escape(w) + r'\b', low)]
+    if re.search(r'\b(we|our|ours|us|We|Our)\b', words):
+        out.append('first person (we, our, us)')
+    if re.search(r'\b\d{1,2}(:\d\d)?\s?(am|pm|a\.m\.|p\.m\.)(?![a-z])', low):
+        out.append('a clock time (opening hours go out of date)')
+    return out
+
+
+def slug_of(name):
+    return re.sub(r'[^a-z0-9]+', '-', name.lower().replace('&', ' and ')).strip('-')
+
+
+if gindex:
+    check(not gindex.get('draft'), 'guides: content/guides/index.json is still marked as a draft')
+    home, facts_page = pages['index.html'], pages['facts/index.html']
+    check('href="guides/"' in home, 'index.html: no link to the local guides')
+    gi = guide_pages.get('guides/index.html', '')
+    gi_text = visible(gi) if gi else ''
+    check(f'<link rel="canonical" href="{SITE}guides/">' in gi, 'guides/index.html: canonical')
+    check(f'<title>{html.escape(gindex["title"])}</title>' in gi, 'guides/index.html: title differs from its data file')
+    check(gi.count(f'content="{html.escape(gindex["description"], quote=True)}"') == 3, 'guides/index.html: description differs from its data file')
+    for para in gindex['intro'] + gindex['method'] + [gindex['drive_note'], gindex['teaser']]:
+        for fault in prose_faults(para):
+            check(False, f'guides index text has {fault}: {para[:60]}')
+    for para in gindex['intro'] + gindex['method']:
+        check(glue(para) in glue(gi_text), f'guides/index.html: text missing: {para[:60]}')
+    check(glue(gindex['teaser']) in glued['index.html'], 'index.html: the line about the local guides is missing')
+    check(f'<lastmod>{gindex["checked"]["time"]}</lastmod>' in sm and f'<loc>{SITE}guides/</loc>' in sm, 'sitemap.xml: the guides page or its date is missing')
+    for item in (gindex.get('status') or {}).get('items', []):
+        check(glue(item['text']) in glue(gi_text) and item['source']['url'] in gi, f'guides/index.html: status missing: {item["topic"]}')
+        for fault in prose_faults(item['text']):
+            check(False, f'guides status "{item["topic"]}" has {fault}')
+    seen_names = {}
+    for g in guides:
+        f = f"guides/{g['slug']}/index.html"
+        raw = guide_pages.get(f, '')
+        if not raw:
+            continue
+        t, url = visible(raw), f"{SITE}guides/{g['slug']}/"
+        check(not g.get('draft'), f'{f}: its data file is still marked as a draft')
+        check(f'<link rel="canonical" href="{url}">' in raw, f'{f}: canonical')
+        check(f'<title>{html.escape(g["title"])}</title>' in raw, f'{f}: title differs from its data file')
+        check(raw.count(f'content="{html.escape(g["description"], quote=True)}"') == 3, f'{f}: description differs from its data file')
+        check(f'<h1 class="page-title">{html.escape(g["h1"])}</h1>' in raw, f'{f}: h1 differs from its data file')
+        blocks_g = [json.loads(b) for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)]
+        ok = len(blocks_g) == 1 and [n['@type'] for n in blocks_g[0]['@graph']] == ['WebPage', 'BreadcrumbList']
+        check(ok, f'{f}: structured data should be one WebPage and one BreadcrumbList')
+        if ok:
+            check(blocks_g[0]['@graph'][0]['dateModified'] == g['checked']['time'], f'{f}: dateModified differs from the date it was checked')
+            check([i['item'] for i in blocks_g[0]['@graph'][1]['itemListElement']] == [SITE, SITE + 'guides/', url], f'{f}: breadcrumb data is wrong')
+        check(re.fullmatch(re.escape(g['checked']['date']) + r'T\d\d:\d\d:\d\d\+00:00', g['checked']['time']) is not None, f'{f}: checked.time is not on checked.date with a UTC offset')
+        check(g['checked']['shown'] in t and f'datetime="{g["checked"]["date"]}"' in raw, f'{f}: no Checked date')
+        check(f'<loc>{url}</loc><lastmod>{g["checked"]["time"]}</lastmod>' in sm, f'sitemap.xml: {url} or its date is missing')
+        check(f'href="guides/{g["slug"]}/"' in home, f'index.html: no link to the guide {g["slug"]}')
+        check(f'href="../guides/{g["slug"]}/"' in facts_page, f'facts/index.html: no link to the guide {g["slug"]}')
+        check(f'href="{g["slug"]}/"' in gi, f'guides/index.html: no link to the guide {g["slug"]}')
+        for para in g['intro'] + g['method'] + [g['card'], g['description'], g['title'], g['h1']]:
+            for fault in prose_faults(para):
+                check(False, f'{f}: {fault} in: {para[:60]}')
+        for para in g['intro'] + g['method']:
+            check(glue(para) in glue(t), f'{f}: text missing: {para[:60]}')
+        places = g['places'][:10]
+        check(len(places) == 10, f'{f}: {len(places)} places, not ten')
+        order = [(p['minutes_from_swannanoa_center'], p['miles_from_swannanoa_center']) for p in places]
+        check(order == sorted(order), f'{f}: the places are not listed from nearest to farthest')
+        check(len({slug_of(p['name']) for p in places}) == len(places), f'{f}: two places share a name')
+        heads = re.findall(r'<h2 class="place__name"[^>]*><span class="place__num">(\d+)\.</span> (.*?)</h2>', raw)
+        check(heads == [(str(n), html.escape(p['name'])) for n, p in enumerate(places, 1)], f'{f}: the numbered headings differ from the data file')
+        for p in places:
+            name = p['name']
+            check(seen_names.setdefault(name, f) == f, f'{f}: {name} is also in {seen_names[name]}')
+            check(glue(p['summary']) in glue(t), f'{f}: summary missing: {name}')
+            check(f'href="#{slug_of(name)}"' in raw and f'id="{slug_of(name)}"' in raw, f'{f}: no jump link for {name}')
+            for fact in p.get('facts', []):
+                check(glue(fact['value']) in glue(t), f'{f}: {name}: fact missing: {fact["label"]}')
+            for field in ('address', 'phone'):
+                if p.get(field):
+                    check(glue(p[field]) in glue(t), f'{f}: {name}: {field} missing')
+            check(p.get('url', '').startswith('https://') and f'href="{html.escape(p["url"], quote=True)}"' in raw, f'{f}: {name}: no link to its website')
+            check(bool(p.get('area')) and bool(p.get('kind')), f'{f}: {name}: kind or area missing')
+            for words in [p['summary'], p['kind'], p.get('helene', '')] + p.get('good_for', []) + [x for fact in p.get('facts', []) for x in (fact['label'], fact['value'])]:
+                for fault in prose_faults(words):
+                    check(False, f'{f}: {name}: {fault} in: {words[:60]}')
+        for a in g.get('also_consider', []):
+            check(glue(a['why']) in glue(t), f'{f}: also worth a look missing: {a["name"]}')
+            for fault in prose_faults(a['why'] + ' ' + a['kind']):
+                check(False, f'{f}: {a["name"]}: {fault}')
+        for bad, why in (('—', 'an em dash'), ('$', 'an amount'), ('[', 'a placeholder')):
+            check(bad not in spoken(raw), f'{f}: the page has {why}')
 
 print(f'{passes} checks passed, {len(fails)} failed')
 for f in fails:

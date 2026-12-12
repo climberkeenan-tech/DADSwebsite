@@ -2311,3 +2311,212 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 
 /* The one-line statement under the address in the footer */
 .site-footer__official { margin-top: var(--s-3); max-width: 34ch; }
+
+/* ==========================================================================
+   Local guides: the list pages under /guides/ and the block that leads to
+   them from the homepage
+   ========================================================================== */
+/* The guide cards: rounded night-blue panels, one per guide */
+.guide-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.guide-card,
+.factsheet a.guide-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  height: 100%;
+  padding: clamp(1.25rem, 2.6vw, 1.75rem);
+  border-radius: var(--r-photo);
+  background:
+    radial-gradient(120% 140% at 100% 100%, rgba(40, 62, 104, .55) 0, rgba(40, 62, 104, 0) 55%),
+    linear-gradient(135deg, var(--night-800), var(--night-950));
+  color: var(--ivory);
+  text-decoration: none;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.guide-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px -18px rgba(8, 17, 32, .7);
+}
+.guide-card:focus-visible { outline-color: var(--gold-deep); outline-offset: 3px; }
+.guide-card__count {
+  color: var(--gold);
+  font-size: var(--fs-label);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.guide-card__title {
+  font-family: var(--serif);
+  font-size: clamp(1.4375rem, 1.25rem + .6vw, 1.6875rem);
+  line-height: 1.18;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .22em;
+  transition: text-decoration-color .25s ease;
+}
+.guide-card:hover .guide-card__title { text-decoration-color: var(--gold); }
+.guide-card__text {
+  color: var(--mist);
+  font-size: var(--fs-small);
+  line-height: 1.5;
+}
+
+/* On the homepage, under the drive times */
+.guides-teaser { margin-top: clamp(2.5rem, 6vw, 4.5rem); }
+.guides-teaser__title {
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: var(--fs-h3);
+  font-weight: 400;
+  line-height: 1.16;
+}
+.guides-teaser__lead {
+  max-width: 40em;
+  margin: var(--s-3) 0 var(--s-5);
+}
+.guides-teaser__all { margin-top: var(--s-4); }
+
+/* A guide page */
+.guide .page-head .lead { max-width: 44rem; }
+.guide__jump {
+  max-width: 46rem;
+  margin: var(--s-5) 0 0;
+  padding-left: 1.6em;
+  list-style: decimal;
+  font-size: var(--fs-small);
+}
+.guide__jump li {
+  padding-left: .2em;
+  break-inside: avoid;
+}
+@media (min-width: 44em) {
+  .guide__jump {
+    columns: 2;
+    column-gap: var(--gap);
+  }
+}
+.guide__jump li::marker { color: var(--bronze); font-weight: 700; }
+.guide__jump a {
+  display: inline-block;
+  padding: .3rem 0;
+}
+.guide-cards--index { margin-top: clamp(1.5rem, 4vw, 2.5rem); }
+.places {
+  display: grid;
+  gap: var(--gap);
+  margin-top: clamp(2rem, 5vw, 3.5rem);
+}
+.place {
+  padding: clamp(1.25rem, 3.4vw, 2.5rem);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-panel);
+  background: #FBF8F1;
+  scroll-margin-top: calc(var(--header-h) + var(--s-4));
+}
+.place__name {
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: var(--fs-h3);
+  font-weight: 400;
+  line-height: 1.16;
+  text-wrap: balance;
+}
+.place__num { color: var(--gold-deep); }
+.place__meta {
+  margin-top: var(--s-2);
+  color: var(--ink-soft);
+  font-size: var(--fs-small);
+}
+.place__meta strong { color: var(--ink); font-weight: 600; }
+.place__summary {
+  max-width: 44rem;
+  margin-top: var(--s-4);
+}
+.place__for {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--s-2) var(--s-4);
+  margin-top: var(--s-5);
+}
+.place__label {
+  color: var(--bronze);
+  font-size: var(--fs-label);
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.place__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.place__tags li {
+  padding: .3rem .85rem;
+  border-radius: 999px;
+  background: var(--linen);
+  color: var(--ink);
+  font-size: var(--fs-small);
+  line-height: 1.45;
+}
+.place__facts { margin-top: var(--s-5); }
+.place__facts > div:last-child { border-bottom: 0; padding-bottom: 0; }
+.also-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.also-list li + li { margin-top: var(--s-3); }
+
+/* The short account of the house at the foot of every guide page */
+.house-panel {
+  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+  padding: clamp(1.5rem, 4vw, 3rem) clamp(1.25rem, 4vw, 3.25rem);
+  border-radius: var(--r-panel);
+  background:
+    radial-gradient(120% 140% at 100% 100%, rgba(40, 62, 104, .55) 0, rgba(40, 62, 104, 0) 55%),
+    linear-gradient(135deg, var(--night-800), var(--night-950));
+  color: var(--ivory);
+}
+.house-panel__title {
+  margin-bottom: var(--s-4);
+  color: var(--ivory);
+  font-family: var(--serif);
+  font-size: var(--fs-h3);
+  font-weight: 400;
+  line-height: 1.16;
+}
+.house-panel p { max-width: 46rem; }
+.house-panel p + p { margin-top: var(--s-3); }
+.house-panel__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-3) var(--s-6);
+  margin-top: var(--s-5);
+}
+.factsheet .house-panel a:not(.btn) {
+  color: var(--ivory);
+  text-decoration-color: var(--gold);
+}
+.factsheet .house-panel a:not(.btn):hover { color: var(--gold-light); }
+
+/* The short footer of the plain pages can hold more than one link */
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-5);
+}

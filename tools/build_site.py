@@ -6,8 +6,9 @@ structured data can never disagree with each other:
 
   index.html          the marked blocks only (structured data, the questions, 'Last updated')
   facts/index.html    the fact sheet, a plain page with every fact as text
+  guides/             the local guides, one page per file in content/guides/ (none are written when that folder is empty)
   404.html            the page for an address that does not exist
-  sitemap.xml         both pages with the date the facts last changed
+  sitemap.xml         every page with the time its text last changed
   content/faq-jsonld.json   a copy of the question data, for reference
 
 Usage: python3 tools/build_site.py      (then: python3 tools/check_site.py)
@@ -15,6 +16,7 @@ Usage: python3 tools/build_site.py      (then: python3 tools/check_site.py)
 import html
 import json
 import re
+import shutil
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -74,6 +76,47 @@ def fill(page, name, body):
     pat = re.compile(r'(<!-- build:' + name + r'\b[^>]*-->)(.*?)(<!-- /build:' + name + r' -->)', re.S)
     assert len(pat.findall(page)) == 1, f'marker build:{name} not found exactly once'
     return pat.sub(lambda m: m.group(1) + body + m.group(3), page)
+
+
+# ---------------------------------------------------------------- local guides: the data
+GUIDES_DIR = REPO / 'content' / 'guides'
+GUIDES_URL = SITE + 'guides/'
+gindex = json.loads((GUIDES_DIR / 'index.json').read_text(encoding='utf-8')) if (GUIDES_DIR / 'index.json').exists() else None
+guides = [json.loads((GUIDES_DIR / f'{slug}.json').read_text(encoding='utf-8')) for slug in gindex['order']] if gindex else []
+for g in guides:
+    g['places'] = g['places'][:10]          # a guide prints ten places; spares kept in the data file are not printed
+
+
+def slug_of(name):
+    return re.sub(r'[^a-z0-9]+', '-', name.lower().replace('&', ' and ')).strip('-')
+
+
+def drive_from_house(minutes_from_center):
+    """Driving time from the house in words. Routes are measured from the centre of Swannanoa, a public point.
+    The house is a few minutes beyond it (index.json: house_extra_minutes), and the sum is rounded to five minutes."""
+    n = max(5, int(round((minutes_from_center + gindex['house_extra_minutes']) / 5.0)) * 5)
+    if n < 60:
+        return f'about {n} minutes'
+    hours, rest = divmod(n, 60)
+    return f"about {hours} hour{'s' if hours > 1 else ''}" + (f' {rest} minutes' if rest else '')
+
+
+def host_of(url):
+    return re.sub(r'^www\.', '', re.sub(r'^https?://', '', url).split('/')[0])
+
+
+def tel_of(phone):
+    digits = re.sub(r'\D', '', phone)
+    return '+1' + digits[-10:] if len(digits) >= 10 else ''
+
+
+def guide_cards(folder, skip=None, pad='          '):
+    """One card per guide. 'folder' leads from the page to the guides folder."""
+    return '\n'.join(f'''{pad}<li><a class="guide-card" href="{folder}{g['slug']}/">
+{pad}  <span class="guide-card__count">{len(g['places'])} places</span>
+{pad}  <span class="guide-card__title">{esc(g['nav_label'])}</span>
+{pad}  <span class="guide-card__text">{esc(g['card'])}</span>
+{pad}</a></li>''' for g in guides if g is not skip)
 
 
 # ---------------------------------------------------------------- structured data
@@ -153,12 +196,24 @@ home = home_path.read_text(encoding='utf-8')
 home = fill(home, 'jsonld', '\n' + '\n'.join([ld(rental), ld(site_ld), ld(faq_ld)]) + '\n  ')
 home = fill(home, 'faq', '\n' + faq_rows + '\n          ')
 home = fill(home, 'updated', f'<p>Last updated <time datetime="{UPDATED}">{esc(UPDATED_SHOWN)}</time></p>')
+guides_home = '' if not guides else f'''
+      <div class="wrap guides-teaser reveal">
+        <h3 class="guides-teaser__title">Local guides</h3>
+        <p class="guides-teaser__lead">{esc(gindex['teaser'])}</p>
+        <ul class="guide-cards">
+{guide_cards('guides/')}
+        </ul>
+        <p class="guides-teaser__all"><a class="text-link" href="guides/">All local guides</a></p>
+      </div>
+      '''
+home = fill(home, 'guides', guides_home)
+home = fill(home, 'footguides', '<li><a href="guides/">Local guides</a></li>' if guides else '')
 home_path.write_text(home, encoding='utf-8')
 (REPO / 'content' / 'faq-jsonld.json').write_text(json.dumps(faq_ld, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 
 # ---------------------------------------------------------------- the fact sheet
 def rows(pairs):
-    return '\n'.join(f'            <div><dt>{esc(k)}</dt><dd>{v}</dd></div>' for k, v in pairs)
+    return '\n'.join(f'            <div><dt>{esc(k)}</dt>\n            <dd>{v}</dd></div>' for k, v in pairs)
 
 
 def bullets(items):
@@ -188,6 +243,10 @@ glance = [
     ('Managed by', esc(prop['manager'])),
     ('Guest rating', f"{esc(kit['rating']['text'])} Rating as of {esc(kit['rating']['as_of'])}."),
 ]
+know_text = {g['topic']: g['text'] for g in kit['good_to_know']}
+assert 'six kings, three queens and a day bed' in kit['bedrooms_summary']['text'], 'the beds changed: update the Beds row in this script'
+assert 'A pet fee and a limit on the number of pets apply.' in know_text['Pets'], 'the pet rule changed: update the Pets row in this script'
+assert 'free parking for 4 cars' in know_text['Parking and driveway'], 'the parking changed: update the Parking row in this script'
 drives = [(d['place'], esc(d['time'].capitalize()) + ' by car') for d in kit['drive_times']]
 
 levels = []
@@ -213,6 +272,29 @@ OG_IMAGE = f'''  <meta property="og:image" content="{SITE}assets/img/photos/fron
   <meta property="og:locale" content="en_US">'''
 
 
+guides_line = '' if not guides else ' Local guides: ' + ', '.join(
+    f'<a href="../guides/{g["slug"]}/">{esc(g["nav_label"].lower())}</a>' for g in guides) + '.'
+
+
+def plain_footer(up, here):
+    """The short footer of the plain pages. The fact sheet keeps one link when there are no guides."""
+    links = [('Back to the house', up)]
+    if here != 'facts':
+        links.append(('Fact sheet', up + 'facts/'))
+    if guides and here != 'guides':
+        links.append(('Local guides', up + 'guides/'))
+    row = ''.join(f'<a href="{href}">{esc(label)}</a>' for label, href in links)
+    return f'''  <footer class="site-footer on-dark">
+    <div class="wrap">
+      <div class="site-footer__base">
+        <p>&copy; 2026 {esc(NAME)}. {esc(full_address)}.</p>
+        <p class="site-footer__links">{row}</p>
+      </div>
+    </div>
+  </footer>
+  <p id="new-tab" hidden>Opens in a new tab</p>'''
+
+
 def header(home_href, root):
     return f'''  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header on-dark">
@@ -226,32 +308,37 @@ def header(home_href, root):
   </header>'''
 
 
-facts = f'''<!doctype html>
+def page_top(title, description, url, up, ld_obj):
+    """Everything from the doctype to the site header, the same on every plain page. 'up' leads to the site root."""
+    return f'''<!doctype html>
 <html lang="en-US">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>{esc(seo['facts_title'])}</title>
-  <meta name="description" content="{esc(seo['facts_description'])}">
-  <link rel="canonical" href="{FACTS_URL}">
+  <title>{esc(title)}</title>
+  <meta name="description" content="{esc(description)}">
+  <link rel="canonical" href="{url}">
 {HEAD_COMMON}
-  <meta property="og:title" content="{esc(seo['facts_title'])}">
-  <meta property="og:description" content="{esc(seo['facts_description'])}">
-  <meta property="og:url" content="{FACTS_URL}">
+  <meta property="og:title" content="{esc(title)}">
+  <meta property="og:description" content="{esc(description)}">
+  <meta property="og:url" content="{url}">
 {OG_IMAGE}
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{esc(seo['facts_title'])}">
-  <meta name="twitter:description" content="{esc(seo['facts_description'])}">
+  <meta name="twitter:title" content="{esc(title)}">
+  <meta name="twitter:description" content="{esc(description)}">
   <meta name="twitter:image" content="{SITE}assets/img/photos/front-twilight-1600.jpg">
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="../fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/site.css">
-{ld(facts_ld)}
+  <link rel="icon" href="{up}favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="{up}fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{up}fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{up}css/site.css">
+{ld(ld_obj)}
 </head>
 <body>
-{header('../', '../')}
+{header(up, up)}
+'''
 
+
+facts = page_top(seo['facts_title'], seo['facts_description'], FACTS_URL, '../', facts_ld) + f'''
   <main class="page-main" id="main">
     <div class="wrap factsheet">
       <header class="page-head">
@@ -306,7 +393,7 @@ facts = f'''<!doctype html>
         <dl class="fact-list">
 {rows(drives)}
         </dl>
-        <p class="facts__note">You will want a car. Rideshare is scarce in the area. <a href="../#location">See the view from the house</a>.</p>
+        <p class="facts__note">You will want a car. Rideshare is scarce in the area. <a href="../#location">See the view from the house</a>.{guides_line}</p>
       </section>
 
       <section class="facts__block" id="beds" aria-labelledby="f-beds">
@@ -356,15 +443,7 @@ facts = f'''<!doctype html>
     </div>
   </main>
 
-  <footer class="site-footer on-dark">
-    <div class="wrap">
-      <div class="site-footer__base">
-        <p>&copy; 2026 {esc(NAME)}. {esc(full_address)}.</p>
-        <p><a href="../">Back to the house</a></p>
-      </div>
-    </div>
-  </footer>
-  <p id="new-tab" hidden>Opens in a new tab</p>
+{plain_footer('../', 'facts')}
 </body>
 </html>
 '''
@@ -405,14 +484,206 @@ lost = f'''<!doctype html>
 '''
 (REPO / '404.html').write_text(lost, encoding='utf-8')
 
+# ---------------------------------------------------------------- local guides: the pages
+def crumbs(trail):
+    """trail: (label, href) pairs. The last one is the page itself and is not a link."""
+    items = [f'            <li><a href="{href}">{esc(label)}</a></li>' for label, href in trail[:-1]]
+    items.append(f'            <li aria-current="page">{esc(trail[-1][0])}</li>')
+    return ('        <nav class="crumbs" aria-label="Breadcrumb">\n          <ol>\n' + '\n'.join(items)
+            + '\n          </ol>\n        </nav>')
+
+
+def crumbs_ld(url, trail):
+    return {'@type': 'BreadcrumbList', '@id': url + '#breadcrumb', 'itemListElement': [
+        {'@type': 'ListItem', 'position': n, 'name': label, 'item': item} for n, (label, item) in enumerate(trail, 1)]}
+
+
+def page_ld(url, title, description, modified, trail):
+    return {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': title, 'description': description,
+         'isPartOf': {'@id': SITE + '#website'}, 'breadcrumb': {'@id': url + '#breadcrumb'},
+         'dateModified': modified, 'inLanguage': 'en-US'},
+        crumbs_ld(url, trail)]}
+
+
+def paras(items, cls=''):
+    attr = f' class="{cls}"' if cls else ''
+    return '\n'.join(f'        <p{attr}>{text(i)}</p>' for i in items)
+
+
+def house_panel(up):
+    """The same short account of the house on every guide page, taken from the fact file."""
+    return f'''      <aside class="house-panel on-dark" aria-labelledby="house-panel-title">
+        <h2 class="house-panel__title" id="house-panel-title">About {esc(NAME)}</h2>
+        <p>{text(summ['text'])} {text(summ['amenities_sentence'])}</p>
+        <p>{esc(prop['official']['sentence'])} These guides are written for its guests.</p>
+        <p class="house-panel__links">
+          <a class="btn btn--gold" href="{up}">See the house</a>
+          <a class="text-link" href="{up}facts/">Fact sheet</a>
+          <a class="text-link" href="{esc(links['book_direct'])}" target="_blank" rel="noopener">Book direct{NEW_TAB}</a>
+        </p>
+      </aside>'''
+
+
+def place_html(n, p, g):
+    pid = slug_of(p['name'])
+    pairs = [(f['label'], text(f['value'])) for f in p.get('facts', [])]
+    if p.get('helene'):
+        pairs.append(('After Helene', text(p['helene'])))
+    if p.get('address'):
+        pairs.append((p.get('address_label') or g.get('address_label') or 'Address', esc(p['address'])))
+    if p.get('phone'):
+        tel = tel_of(p['phone'])
+        pairs.append(('Phone', f'<a href="tel:{tel}">{esc(p["phone"])}</a>' if tel else esc(p['phone'])))
+    if p.get('url'):
+        pairs.append(('Website', ext(p['url'], esc(host_of(p['url'])))))
+    kind = p['kind'][0].upper() + p['kind'][1:]
+    drive = drive_from_house(p['minutes_from_swannanoa_center'])
+    tags = ''.join(f'<li>{text(t)}</li>' for t in p.get('good_for', []))
+    good = '' if not tags else f'''
+          <div class="place__for">
+            <p class="place__label">Good for</p>
+            <ul class="place__tags">{tags}</ul>
+          </div>'''
+    return f'''        <article class="place" id="{pid}" aria-labelledby="{pid}-name">
+          <header class="place__head">
+            <h2 class="place__name" id="{pid}-name"><span class="place__num">{n}.</span> {esc(p['name'])}</h2>
+            <p class="place__meta"><strong>{esc(kind)}</strong>, {esc(p['area'])}. {drive[0].upper() + drive[1:]} from the house by car.</p>
+          </header>
+          <p class="place__summary">{text(p['summary'])}</p>{good}
+          <dl class="fact-list place__facts">
+{rows(pairs)}
+          </dl>
+        </article>'''
+
+
+def status_block(up):
+    st = gindex.get('status') or {}
+    if not st.get('items'):
+        return ''
+    pairs = [(i['topic'], text(i['text']) + ' ' + ext(i['source']['url'], 'Source: ' + esc(i['source']['label']))) for i in st['items']]
+    return f'''
+      <section class="facts__block" id="status" aria-labelledby="g-status">
+        <h2 class="h2" id="g-status">{esc(st['title'])}</h2>
+        <dl class="fact-list">
+{rows(pairs)}
+        </dl>
+        <p class="facts__note">Checked <time datetime="{st['as_of']['date']}">{esc(st['as_of']['shown'])}</time>. Conditions change, so follow the source links before you drive.</p>
+      </section>
+'''
+
+
+guide_pages = []      # (path inside the site, address, time its text last changed)
+gdir = REPO / 'guides'
+if gdir.exists():     # everything in guides/ is written by this script, so a guide taken off the list leaves no page behind
+    shutil.rmtree(gdir)
+if guides:
+    gdir.mkdir()
+    checked = gindex['checked']
+    trail_index = [('Home', SITE), ('Local guides', GUIDES_URL)]
+    index_page = page_top(gindex['title'], gindex['description'], GUIDES_URL, '../',
+                          page_ld(GUIDES_URL, gindex['title'], gindex['description'], checked['time'], trail_index)) + f'''
+  <main class="page-main" id="main">
+    <div class="wrap factsheet guide">
+      <header class="page-head">
+{crumbs([('Home', '../'), ('Local guides', '')])}
+        <h1 class="page-title">{esc(gindex['h1'])}</h1>
+        <span class="gold-rule" aria-hidden="true"></span>
+{paras(gindex['intro'], 'lead')}
+        <p class="facts__updated">Checked <time datetime="{checked['date']}">{esc(checked['shown'])}</time>. {esc(gindex['drive_note'])}</p>
+      </header>
+
+      <ul class="guide-cards guide-cards--index">
+{guide_cards('')}
+      </ul>
+{status_block('../')}
+      <section class="facts__block" id="method" aria-labelledby="g-method">
+        <h2 class="h2" id="g-method">How these guides are made</h2>
+        <div class="facts__text">
+{paras(gindex['method'])}
+        </div>
+      </section>
+
+{house_panel('../')}
+    </div>
+  </main>
+
+{plain_footer('../', 'guides')}
+</body>
+</html>
+'''
+    (gdir / 'index.html').write_text(index_page, encoding='utf-8')
+    guide_pages.append(('guides/index.html', GUIDES_URL, checked['time']))
+
+    for g in guides:
+        url = f"{GUIDES_URL}{g['slug']}/"
+        trail = trail_index + [(g['nav_label'], url)]
+        jump = '\n'.join(f'          <li><a href="#{slug_of(p["name"])}">{esc(p["name"])}</a></li>' for p in g['places'])
+        places = '\n\n'.join(place_html(n, p, g) for n, p in enumerate(g['places'], 1))
+        more = '' if not g.get('also_consider') else f'''
+      <section class="facts__block" id="more" aria-labelledby="g-more">
+        <h2 class="h2" id="g-more">Also worth a look</h2>
+        <ul class="also-list">
+''' + '\n'.join(
+            f"          <li><strong>{ext(a['url'], esc(a['name'])) if a.get('url') else esc(a['name'])}</strong>, {esc(a['kind'])}, {esc(a['area'])}. {text(a['why'])}</li>"
+            for a in g['also_consider']) + '''
+        </ul>
+      </section>
+'''
+        others = '' if len(guides) < 2 else f'''
+      <section class="facts__block" id="guides" aria-labelledby="g-guides">
+        <h2 class="h2" id="g-guides">More local guides</h2>
+        <ul class="guide-cards">
+{guide_cards('../', skip=g)}
+        </ul>
+      </section>
+'''
+        page = page_top(g['title'], g['description'], url, '../../',
+                        page_ld(url, g['title'], g['description'], g['checked']['time'], trail)) + f'''
+  <main class="page-main" id="main">
+    <div class="wrap factsheet guide">
+      <header class="page-head">
+{crumbs([('Home', '../../'), ('Local guides', '../'), (g['nav_label'], '')])}
+        <h1 class="page-title">{esc(g['h1'])}</h1>
+        <span class="gold-rule" aria-hidden="true"></span>
+{paras(g['intro'], 'lead')}
+        <p class="facts__updated">Checked <time datetime="{g['checked']['date']}">{esc(g['checked']['shown'])}</time>. Listed from nearest to farthest from the house. The order is not a ranking.</p>
+        <ol class="guide__jump" aria-label="Places on this page">
+{jump}
+        </ol>
+      </header>
+
+      <div class="places">
+{places}
+      </div>
+{more}
+      <section class="facts__block" id="method" aria-labelledby="g-method">
+        <h2 class="h2" id="g-method">How this list was made</h2>
+        <div class="facts__text">
+{paras(g['method'])}
+        <p>{esc(gindex['drive_note'])}</p>
+        </div>
+      </section>
+{others}
+{house_panel('../../')}
+    </div>
+  </main>
+
+{plain_footer('../../', 'guide')}
+</body>
+</html>
+'''
+        (gdir / g['slug']).mkdir(exist_ok=True)
+        (gdir / g['slug'] / 'index.html').write_text(page, encoding='utf-8')
+        guide_pages.append((f"guides/{g['slug']}/index.html", url, g['checked']['time']))
+
 # ---------------------------------------------------------------- sitemap
 sitemap = f'''<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{SITE}</loc><lastmod>{UPDATED_TIME}</lastmod></url>
   <url><loc>{FACTS_URL}</loc><lastmod>{UPDATED_TIME}</lastmod></url>
-</urlset>
-'''
+''' + ''.join(f'  <url><loc>{url}</loc><lastmod>{when}</lastmod></url>\n' for _, url, when in guide_pages) + '</urlset>\n'
 (REPO / 'sitemap.xml').write_text(sitemap, encoding='utf-8')
 
-for name in ('index.html', 'facts/index.html', '404.html', 'sitemap.xml'):
+for name in ['index.html', 'facts/index.html', '404.html', 'sitemap.xml'] + [path for path, _, _ in guide_pages]:
     print(f'{name}: {(REPO / name).stat().st_size:,} bytes')

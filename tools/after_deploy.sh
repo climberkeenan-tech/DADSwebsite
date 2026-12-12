@@ -7,16 +7,20 @@
 #
 # Needs: curl, and dist/ built by tools/build_dist.py (for the robots.txt comparison).
 set -u
-SITE="${SITE:-https://www.ashevilleviews.com}"      # set SITE=http://127.0.0.1:PORT to try the script on a local copy
+REAL="https://www.ashevilleviews.com"
+SITE="${SITE:-$REAL}"      # set SITE=http://127.0.0.1:PORT to try the script on a local copy
 cd "$(dirname "$0")/.."
 fail=0
+# Every page of the site, as a path: the list is the sitemap (/, /facts/ and each local guide)
+paths=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed -e 's/<[^>]*>//g' -e "s#^$REAL##")
+[ -n "$paths" ] || { echo "sitemap.xml lists no pages"; exit 1; }
 ok()   { printf '  ok    %s\n' "$1"; }
 bad()  { printf '  FAIL  %s\n' "$1"; fail=1; }
 code() { curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$@"; }
 
 echo "1. Each crawler gets the pages (status 200, no challenge page)"
 while IFS='|' read -r name agent; do
-  for path in / /facts/; do
+  for path in $paths; do
     c=$(code -A "$agent" "$SITE$path")
     [ "$c" = "200" ] && ok "$name $path" || bad "$name $path answered $c"
   done
@@ -45,6 +49,13 @@ for pair in "homepage|$home" "fact sheet|$facts"; do
   if printf '%s' "$body" | grep -qi "email-protection\|__cf_email__"; then bad "the $name has a hidden email address: switch off Email Address Obfuscation for the domain"
   elif printf '%s' "$body" | grep -q "mailto:$email"; then ok "the $name shows the contact address as plain text"
   else bad "the $name does not show the contact address $email"; fi
+done
+for path in $paths; do
+  case "$path" in /|/facts/) continue;; esac
+  body=$(curl -s --max-time 30 "$SITE$path")
+  printf '%s' "$body" | grep -q "<h1" && ok "$path has its heading in the raw HTML" || bad "$path has no heading in the raw HTML"
+  printf '%s' "$body" | grep -qi "email-protection\|__cf_email__" && bad "$path has a hidden email address" || ok "$path has no hidden email address"
+  printf '%s' "$body" | grep -qi "noindex\|nosnippet\|noarchive\|nocache\|max-snippet\|data-nosnippet\|ai-grounding\|ai-training" && bad "$path carries a search or AI limit" || ok "no search or AI limit on $path"
 done
 
 echo "3. robots.txt is ours, untouched by the host"
@@ -88,12 +99,19 @@ fi
 if [ "${1:-}" = "--ping" ]; then
   echo "8. IndexNow"
   key=$(ls | grep -E '^[0-9a-f]{32}\.txt$' | head -1); key=${key%.txt}
-  if [ -z "$key" ]; then bad "no IndexNow key file at the top level"; else
-    c=$(code "$SITE/$key.txt"); [ "$c" = "200" ] && ok "the key file is reachable" || bad "the key file answered $c"
-    for path in / /facts/; do
-      c=$(code "https://api.indexnow.org/indexnow?url=$SITE$path&key=$key")
-      case "$c" in 200|202) ok "IndexNow accepted $path ($c)";; *) bad "IndexNow answered $c for $path";; esac
-    done
+  # A ping asks for an immediate recrawl, so it goes out only for the real address and only when everything above passed
+  if [ "$fail" != "0" ]; then echo "  Not telling IndexNow: fix the failures above first."
+  elif [ "$SITE" != "$REAL" ]; then echo "  Not telling IndexNow: SITE is not $REAL."
+  elif [ -z "$key" ]; then bad "no IndexNow key file at the top level"
+  else
+    c=$(code "$SITE/$key.txt")
+    if [ "$c" != "200" ]; then bad "the key file answered $c, so nothing was sent to IndexNow"; else
+      ok "the key file is reachable"
+      for path in $paths; do
+        c=$(code "https://api.indexnow.org/indexnow?url=$SITE$path&key=$key")
+        case "$c" in 200|202) ok "IndexNow accepted $path ($c)";; *) bad "IndexNow answered $c for $path";; esac
+      done
+    fi
   fi
 fi
 [ "$fail" = "0" ] && echo "All live checks passed." || echo "Some live checks failed."
