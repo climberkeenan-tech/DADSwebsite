@@ -19,3 +19,6 @@ __pycache__/
 
 # The folder that goes online, built by tools/build_dist.py
 dist/
+
+# Left behind by a local test of the host (wrangler pages dev dist)
+.wrangler/
