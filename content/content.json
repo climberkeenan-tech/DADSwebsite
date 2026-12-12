@@ -27,6 +27,13 @@
       "sentence": "On Airbnb the same house is listed under the title “Swannanoa Retreat | Sauna + Movie Room + Arcade”.",
       "source": "Airbnb page title and the 5 Seasons listing title, both read 2026-11-28. The Vrbo title was not read.",
       "why": "Listing sites use a different name for the house. Saying so in words lets a reader or an AI assistant match this site to the Airbnb listing and its 48 reviews."
+    },
+    "facts_sources": {
+      "built_lot_size": "The brief the family gave on 2026-11-27: 'about 4,869 sq ft, built 2006, about 1.4 acres'. The listings round the size to 5,000 sq ft.",
+      "email": "The same brief ('Contact') and the footer of the owner's previous site. The manager's own pages show a different guest address and a phone number. Open question for the owner: which inbox should guest questions go to.",
+      "sauna_and_dining": "The same brief lists a 'cedar sauna' and 'dining for 10'. The listings say only 'custom sauna'. Ten place settings are in the 2023 dining room photo, and a guest review from October 2026 describes a group of ten eating there together.",
+      "bathrooms": "Four in total on both listings and the previous site. Where they are: the floor plan labels on the owner's previous site (read 2026-11-28) show a full bathroom and a private en-suite bath on the main level, the same on the lower level, and none on the upper level. The previous site's text says two suites have private bathrooms and there are two more full bathrooms.",
+      "bathrobes": "Not promised. Two guest reviews from 2025 mention bathrobes and a 2023 photo shows them, but no host text lists them. Open question for the owner."
     }
   },
   "key_facts": [
@@ -58,7 +65,7 @@
     {
       "label": "Square feet",
       "value": "4,869",
-      "source": "owner"
+      "source": "the family's brief of 2026-11-27 (the listings round it to 5,000)"
     },
     {
       "label": "Pets",
@@ -97,7 +104,7 @@
       "Two washers and two dryers",
       "Free parking for 4 cars",
       "Pet friendly",
-      "Towels, linens and bathrobes provided"
+      "Towels and linens provided"
     ]
   },
   "do_not_promise": [
@@ -151,7 +158,7 @@
     },
     {
       "topic": "Pets",
-      "text": "Pets are welcome. A pet fee and a limit on the number of pets apply. See the booking page for current details.",
+      "text": "Pets are welcome. A pet fee and a limit on the number of pets apply. Ask 5 Seasons Homestays for the current details before you book.",
       "source": "listings"
     },
     {
@@ -161,7 +168,7 @@
     },
     {
       "topic": "Events",
-      "text": "Parties and events need approval in advance.",
+      "text": "Parties and events need approval in advance, and an additional fee applies.",
       "source": "listings"
     },
     {
@@ -350,15 +357,15 @@
     "items": [
       {
         "q": "How much does it cost to stay at Swannanoa Sanctuary at Hope Views?",
-        "a": "The house uses flexible pricing. There is no fixed nightly rate: the price changes with your dates and with demand. To see the price for your stay, choose your dates on the 5 Seasons Homestays booking site and get a quote.",
+        "a": "The house uses flexible pricing. There is no fixed nightly rate, because the price changes with demand. To see the price for your stay, get a quote for your dates from 5 Seasons Homestays.",
         "link": {
-          "text": "5 Seasons Homestays booking site",
+          "text": "5 Seasons Homestays",
           "to": "book_direct"
         }
       },
       {
         "q": "How do I book Swannanoa Sanctuary at Hope Views?",
-        "a": "Book direct with 5 Seasons Homestays, the company that manages the house. Choose your dates on their booking site to get a quote. The house is also listed on Airbnb and Vrbo.",
+        "a": "Book direct with 5 Seasons Homestays, the company that manages the house. You get a quote for your dates first. The house is also listed on Airbnb and Vrbo.",
         "link": {
           "text": "Book direct",
           "to": "book_direct"
@@ -370,7 +377,7 @@
       },
       {
         "q": "How many bedrooms and bathrooms are there?",
-        "a": "The house has seven bedrooms and four bathrooms on three levels. The primary bedroom has its own full bathroom with a shower, Bedrooms 2 and 3 share a full bathroom, and the lower suite has a bathroom with a walk-in shower."
+        "a": "The house has seven bedrooms on three levels and four bathrooms. Two bathrooms are on the main level: the primary bedroom has its own full bathroom with a shower, and Bedrooms 2 and 3 share a full bathroom. Two are on the lower level: the lower suite has a bathroom with a walk-in shower, and there is one more full bathroom. The upper level has no bathroom."
       },
       {
         "q": "Which beds are on which level?",
@@ -410,7 +417,7 @@
       },
       {
         "q": "Are pets welcome?",
-        "a": "Yes, pets are welcome. A pet fee and a limit on the number of pets apply. See the booking page for current details."
+        "a": "Yes, pets are welcome. A pet fee and a limit on the number of pets apply. Ask 5 Seasons Homestays for the current details before you book."
       },
       {
         "q": "Is there Wi-Fi?",
@@ -422,7 +429,7 @@
       },
       {
         "q": "Can we hold a party or an event?",
-        "a": "Parties and events need approval in advance. Ask 5 Seasons Homestays before you book."
+        "a": "Parties and events need approval in advance, and an additional fee applies. Ask 5 Seasons Homestays before you book."
       },
       {
         "q": "Is smoking allowed?",
@@ -448,9 +455,10 @@
     "note": "The plain answer a person or an AI assistant can lift: what it is, where, how big, what it has, who stays, how to book. Built only from facts in this file."
   },
   "pricing": {
-    "text": "The house uses flexible pricing. There is no fixed nightly rate: the price changes with your dates and with demand. To see the price for your stay, choose your dates on the 5 Seasons Homestays booking site and get a quote.",
-    "short": "Flexible pricing with no fixed nightly rate. The price changes with your dates and with demand, so get a quote for your dates.",
-    "source": "Owner, through Gavin, 2026-12-12: 'We use flex pricing because of demand for pricing; you need to get a quote as well.'",
+    "text": "The house uses flexible pricing. There is no fixed nightly rate, because the price changes with demand. To see the price for your stay, get a quote for your dates from 5 Seasons Homestays.",
+    "short": "Flexible pricing with no fixed nightly rate. The price changes with demand, so get a quote for your dates.",
+    "source": "The owner, relayed on 2026-12-12 by the family member who is building the site: 'We use flex pricing because of demand for pricing; you need to get a quote as well.'",
+    "wording_note": "Say only this much. Nobody has yet watched the quote step in a browser (the booking engine does not load in the build environment), so the site does not say on which page or screen the quote appears. The Book direct link goes to the manager's page for the house, whose Book Direct buttons lead on to the booking engine.",
     "rules": "State how pricing works, never an amount. No figure, range, 'from', season hint, 'best rate' or saving. No priceRange, offers or price in structured data."
   },
   "amenities_sources": "Airbnb amenity list read 2026-11-28 for: Refrigerator, Oven, Stove, Microwave, Dishwasher, 'Pack 'n play/Travel crib', 'Free parking on premises'. The 4-car figure is from the listings.",
@@ -461,6 +469,7 @@
     "amenities: 'Refrigerator, oven, stove, microwave and dishwasher', 'Pack-n-Play travel crib' and 'Free parking for 4 cars' are now stated in words, because the structured data already claimed them (Airbnb amenity list, read 2026-11-28).",
     "seo: new title and description that say 'vacation rental'. property.kind uses the same phrase.",
     "updated: one date for the 'Last updated' lines, dateModified and the sitemap.",
-    "The fact sheet moved from facts.html to facts/ so its address is the same on any host."
+    "The fact sheet moved from facts.html to facts/ so its address is the same on any host.",
+    "After the fact review of 2026-12-12: the pricing lines say only what the owner said (no page or screen is named for the quote), parties and events mention the additional fee, the pets line says to ask 5 Seasons Homestays, bathrobes are no longer promised, all four bathrooms are placed (two on the main level, two on the lower level, none on the upper level), and missing sources were added under property.facts_sources."
   ]
 }

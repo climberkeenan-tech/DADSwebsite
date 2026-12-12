@@ -14,7 +14,7 @@
       "name": "How much does it cost to stay at Swannanoa Sanctuary at Hope Views?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The house uses flexible pricing. There is no fixed nightly rate: the price changes with your dates and with demand. To see the price for your stay, choose your dates on the 5 Seasons Homestays booking site and get a quote."
+        "text": "The house uses flexible pricing. There is no fixed nightly rate, because the price changes with demand. To see the price for your stay, get a quote for your dates from 5 Seasons Homestays."
       }
     },
     {
@@ -22,7 +22,7 @@
       "name": "How do I book Swannanoa Sanctuary at Hope Views?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Book direct with 5 Seasons Homestays, the company that manages the house. Choose your dates on their booking site to get a quote. The house is also listed on Airbnb and Vrbo."
+        "text": "Book direct with 5 Seasons Homestays, the company that manages the house. You get a quote for your dates first. The house is also listed on Airbnb and Vrbo."
       }
     },
     {
@@ -38,7 +38,7 @@
       "name": "How many bedrooms and bathrooms are there?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The house has seven bedrooms and four bathrooms on three levels. The primary bedroom has its own full bathroom with a shower, Bedrooms 2 and 3 share a full bathroom, and the lower suite has a bathroom with a walk-in shower."
+        "text": "The house has seven bedrooms on three levels and four bathrooms. Two bathrooms are on the main level: the primary bedroom has its own full bathroom with a shower, and Bedrooms 2 and 3 share a full bathroom. Two are on the lower level: the lower suite has a bathroom with a walk-in shower, and there is one more full bathroom. The upper level has no bathroom."
       }
     },
     {
@@ -118,7 +118,7 @@
       "name": "Are pets welcome?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, pets are welcome. A pet fee and a limit on the number of pets apply. See the booking page for current details."
+        "text": "Yes, pets are welcome. A pet fee and a limit on the number of pets apply. Ask 5 Seasons Homestays for the current details before you book."
       }
     },
     {
@@ -142,7 +142,7 @@
       "name": "Can we hold a party or an event?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Parties and events need approval in advance. Ask 5 Seasons Homestays before you book."
+        "text": "Parties and events need approval in advance, and an additional fee applies. Ask 5 Seasons Homestays before you book."
       }
     },
     {
