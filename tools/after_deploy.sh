@@ -3,10 +3,11 @@
 #
 #   bash tools/after_deploy.sh           checks the live site the way search and AI crawlers reach it
 #   bash tools/after_deploy.sh --ping    the same, then tells IndexNow (Bing and others) that the pages changed
+#   PAGES_DEV=name.pages.dev bash tools/after_deploy.sh     also checks the host's free address is kept out of search
 #
 # Needs: curl, and dist/ built by tools/build_dist.py (for the robots.txt comparison).
 set -u
-SITE="https://www.ashevilleviews.com"
+SITE="${SITE:-https://www.ashevilleviews.com}"      # set SITE=http://127.0.0.1:PORT to try the script on a local copy
 cd "$(dirname "$0")/.."
 fail=0
 ok()   { printf '  ok    %s\n' "$1"; }
@@ -49,15 +50,31 @@ printf '%s' "$home" | grep -qi "noindex\|nosnippet" && bad "the homepage carries
 
 echo "5. One address for each page"
 c=$(code "$SITE/no-such-page-$(date +%s)");                 [ "$c" = "404" ] && ok "a made-up address answers 404" || bad "a made-up address answers $c (should be 404)"
-loc=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 "https://ashevilleviews.com/")
-case "$loc" in "301 $SITE/"|"308 $SITE/") ok "ashevilleviews.com redirects to www";; *) bad "ashevilleviews.com answered: $loc (should redirect to $SITE/)";; esac
+if [ "$SITE" = "https://www.ashevilleviews.com" ]; then
+  loc=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 "https://ashevilleviews.com/")
+  case "$loc" in "301 $SITE/"|"308 $SITE/") ok "ashevilleviews.com redirects to www";; *) bad "ashevilleviews.com answered: $loc (should redirect to $SITE/)";; esac
+fi
 loc=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 "$SITE/facts")
 case "$loc" in 30?" $SITE/facts/") ok "/facts redirects to /facts/";; *) bad "/facts answered: $loc";; esac
 c=$(code "$SITE/assets/img/photos/front-twilight-1600.jpg"); [ "$c" = "200" ] && ok "the share image loads" || bad "the share image answered $c"
 c=$(code "$SITE/sitemap.xml");                               [ "$c" = "200" ] && ok "sitemap.xml loads" || bad "sitemap.xml answered $c"
 
+echo "6. Addresses of the previous website are forwarded (the list is in _redirects)"
+while read -r old new status; do
+  case "$old" in ''|'#'*) continue;; esac
+  case "$old" in *'*') old="${old%\*}my-portfolio";; esac       # a rule ending in * is tried with one real old address
+  loc=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 "$SITE$old")
+  [ "$loc" = "301 $SITE$new" ] && ok "$old goes to $new" || bad "$old answered: $loc (should be 301 to $SITE$new)"
+done < _redirects
+
+if [ -n "${PAGES_DEV:-}" ]; then
+  echo "7. The host's free address is a copy, so it must tell search engines not to index it"
+  head=$(curl -s -I --max-time 30 "https://$PAGES_DEV/")
+  printf '%s' "$head" | grep -qi "^x-robots-tag:.*noindex" && ok "$PAGES_DEV sends noindex" || bad "$PAGES_DEV does not send noindex (is _headers in the published folder?)"
+fi
+
 if [ "${1:-}" = "--ping" ]; then
-  echo "6. IndexNow"
+  echo "8. IndexNow"
   key=$(ls | grep -E '^[0-9a-f]{32}\.txt$' | head -1); key=${key%.txt}
   if [ -z "$key" ]; then bad "no IndexNow key file at the top level"; else
     c=$(code "$SITE/$key.txt"); [ "$c" = "200" ] && ok "the key file is reachable" || bad "the key file answered $c"

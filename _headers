@@ -1,0 +1,10 @@
+# Read by the host (Cloudflare Pages). It is not served as a page.
+#
+# The host also serves the whole site on its own free address (something.pages.dev).
+# That is a second copy of every page, so search engines are told not to index it.
+# The real address, www.ashevilleviews.com, is not touched by these rules.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

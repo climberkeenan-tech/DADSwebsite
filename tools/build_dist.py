@@ -20,7 +20,9 @@ SITE = 'https://www.ashevilleviews.com/'
 PAGES = ['index.html', 'facts/index.html', '404.html']
 FIXED = ['css/site.css', 'js/site.js', 'favicon.svg', 'sitemap.xml',
          'fonts/figtree-latin-wght-normal.woff2', 'fonts/libre-caslon-display-latin-400-normal.woff2',
-         'fonts/LICENSE-Figtree.txt', 'fonts/LICENSE-LibreCaslonDisplay.txt']
+         'fonts/LICENSE-Figtree.txt', 'fonts/LICENSE-LibreCaslonDisplay.txt',
+         '_headers',      # read by the host: keeps its free duplicate address out of search indexes
+         '_redirects']    # read by the host: forwards the previous website's addresses
 
 if DIST.exists():
     shutil.rmtree(DIST)

@@ -3,8 +3,9 @@
 
 Reads the raw HTML of index.html and facts/index.html (no browser) and checks that
 every fact in content/content.json is there as plain text, that the structured data
-matches the fact file, that nothing tells search or AI crawlers to stay away, and
-that every local file the pages point at exists.
+matches the fact file, that nothing tells search or AI crawlers to stay away, that
+every local file the pages point at exists, and that the two files the host reads
+(_redirects, _headers) point at pages and sections that exist.
 
 Usage: python3 tools/check_site.py        exit code 1 when a check fails
 """
@@ -166,6 +167,28 @@ for page, raw in pages.items():
         if target.is_dir():
             target = target / 'index.html'
         check(target.exists(), f'{page}: missing file {ref}')
+
+# ---- 7. The two files the host reads
+ids = {page: set(re.findall(r'\bid="([^"]+)"', raw)) for page, raw in pages.items()}
+rules = [line.split() for line in (REPO / '_redirects').read_text(encoding='utf-8').splitlines()
+         if line.strip() and not line.startswith('#')]
+check(len(rules) >= 6, '_redirects: the old addresses are missing')
+for rule in rules:
+    line = ' '.join(rule)
+    check(len(rule) == 3 and rule[2] == '301', f'_redirects: not "old new 301": {line}')
+    if len(rule) != 3:
+        continue
+    old, new = rule[0], rule[1]
+    check(old.startswith('/') and old not in ('/', '/facts/', '/facts') and not old.startswith('/assets'), f'_redirects: would forward a real page: {line}')
+    path, _, frag = new.partition('#')
+    page = {'/': 'index.html', '/facts/': 'facts/index.html'}.get(path)
+    check(page is not None, f'_redirects: forwards to a page that does not exist: {line}')
+    if page and frag:
+        check(frag in ids[page], f'_redirects: no section "{frag}" on {page}: {line}')
+headers = (REPO / '_headers').read_text(encoding='utf-8')
+for host in ('https://:project.pages.dev/*', 'https://:version.:project.pages.dev/*'):
+    check(re.search(re.escape(host) + r'\n[ \t]+X-Robots-Tag: noindex', headers), f'_headers: no noindex rule for {host}')
+check(not re.search(r'^(/|https://(www\.)?ashevilleviews)', headers, re.M), '_headers: a rule would touch the real address')
 
 print(f'{passes} checks passed, {len(fails)} failed')
 for f in fails:

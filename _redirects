@@ -1,0 +1,19 @@
+# Read by the host (Cloudflare Pages). It is not served as a page.
+#
+# Addresses of the previous website (read from its sitemap on 2026-12-12), forwarded for good (301)
+# to the nearest page here, so old links and old search results still land in the right place.
+/about-asheville-vacation-rental /#welcome 301
+/home-amenities-asheville-vacation-rental /facts/#amenities 301
+/portfolio-asheville-vacation-rental /#highlights 301
+/local-links-asheville-vacation-rental /#location 301
+/contact /#book 301
+
+# The same addresses typed or linked with a slash at the end.
+/about-asheville-vacation-rental/ /#welcome 301
+/home-amenities-asheville-vacation-rental/ /facts/#amenities 301
+/portfolio-asheville-vacation-rental/ /#highlights 301
+/local-links-asheville-vacation-rental/ /#location 301
+/contact/ /#book 301
+
+# The old photo pages. A rule with * goes last.
+/portfolio-collections/* /#highlights 301
