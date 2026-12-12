@@ -95,6 +95,7 @@ site_ld = {
             'url': SITE,
             'name': NAME,
             'alternateName': ['Swannanoa Sanctuary', prop['short_name']],
+            'description': 'The official website of ' + NAME + ', a seven-bedroom vacation rental house in Swannanoa, North Carolina.',
             'inLanguage': 'en-US',
         },
         {
@@ -280,7 +281,7 @@ facts = f'''<!doctype html>
         <h2 class="h2" id="f-price">Price and booking</h2>
         <div class="facts__text">
             <p>{text(kit['pricing']['text'])}</p>
-            <p>Reservations are handled by {esc(prop['manager'])}, the company that manages the house.</p>
+            <p>{esc(prop['official']['sentence'])} Reservations are handled by {esc(prop['manager'])}, the company that manages the house.</p>
             <p><a class="btn btn--gold" href="{esc(links['book_direct'])}" target="_blank" rel="noopener">Book direct{ARROW}{NEW_TAB}</a></p>
             <ul>
               <li>Email: <a href="mailto:{esc(prop['email'])}">{esc(prop['email'])}</a></li>

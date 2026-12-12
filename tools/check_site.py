@@ -80,6 +80,7 @@ for page in pages:
     check(f'href="{kit["links"]["book_direct"]}"' in pages[page], f'{page}: no plain link to the booking page')
     check(kit['updated']['shown'] in text[page] and f'datetime="{kit["updated"]["date"]}"' in pages[page], f'{page}: no Last updated date')
     check(on(page, kit['property']['also_listed_as']['sentence']), f'{page}: the Airbnb listing title is missing')
+    check(on(page, kit['property']['official']['sentence']), f'{page}: the official-website sentence is missing')
 
 for r in kit['reviews_verified']['reviews']:
     for para in r['text'].split('\n'):
@@ -149,6 +150,9 @@ check(len(re.findall(r'<meta (?:name|property)="(?:description|og:description|tw
 check('<link rel="canonical" href="https://www.ashevilleviews.com/">' in home, 'index.html: canonical')
 check('<link rel="canonical" href="https://www.ashevilleviews.com/facts/">' in pages['facts/index.html'], 'facts: canonical')
 for page, raw in pages.items():
+    # Airbnb's trademark guidelines: the name may appear in body text only, never in a title or a heading
+    titles = re.findall(r'<title>(.*?)</title>', raw, re.S) + re.findall(r'<h[1-6]\b[^>]*>(.*?)</h[1-6]>', raw, re.S)
+    check(not any('airbnb' in t.lower() for t in titles), f'{page}: the word Airbnb is in a title or heading')
     check(len(re.findall(r'<h1\b', raw)) == 1, f'{page}: should have exactly one h1')
     check('lang="en-US"' in raw, f'{page}: no language')
 sm = (REPO / 'sitemap.xml').read_text(encoding='utf-8')

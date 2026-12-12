@@ -34,6 +34,10 @@
       "sauna_and_dining": "The same brief lists a 'cedar sauna' and 'dining for 10'. The listings say only 'custom sauna'. Ten place settings are in the 2023 dining room photo, and a guest review from October 2026 describes a group of ten eating there together.",
       "bathrooms": "Four in total on both listings and the previous site. Where they are: the floor plan labels on the owner's previous site (read 2026-11-28) show a full bathroom and a private en-suite bath on the main level, the same on the lower level, and none on the upper level. The previous site's text says two suites have private bathrooms and there are two more full bathrooms.",
       "bathrobes": "Not promised. Two guest reviews from 2025 mention bathrobes and a 2023 photo shows them, but no host text lists them. Open question for the owner."
+    },
+    "official": {
+      "sentence": "This is the official website of Swannanoa Sanctuary at Hope Views.",
+      "why": "AI tools often search for a place's own official site (and say so in the search). One plain, true sentence on each page lets them recognise this site as that source. The domain belongs to the owner of the house."
     }
   },
   "key_facts": [
@@ -345,12 +349,12 @@
     "ADDED 08:32 UTC: amenities.practical now includes 'Air conditioning and heating' (on the Airbnb amenity list, read 2026-11-28). kit/jsonld.json gained the matching tokens (ac, heating, crib, microwave, ovenStove, parkingType Free). Amenity names in the structured data follow Google's vacation rental list where one exists."
   ],
   "seo": {
-    "title": "Swannanoa Sanctuary at Hope Views | 7-Bedroom Vacation Rental near Asheville, NC",
+    "title": "7-Bedroom Vacation Rental near Asheville, NC, Sleeps 19 | Swannanoa Sanctuary at Hope Views",
     "description": "Seven-bedroom vacation rental house in Swannanoa, NC, between Asheville and Black Mountain. Sleeps 19. Movie theater, arcade, cedar sauna and hot tub. Pets welcome.",
-    "facts_title": "Fact Sheet: Beds, Amenities, Drive Times and Booking | Swannanoa Sanctuary at Hope Views",
+    "facts_title": "Fact Sheet: Beds, Amenities, Drive Times, Pricing and Booking | Swannanoa Sanctuary at Hope Views",
     "facts_description": "Beds on each level, every amenity, drive times, house rules, how pricing works and how to book Swannanoa Sanctuary at Hope Views, a seven-bedroom vacation rental near Asheville, NC.",
     "plain_sentence": "The whole house is yours: room for up to 19 guests, about 20 minutes from downtown Asheville, with a movie theater, an arcade, an 8-person hot tub and a cedar sauna.",
-    "note": "The title names the house and says what it is. The words 'vacation rental' appear in the title, the description and the first sentence on the page."
+    "note": "The title says what the house is first (bedrooms, vacation rental, near Asheville, sleeps 19) and names it last: search engines already show the site's name above the title, and people and AI tools search for the description, not for a name they do not know yet. The words 'vacation rental' appear in the title, the description and the first sentence on the page. The word Airbnb never goes in a title or heading (Airbnb's trademark guidelines allow it in body text only)."
   },
   "faq": {
     "how_to_show": "'Questions guests ask' near the end of the homepage and again on the fact sheet. tools/build_site.py writes the visible rows and the FAQPage data from this list, so the wording is the same everywhere. Each answer stands on its own. 'link' wraps the first match of its text in the answer with the named link from 'links'.",
@@ -470,6 +474,7 @@
     "seo: new title and description that say 'vacation rental'. property.kind uses the same phrase.",
     "updated: one date for the 'Last updated' lines, dateModified and the sitemap.",
     "The fact sheet moved from facts.html to facts/ so its address is the same on any host.",
-    "After the fact review of 2026-12-12: the pricing lines say only what the owner said (no page or screen is named for the quote), parties and events mention the additional fee, the pets line says to ask 5 Seasons Homestays, bathrobes are no longer promised, all four bathrooms are placed (two on the main level, two on the lower level, none on the upper level), and missing sources were added under property.facts_sources."
+    "After the fact review of 2026-12-12: the pricing lines say only what the owner said (no page or screen is named for the quote), parties and events mention the additional fee, the pets line says to ask 5 Seasons Homestays, bathrobes are no longer promised, all four bathrooms are placed (two on the main level, two on the lower level, none on the upper level), and missing sources were added under property.facts_sources.",
+    "Title now leads with the description ('7-Bedroom Vacation Rental near Asheville, NC, Sleeps 19') and ends with the name. Both pages state that this is the official website of the house."
   ]
 }
