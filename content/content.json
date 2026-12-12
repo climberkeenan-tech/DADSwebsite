@@ -447,8 +447,9 @@
   },
   "updated": {
     "date": "2026-12-12",
+    "time": "2026-12-12T23:10:05+00:00",
     "shown": "December 12, 2026",
-    "note": "The day the facts on the site last changed. Used for the 'Last updated' lines, dateModified and the sitemap. Do not bump it for a rebuild that changes no fact."
+    "note": "When the text of the pages last changed. 'date' and 'shown' feed the 'Last updated' lines. 'time' is the same moment with the time of day in UTC (the time of the commit that changed the pages) and feeds the sitemap and dateModified, because Bing asks for a date and time there. Change all three together, and only when a page's text changes, never for a rebuild that changes nothing."
   },
   "summary": {
     "text": "Swannanoa Sanctuary at Hope Views is a seven-bedroom vacation rental house at 29 Hope View Road in Swannanoa, North Carolina, between Asheville and Black Mountain. It has ten beds and four bathrooms and sleeps up to 19 guests.",

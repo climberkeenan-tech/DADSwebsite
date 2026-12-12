@@ -34,19 +34,31 @@ AGENTS
 
 echo "2. The facts are in the raw HTML (no script needed)"
 home=$(curl -s --max-time 30 "$SITE/")
-for words in "sleeps up to 19 guests" "flexible pricing" "get a quote" "4.94 out of 5 from 48 reviews" "properties.5seasonshomestays.com/29hopeview"; do
+facts=$(curl -s --max-time 30 "$SITE/facts/")
+for words in "sleeps up to 19 guests" "flexible pricing" "get a quote" "4.94 out of 5 from 48 reviews" "properties.5seasonshomestays.com/29hopeview" "official website of Swannanoa Sanctuary at Hope Views"; do
   printf '%s' "$home" | grep -q "$words" && ok "homepage says: $words" || bad "homepage does not say: $words"
+done
+# Cloudflare hides email addresses by default: the address becomes a code that only script can read
+email=$(grep -o '"email": *"[^"]*"' content/content.json | head -1 | sed 's/.*"\([^"]*\)"$/\1/')
+for pair in "homepage|$home" "fact sheet|$facts"; do
+  name=${pair%%|*}; body=${pair#*|}
+  if printf '%s' "$body" | grep -qi "email-protection\|__cf_email__"; then bad "the $name has a hidden email address: switch off Email Address Obfuscation for the domain"
+  elif printf '%s' "$body" | grep -q "mailto:$email"; then ok "the $name shows the contact address as plain text"
+  else bad "the $name does not show the contact address $email"; fi
 done
 
 echo "3. robots.txt is ours, untouched by the host"
 live=$(curl -s --max-time 30 "$SITE/robots.txt")
 if [ -f dist/robots.txt ] && [ "$live" = "$(cat dist/robots.txt)" ]; then ok "robots.txt matches dist/robots.txt"; else bad "robots.txt differs from dist/robots.txt (look for a block added by the host)"; fi
-printf '%s' "$live" | grep -qi "cloudflare managed\|content-signal" && bad "robots.txt holds a block written by Cloudflare: set the three AI crawler policies to Allow" || ok "no host-written block in robots.txt"
+printf '%s' "$live" | grep -qi "cloudflare managed\|content-signal\|google-extended\|__usage_ai-training" && bad "robots.txt holds a block written by Cloudflare: set the three AI crawler policies to Allow" || ok "no host-written block in robots.txt"
 
 echo "4. Nothing tells crawlers to stay away"
 head=$(curl -s -I --max-time 30 "$SITE/")
 printf '%s' "$head" | grep -qi "^x-robots-tag" && bad "the server sends an X-Robots-Tag header" || ok "no X-Robots-Tag header"
-printf '%s' "$home" | grep -qi "noindex\|nosnippet" && bad "the homepage carries noindex or nosnippet" || ok "no noindex or nosnippet on the homepage"
+limits="noindex\|nosnippet\|noarchive\|nocache\|max-snippet\|data-nosnippet\|ai-grounding\|ai-training"
+printf '%s' "$head" | grep -qi "$limits" && bad "a response header limits search or AI use" || ok "no search or AI limit in the headers"
+printf '%s' "$home"  | grep -qi "$limits" && bad "the homepage carries a search or AI limit"   || ok "no search or AI limit on the homepage"
+printf '%s' "$facts" | grep -qi "$limits" && bad "the fact sheet carries a search or AI limit" || ok "no search or AI limit on the fact sheet"
 
 echo "5. One address for each page"
 c=$(code "$SITE/no-such-page-$(date +%s)");                 [ "$c" = "404" ] && ok "a made-up address answers 404" || bad "a made-up address answers $c (should be 404)"

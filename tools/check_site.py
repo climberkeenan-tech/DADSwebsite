@@ -4,8 +4,9 @@
 Reads the raw HTML of index.html and facts/index.html (no browser) and checks that
 every fact in content/content.json is there as plain text, that the structured data
 matches the fact file, that nothing tells search or AI crawlers to stay away, that
-every local file the pages point at exists, and that the two files the host reads
-(_redirects, _headers) point at pages and sections that exist.
+every local file the pages point at exists, that the two files the host reads
+(_redirects, _headers) point at pages and sections that exist, and that the contact
+address stays readable on a host that hides email addresses.
 
 Usage: python3 tools/check_site.py        exit code 1 when a check fails
 """
@@ -99,14 +100,15 @@ for page in pages:
 
 # ---- 3. Nothing that tells crawlers to stay away
 for page, raw in pages.items():
-    check(not re.search(r'nosnippet|noindex|noarchive|max-snippet|data-nosnippet', raw, re.I), f'{page}: has a robots or snippet limit')
+    # Each of these removes a page, or its text, from search results or from AI answers (Google and Bing)
+    check(not re.search(r'nosnippet|noindex|noarchive|nocache|max-snippet|data-nosnippet|ai-grounding|ai-training', raw, re.I), f'{page}: has a robots, snippet or AI limit')
 check('noindex' in (REPO / '404.html').read_text(encoding='utf-8'), '404.html: should carry noindex')
 robots = (REPO / 'robots.txt').read_text(encoding='utf-8')
 for bot in ('Googlebot', 'Bingbot', 'OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User'):
     check(f'User-agent: {bot}' in robots, f'robots.txt: {bot} is not named')
 check(not re.search(r'^Disallow:\s*/\s*$', robots, re.M), 'robots.txt: blocks the whole site')
 check('Sitemap: https://www.ashevilleviews.com/sitemap.xml' in robots, 'robots.txt: no Sitemap line')
-check(not re.search(r'GPTBot|ClaudeBot|Google-Extended|CCBot', robots), 'robots.txt: names a training crawler (they are allowed through the * group)')
+check(not re.search(r'GPTBot|ClaudeBot|Google-Extended|CCBot|__usage_ai-training', robots), 'robots.txt: names a training crawler or the no-training signal (they are allowed through the * group)')
 
 # ---- 4. Structured data
 blocks = [json.loads(b) for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', pages['index.html'], re.S)]
@@ -120,7 +122,7 @@ if len(blocks) == 3:
     for q, a in qa:
         check(on('index.html', q) and on('index.html', a), f'index.html: question data not visible: {q}')
     page_node = [n for n in blocks[1]['@graph'] if n['@type'] == 'WebPage'][0]
-    check(page_node['dateModified'] == kit['updated']['date'], 'index.html: dateModified differs from the fact file')
+    check(page_node['dateModified'] == kit['updated']['time'], 'index.html: dateModified differs from the fact file')
 dumped = json.dumps(blocks)
 check(not re.search(r'"(price|priceRange|offers|aggregateRating|review)"', dumped), 'structured data: holds a price or a rating (not allowed)')
 check('geo' not in rental, 'structured data: has coordinates (not verified yet)')
@@ -156,7 +158,9 @@ for page, raw in pages.items():
     check(len(re.findall(r'<h1\b', raw)) == 1, f'{page}: should have exactly one h1')
     check('lang="en-US"' in raw, f'{page}: no language')
 sm = (REPO / 'sitemap.xml').read_text(encoding='utf-8')
-check(sm.count('<loc>') == 2 and '<loc>https://www.ashevilleviews.com/facts/</loc>' in sm and f'<lastmod>{kit["updated"]["date"]}</lastmod>' in sm, 'sitemap.xml: pages or dates are wrong')
+check(sm.count('<loc>') == 2 and '<loc>https://www.ashevilleviews.com/facts/</loc>' in sm and sm.count(f'<lastmod>{kit["updated"]["time"]}</lastmod>') == 2, 'sitemap.xml: pages or dates are wrong')
+check(re.fullmatch(re.escape(kit['updated']['date']) + r'T\d\d:\d\d:\d\d\+00:00', kit['updated']['time']) is not None, 'fact file: updated.time is not on updated.date with a UTC offset')
+check('changefreq' not in sm and 'priority' not in sm, 'sitemap.xml: has changefreq or priority (ignored by Google and Bing)')
 
 # ---- 6. Every local file a page points at exists
 for page, raw in pages.items():
@@ -193,6 +197,18 @@ headers = (REPO / '_headers').read_text(encoding='utf-8')
 for host in ('https://:project.pages.dev/*', 'https://:version.:project.pages.dev/*'):
     check(re.search(re.escape(host) + r'\n[ \t]+X-Robots-Tag: noindex', headers), f'_headers: no noindex rule for {host}')
 check(not re.search(r'^(/|https://(www\.)?ashevilleviews)', headers, re.M), '_headers: a rule would touch the real address')
+check(len(re.findall(r'X-Robots-Tag', headers, re.I)) == 2 and not re.search(r'ai-grounding|ai-training|nosnippet|noarchive', headers, re.I), '_headers: an extra robots or AI limit')
+
+# ---- 8. The contact address stays readable where the host hides email addresses
+# Cloudflare swaps an address in the page text, or in a link, for a code that only script can read.
+# Text between <!--email_off--> and <!--/email_off--> is left alone, and so are <head> and <script>.
+for page, raw in pages.items():
+    body = raw[raw.index('<body'):]
+    body = re.sub(r'<script\b.*?</script>', ' ', body, flags=re.S)
+    kept = re.findall(r'<!--email_off-->(.*?)<!--/email_off-->', body, flags=re.S)
+    rest = re.sub(r'<!--email_off-->.*?<!--/email_off-->', ' ', body, flags=re.S)
+    check(any(kit['property']['email'] in k for k in kept), f'{page}: the contact address is not marked to stay readable')
+    check(not re.search(r'[\w.+-]+@[\w-]+\.[\w.-]+', rest), f'{page}: an email address the host would hide')
 
 print(f'{passes} checks passed, {len(fails)} failed')
 for f in fails:

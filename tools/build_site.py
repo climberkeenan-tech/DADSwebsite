@@ -26,6 +26,8 @@ FACTS_URL = SITE + 'facts/'
 prop, addr, links, seo = kit['property'], kit['property']['address'], kit['links'], kit['seo']
 NAME = prop['name']
 UPDATED, UPDATED_SHOWN = kit['updated']['date'], kit['updated']['shown']
+UPDATED_TIME = kit['updated']['time']      # date, time and offset: Bing asks for the time in the sitemap
+assert UPDATED_TIME.startswith(UPDATED + 'T') and UPDATED_TIME.endswith('+00:00'), 'updated.time must be on updated.date, in UTC'
 key = {f['label']: f['value'] for f in kit['key_facts']}
 
 ARROW = ('<svg class="btn__arrow" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 14 14 6M7.5 6H14v6.5" '
@@ -108,7 +110,7 @@ site_ld = {
             'about': {'@id': SITE + '#rental'},
             'mainEntity': {'@id': SITE + '#rental'},
             'primaryImageOfPage': {'@type': 'ImageObject', 'url': SITE + 'assets/img/photos/front-twilight-1600.jpg'},
-            'dateModified': UPDATED,
+            'dateModified': UPDATED_TIME,
             'inLanguage': 'en-US',
         },
     ],
@@ -125,7 +127,7 @@ facts_ld = {
             'isPartOf': {'@id': SITE + '#website'},
             'about': {'@id': SITE + '#rental', 'name': NAME, 'url': SITE},
             'breadcrumb': {'@id': FACTS_URL + '#breadcrumb'},
-            'dateModified': UPDATED,
+            'dateModified': UPDATED_TIME,
             'inLanguage': 'en-US',
         },
         {
@@ -284,7 +286,7 @@ facts = f'''<!doctype html>
             <p>{esc(prop['official']['sentence'])} Reservations are handled by {esc(prop['manager'])}, the company that manages the house.</p>
             <p><a class="btn btn--gold" href="{esc(links['book_direct'])}" target="_blank" rel="noopener">Book direct{ARROW}{NEW_TAB}</a></p>
             <ul>
-              <li>Email: <a href="mailto:{esc(prop['email'])}">{esc(prop['email'])}</a></li>
+              <li>Email: <!--email_off--><a href="mailto:{esc(prop['email'])}">{esc(prop['email'])}</a><!--/email_off--></li>
               <li>The same house on Airbnb: {ext(links['airbnb'], 'airbnb.com/rooms/1359742922987854130')}</li>
               <li>The same house on Vrbo: {ext(links['vrbo'], 'vrbo.com/4444457')}</li>
             </ul>
@@ -406,8 +408,8 @@ lost = f'''<!doctype html>
 # ---------------------------------------------------------------- sitemap
 sitemap = f'''<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>{SITE}</loc><lastmod>{UPDATED}</lastmod></url>
-  <url><loc>{FACTS_URL}</loc><lastmod>{UPDATED}</lastmod></url>
+  <url><loc>{SITE}</loc><lastmod>{UPDATED_TIME}</lastmod></url>
+  <url><loc>{FACTS_URL}</loc><lastmod>{UPDATED_TIME}</lastmod></url>
 </urlset>
 '''
 (REPO / 'sitemap.xml').write_text(sitemap, encoding='utf-8')
