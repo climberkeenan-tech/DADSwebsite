@@ -5,11 +5,19 @@
   "identifier": "bTCCEKX8ukpIbAfwTucW",
   "additionalType": "House",
   "name": "Swannanoa Sanctuary at Hope Views",
-  "description": "A seven-bedroom mountain lodge in Swannanoa, North Carolina, between Asheville and Black Mountain. Sleeps 19, with a movie theater, arcade, game room, cedar sauna, hot tub, two full kitchens and mountain views. Pets welcome.",
+  "alternateName": [
+    "Swannanoa Sanctuary",
+    "Hope Views",
+    "Swannanoa Retreat | Sauna + Movie Room + Arcade"
+  ],
+  "description": "A seven-bedroom vacation rental house in Swannanoa, North Carolina, between Asheville and Black Mountain. Sleeps 19, with a movie theater, arcade room, game room, cedar sauna, 8-person hot tub, two full kitchens and mountain views. Pets welcome.",
   "url": "https://www.ashevilleviews.com/",
+  "mainEntityOfPage": {
+    "@id": "https://www.ashevilleviews.com/#webpage"
+  },
   "image": [
     "https://www.ashevilleviews.com/assets/img/photos/front-twilight-2400.jpg",
-    "https://www.ashevilleviews.com/assets/img/photos/back-dusk-2400.jpg",
+    "https://www.ashevilleviews.com/assets/img/photos/exterior-twilight-5-2400.jpg",
     "https://www.ashevilleviews.com/assets/img/photos/living-sunrise-2400.jpg",
     "https://www.ashevilleviews.com/assets/img/photos/main-level-movie-theater-1-2400.jpg",
     "https://www.ashevilleviews.com/assets/img/photos/upstairs-bedroom-game-room-2-2400.jpg",
@@ -163,7 +171,7 @@
       },
       {
         "@type": "LocationFeatureSpecification",
-        "name": "Game room with pool table",
+        "name": "Game room with a pool table",
         "value": true
       },
       {

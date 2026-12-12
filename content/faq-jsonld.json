@@ -2,13 +2,51 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "@id": "https://www.ashevilleviews.com/#questions",
+  "isPartOf": {
+    "@id": "https://www.ashevilleviews.com/#webpage"
+  },
+  "about": {
+    "@id": "https://www.ashevilleviews.com/#rental"
+  },
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does it cost to stay at Swannanoa Sanctuary at Hope Views?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The house uses flexible pricing. There is no fixed nightly rate: the price changes with your dates and with demand. To see the price for your stay, choose your dates on the 5 Seasons Homestays booking site and get a quote."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I book Swannanoa Sanctuary at Hope Views?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Book direct with 5 Seasons Homestays, the company that manages the house. Choose your dates on their booking site to get a quote. The house is also listed on Airbnb and Vrbo."
+      }
+    },
     {
       "@type": "Question",
       "name": "How many guests can stay?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Up to 19. The house has seven bedrooms and ten beds: six kings, three queens and a day bed."
+        "text": "Swannanoa Sanctuary at Hope Views sleeps up to 19 guests. It has seven bedrooms and ten beds: six kings, three queens and a day bed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many bedrooms and bathrooms are there?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The house has seven bedrooms and four bathrooms on three levels. The primary bedroom has its own full bathroom with a shower, Bedrooms 2 and 3 share a full bathroom, and the lower suite has a bathroom with a walk-in shower."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which beds are on which level?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Main level: a king bed in the primary bedroom, a king bed in Bedroom 2 and a queen bed in Bedroom 3. Upper level: two king beds and a day bed in Bedroom 4. Lower level: a king bed in the lower suite, two queen beds in Bedroom 6 and a king bed in Bedroom 7."
       }
     },
     {
@@ -16,7 +54,15 @@
       "name": "Do we get the whole house?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. You rent the whole house, all three levels."
+        "text": "Yes. You rent the whole house, all three levels. The upper deck is temporarily unavailable to guests, and the lower deck with the hot tub is open."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the house a good fit for a large group?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The house sleeps up to 19 guests in seven bedrooms, with two full kitchens, a dining room that seats ten and a great room. In their Airbnb reviews, guests describe a large family gathering, a girls' weekend for ten, a team-building weekend with coworkers and a stay for three families of four."
       }
     },
     {
@@ -32,15 +78,39 @@
       "name": "Is there a hot tub or a sauna?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Both. There is an 8-person hot tub on the covered lower deck and a custom cedar sauna."
+        "text": "Yes, both. Swannanoa Sanctuary at Hope Views has an 8-person hot tub on the covered lower deck and a custom cedar sauna."
       }
     },
     {
       "@type": "Question",
-      "name": "How far is the house from Asheville?",
+      "name": "What is there for kids?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Downtown Asheville is about 20 minutes away by car. Black Mountain is about 15 minutes and Biltmore House about 30."
+        "text": "The house has an arcade room, a movie theater and a game room with a pool table, plus air hockey, shuffleboard, foosball and board games. For young children there is a high chair, a Pack-n-Play travel crib and kids' cutlery."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How far is the house from Asheville and Black Mountain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Downtown Asheville is about 20 minutes away by car. Black Mountain is about 15 minutes away and Biltmore House about 30."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we need a car?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You will want a car, because rideshare is scarce in the area."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there parking?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. There is free parking for 4 cars. The driveway is steep, and four-wheel or all-wheel drive may be needed in snow or ice."
       }
     },
     {
@@ -48,7 +118,15 @@
       "name": "Are pets welcome?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. A pet fee and a limit on the number of pets apply. See the booking page for current details."
+        "text": "Yes, pets are welcome. A pet fee and a limit on the number of pets apply. See the booking page for current details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there Wi-Fi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The house has fiber internet and Wi-Fi, with places to work."
       }
     },
     {
@@ -61,10 +139,26 @@
     },
     {
       "@type": "Question",
-      "name": "How do I book?",
+      "name": "Can we hold a party or an event?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Book direct with 5 Seasons Homestays, the company that manages the house."
+        "text": "Parties and events need approval in advance. Ask 5 Seasons Homestays before you book."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is smoking allowed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There is no smoking inside the house."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are there stairs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The house is on three levels joined by stairs."
       }
     }
   ]

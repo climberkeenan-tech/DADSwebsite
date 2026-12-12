@@ -1,9 +1,9 @@
 {
-  "_about": "Verified content for the Hope Views homepage. Use only what is here. If a field is an empty list or null, leave that thing off the page. Never print placeholders. UPDATED 2026-11-28 08:30 UTC for the fix pass: good_to_know has a new Decks item, the gas grill is no longer listed, the mountain-view line no longer mentions the decks, and there are new blocks: seo, faq, and media.tour_video.text_equivalent, plus a tablet film cut and a tablet poster. See _changes_0830.",
+  "_about": "Verified content for the Hope Views site. Use only what is here. If a field is an empty list or null, leave that thing off the page. Never print placeholders. tools/build_site.py writes the questions, the structured data, the fact sheet, the 404 page and the sitemap from this file, and checks the homepage against it. Change 'updated' only when a fact on the site changes.",
   "property": {
     "name": "Swannanoa Sanctuary at Hope Views",
     "short_name": "Hope Views",
-    "kind": "Seven-bedroom mountain lodge, the whole house, on three levels",
+    "kind": "Seven-bedroom vacation rental house, the whole house, on three levels",
     "address": {
       "street": "29 Hope View Road",
       "city": "Swannanoa",
@@ -16,7 +16,18 @@
     "email": "5seasonshomestays@gmail.com",
     "built": 2006,
     "lot": "about 1.4 acres",
-    "spelling_note": "The town is spelled Swannanoa (two n's in the middle, one at the end). The old site misspelled it."
+    "spelling_note": "The town is spelled Swannanoa (two n's in the middle, one at the end). The old site misspelled it.",
+    "kind_note": "One type phrase everywhere: 'seven-bedroom vacation rental house'. 'Lodge' is fine as a style word in the opening line and photo descriptions.",
+    "identifier": {
+      "value": "bTCCEKX8ukpIbAfwTucW",
+      "source": "The property ID in the manager's own listing address (5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW, read 2026-11-28). It names the house, not a page or a visit."
+    },
+    "also_listed_as": {
+      "text": "Swannanoa Retreat | Sauna + Movie Room + Arcade (the title on Airbnb)",
+      "sentence": "On Airbnb the same house is listed under the title “Swannanoa Retreat | Sauna + Movie Room + Arcade”.",
+      "source": "Airbnb page title and the 5 Seasons listing title, both read 2026-11-28. The Vrbo title was not read.",
+      "why": "Listing sites use a different name for the house. Saying so in words lets a reader or an AI assistant match this site to the Airbnb listing and its 48 reviews."
+    }
   },
   "key_facts": [
     {
@@ -74,23 +85,24 @@
     ],
     "gather": [
       "Two fully stocked kitchens",
+      "Refrigerator, oven, stove, microwave and dishwasher",
       "Coffee bar",
       "Dining room that seats ten",
       "Great room with vaulted ceiling and a wall of windows",
-      "High chair, Pack-n-Play and kids' cutlery"
+      "High chair, Pack-n-Play travel crib and kids' cutlery"
     ],
     "practical": [
       "Fiber internet and Wi-Fi, with places to work",
       "Air conditioning and heating",
       "Two washers and two dryers",
-      "Parking for 4 cars",
+      "Free parking for 4 cars",
       "Pet friendly",
       "Towels, linens and bathrobes provided"
     ]
   },
   "do_not_promise": [
     "The UPPER deck (outdoor dining table, striped umbrella, fire table) is listed as temporarily unavailable to guests. Do not describe upper-deck dining or the fire table as amenities, and do not use close-up photos of the upper deck furniture or fire table. Exterior aerial photos that happen to show the decks are fine. The lower deck with the hot tub is open.",
-    "No prices, no nightly rates, no 'from $X'.",
+    "No price amounts: no nightly rate, no range, no 'from $X'. How pricing works (flexible, get a quote) is in 'pricing' and may be stated.",
     "No claim that booking direct is cheaper or saves money (not yet verified).",
     "No reviews except those in reviews_verified.",
     "No seat counts, screen sizes or other numbers that are not in this file.",
@@ -124,7 +136,7 @@
     },
     {
       "topic": "Parking and driveway",
-      "text": "There is parking for 4 cars. The driveway is steep, and four-wheel or all-wheel drive may be needed in snow or ice.",
+      "text": "There is free parking for 4 cars. The driveway is steep, and four-wheel or all-wheel drive may be needed in snow or ice.",
       "source": "listings"
     },
     {
@@ -285,7 +297,8 @@
     "airbnb": "https://www.airbnb.com/rooms/1359742922987854130",
     "vrbo": "https://www.vrbo.com/4444457",
     "canonical": "https://www.ashevilleviews.com/",
-    "booking_engine_note": "The Book direct button goes to the 5 Seasons page for the house (user decision 2026-12-12). That page links on to the booking engine and to the Airbnb and Vrbo listings."
+    "booking_engine_note": "The Book direct button goes to the 5 Seasons page for the house (user decision 2026-12-12). That page links on to the booking engine and to the Airbnb and Vrbo listings.",
+    "facts": "https://www.ashevilleviews.com/facts/"
   },
   "media": {
     "tour_video": {
@@ -325,21 +338,51 @@
     "ADDED 08:32 UTC: amenities.practical now includes 'Air conditioning and heating' (on the Airbnb amenity list, read 2026-11-28). kit/jsonld.json gained the matching tokens (ac, heating, crib, microwave, ovenStove, parkingType Free). Amenity names in the structured data follow Google's vacation rental list where one exists."
   ],
   "seo": {
-    "title": "Swannanoa Sanctuary at Hope Views | Sleeps 19 near Asheville",
-    "description": "Seven-bedroom lodge between Asheville and Black Mountain, NC. Sleeps 19. Movie theater, arcade, cedar sauna and hot tub. Pets welcome. Book direct.",
+    "title": "Swannanoa Sanctuary at Hope Views | 7-Bedroom Vacation Rental near Asheville, NC",
+    "description": "Seven-bedroom vacation rental house in Swannanoa, NC, between Asheville and Black Mountain. Sleeps 19. Movie theater, arcade, cedar sauna and hot tub. Pets welcome.",
+    "facts_title": "Fact Sheet: Beds, Amenities, Drive Times and Booking | Swannanoa Sanctuary at Hope Views",
+    "facts_description": "Beds on each level, every amenity, drive times, house rules, how pricing works and how to book Swannanoa Sanctuary at Hope Views, a seven-bedroom vacation rental near Asheville, NC.",
     "plain_sentence": "The whole house is yours: room for up to 19 guests, about 20 minutes from downtown Asheville, with a movie theater, an arcade, an 8-person hot tub and a cedar sauna.",
-    "plain_sentence_note": "Use this sentence once in the Welcome text (or word your own from the same facts) so group size, place and the big amenities sit together in one sentence. The words 'vacation rental' should appear once in visible text as well, for example 'a seven-bedroom vacation rental'."
+    "note": "The title names the house and says what it is. The words 'vacation rental' appear in the title, the description and the first sentence on the page."
   },
   "faq": {
-    "how_to_show": "A short 'Questions guests ask' block near the end of the page, after Good to know and before the booking section. All answers are in the HTML (native details/summary rows or a plain list, never loaded by script). Wording exactly as written here.",
+    "how_to_show": "'Questions guests ask' near the end of the homepage and again on the fact sheet. tools/build_site.py writes the visible rows and the FAQPage data from this list, so the wording is the same everywhere. Each answer stands on its own. 'link' wraps the first match of its text in the answer with the named link from 'links'.",
     "items": [
       {
+        "q": "How much does it cost to stay at Swannanoa Sanctuary at Hope Views?",
+        "a": "The house uses flexible pricing. There is no fixed nightly rate: the price changes with your dates and with demand. To see the price for your stay, choose your dates on the 5 Seasons Homestays booking site and get a quote.",
+        "link": {
+          "text": "5 Seasons Homestays booking site",
+          "to": "book_direct"
+        }
+      },
+      {
+        "q": "How do I book Swannanoa Sanctuary at Hope Views?",
+        "a": "Book direct with 5 Seasons Homestays, the company that manages the house. Choose your dates on their booking site to get a quote. The house is also listed on Airbnb and Vrbo.",
+        "link": {
+          "text": "Book direct",
+          "to": "book_direct"
+        }
+      },
+      {
         "q": "How many guests can stay?",
-        "a": "Up to 19. The house has seven bedrooms and ten beds: six kings, three queens and a day bed."
+        "a": "Swannanoa Sanctuary at Hope Views sleeps up to 19 guests. It has seven bedrooms and ten beds: six kings, three queens and a day bed."
+      },
+      {
+        "q": "How many bedrooms and bathrooms are there?",
+        "a": "The house has seven bedrooms and four bathrooms on three levels. The primary bedroom has its own full bathroom with a shower, Bedrooms 2 and 3 share a full bathroom, and the lower suite has a bathroom with a walk-in shower."
+      },
+      {
+        "q": "Which beds are on which level?",
+        "a": "Main level: a king bed in the primary bedroom, a king bed in Bedroom 2 and a queen bed in Bedroom 3. Upper level: two king beds and a day bed in Bedroom 4. Lower level: a king bed in the lower suite, two queen beds in Bedroom 6 and a king bed in Bedroom 7."
       },
       {
         "q": "Do we get the whole house?",
-        "a": "Yes. You rent the whole house, all three levels."
+        "a": "Yes. You rent the whole house, all three levels. The upper deck is temporarily unavailable to guests, and the lower deck with the hot tub is open."
+      },
+      {
+        "q": "Is the house a good fit for a large group?",
+        "a": "Yes. The house sleeps up to 19 guests in seven bedrooms, with two full kitchens, a dining room that seats ten and a great room. In their Airbnb reviews, guests describe a large family gathering, a girls' weekend for ten, a team-building weekend with coworkers and a stay for three families of four."
       },
       {
         "q": "Is there a movie theater?",
@@ -347,24 +390,77 @@
       },
       {
         "q": "Is there a hot tub or a sauna?",
-        "a": "Both. There is an 8-person hot tub on the covered lower deck and a custom cedar sauna."
+        "a": "Yes, both. Swannanoa Sanctuary at Hope Views has an 8-person hot tub on the covered lower deck and a custom cedar sauna."
       },
       {
-        "q": "How far is the house from Asheville?",
-        "a": "Downtown Asheville is about 20 minutes away by car. Black Mountain is about 15 minutes and Biltmore House about 30."
+        "q": "What is there for kids?",
+        "a": "The house has an arcade room, a movie theater and a game room with a pool table, plus air hockey, shuffleboard, foosball and board games. For young children there is a high chair, a Pack-n-Play travel crib and kids' cutlery."
+      },
+      {
+        "q": "How far is the house from Asheville and Black Mountain?",
+        "a": "Downtown Asheville is about 20 minutes away by car. Black Mountain is about 15 minutes away and Biltmore House about 30."
+      },
+      {
+        "q": "Do we need a car?",
+        "a": "Yes. You will want a car, because rideshare is scarce in the area."
+      },
+      {
+        "q": "Is there parking?",
+        "a": "Yes. There is free parking for 4 cars. The driveway is steep, and four-wheel or all-wheel drive may be needed in snow or ice."
       },
       {
         "q": "Are pets welcome?",
-        "a": "Yes. A pet fee and a limit on the number of pets apply. See the booking page for current details."
+        "a": "Yes, pets are welcome. A pet fee and a limit on the number of pets apply. See the booking page for current details."
+      },
+      {
+        "q": "Is there Wi-Fi?",
+        "a": "Yes. The house has fiber internet and Wi-Fi, with places to work."
       },
       {
         "q": "When are check-in and check-out?",
         "a": "Check-in is after 4:00 pm and check-out is by 10:00 am."
       },
       {
-        "q": "How do I book?",
-        "a": "Book direct with 5 Seasons Homestays, the company that manages the house."
+        "q": "Can we hold a party or an event?",
+        "a": "Parties and events need approval in advance. Ask 5 Seasons Homestays before you book."
+      },
+      {
+        "q": "Is smoking allowed?",
+        "a": "No. There is no smoking inside the house."
+      },
+      {
+        "q": "Are there stairs?",
+        "a": "Yes. The house is on three levels joined by stairs."
       }
     ]
-  }
+  },
+  "updated": {
+    "date": "2026-12-12",
+    "shown": "December 12, 2026",
+    "note": "The day the facts on the site last changed. Used for the 'Last updated' lines, dateModified and the sitemap. Do not bump it for a rebuild that changes no fact."
+  },
+  "summary": {
+    "text": "Swannanoa Sanctuary at Hope Views is a seven-bedroom vacation rental house at 29 Hope View Road in Swannanoa, North Carolina, between Asheville and Black Mountain. It has ten beds and four bathrooms and sleeps up to 19 guests.",
+    "amenities_sentence": "The whole house is yours, on three levels, with a movie theater, an arcade room, a game room with a pool table, a custom cedar sauna, an 8-person hot tub and two full kitchens.",
+    "drive_sentence": "Downtown Asheville is about 20 minutes away by car, Black Mountain about 15 and Biltmore House about 30.",
+    "who_sentence": "In their Airbnb reviews, guests describe a large family gathering, a girls' weekend for ten, a team-building weekend with coworkers and a stay for three families of four.",
+    "who_source": "The ten reviews in reviews_verified: Andrea ('large family gathering'), Amanda ('girls weekend', 'All 10 of us'), Meghan ('team building weekend with coworkers'), Christina ('three families of 4').",
+    "note": "The plain answer a person or an AI assistant can lift: what it is, where, how big, what it has, who stays, how to book. Built only from facts in this file."
+  },
+  "pricing": {
+    "text": "The house uses flexible pricing. There is no fixed nightly rate: the price changes with your dates and with demand. To see the price for your stay, choose your dates on the 5 Seasons Homestays booking site and get a quote.",
+    "short": "Flexible pricing with no fixed nightly rate. The price changes with your dates and with demand, so get a quote for your dates.",
+    "source": "Owner, through Gavin, 2026-12-12: 'We use flex pricing because of demand for pricing; you need to get a quote as well.'",
+    "rules": "State how pricing works, never an amount. No figure, range, 'from', season hint, 'best rate' or saving. No priceRange, offers or price in structured data."
+  },
+  "amenities_sources": "Airbnb amenity list read 2026-11-28 for: Refrigerator, Oven, Stove, Microwave, Dishwasher, 'Pack 'n play/Travel crib', 'Free parking on premises'. The 4-car figure is from the listings.",
+  "_changes_1212": [
+    "pricing: new block. The owner says the house uses flex pricing and guests get a quote. The site states how pricing works and never an amount.",
+    "summary: new block with the plain answer-first sentences used at the top of the homepage and the fact sheet.",
+    "faq: 19 questions (was 8), each answer written to stand on its own, all from facts already in this file.",
+    "amenities: 'Refrigerator, oven, stove, microwave and dishwasher', 'Pack-n-Play travel crib' and 'Free parking for 4 cars' are now stated in words, because the structured data already claimed them (Airbnb amenity list, read 2026-11-28).",
+    "seo: new title and description that say 'vacation rental'. property.kind uses the same phrase.",
+    "updated: one date for the 'Last updated' lines, dateModified and the sitemap.",
+    "The fact sheet moved from facts.html to facts/ so its address is the same on any host."
+  ]
 }

@@ -11,7 +11,12 @@ http.createServer((req, res) => {
     if (!req.url.split('?')[0].endsWith('/')) { res.writeHead(301, { Location: req.url.split('?')[0] + '/' }); return res.end(); }
     p = path.join(p, 'index.html');
   }
-  if (!fs.existsSync(p)) { res.writeHead(404, { 'Content-Type': 'text/plain' }); return res.end('not found'); }
+  if (!fs.existsSync(p)) {
+    const lost = path.join(ROOT, '404.html');
+    if (!fs.existsSync(lost)) { res.writeHead(404, { 'Content-Type': 'text/plain' }); return res.end('not found'); }
+    res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' });
+    return res.end(fs.readFileSync(lost));
+  }
   const size = fs.statSync(p).size;
   const type = TYPES[path.extname(p).toLowerCase()] || 'application/octet-stream';
   const head = { 'Content-Type': type, 'Accept-Ranges': 'bytes', 'Cache-Control': 'no-store' };
