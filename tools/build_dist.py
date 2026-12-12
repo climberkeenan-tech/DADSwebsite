@@ -21,7 +21,11 @@ SITE = 'https://www.ashevilleviews.com/'
 PAGES = ['index.html', 'facts/index.html', '404.html']
 guides_index = REPO / 'content' / 'guides' / 'index.json'
 if guides_index.exists():          # the local guides: one page for the list of guides and one for each guide
-    PAGES += ['guides/index.html'] + [f'guides/{slug}/index.html' for slug in json.loads(guides_index.read_text(encoding='utf-8'))['order']]
+    listing = json.loads(guides_index.read_text(encoding='utf-8'))
+    drafts = [name for name, data in [('index', listing)] + [(slug, json.loads((guides_index.parent / f'{slug}.json').read_text(encoding='utf-8'))) for slug in listing['order']] if data.get('draft')]
+    if drafts:
+        sys.exit('Not building dist/: these guide files are still marked as drafts: ' + ', '.join(drafts))
+    PAGES += ['guides/index.html'] + [f'guides/{slug}/index.html' for slug in listing['order']]
 FIXED = ['css/site.css', 'js/site.js', 'favicon.svg', 'sitemap.xml',
          'fonts/figtree-latin-wght-normal.woff2', 'fonts/libre-caslon-display-latin-400-normal.woff2',
          'fonts/LICENSE-Figtree.txt', 'fonts/LICENSE-LibreCaslonDisplay.txt',

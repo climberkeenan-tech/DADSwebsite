@@ -451,7 +451,7 @@
   },
   "updated": {
     "date": "2026-12-12",
-    "time": "2026-12-12T23:10:05+00:00",
+    "time": "2026-12-12T23:46:07+00:00",
     "shown": "December 12, 2026",
     "note": "When the text of the pages last changed. 'date' and 'shown' feed the 'Last updated' lines. 'time' is the same moment with the time of day in UTC (the time of the commit that changed the pages) and feeds the sitemap and dateModified, because Bing asks for a date and time there. Change all three together, and only when a page's text changes, never for a rebuild that changes nothing."
   },
