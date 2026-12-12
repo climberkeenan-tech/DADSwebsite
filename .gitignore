@@ -16,3 +16,6 @@ assets/video/
 node_modules/
 __pycache__/
 .DS_Store
+
+# The folder that goes online, built by tools/build_dist.py
+dist/
