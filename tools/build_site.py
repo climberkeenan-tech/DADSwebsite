@@ -54,14 +54,16 @@ def ext(href, label):
     return f'<a href="{esc(href)}" target="_blank" rel="noopener" aria-describedby="new-tab">{label}</a>'
 
 
-def answer(item, indent_links=True):
-    """An answer as HTML. 'link' wraps the first match of its text with the named link."""
+def answer(item, up=''):
+    """An answer as HTML. 'link' wraps the first match of its text with a link: 'to' names an outside address
+    in the fact file's links, 'page' is a page of this site ('up' leads from the page being written to the site root)."""
     out = text(item['a'])
     link = item.get('link')
     if link:
         needle = text(link['text'])
         assert needle in out, f"link text not in answer: {link['text']}"
-        out = out.replace(needle, ext(links[link['to']], needle), 1)
+        tag = f'<a href="{up}{link["page"]}">{needle}</a>' if 'page' in link else ext(links[link['to']], needle)
+        out = out.replace(needle, tag, 1)
     return out
 
 
@@ -260,7 +262,7 @@ for lvl in kit['bedrooms']:
 AMEN = [('Play', 'play'), ('Unwind', 'unwind'), ('Gather', 'gather'), ('Practical', 'practical')]
 amen = '\n'.join(f"            <div class=\"facts__group\">\n            <h3 class=\"facts__sub\">{label}</h3>\n            <ul>\n{bullets(kit['amenities'][k])}\n            </ul>\n            </div>" for label, k in AMEN)
 know = [(g['topic'], text(g['text'])) for g in kit['good_to_know']]
-qa = '\n'.join(f"            <div>\n              <h3>{text(i['q'])}</h3>\n              <p>{answer(i)}</p>\n            </div>" for i in kit['faq']['items'])
+qa = '\n'.join(f"            <div>\n              <h3>{text(i['q'])}</h3>\n              <p>{answer(i, '../')}</p>\n            </div>" for i in kit['faq']['items'])
 summ = kit['summary']
 HEAD_COMMON = f'''  <meta name="theme-color" content="#0B1626">
   <meta property="og:type" content="website">
@@ -561,14 +563,15 @@ def status_block(up):
     st = gindex.get('status') or {}
     if not st.get('items'):
         return ''
-    pairs = [(i['topic'], text(i['text']) + ' ' + ext(i['source']['url'], 'Source: ' + esc(i['source']['label']))) for i in st['items']]
+    pairs = [(i['topic'], text(i['text']) + ' <span class="sources">Sources: '
+              + ', '.join(ext(x['url'], esc(x['label'])) for x in i['sources']) + '.</span>') for i in st['items']]
     return f'''
       <section class="facts__block" id="status" aria-labelledby="g-status">
         <h2 class="h2" id="g-status">{esc(st['title'])}</h2>
         <dl class="fact-list">
 {rows(pairs)}
         </dl>
-        <p class="facts__note">Checked <time datetime="{st['as_of']['date']}">{esc(st['as_of']['shown'])}</time>. Conditions change, so follow the source links before you drive.</p>
+        <p class="facts__note">Checked <time datetime="{st['as_of']['date']}">{esc(st['as_of']['shown'])}</time>. Conditions change, so follow the links before you drive.</p>
       </section>
 '''
 

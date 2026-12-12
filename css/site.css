@@ -2520,3 +2520,11 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   flex-wrap: wrap;
   gap: var(--s-2) var(--s-5);
 }
+
+/* The sources under a status line */
+.sources {
+  display: block;
+  margin-top: var(--s-2);
+  color: var(--ink-soft);
+  font-size: var(--fs-small);
+}

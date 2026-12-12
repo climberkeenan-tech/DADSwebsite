@@ -287,7 +287,7 @@ for page, raw in every_page.items():
 SITE = 'https://www.ashevilleviews.com/'
 PRAISE = ('amazing', 'awesome', 'stunning', 'breathtaking', 'world-class', 'world class', 'must-see', 'must-visit', 'must see', 'must visit',
           'hidden gem', 'unforgettable', 'incredible', 'gorgeous', 'legendary', 'top-rated', 'top rated', 'mouthwatering', 'delicious',
-          'perfect', 'the best', 'best-kept', 'iconic', 'charming', 'cozy', 'vibrant', 'nestled', 'boasts')
+          'perfect', 'the best', 'best-kept', 'iconic', 'charming', 'cozy', 'vibrant', 'nestled', 'boasts', 'famous', 'favorite', 'beloved')
 
 
 def prose_faults(words):
@@ -326,7 +326,7 @@ if gindex:
     check(glue(gindex['teaser']) in glued['index.html'], 'index.html: the line about the local guides is missing')
     check(f'<lastmod>{gindex["checked"]["time"]}</lastmod>' in sm and f'<loc>{SITE}guides/</loc>' in sm, 'sitemap.xml: the guides page or its date is missing')
     for item in (gindex.get('status') or {}).get('items', []):
-        check(glue(item['text']) in glue(gi_text) and item['source']['url'] in gi, f'guides/index.html: status missing: {item["topic"]}')
+        check(glue(item['text']) in glue(gi_text) and all(x['url'] in gi for x in item['sources']) and item['sources'], f'guides/index.html: status or its sources missing: {item["topic"]}')
         for fault in prose_faults(item['text']):
             check(False, f'guides status "{item["topic"]}" has {fault}')
     seen_names = {}
@@ -359,9 +359,9 @@ if gindex:
         for para in g['intro'] + g['method']:
             check(glue(para) in glue(t), f'{f}: text missing: {para[:60]}')
         places = g['places'][:10]
-        check(len(places) == 10, f'{f}: {len(places)} places, not ten')
-        order = [(p['minutes_from_swannanoa_center'], p['miles_from_swannanoa_center']) for p in places]
-        check(order == sorted(order), f'{f}: the places are not listed from nearest to farthest')
+        check(6 <= len(places) <= 10 and str(len(places)) in g['title'], f'{f}: {len(places)} places, and the title must give that number')
+        order = [p['miles_from_swannanoa_center'] for p in places]
+        check(order == sorted(order), f'{f}: the places are not listed from nearest to farthest (by road miles)')
         check(len({slug_of(p['name']) for p in places}) == len(places), f'{f}: two places share a name')
         heads = re.findall(r'<h2 class="place__name"[^>]*><span class="place__num">(\d+)\.</span> (.*?)</h2>', raw)
         check(heads == [(str(n), html.escape(p['name'])) for n, p in enumerate(places, 1)], f'{f}: the numbered headings differ from the data file')
