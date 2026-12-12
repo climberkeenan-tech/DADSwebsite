@@ -32,7 +32,13 @@
     if (!video || !btn || typeof video.play !== 'function') return;
 
     var base = video.getAttribute('data-base') || '';
-    var files = { portrait: 'tour-portrait.mp4', tablet: 'tour-tablet.mp4', '720': 'tour-720.mp4', '1080': 'tour-1080.mp4' };
+    var files = { portrait: 'tour-portrait.mp4', tablet: 'tour-tablet.mp4', '720': 'tour-720.mp4' };
+    // The 1080p film comes in two modern encodings, each half the size of an H.264 file.
+    // The browser is asked which one it plays well. With no good answer the 720p file is used.
+    var HD = [
+      { file: 'tour-1080-av1.mp4', type: 'video/mp4; codecs="av01.0.08M.08"' },
+      { file: 'tour-1080-hevc.mp4', type: 'video/mp4; codecs="hvc1.1.6.L120.90"' }
+    ];
     var FADE = 0.6; // each file fades in from night blue over its first 0.6 s
     // The same two questions the poster's <source media> rules ask, so the film and the photo always match
     var upright = window.matchMedia('(orientation: portrait)');
@@ -53,6 +59,8 @@
     var revealAt = FADE;
     var seekTo = 0;         // where to pick the film up after a change of file
     var frameWatch = false;
+    var hd = '';            // the 1080p file this browser plays well, if any
+    var hdKnown = false;    // the browser has answered (the film waits for this, briefly)
 
     // Three shapes of film: upright phone, upright tablet, landscape
     function shape() {
@@ -64,8 +72,9 @@
       if (s !== 'wide') return s;
       var slow = conn.saveData === true || /(^|-)(2g|3g)$/.test(conn.effectiveType || '') ||
         (typeof conn.downlink === 'number' && conn.downlink > 0 && conn.downlink < 5);
-      // 1080p where the screen has the pixels for it (a landscape iPad does) and the connection is not slow
-      return window.innerWidth * (window.devicePixelRatio || 1) >= 1600 && !slow ? '1080' : '720';
+      // 1080p where the screen has the pixels for it (a landscape iPad does), the connection is not slow
+      // and the browser plays one of the two 1080p files
+      return hd && window.innerWidth * (window.devicePixelRatio || 1) >= 1600 && !slow ? '1080' : '720';
     }
 
     function setState(state) {
@@ -115,7 +124,7 @@
       video.defaultMuted = true;
       video.loop = true;
       video.playsInline = true;
-      video.src = base + files[which];
+      video.src = base + (which === '1080' ? hd : files[which]);
       started = true;
     }
     on(video, 'loadedmetadata', function () {
@@ -172,9 +181,45 @@
     // A page opened further down (a link to a section, a restored scroll position) does not fetch it,
     // and on a slow connection the photo is not left waiting behind the film.
     function autoStart() {
-      if (started || !auto || userPaused || !inView || !posterReady || doc.hidden) return;
+      if (started || !auto || userPaused || !inView || !posterReady || !hdKnown || doc.hidden) return;
       begin();
     }
+
+    // Which 1080p file, if any? Hardware decoding is preferred (kind to batteries), then software.
+    (function askBrowser() {
+      function answer(file) {
+        if (hdKnown) return;
+        hd = file || '';
+        hdKnown = true;
+        autoStart();
+      }
+      var caps = navigator.mediaCapabilities;
+      if (!caps || typeof caps.decodingInfo !== 'function' || typeof Promise !== 'function') {
+        // Older Safari cannot be asked in detail, but says plainly when it plays HEVC
+        var says = '';
+        try { says = video.canPlayType(HD[1].type); } catch (err) { says = ''; }
+        answer(says === 'probably' ? HD[1].file : '');
+        return;
+      }
+      var asked = HD.map(function (h) {
+        try {
+          return caps.decodingInfo({
+            type: 'file',
+            video: { contentType: h.type, width: 1920, height: 1080, bitrate: 1700000, framerate: 24 }
+          }).then(function (info) { return info; }, function () { return null; });
+        } catch (err) {
+          return Promise.resolve(null);
+        }
+      });
+      Promise.all(asked).then(function (info) {
+        function good(i, efficient) {
+          return !!info[i] && info[i].supported && info[i].smooth && (!efficient || info[i].powerEfficient);
+        }
+        answer(good(0, true) ? HD[0].file : good(1, true) ? HD[1].file :
+          good(0, false) ? HD[0].file : good(1, false) ? HD[1].file : '');
+      });
+      setTimeout(function () { answer(''); }, 800); // no answer in time: carry on with 720p
+    })();
     if (!posterReady) {
       var photoIn = function () {
         if (posterReady) return;

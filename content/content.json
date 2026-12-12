@@ -303,12 +303,12 @@
   "media": {
     "tour_video": {
       "note": "The real fly-through tour as filmed, uncut, starting as the camera comes in through the front door. About 115 seconds, no audio track, loops. The first 0.6 s fades in from night blue #0B1626 and the last 0.6 s fades out to it.",
-      "landscape_1080": "assets/video/tour-1080.mp4",
+      "landscape_1080": "assets/video/tour-1080-av1.mp4 or assets/video/tour-1080-hevc.mp4 (the page asks the browser which it plays)",
       "landscape_720": "assets/video/tour-720.mp4",
       "portrait_608x1080": "assets/video/tour-portrait.mp4",
       "order_of_rooms": "front hall, great room, upper deck and view, main kitchen, breakfast nook, movie theater, two main-level bedrooms, stairs up, upstairs bedroom, play tent nook, arcade, dining room, king suite and bath, bedroom, bath, game room with pool table, record-wall lounge, lower kitchen, poker nook, hot tub deck, bath, sauna, two lower-level bedrooms",
       "tablet_810x1080": "assets/video/tour-tablet.mp4",
-      "files_note": "Four files: tour-1080.mp4 (1920x1080, large landscape screens), tour-720.mp4 (1280x720, small landscape screens and slow connections), tour-portrait.mp4 (608x1080, upright phones), tour-tablet.mp4 (810x1080, upright tablets, added 2026-11-28 08:22 UTC). Every file is the same uncut tour with the same timing.",
+      "files_note": "Five files, each under the host's 25 MiB per-file limit: tour-1080-av1.mp4 and tour-1080-hevc.mp4 (1920x1080, large landscape screens; js/site.js asks the browser which of the two it plays well and uses tour-720.mp4 when it plays neither), tour-720.mp4 (1280x720, H.264, small landscape screens and slow connections), tour-portrait.mp4 (608x1080, upright phones), tour-tablet.mp4 (810x1080, upright tablets). Every file is the same uncut tour with the same timing. A 1080p H.264 file (about 45 MB) is no longer used, changed 2026-12-12.",
       "text_equivalent": "The tour film runs about two minutes with no sound. It comes in through the front hall to the great room and steps out to the mountain view, then passes the main kitchen and breakfast nook, the movie theater, two main-level bedrooms, the upstairs bedroom and the arcade, the dining room, the game room with the pool table, the lower kitchen, the hot tub deck and the sauna, and ends in two lower-level bedrooms.",
       "text_equivalent_note": "Put this in the HTML once, either visible near the top of the page or visually hidden and tied to the film controls with aria-describedby. Also give visitors without JavaScript a plain link to tour-720.mp4 (noscript)."
     },

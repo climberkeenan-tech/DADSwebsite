@@ -114,9 +114,9 @@ def strip_fallback(m):
     return re.sub(r"<img\b[^>]*>", "", block) if "image/avif" in block else block
 needed = set(re.findall(REF, re.sub(r"<picture\b.*?</picture>", strip_fallback, page, flags=re.S)))
 refs = {r for r in refs if not r.lower().endswith((".jpg", ".jpeg")) or r in needed}
-# the film files are assembled in script from a base path
+# the film files are assembled in script from a base path: take their names from the script
 if "assets/video/" in page:
-    refs |= {"assets/video/tour-1080.mp4", "assets/video/tour-720.mp4", "assets/video/tour-portrait.mp4", "assets/video/tour-tablet.mp4"}
+    refs |= {"assets/video/" + name for name in re.findall(r"'(tour-[\w-]+\.mp4)'", page)}
 for ref in sorted(refs):
     src = os.path.join(REPO, ref) if ref.startswith("assets/") else os.path.join(cand, ref)
     if preview_media and ref.startswith("assets/video/"):

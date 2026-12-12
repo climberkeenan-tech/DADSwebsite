@@ -5,21 +5,21 @@ The tour plays as filmed, uncut, starting as the camera comes through the
 front door (the winter drone shot before it is left off; pass --head 2.4 to
 keep it). It is warmed a little and dips to the site's night blue at both ends
 so the loop is smooth.
-Four files are written:
+Five files are written, each under the 25 MiB per-file limit of the host:
 
-    assets/video/tour-1080.mp4      large screens (H.264, about 45 MB)
-    assets/video/tour-720.mp4       small landscape screens, slow connections
-    assets/video/tour-portrait.mp4  upright phones (9:16 crop that follows each room)
-    assets/video/tour-tablet.mp4    upright tablets (3:4 crop that follows each room)
+    assets/video/tour-1080-av1.mp4   large screens: Chrome, Edge, Firefox, recent Apple devices
+    assets/video/tour-1080-hevc.mp4  large screens: Safari and other Apple devices
+    assets/video/tour-720.mp4        small landscape screens, slow connections, and any
+                                     browser that plays neither 1080p file (H.264)
+    assets/video/tour-portrait.mp4   upright phones (9:16 crop that follows each room)
+    assets/video/tour-tablet.mp4     upright tablets (3:4 crop that follows each room)
 
-Optional smaller 1080p files for hosts that cap file size at 25 MB
-(--only av1,hevc):
-
-    assets/video/tour-1080-av1.mp4   Chrome, Edge, Firefox, recent Apple devices
-    assets/video/tour-1080-hevc.mp4  Safari and other Apple devices
+js/site.js asks the browser which 1080p file it can play. A 1080p H.264 file would
+play everywhere but is about 45 MB, so the page does not use one (--only 1080 still
+makes it, as tour-1080.mp4, for a host without a size limit).
 
 Usage:
-    python3 tools/build_tour.py --video source/Swananoa.mp4 [--only portrait,tablet,720,1080]
+    python3 tools/build_tour.py --video source/Swananoa.mp4 [--only portrait,tablet,720,av1,hevc]
 
 Source media is not kept in the repository.
 """
@@ -124,7 +124,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--video", required=True)
     ap.add_argument("--out", default="assets/video")
-    ap.add_argument("--only", default="portrait,tablet,720,1080")
+    ap.add_argument("--only", default="portrait,tablet,720,av1,hevc")
+    ap.add_argument("--small-rate", default="1650k", help="average bitrate of the two 1080p files (lower it for size-limited previews)")
     ap.add_argument("--preset", default="slow")
     ap.add_argument("--head", type=float, default=HEAD)
     ap.add_argument("--seconds", type=float, default=0, help="only encode this many seconds (for size-limited previews)")
@@ -152,9 +153,9 @@ def main():
         vf = f"{GRADE},{fades}"
         encode(a.video, os.path.join(a.out, "tour-1080.mp4"), vf, 26, "3600k", a.preset, a.head, limit, refs=4)
     if "av1" in want:
-        encode_small(a.video, os.path.join(a.out, "tour-1080-av1.mp4"), f"{GRADE},{fades}", "av1", "1650k", a.head, limit)
+        encode_small(a.video, os.path.join(a.out, "tour-1080-av1.mp4"), f"{GRADE},{fades}", "av1", a.small_rate, a.head, limit)
     if "hevc" in want:
-        encode_small(a.video, os.path.join(a.out, "tour-1080-hevc.mp4"), f"{GRADE},{fades}", "hevc", "1650k", a.head, limit)
+        encode_small(a.video, os.path.join(a.out, "tour-1080-hevc.mp4"), f"{GRADE},{fades}", "hevc", a.small_rate, a.head, limit)
 
 
 if __name__ == "__main__":
