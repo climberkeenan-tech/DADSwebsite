@@ -1,0 +1,18 @@
+# Swannanoa Sanctuary at Hope Views
+# Every page is open to search engines and to AI search crawlers.
+User-agent: *
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /candidates/
+Disallow: /content/
+Disallow: /tools/
+Disallow: /source/
+
+Sitemap: https://www.ashevilleviews.com/sitemap.xml
