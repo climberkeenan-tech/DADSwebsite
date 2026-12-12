@@ -33,13 +33,14 @@
   "checkinTime": "16:00:00",
   "checkoutTime": "10:00:00",
   "sameAs": [
-    "https://www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW",
-    "https://www.airbnb.com/rooms/1359742922987854130"
+    "https://properties.5seasonshomestays.com/29hopeview",
+    "https://www.airbnb.com/rooms/1359742922987854130",
+    "https://www.vrbo.com/4444457"
   ],
   "potentialAction": {
     "@type": "ReserveAction",
     "name": "Book direct",
-    "target": "https://www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW"
+    "target": "https://properties.5seasonshomestays.com/29hopeview"
   },
   "containsPlace": {
     "@type": "Accommodation",

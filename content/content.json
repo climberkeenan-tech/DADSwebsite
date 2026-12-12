@@ -96,7 +96,8 @@
     "No seat counts, screen sizes or other numbers that are not in this file.",
     "No gas grill, BBQ or outdoor cooking. Every photo and the film show the grill on the closed upper deck, and the owner has not confirmed guests can use it.",
     "No 'sunset' in captions or alt text. The valley side faces the sunrise. Say 'at dusk', 'at twilight', or leave the time of day out.",
-    "No map coordinates, no Vrbo link, no upload date for the film: none of these is verified yet."
+    "No map coordinates and no upload date for the film: neither is verified yet.",
+    "No discount code and no price match claim. The 5 Seasons page advertises both, but the owner has not confirmed them."
   ],
   "drive_times": [
     {
@@ -173,7 +174,7 @@
     "link": "https://www.airbnb.com/rooms/1359742922987854130"
   },
   "reviews_verified": {
-    "how_to_show": "Real guest reviews from the Airbnb listing, read 2026-11-28. Show each one in full exactly as written (do not shorten, correct or re-punctuate), with the first name, the month and year, and the words 'Airbnb guest'. Show the first three; the fourth is optional. Place the rating line and a 'Read all 48 reviews on Airbnb' link with them.",
+    "how_to_show": "Ten real guest reviews from the Airbnb listing, read 2026-11-28, chosen 2026-12-12 as the strongest five-star ones. Show each one in full exactly as written (do not shorten, correct or re-punctuate), with the first name, the date as Airbnb shows it and the words Airbnb guest. New reviews are added here by hand. Place the rating line and a Read all 48 reviews on Airbnb link with them.",
     "reviews": [
       {
         "name": "Thomas",
@@ -186,14 +187,44 @@
         "text": "Great spot for a large family gathering, with plenty of space for everyone to be together and apart. Beautiful views. Enjoyed a movie with popcorn from the popcorn machine, using the sauna and hot tub, and playing pool. We had a slight appliance hiccup that was resolved and truly appreciated the amazing and courteous communication from our host. Overall, a great stay."
       },
       {
+        "name": "Ashley",
+        "date": "February 2026",
+        "text": "The house was beautiful and the space worked incredibly well for our needs. The hot tub and sauna are an amazing amenity, as well as the theater room.\nOverall, it was a great house and the communication with the host was amazing. Would love to visit again."
+      },
+      {
+        "name": "Amanda",
+        "date": "February 2026",
+        "text": "What a great place to stay for our girls weekend. We really enjoyed the theatre, the sauna and the hot tub. But, all the games were also fun. The layout is lovey and the beds are very comfortable. Driveway was steep but even front wheel drive made it up and we came down safely in the snow as well. Great for a girls weekend. All 10 of us all had plenty of space."
+      },
+      {
+        "name": "Nikki",
+        "date": "April 2026",
+        "text": "Our group of women had a great stay at the house. Plenty of room to relax, play and enjoy. The movie room and comfy seats were a hit, as well as the hot tub and games. There is plenty of space to sit and converse with spacious, comfortable rooms/beds. It’s a short drive to Asheville downtown which was what we wanted, while being in a peaceful place with trees and nature around."
+      },
+      {
+        "name": "Christina",
+        "date": "May 2025",
+        "text": "The house was beautiful. As advertised in amenities and perks. When the host says fully stocked that includes extra touches like coffee, popcorn and welcome gift. We had three families of 4. It was the perfect layout for relaxation and fun. Definitely a repeat house."
+      },
+      {
+        "name": "Andrew",
+        "date": "April 2025",
+        "text": "This is the best Airbnb I have ever stayed in. Host's were super accommodating and communicative. Our group had a great time and the kids loved the arcade and movie room!"
+      },
+      {
+        "name": "Meghan",
+        "date": "June 2025",
+        "text": "This was a wonderful place to stay for a team building weekend with coworkers. Tons of fun amenities and the home is beautifully decorated. The emails/communications in advance made sure we were prepared and everything was seamless."
+      },
+      {
         "name": "Vicki",
         "date": "December 2025",
         "text": "We had so much fun and appreciate all the beauty and creativity and attention to detail. The grandkids did not want to leave!"
       },
       {
-        "name": "Bryan",
-        "date": "October 2025",
-        "text": "We really enjoyed our stay. All 13 of us never felt crowded and everyone had enough room."
+        "name": "Rouse",
+        "date": "June 2026",
+        "text": "I appreciate that everything was as advertised. The sunrise view was beautiful. It is a great place for families. All our grandkids enjoyed the vacation and they ranged from ages 12 down to 2 years old."
       }
     ]
   },
@@ -250,10 +281,11 @@
     }
   ],
   "links": {
-    "book_direct": "https://www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW",
+    "book_direct": "https://properties.5seasonshomestays.com/29hopeview",
     "airbnb": "https://www.airbnb.com/rooms/1359742922987854130",
-    "vrbo": null,
-    "canonical": "https://www.ashevilleviews.com/"
+    "vrbo": "https://www.vrbo.com/4444457",
+    "canonical": "https://www.ashevilleviews.com/",
+    "booking_engine_note": "The Book direct button goes to the 5 Seasons page for the house (user decision 2026-12-12). That page links on to the booking engine and to the Airbnb and Vrbo listings."
   },
   "media": {
     "tour_video": {
