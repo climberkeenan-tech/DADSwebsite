@@ -163,6 +163,8 @@ for page in pages:
 for page, raw in every_page.items():
     joins = re.findall(r'</(?:p|li|dt|dd|h[1-6]|div|td|th|figcaption|blockquote|summary)><(?:p|li|dt|dd|h[1-6]|div|td|th|figcaption|blockquote|ul|ol|dl|details|summary)\b', raw)
     check(not joins, f'{page}: {len(joins)} blocks of text are joined with nothing between their tags, such as {joins[:1]}')
+    breaks = re.findall(r'\w<br\s*/?>\w', raw)
+    check(not breaks, f'{page}: a line break has words touching on both sides, such as {breaks[:1]} (put a new line after the break)')
 
 # ---- 3. Nothing that tells crawlers to stay away
 for page, raw in {**pages, **guide_pages}.items():
