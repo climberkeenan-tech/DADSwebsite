@@ -88,6 +88,16 @@ rating_line = f"{NAME} is rated {RATING['score']} out of 5 from {RATING['count']
 assert RATING['text'] == f"Rated {RATING['score']} out of 5 from {RATING['count']} reviews on Airbnb, where it is a Guest favorite.", 'rating.text does not match rating.score and rating.count'
 
 
+# A few rows of the fact sheet are typed into this script. These tests run before any file is written,
+# so a build that stops here leaves every page as it was.
+know_text = {g['topic']: g['text'] for g in kit['good_to_know']}
+assert 'six kings, three queens and a day bed' in kit['bedrooms_summary']['text'], 'the beds changed: update the Beds row in this script'
+assert 'Up to two pets can stay, and a non-refundable fee applies for each pet.' in know_text['Pets'], 'the pet rule changed: update the Pets row in this script'
+assert 'It ranges from two to five nights' in know_text['Minimum stay'], 'the minimum stay changed: update the Minimum stay row in this script'
+assert 'from 10:00 pm to 6:00 am' in know_text['Quiet hours'], 'the quiet hours changed: update the Quiet hours row in this script'
+assert 'free parking for 4 cars' in know_text['Parking and driveway'], 'the parking changed: update the Parking row in this script'
+
+
 def ld(obj, pad='  '):
     body = json.dumps(obj, indent=2, ensure_ascii=False).replace('</', '<\\/')
     body = '\n'.join(pad + line for line in body.split('\n'))
@@ -281,12 +291,6 @@ glance = [
     ('Managed by', esc(prop['manager'])),
     ('Guest rating', f"{esc(kit['rating']['text'])} Rating as of {esc(kit['rating']['as_of'])}."),
 ]
-know_text = {g['topic']: g['text'] for g in kit['good_to_know']}
-assert 'six kings, three queens and a day bed' in kit['bedrooms_summary']['text'], 'the beds changed: update the Beds row in this script'
-assert 'Up to two pets can stay, and a non-refundable fee applies for each pet.' in know_text['Pets'], 'the pet rule changed: update the Pets row in this script'
-assert 'It ranges from two to five nights' in know_text['Minimum stay'], 'the minimum stay changed: update the Minimum stay row in this script'
-assert 'from 10:00 pm to 6:00 am' in know_text['Quiet hours'], 'the quiet hours changed: update the Quiet hours row in this script'
-assert 'free parking for 4 cars' in know_text['Parking and driveway'], 'the parking changed: update the Parking row in this script'
 drives = [(d['place'], esc(d['time'].capitalize()) + ' by car') for d in kit['drive_times']]
 
 levels = []
@@ -580,11 +584,13 @@ def place_html(n, p, g):
         pairs.append(('Website', ext(p['url'], esc(host_of(p['url'])))))
     kind = p['kind'][0].upper() + p['kind'][1:]
     drive = drive_from_house(p['minutes_from_swannanoa_center'])
-    tags = ''.join(f'<li>{text(t)}</li>' for t in p.get('good_for', []))
+    tags = '\n              '.join(f'<li>{text(t)}</li>' for t in p.get('good_for', []))
     good = '' if not tags else f'''
           <div class="place__for">
             <p class="place__label">Good for</p>
-            <ul class="place__tags">{tags}</ul>
+            <ul class="place__tags">
+              {tags}
+            </ul>
           </div>'''
     return f'''        <article class="place" id="{pid}" aria-labelledby="{pid}-name">
           <header class="place__head">

@@ -45,14 +45,16 @@ def visible(raw):
 
 def spoken(raw):
     """Every word a crawler takes from a page, not only the text on screen: the body text with its noscript parts,
-    the title, the text attributes (alt, title, aria-label, data-caption, content) and each string in the structured data."""
+    the title, the text attributes (alt, title, aria-label, content and every data- attribute that holds words: the script
+    shows data-caption and data-album in the photo viewer and turns data-scroll-row into a label) and each string in the structured data."""
     parts = []
     body = raw[raw.index('<body'):]
     body = re.sub(r'<(script|style)\b.*?</\1>', ' ', body, flags=re.S)
     body = re.sub(r'<!--.*?-->', ' ', body, flags=re.S)
     parts.append(re.sub(r'<[^>]+>', ' ', body))
     parts += re.findall(r'<title>(.*?)</title>', raw, re.S)
-    parts += re.findall(r'\b(?:alt|title|aria-label|data-caption|content)="([^"]*)"', raw)
+    parts += [value for name, value in re.findall(r'\b(alt|title|aria-label|placeholder|content|data-[a-z-]+)="([^"]*)"', raw)
+              if name not in ('data-stem', 'data-base')]      # those two hold file paths
 
     def walk(node):
         if isinstance(node, dict):
@@ -137,6 +139,30 @@ for page in list(pages) + ['404.html']:
                      ('lowest', 'a lowest price claim'), ('price match', 'a price match claim'), ('[', 'a placeholder')):
         check(bad.lower() not in t.lower(), f'{page}: the text, a text attribute or the structured data has {why}')
     check(not re.search(r'per night|\ba night\b|from \$|\d dollars', t, re.I), f'{page}: the text, a text attribute or the structured data hints at an amount')
+
+# The script's own words (labels it shows or speaks) follow the same rules
+js_words = norm(' '.join(m.group(2) for m in re.finditer(r"""(['"])((?:\\.|(?!\1)[^\\\n])*)\1""", (REPO / 'js' / 'site.js').read_text(encoding='utf-8'))))
+for bad, why in (('—', 'an em dash'), ('sunset', 'the word sunset'), ('grill', 'a grill'), ('BBQ', 'a BBQ'), ('fire pit', 'a fire pit'),
+                 ('fire table', 'a fire table'), ('discount', 'a discount'), ('best rate', 'a best rate claim'),
+                 ('lowest', 'a lowest price claim'), ('price match', 'a price match claim')):
+    check(bad.lower() not in js_words.lower(), f'js/site.js: a string has {why}')
+check(not re.search(r'per night|\ba night\b|\$\d|\d dollars', js_words, re.I), 'js/site.js: a string hints at an amount')
+
+# Facts that are typed into the homepage by hand must agree with the fact file
+for page in pages:
+    years = re.findall(r'\b[Bb]uilt (?:in )?(\d{4})\b', text[page])
+    check(years and all(int(y) == kit['property']['built'] for y in years), f'{page}: the year built is missing or differs from the fact file: {years}')
+    lots = re.findall(r'\babout [\d.]+ acres?\b', text[page], re.I)
+    check(lots and all(x.lower() == kit['property']['lot'].lower() for x in lots), f'{page}: the lot size is missing or differs from the fact file: {lots}')
+    ins = re.findall(r'\bafter \d{1,2}:\d\d [ap]m\b', text[page], re.I)
+    outs = re.findall(r'\bby \d{1,2}:\d\d [ap]m\b', text[page], re.I)
+    check(ins and all(x.lower() == kit['check_in_out']['check_in'].lower() for x in ins), f'{page}: a check-in time is missing or differs from the fact file: {ins}')
+    check(outs and all(x.lower() == kit['check_in_out']['check_out'].lower() for x in outs), f'{page}: a check-out time is missing or differs from the fact file: {outs}')
+
+# No two blocks of text joined with nothing between their tags: a reader that joins tag text would glue the words
+for page, raw in every_page.items():
+    joins = re.findall(r'</(?:p|li|dt|dd|h[1-6]|div|td|th|figcaption|blockquote|summary)><(?:p|li|dt|dd|h[1-6]|div|td|th|figcaption|blockquote|ul|ol|dl|details|summary)\b', raw)
+    check(not joins, f'{page}: {len(joins)} blocks of text are joined with nothing between their tags, such as {joins[:1]}')
 
 # ---- 3. Nothing that tells crawlers to stay away
 for page, raw in {**pages, **guide_pages}.items():

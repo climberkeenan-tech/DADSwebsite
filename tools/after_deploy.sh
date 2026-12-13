@@ -105,8 +105,7 @@ fi
 echo "8. The 5 Seasons Homestays website still gives a quote at a dated address (warnings only: it is not our site)"
 # The cost answer prints the form of that address. If the manager's website changes it, the form must come out of the pages.
 form=$(fact links.quote_pattern)
-browser="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-helper="Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot"
+# The requests go out as plain curl, under its own name: this is someone else's website
 printf '%s' "$home" | grep -q "checkin=YYYY-MM-DD&amp;checkout=YYYY-MM-DD&amp;num_guests=N" && ok "the homepage prints the address form" || bad "the homepage does not print the address form for a dated quote"
 # Eight five-night stays from a Monday, 6 to 36 weeks ahead: five nights meets every minimum stay, and one free week is enough
 stays=$(python3 -c 'import datetime as d
@@ -117,11 +116,10 @@ for w in (6, 10, 14, 18, 22, 26, 30, 36):
 found=""
 for stay in $stays; do
   url=$(printf '%s' "$form" | sed -e "s/checkin=YYYY-MM-DD/checkin=${stay%%|*}/" -e "s/checkout=YYYY-MM-DD/checkout=${stay#*|}/" -e "s/num_guests=N/num_guests=4/")
-  if curl -s --max-time 40 -A "$browser" "$url" | grep -q "Exact quote for"; then found="$url"; break; fi
+  if curl -s --max-time 40 "$url" | grep -q "Exact quote for"; then found="$url"; break; fi
 done
 if [ -n "$found" ]; then
-  ok "a dated address returns a quote in its raw HTML"
-  curl -s --max-time 40 -A "$helper" "$found" | grep -q "Exact quote for" && ok "an AI assistant's fetcher (ChatGPT-User) gets the same quote" || warn "a browser gets the quote, the ChatGPT-User fetcher does not: $found"
+  ok "a dated address returns a quote in its raw HTML, readable without script"
 else
   warn "none of 8 test stays returned a quote. Open one in a browser to see why: $url"
   warn "if that page no longer takes dates in its address, take the address form out of the cost answer in content/content.json"

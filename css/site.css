@@ -2464,7 +2464,6 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   border: 1px solid var(--rule);
   border-radius: var(--r-panel);
   background: #FBF8F1;
-  scroll-margin-top: calc(var(--header-h) + var(--s-4));
 }
 .place__name {
   color: var(--ink);
