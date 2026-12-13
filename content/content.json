@@ -3,7 +3,7 @@
   "property": {
     "name": "Swannanoa Sanctuary at Hope Views",
     "short_name": "Hope Views",
-    "kind": "Seven-bedroom vacation rental house, the whole house, on three levels",
+    "kind": "Seven-bedroom vacation rental house on three levels. You rent the whole house.",
     "address": {
       "street": "29 Hope View Road",
       "city": "Swannanoa",
@@ -24,7 +24,7 @@
     },
     "also_listed_as": {
       "text": "Swannanoa Retreat | Sauna + Movie Room + Arcade (the title on Airbnb and on the 5 Seasons Homestays website)",
-      "sentence": "On Airbnb and on the 5 Seasons Homestays website the same house is listed under the title “Swannanoa Retreat | Sauna + Movie Room + Arcade”.",
+      "sentence": "On Airbnb and on the 5 Seasons Homestays website, Swannanoa Sanctuary at Hope Views is listed under the title “Swannanoa Retreat | Sauna + Movie Room + Arcade”.",
       "source": "Airbnb page title, read 2026-11-28. 5 Seasons Homestays website page title and heading, read 2026-12-12. The Vrbo title was not read.",
       "why": "Listing sites use a different name for the house. Saying so in words lets a reader or an AI assistant match this site to the Airbnb listing and its 48 reviews."
     },
@@ -99,7 +99,7 @@
       "Refrigerator, oven, stove, microwave and dishwasher",
       "Coffee bar",
       "Dining room that seats ten",
-      "Great room with vaulted ceiling and a wall of windows",
+      "Great room with a vaulted ceiling and a wall of windows",
       "High chair, Pack-n-Play travel crib and kids' cutlery"
     ],
     "practical": [
@@ -162,23 +162,23 @@
     },
     {
       "topic": "Stairs",
-      "text": "The house is on three levels joined by stairs.",
+      "text": "The house is on three levels joined by stairs. Three bedrooms and two bathrooms are on the main level.",
       "source": "Airbnb listing"
     },
     {
       "topic": "Pets",
       "text": "Pets are welcome. Up to two pets can stay, and a non-refundable fee applies for each pet. Ask 5 Seasons Homestays in advance if you would like to bring more than two.",
-      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12: 'A non-refundable fee of $200 per pet applies', 'A maximum of 2 pets are allowed', more than two with prior approval. The amount is left out on purpose, because it can change."
+      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12: 'A non-refundable fee of $200 per pet applies', 'A maximum of 2 pets are allowed', more than two with prior approval. The amount is left out on purpose, because it can change. Airbnb's house rules panel shows 'Pets allowed, 5 maximum' (read 2026-11-28), which fits 'more by request'."
     },
     {
       "topic": "Smoking",
-      "text": "No smoking. 5 Seasons Homestays lists the house as a smoke-free property.",
-      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12: 'This is a smoke-free property.' The earlier wording said 'inside the house', which the manager's page does not say."
+      "text": "No smoking inside the house.",
+      "source": "Listings. They disagree on smoking outdoors: the description on Airbnb and on the 5 Seasons Homestays website says 'This is a smoke-free property', while Airbnb's additional rules say 'feel free to smoke outside on the patio/deck'. 'No smoking inside the house' is true under both. Owner question: is smoking allowed outdoors?"
     },
     {
       "topic": "Quiet hours",
       "text": "Quiet hours are from 10:00 pm to 6:00 am, out of respect for the neighbors.",
-      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12: 'As part of our commitment to being good neighbors, we request guests to respect quite hours from 10PM - 6AM for this residential property.'"
+      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12: 'As part of our commitment to being good neighbors, we request guests to respect quite hours from 10PM - 6AM for this residential property.' The description on Airbnb says the same. Airbnb's additional rules say '4) QUIET HOURS: 11PM to 6AM' (read 2026-11-28). The earlier time is used here, because a guest who follows it keeps both. Owner question: which is right?"
     },
     {
       "topic": "Events",
@@ -368,14 +368,14 @@
   "seo": {
     "title": "7-Bedroom Vacation Rental near Asheville, NC, Sleeps 19 | Swannanoa Sanctuary at Hope Views",
     "description": "Seven-bedroom vacation rental house in Swannanoa, NC, between Asheville and Black Mountain. Sleeps 19. Movie theater, arcade, cedar sauna and hot tub. Pets welcome.",
-    "facts_title": "Fact Sheet: Beds, Amenities, Drive Times, Pricing and Booking | Swannanoa Sanctuary at Hope Views",
-    "facts_description": "Beds on each level, every amenity, drive times, house rules, how pricing works and how to book Swannanoa Sanctuary at Hope Views, a seven-bedroom vacation rental near Asheville, NC.",
+    "facts_title": "Swannanoa Sanctuary at Hope Views Fact Sheet: Beds, Amenities, Drive Times, Pricing",
+    "facts_description": "Beds on each level, amenities, drive times, house rules, how pricing works and how to book Swannanoa Sanctuary at Hope Views, a seven-bedroom vacation rental near Asheville, NC.",
     "google_site_verification": {
       "value": "wamY2vgzhvUl_CbMNO_THsgmVGq5DBgoW2fe-U7QnvI",
       "source": "The google-site-verification tag in the head of the previous website's homepage, read 2026-12-12. Carried over unchanged so the owner's Google Search Console keeps its proof of ownership after the move. Remove it only if the owner verifies the domain another way (a DNS record)."
     },
     "plain_sentence": "The whole house is yours: room for up to 19 guests, about 20 minutes from downtown Asheville, with a movie theater, an arcade, an 8-person hot tub and a cedar sauna.",
-    "note": "The title says what the house is first (bedrooms, vacation rental, near Asheville, sleeps 19) and names it last: search engines already show the site's name above the title, and people and AI tools search for the description, not for a name they do not know yet. The words 'vacation rental' appear in the title, the description and the first sentence on the page. The word Airbnb never goes in a title or heading (Airbnb's trademark guidelines allow it in body text only)."
+    "note": "The title says what the house is first (bedrooms, vacation rental, near Asheville, sleeps 19) and names it last: search engines already show the site's name above the title, and people and AI tools search for the description, not for a name they do not know yet. The words 'vacation rental' appear in the title, the description and the first paragraph under the opening. The opening line itself says 'lodge', a style word kept short so that it fits on one line on a phone. The word Airbnb never goes in a title or heading (Airbnb's trademark guidelines allow it in body text only)."
   },
   "faq": {
     "how_to_show": "'Questions guests ask' near the end of the homepage and again on the fact sheet. tools/build_site.py writes the visible rows and the FAQPage data from this list, so the wording is the same everywhere. Each answer stands on its own. 'link' wraps the first match of its text in the answer with the named link from 'links'.",
@@ -398,7 +398,7 @@
       },
       {
         "q": "Is there a minimum stay?",
-        "a": "Yes. The minimum stay depends on the dates. It ranges from two to five nights and is usually three or four."
+        "a": "Yes. The minimum stay at Swannanoa Sanctuary at Hope Views depends on the dates. It ranges from two to five nights and is usually three or four."
       },
       {
         "q": "What is the cancellation policy?",
@@ -438,7 +438,7 @@
       },
       {
         "q": "How far is the house from Asheville and Black Mountain?",
-        "a": "Downtown Asheville is about 20 minutes away by car. Black Mountain is about 15 minutes away and Biltmore House about 30."
+        "a": "Swannanoa Sanctuary at Hope Views is about 20 minutes by car from downtown Asheville, about 15 minutes from Black Mountain and about 30 minutes from Biltmore House."
       },
       {
         "q": "Do we need a car?",
@@ -446,11 +446,11 @@
       },
       {
         "q": "Is there parking?",
-        "a": "Yes. There is free parking for 4 cars. The driveway is steep, and four-wheel or all-wheel drive may be needed in snow or ice."
+        "a": "Yes. Swannanoa Sanctuary at Hope Views has free parking for 4 cars. The driveway is steep, and four-wheel or all-wheel drive may be needed in snow or ice."
       },
       {
         "q": "Are pets welcome?",
-        "a": "Yes, pets are welcome. Up to two pets can stay, and a non-refundable fee applies for each pet. Ask 5 Seasons Homestays in advance if you would like to bring more than two."
+        "a": "Yes, pets are welcome at Swannanoa Sanctuary at Hope Views. Up to two pets can stay, and a non-refundable fee applies for each pet. Ask 5 Seasons Homestays in advance if you would like to bring more than two."
       },
       {
         "q": "Is there Wi-Fi?",
@@ -458,7 +458,7 @@
       },
       {
         "q": "When are check-in and check-out?",
-        "a": "Check-in is after 4:00 pm and check-out is by 10:00 am."
+        "a": "Check-in at Swannanoa Sanctuary at Hope Views is after 4:00 pm and check-out is by 10:00 am."
       },
       {
         "q": "Can we hold a party or an event?",
@@ -470,17 +470,17 @@
       },
       {
         "q": "Is smoking allowed?",
-        "a": "No. There is no smoking. 5 Seasons Homestays lists the house as a smoke-free property."
+        "a": "No. There is no smoking inside the house."
       },
       {
         "q": "Are there stairs?",
-        "a": "Yes. The house is on three levels joined by stairs. Three of the seven bedrooms are on the main level, along with two full bathrooms."
+        "a": "Yes. The house is on three levels joined by stairs. Three bedrooms and two bathrooms are on the main level. The upper level has one bedroom and no bathroom. The lower level has three bedrooms and two bathrooms."
       }
     ]
   },
   "updated": {
     "date": "2026-12-13",
-    "time": "2026-12-13T00:00:24+00:00",
+    "time": "2026-12-13T00:03:55+00:00",
     "shown": "December 13, 2026",
     "note": "When the text of the pages last changed. 'date' and 'shown' feed the 'Last updated' lines. 'time' is the same moment with the time of day in UTC (the time of the commit that changed the pages) and feeds the sitemap and dateModified, because Bing asks for a date and time there. Change all three together, and only when a page's text changes, never for a rebuild that changes nothing."
   },
@@ -515,6 +515,7 @@
     "After the fact review of 2026-12-12: the pricing lines say only what the owner said (no page or screen is named for the quote), parties and events mention the additional fee, the pets line says to ask 5 Seasons Homestays, bathrobes are no longer promised, all four bathrooms are placed (two on the main level, two on the lower level, none on the upper level), and missing sources were added under property.facts_sources.",
     "Title now leads with the description ('7-Bedroom Vacation Rental near Asheville, NC, Sleeps 19') and ends with the name. Both pages state that this is the official website of the house.",
     "After reading the manager's own website on 2026-12-12 (its page for the house shows a dated total, the house rules and the cancellation terms): the price lines say where the quote is and that it is a total before taxes, and link to that page (links.quote). Pets: up to two, a fee for each, more by request. New lines: minimum stay, quiet hours, cancelling. Smoking: 'smoke-free property' replaces 'inside the house'. No dollar amount is repeated.",
-    "faq: 22 questions. New: minimum stay, cancellation policy, quiet hours. 'Are there stairs?' now says which bedrooms and bathrooms are on the main level."
+    "faq: 22 questions. New: minimum stay, cancellation policy, quiet hours. 'Are there stairs?' now says which bedrooms and bathrooms are on the main level.",
+    "After the copy review of 2026-12-12: the fact sheet title leads with the name, 'every amenity' became 'amenities', five answers name the house, the listing-title sentence names the house, the stairs answer says what is on each level, and smoking is back to 'inside the house' because the listings disagree about smoking outdoors."
   ]
 }

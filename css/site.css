@@ -1832,7 +1832,8 @@ main > section.faq { scroll-margin-top: var(--s-5); }
   white-space: normal;
 }
 .book__alt a,
-.site-footer__contact a {
+.site-footer__contact a,
+.facts__text a:not(.btn) {
   max-width: 100%;
   overflow-wrap: anywhere;
 }

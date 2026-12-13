@@ -280,7 +280,7 @@ levels = []
 for lvl in kit['bedrooms']:
     rooms = []
     for r in lvl['rooms']:
-        note = f". {text(r['notes'])}" if r.get('notes') else ''
+        note = f". {text(r['notes'])}." if r.get('notes') else '.'
         rooms.append(f"              <li><strong>{esc(r['name'])}:</strong> {esc(r['beds'])}{note}</li>")
     levels.append(f"            <h3 class=\"facts__sub\">{esc(lvl['level'])}</h3>\n            <ul>\n" + '\n'.join(rooms) + '\n            </ul>')
 
@@ -401,9 +401,10 @@ facts = page_top(seo['facts_title'], seo['facts_description'], FACTS_URL, '../',
             <p><a class="btn btn--gold" href="{esc(links['book_direct'])}" target="_blank" rel="noopener">Book direct{ARROW}{NEW_TAB}</a></p>
             <ul>
               <li>Email: <!--email_off--><a href="mailto:{esc(prop['email'])}">{esc(prop['email'])}</a><!--/email_off--></li>
-              <li>Price for your dates, on the 5 Seasons Homestays website: {ext(links['quote'], host_path(links['quote']))}</li>
-              <li>The same house on Airbnb: {ext(links['airbnb'], 'airbnb.com/rooms/1359742922987854130')}</li>
-              <li>The same house on Vrbo: {ext(links['vrbo'], 'vrbo.com/4444457')}</li>
+              <li>Book direct: {ext(links['book_direct'], host_path(links['book_direct']))}</li>
+              <li>Price for your dates: {ext(links['quote'], host_path(links['quote']))}</li>
+              <li>On Airbnb: {ext(links['airbnb'], host_path(links['airbnb']))}</li>
+              <li>On Vrbo: {ext(links['vrbo'], host_path(links['vrbo']))}</li>
             </ul>
             <p>{esc(prop['also_listed_as']['sentence'])}</p>
         </div>
@@ -440,7 +441,7 @@ facts = page_top(seo['facts_title'], seo['facts_description'], FACTS_URL, '../',
       </section>
 
       <section class="facts__block" id="know" aria-labelledby="f-know">
-        <h2 class="h2" id="f-know">House rules and good to know</h2>
+        <h2 class="h2" id="f-know">House rules and what to know before you book</h2>
         <dl class="fact-list">
 {rows(know)}
         </dl>
