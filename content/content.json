@@ -446,6 +446,22 @@
         "a": "Swannanoa Sanctuary at Hope Views is about 20 minutes by car from downtown Asheville, about 15 minutes from Black Mountain and about 30 minutes from Biltmore House."
       },
       {
+        "q": "What is there to do near the house?",
+        "a": "Black Mountain is about 15 minutes from the house by car and downtown Asheville about 20. The local guides on this website list restaurants, hikes and walks, and things to do near the house. Each entry gives the drive time from the house and what the place says about large groups, dogs and children.",
+        "link": {
+          "text": "local guides",
+          "page": "guides/"
+        }
+      },
+      {
+        "q": "Is the Asheville area open to visitors after Hurricane Helene?",
+        "a": "Yes, according to the area's tourism office. When checked in December 2026, Explore Asheville said the Asheville area is open to visitors after Hurricane Helene of September 2024, and listed downtown Asheville's shops and restaurants, Black Mountain, Biltmore Estate and Asheville Regional Airport as open. Some trails are still closed after the storm, and the high sections of the Blue Ridge Parkway close in winter weather. The local guides on this website give the state of the main roads and of each place on the date it was checked.",
+        "link": {
+          "text": "local guides",
+          "page": "guides/#status"
+        }
+      },
+      {
         "q": "Do we need a car?",
         "a": "Yes. You will want a car, because rideshare is scarce in the area."
       },
@@ -485,7 +501,7 @@
   },
   "updated": {
     "date": "2026-12-13",
-    "time": "2026-12-13T00:53:58+00:00",
+    "time": "2026-12-13T02:40:14+00:00",
     "shown": "December 13, 2026",
     "note": "When the text of the pages last changed. 'date' and 'shown' feed the 'Last updated' lines. 'time' is the same moment with the time of day in UTC (the time of the commit that changed the pages) and feeds the sitemap and dateModified, because Bing asks for a date and time there. Change all three together, and only when a page's text changes, never for a rebuild that changes nothing."
   },
@@ -523,5 +539,9 @@
     "faq: 22 questions. New: minimum stay, cancellation policy, quiet hours. 'Are there stairs?' now says which bedrooms and bathrooms are on the main level.",
     "After the copy review of 2026-12-12: the fact sheet title leads with the name, 'every amenity' became 'amenities', five answers name the house, the listing-title sentence names the house, the stairs answer says what is on each level, and smoking is back to 'inside the house' because the listings disagree about smoking outdoors.",
     "Rating rechecked on Airbnb on 2026-12-13 UTC: 4.94 from 49 reviews (was 48), still a Guest favorite. The rating sentences on both pages are now built from rating.score and rating.count."
+  ],
+  "_changes_1213": [
+    "faq: two new questions after the one on distance. 'What is there to do near the house?' points to the local guides. 'Is the Asheville area open to visitors after Hurricane Helene?' repeats only what Explore Asheville's travel page said when read on 2026-12-13 (https://www.exploreasheville.com/travel-information-asheville-area-post-hurricane-helene), plus two lines backed by the hikes guide's sources (trails still closed, high Parkway sections closed in winter weather). Neither says anything about the house itself after the storm: that waits for the owner.",
+    "Both answers name the guides that exist. When a guide is added or removed, change the first answer to match (content/guides/index.json: order)."
   ]
 }

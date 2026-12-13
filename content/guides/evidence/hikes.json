@@ -1,0 +1,403 @@
+{
+  "about": "Where each line of the guide comes from. One research agent wrote each place from live sources and a second one checked it. This file is not published. The page is built from ../hikes.json only.",
+  "checked": {
+    "date": "2026-12-13",
+    "time": "2026-12-13T02:40:00+00:00",
+    "shown": "December 13, 2026"
+  },
+  "places": [
+    {
+      "name": "Veterans Park walking trails",
+      "on_the_page": true,
+      "confidence": "moderate",
+      "open_evidence": "The town's Veterans Park page, which carries no date, says the walking trails around the ball fields, the playground and the picnic pavilion are open. The town's November-December 2026 newsletter, posted November 3, 2026, invites residents and visitors to see the monarch butterfly station unveiled at the park on October 9, 2026, and a town news item posted October 10, 2026 reports the same unveiling.",
+      "unknowns": [
+        "Where to park and how many cars the park holds is not stated on the town pages opened.",
+        "Restrooms at the park are not mentioned on the town pages opened.",
+        "The town's greenways page is undated and may predate the storm, so it is not confirmed that the whole River Loop Trail is walkable today.",
+        "Whether the pedestrian bridge to the Community Garden Trail on the south side of the park is open.",
+        "No dated town statement from the last 60 days says in so many words that the walking trails are open. The dated signs are about the butterfly station and the community garden."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open. The town's Veterans Park page, read on 13 December 2026, says the walking trails around the ball fields, the playground and the picnic pavilion are open. That page carries no date. Dated support inside 60 days: the town's November-December 2026 newsletter (posted 3 November 2026) and its news item of 10 October 2026 invite residents and visitors to the monarch station at Veterans Park, 99 White Pine Drive. The town's Alert Center and news list showed no park closure on 13 December 2026.",
+        "sources": [
+          "https://www.townofblackmountain.org/2484/Veterans-Park",
+          "https://www.townofblackmountain.org/2437/Greenways-Trails",
+          "https://www.townofblackmountain.org/m/newsflash/Home/Detail/698 (posted 10 October 2026)",
+          "https://www.townofblackmountain.org/m/newsflash/Home/Detail/710 (posted 3 November 2026)",
+          "https://www.townofblackmountain.org/DocumentCenter/View/6151/TOBM-Newsletter---Nov-Dec-2026-Final-",
+          "https://www.townofblackmountain.org/AlertCenter.aspx"
+        ]
+      }
+    },
+    {
+      "name": "Lake Tomahawk Park loop",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The town's Circle of Lights page lists a luminary walk around the lake on December 5, 2026. The town's November-December 2026 newsletter, posted November 3, 2026, reports that a new accessible fishing pier at the lake was completed in early October 2026, and Explore Asheville's Black Mountain guide, updated November 9, 2026, describes the loop.",
+      "unknowns": [
+        "The number of parking spaces is not stated.",
+        "Whether the restrooms stay open through the winter is not stated.",
+        "The town calls the path crushed granite on its greenways page and a paved walking path in its September 30, 2026 notice about the fishing pier.",
+        "No statement about Helene damage to this park was found on the pages opened."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. The town's November-December 2026 newsletter (posted 3 November 2026) says the new fishing pier was completed in early October 2026 and joins the walking path. The town's Circle of Lights page lists a luminary walk around the lake on 5 December 2026. Explore Asheville's Black Mountain article, updated 9 November 2026, describes the 0.55 mile loop. The town's Alert Center and news list showed no closure on 13 December 2026.",
+        "sources": [
+          "https://www.townofblackmountain.org/2474/Lake-Tomahawk-Park",
+          "https://www.townofblackmountain.org/2437/Greenways-Trails",
+          "Town of Black Mountain Circle of Lights page (Parks and Recreation, Special Events, townofblackmountain.org)",
+          "https://www.townofblackmountain.org/m/newsflash/Home/Detail/692 (posted 30 September 2026)",
+          "https://www.townofblackmountain.org/DocumentCenter/View/6151/TOBM-Newsletter---Nov-Dec-2026-Final-",
+          "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc (updated 9 November 2026)"
+        ]
+      }
+    },
+    {
+      "name": "Mountains-to-Sea Trail from the Folk Art Center",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The National Park Service trail table, last updated November 9, 2026, lists the Mountains-to-Sea Trail from the Folk Art Center toward Mount Mitchell as open with a caution about Helene damage. Explore Asheville's winter hikes article, updated December 3, 2026, recommends this hike, and the Park Service road status for December 12, 2026 shows the Parkway from US 70 to the Folk Art Center as ungated.",
+      "unknowns": [
+        "An older Explore Asheville page for Lunch Rocks, last updated September 18, 2025, still says the stretch from the Parkway crossing to Haw Creek Overlook is closed. The Park Service table of November 9, 2026 and the Explore Asheville article of December 3, 2026 do not repeat that.",
+        "Restrooms for hikers at the Folk Art Center are not stated on the pages opened.",
+        "Whether the Folk Art Center lot has a time limit for hikers is not stated.",
+        "The National Park Service table gives no length for this trail section.",
+        "The ZIP code of the Folk Art Center street address is not on the guild's page."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open. The National Park Service North Carolina trails table, last updated 9 November 2026, lists the Mountains-to-Sea Trail at milepost 382 as OPEN with a Helene caution. NPS road status as of 12 December 2026 shows the Parkway from US 70 to the Folk Art Center as ungated, which NPS says means open except in emergencies. Explore Asheville's winter hikes article, updated 3 December 2026, describes the Lunch Rocks hike as a current option. The NPS alerts feed for the Parkway was empty on 13 December 2026.",
+        "sources": [
+          "https://www.nps.gov/blri/planyourvisit/nc-trails.htm (last updated 9 November 2026)",
+          "https://www.nps.gov/blri/planyourvisit/roadclosures.htm (status as of 12 December 2026)",
+          "https://www.nps.gov/blri/faqs.htm",
+          "NPS Blue Ridge Parkway linked data and alerts feeds (JSON on nps.gov)",
+          "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville (updated 3 December 2026)",
+          "https://www.exploreasheville.com/article/lunch-rocks-trail (updated 18 September 2025)",
+          "https://wlos.com/news/local/mountains-sea-trail-back-open-after-helene-volunteers-asheville-great-smoky-mountains-outer-banks-downed-trees (11 June 2026)",
+          "Southern Highland Craft Guild Folk Art Center page on southernhighlandguild.org (read through the fetch tool)",
+          "Friends of the MST trail status sheet (Google Sheets, no date)"
+        ]
+      }
+    },
+    {
+      "name": "Blue Ridge Parkway Visitor Center loop trail",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The National Park Service trail table, last updated November 9, 2026, lists the Mountains-to-Sea Trail segment at the Asheville visitor center as open with a caution about Helene damage. The Park Service road status for December 12, 2026 shows the Parkway from US 70 to the visitor center as open.",
+      "unknowns": [
+        "The loop length differs between sources, 1.2 miles from the National Park Service and 1.5 miles from Kids in Parks.",
+        "The Kids in Parks page carries no date.",
+        "Whether the visitor center building itself was open on the day checked was not confirmed by a call.",
+        "The National Park Service page for the visitor center was last updated March 26, 2025."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. The National Park Service trails table, last updated 9 November 2026, lists the Mountains-to-Sea Trail segment at the Asheville visitor center (milepost 384) as OPEN with a Helene caution. NPS road status as of 12 December 2026 shows US 70 to the visitor center (mileposts 382.8 to 384.1) open. NPS lists the visitor center as open year-round except three holidays. I found no dated notice about the visitor center building itself, and the NPS alerts feed was empty on 13 December 2026.",
+        "sources": [
+          "https://www.nps.gov/blri/planyourvisit/blue-ridge-parkway-visitor-center.htm",
+          "https://www.nps.gov/blri/planyourvisit/nc-trails.htm (last updated 9 November 2026)",
+          "https://www.nps.gov/blri/planyourvisit/roadclosures.htm (status as of 12 December 2026)",
+          "https://www.nps.gov/blri/faqs.htm",
+          "NPS Blue Ridge Parkway linked data feed (JSON on nps.gov)",
+          "https://www.kidsinparks.com/blue-ridge-parkway-asheville-visitor-center"
+        ]
+      }
+    },
+    {
+      "name": "Lookout Trail",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "Explore Asheville's Black Mountain guide, updated November 9, 2026, recommends Lookout Trail and notes Montreat's suggested parking contribution. Montreat's Hiking in Montreat page, updated August 28, 2026, allows public hiking and lists no closure for this trail, and a Montreat newsletter article posted December 11, 2026 invites visitors to walk its campus and wilderness.",
+      "unknowns": [
+        "Montreat has posted no notice dated in the last 60 days that names this trail. The dated signs are the tourism board article and Montreat's general posts.",
+        "How Montreat handles approval for a party larger than ten is not stated.",
+        "The number of spaces at the trailhead lot is not stated.",
+        "Montreat's trail map is Edition 9, updated January 2024, so its figures predate Hurricane Helene.",
+        "Explore Asheville's round trip figure of 1.4 miles is longer than twice the 0.57 mile one way figure on Montreat's map."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Montreat's hiking page (updated 28 August 2026, read 13 December 2026) allows public hiking and lists no closure. Explore Asheville's Black Mountain article, updated 9 November 2026, recommends the Lookout Trail and mentions the trailhead parking contribution. Montreat posts of 4 November and 11 December 2026 describe visitors on its trails and wilderness spaces.",
+        "sources": [
+          "https://montreat.org/hiking-in-montreat (updated 28 August 2026)",
+          "https://montreat.org/beginners-guide-to-hiking",
+          "Montreat trail map PDF, Edition 9, updated January 2024 (montreat.org/trail-map)",
+          "https://montreat.org/caring-for-the-montreat-wilderness",
+          "https://montreat.org/something-for-everyone",
+          "https://montreat.org/transformation-pilgrimage-way (11 December 2026)",
+          "https://www.exploreasheville.com/article/lookout-trail-hike-montreat (updated 1 July 2026)",
+          "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc (updated 9 November 2026)"
+        ]
+      }
+    },
+    {
+      "name": "Graybeard Trail",
+      "on_the_page": true,
+      "confidence": "moderate",
+      "open_evidence": "Montreat's Hiking in Montreat page, updated August 28, 2026, allows public hiking and lists no closure for this trail. A Montreat article dated July 31, 2026 says the bridge at the foot of the trail was rebuilt in time for the summer season, and a Montreat newsletter article posted December 11, 2026 invites visitors to walk its campus and wilderness. No source dated in the last 60 days names this trail.",
+      "unknowns": [
+        "No source dated in the last 60 days names this trail. The newest trail-specific statement from Montreat is dated July 31, 2026, and Montreat's posts from October to December 2026 mention no new closure.",
+        "Explore Asheville's Graybeard Trail page, last updated May 1, 2025, still shows the trail as closed, which conflicts with Montreat's later posts.",
+        "Montreat's trail map is Edition 9, updated January 2024, so its figures predate Hurricane Helene and the new trail section Montreat mentions.",
+        "Winter conditions near the summit and the state of the rebuilt section below Trestle Road were not confirmed.",
+        "How Montreat handles approval for a party larger than ten is not stated."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open as far as Montreat's pages show, but no source from the last 60 days names this trail. Montreat's hiking page (updated 28 August 2026, read 13 December 2026) allows public hiking and lists no closure. Montreat reported the trail reopened on 26 September 2025 and its trailhead bridge rebuilt in time for summer 2026 (post of 31 July 2026). Inside 60 days I have only general evidence: Montreat posts of 4 November and 11 December 2026 describe visitors on its trails and wilderness spaces, and Explore Asheville's Black Mountain article (updated 9 November 2026) sends hikers to Montreat's trails. Two web searches found no dated report on this trail from October to December 2026. If the rule needs a dated source that names the trail, treat this entry as unverified.",
+        "sources": [
+          "https://montreat.org/hiking-in-montreat (updated 28 August 2026)",
+          "https://montreat.org/beginners-guide-to-hiking",
+          "Montreat trail map PDF, Edition 9, updated January 2024 (montreat.org/trail-map)",
+          "https://montreat.org/tsim26/public-hikes-2026",
+          "https://montreat.org/wilderness-news-sept-2025 (26 September 2025)",
+          "https://montreat.org/bridging-gaps (31 July 2026)",
+          "https://montreat.org/caring-for-the-montreat-wilderness",
+          "https://montreat.org/transformation-pilgrimage-way (11 December 2026)",
+          "https://www.exploreasheville.com/article/graybeard-trail (updated 1 May 2025)"
+        ]
+      }
+    },
+    {
+      "name": "Point Lookout Trail",
+      "on_the_page": true,
+      "confidence": "moderate",
+      "open_evidence": "The Forest Service page for the trail, last updated December 3, 2026, carries no closure notice, and the trail is not on the Forest Service list of sites and trails still closed after Helene, last updated November 25, 2026. A Destination McDowell article carried by the Hickory Daily Record on November 3, 2026 recommends the trail, and a TrailLink user review dated October 2026 describes riding it.",
+      "unknowns": [
+        "No Forest Service page says in so many words that the trail is open. Open status rests on the absence of a closure notice, a tourism article of November 3, 2026 and a user review of October 2026.",
+        "The exact parking spot and its size at the Ridgecrest end are not confirmed on an official page. TrailLink names 209 Royal Gorge Road and Explore Asheville names the Kitsuma lot.",
+        "The drive figure is to 209 Royal Gorge Road. The Old Fort Picnic Area near the east end is 16.7 miles and 26 minutes from the centre of Swannanoa.",
+        "The Forest Service page gives no dog rule for this trail.",
+        "The Forest Service lists the picnic area season as April 1 to November 1, while Explore Asheville says May through October."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open. The Forest Service trail page (footer 'Last updated December 3, 2026', read 13 December 2026) shows no closure, and the Forest Service Helene closure list (last updated 25 November 2026) does not list the trail. A TrailLink user review dated October 2026 describes riding it, and a Hickory Record piece of 3 November 2026 recommends it. McDowell County's page says the trail is open year round.",
+        "sources": [
+          "https://www.fs.usda.gov/r08/northcarolina/recreation/trails/point-lookout-trail",
+          "https://www.fs.usda.gov/r08/northcarolina/about-area/helene (last updated 25 November 2026)",
+          "https://www.fs.usda.gov/r08/northcarolina/recreation/old-fort-picnic-area",
+          "https://mcdowellnc.gov/departments/parks-and-recreation/point-lookout-trail",
+          "https://www.destinationmcdowell.com/attractions/point-lookout-trail/",
+          "https://www.exploreasheville.com/article/point-lookout-trail (updated 28 July 2026)",
+          "https://www.traillink.com/trail/point-lookout-trail/",
+          "https://hickoryrecord.com/life-entertainment/community/article_b7d42b94-741b-5ca9-ba0c-d2aa2d32aff0.html (3 November 2026)",
+          "OpenStreetMap geocoding and way data for the trail and for 209 Royal Gorge Road"
+        ]
+      }
+    },
+    {
+      "name": "Rattlesnake Lodge Trail",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The National Park Service trail table, last updated November 9, 2026, lists Rattlesnake Lodge Trail at milepost 374.4 as open with a caution about Helene damage. The Park Service road status for December 12, 2026 shows the Ox Creek and Elk Mountain access road and the Parkway from Bull Gap to the Folk Art Center as open, and the Parkway north of Bull Gap as closed for weather.",
+      "unknowns": [
+        "The size of the Ox Creek Road parking area is not stated.",
+        "The 22 minute drive uses the Parkway from US 70 to Bull Gap, which was open on December 12, 2026. A longer route is needed when that section is closed.",
+        "Restrooms are not mentioned on the pages opened.",
+        "The National Park Service page for the trailhead was last updated November 2, 2024, and the Explore Asheville page September 18, 2025.",
+        "Explore Asheville gives Bull Gap as milepost 375.2, while the Park Service road table gives 375.7.",
+        "The town label rests on the OpenStreetMap postal code 28787 for Ox Creek Road, which is the Weaverville code."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open by the Ox Creek Road access. The National Park Service trails table (last updated 9 November 2026) lists Rattlesnake Lodge Trail at milepost 374.4 as OPEN with a Helene caution. NPS road status as of 12 December 2026 shows mileposts 367.6 to 375.7 closed for weather, so the Parkway trailhead could not be reached by car that day, while the Ox Creek/Elk Mountain access road and the Parkway from Bull Gap to the Folk Art Center were open.",
+        "sources": [
+          "https://www.nps.gov/places/rattlesnake-lodge-trailhead.htm",
+          "https://www.nps.gov/thingstodo/hike-to-rattlesnake-lodge.htm",
+          "https://www.nps.gov/blri/planyourvisit/nc-trails.htm (last updated 9 November 2026)",
+          "https://www.nps.gov/blri/planyourvisit/roadclosures.htm (status as of 12 December 2026)",
+          "https://www.nps.gov/blri/faqs.htm",
+          "https://www.exploreasheville.com/article/rattlesnake-lodge-trail (updated 18 September 2025)",
+          "Friends of the MST trail status sheet (Google Sheets, no date)"
+        ]
+      }
+    },
+    {
+      "name": "Catawba Falls",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The Forest Service page for Catawba Falls, last updated December 3, 2026, says the entire loop trail is open and that the upper viewing platform and the Wildflower Trail remain closed. Explore Asheville's winter hikes article, updated December 3, 2026, says the same.",
+      "unknowns": [
+        "The earlier research cited a September 28, 2026 report that the upper platform had reopened. That page could not be opened today and it conflicts with the Forest Service page updated December 3, 2026.",
+        "The street number of the trailhead is not on the pages opened.",
+        "Whether the restrooms are open in winter is not stated.",
+        "The Forest Service page gives two different heights for the falls, so no height is given here.",
+        "McDowell County tourism mentions posted paid parking along Catawba River Road. Who runs it is not stated."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open. The Forest Service page (footer 'Last updated December 3, 2026', read 13 December 2026) says the entire loop trail is open. The Forest Service Helene closure list, last updated 25 November 2026, does not list Catawba Falls. Blue Ridge Mountain Life (modified 22 November 2026) says the main loop is open as of November 2026.",
+        "sources": [
+          "https://www.fs.usda.gov/r08/northcarolina/recreation/catawba-falls",
+          "https://www.fs.usda.gov/r08/northcarolina/about-area/helene (last updated 25 November 2026)",
+          "https://www.destinationmcdowell.com/attractions/catawba-falls/",
+          "https://www.exploreasheville.com/article/catawba-falls-trail (updated 13 November 2025)",
+          "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville (updated 3 December 2026)",
+          "https://smokies.live/2026/09/28/catawba-falls-upper-viewing-platform-reopens-after-helene-damage/ (read through the fetch tool)",
+          "https://blueridgemountainlife.com/catawba-falls-nc/ (modified 22 November 2026)",
+          "https://www.foxcarolina.com/2026/05/04/officials-portion-catawba-falls-closed-repairs/"
+        ]
+      }
+    },
+    {
+      "name": "Old Fort Gateway Trails",
+      "on_the_page": true,
+      "confidence": "moderate",
+      "open_evidence": "The Forest Service list of sites and trails still closed after Helene, last updated November 25, 2026, names only portions of the Meadows Loop Trail in this system. A Forest Service news release dated September 25, 2026 says the Gateway Trail System reopened during the past year.",
+      "unknowns": [
+        "No rule for dogs is stated on the pages opened.",
+        "Whether the bridge over Curtis Creek at the original trailhead has been replaced is not known. The Forest Service said on May 30, 2025 that users had to rock-hop or ford the creek.",
+        "The G5 Trail Collective page and the McDowell County tourism listing carry no dates.",
+        "No page opened today states plainly which Gateway trails are open, so open status is inferred from the Forest Service list of what remains closed.",
+        "The drive figure comes from the earlier research and uses a point on Curtis Creek Road as an approximation for the address."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open, by inference. The Forest Service Helene page, last updated 25 November 2026, lists only 'Portions of the Meadows Loop Trail (TR1107)' as closed at the Gateway. A Forest Service release of 25 September 2026 says the Gateway Trail System was reopened over the past year. The G5 Gateway page (no date) says the trails are open. No dated source from the last 60 days describes the parking lot, the creek crossing or the toilets.",
+        "sources": [
+          "https://www.g5trailcollective.org/gateway-trails",
+          "https://www.g5trailcollective.org/helene",
+          "https://www.fs.usda.gov/r08/northcarolina/newsroom/releases/usda-forest-service-opens-8-miles-new-trails-new-parking-old (30 May 2025)",
+          "https://www.fs.usda.gov/r08/northcarolina/newsroom/releases/significant-progress-continues-nc-national-forests-two-years (25 September 2026)",
+          "https://www.fs.usda.gov/r08/northcarolina/about-area/helene (last updated 25 November 2026)",
+          "https://www.destinationmcdowell.com/attractions/old-fort-gateway-trail-system/"
+        ]
+      }
+    }
+  ],
+  "left_out": [
+    {
+      "name": "Warren Wilson College trails and Bull Creek Preserve",
+      "reason": "The closest trails to Swannanoa, but no evidence from the last 60 days shows them open. The college's Campus Recreation page, last modified July 28, 2026, says visitors may walk the River, Jones Mountain and Dam Pasture trails from sunrise to sunset with dogs on leash. The land trust's Bull Creek Preserve page, where the earlier research found a recovery work notice dated August 12, 2026, returned a server error on every attempt today."
+    },
+    {
+      "name": "Charles D. Owen Park, Swannanoa",
+      "reason": "Buncombe County's project page says the park has been closed since Hurricane Helene and that, as of November 2026, the county is pursuing FEMA funding for repairs."
+    },
+    {
+      "name": "Craggy Gardens trails, Blue Ridge Parkway",
+      "reason": "The National Park Service road status for December 12, 2026 shows the Parkway from milepost 355.3 to 375.7 closed for weather and road maintenance, so the trailheads cannot be reached by car. Park Service data lists the Craggy Gardens Visitor Center as closed from November 16, 2026 to April 14, 2027. The trail table lists both trails as open, so this is worth checking again in spring."
+    },
+    {
+      "name": "Mount Mitchell State Park",
+      "reason": "The National Park Service road status for December 12, 2026 lists Mount Mitchell State Park and the Parkway leading to it as closed for weather. The state park's own page was not opened today."
+    },
+    {
+      "name": "Strawberry Gap Trail, Gerton",
+      "reason": "Conserving Carolina's page says the trail is open but carries no date, and no second dated sign was found. The page also says dogs are not allowed, even on leash, which does not suit a pet-friendly house."
+    },
+    {
+      "name": "Looking Glass Falls and Moore Cove Falls, DuPont State Recreational Forest, Chimney Rock State Park",
+      "reason": "Each is about an hour or more from Swannanoa by the earlier research, and none was checked again today."
+    },
+    {
+      "name": "Oaks Trail greenway, Black Mountain",
+      "reason": "The Town of Black Mountain lists it as closed after Hurricane Helene."
+    },
+    {
+      "name": "Flat Creek Greenway, Black Mountain",
+      "reason": "The town's November-December 2026 newsletter reports that the council approved engineering work to repair this greenway, and no page opened today says it is open."
+    },
+    {
+      "name": "Mountains-to-Sea Trail at Craven Gap",
+      "reason": "Explore Asheville's page for this access, last updated May 1, 2025, still carries a closure note, and no newer page for it was opened. The Folk Art Center and Ox Creek Road accesses to the same trail are listed instead."
+    }
+  ],
+  "owner_should_confirm": [
+    "Veterans Park walking trails, Town of Black Mountain Recreation and Parks 828-419-9300 ext. 826: confirm the River Loop Trail is walkable all the way round after storm repairs, where a group with several cars should park, and whether restrooms are open.",
+    "Lake Tomahawk Park loop, Town of Black Mountain Recreation and Parks 828-419-9300 ext. 826: confirm the restrooms are open in winter and how many cars the lot holds.",
+    "Mountains-to-Sea Trail from the Folk Art Center, Folk Art Center 828-298-7928 and Blue Ridge Parkway 828-348-3400: confirm hikers may leave cars in the Folk Art Center lot for two to three hours, that restrooms are open to hikers, and that the trail is clear all the way to Lunch Rocks.",
+    "Blue Ridge Parkway Visitor Center loop trail, visitor center 828-348-3550: confirm the loop is signed and clear for its full length and whether it measures 1.2 or 1.5 miles.",
+    "Lookout Trail, Montreat Conference Center 828-669-2911: ask how a party larger than ten gets prior approval and whether splitting into smaller groups is acceptable, and confirm parking at the Anderson Auditorium lot.",
+    "Graybeard Trail, Montreat Conference Center 828-669-2911 or its Nature Center 828-419-9811: confirm the trail is open to the summit this winter, since no notice from the last 60 days names it.",
+    "Point Lookout Trail, Grandfather Ranger District 828-652-2144: confirm where to park at the Ridgecrest end, how many cars fit there, and the leash rule.",
+    "Rattlesnake Lodge Trail, Blue Ridge Parkway 828-348-3400: confirm how many cars fit at the Ox Creek Road parking area and how to reach it when the Parkway between US 70 and Bull Gap is closed.",
+    "Catawba Falls, Grandfather Ranger District 828-652-2144: confirm whether the upper viewing platform has reopened, whether the restrooms are open in winter, and where to park when the lot is full.",
+    "The North Carolina Arboretum, 828-665-2492: confirm the parking fee, which trails are still closed, where dogs are allowed, and whether a party arriving in several cars needs a group reservation.",
+    "Old Fort Gateway Trails, Grandfather Ranger District 828-652-2144: confirm which parking lot to use, whether the Curtis Creek bridge is back in place, and the rule for dogs."
+  ],
+  "editor_changes": {
+    "edits": {
+      "Blue Ridge Parkway Visitor Center loop trail": {
+        "fact_set": {
+          "Distance": "The National Park Service lists the trail segment at the visitor center as 1.2 miles in its table of trails and describes the loop as 1.3 miles on its page for the hike. Kids in Parks describes the walk as a 1.5 mile loop."
+        },
+        "fact_append": {
+          "Difficulty": "The Park Service notes rock steps and narrow stretches, and asks walkers to use extreme caution where the loop crosses the Parkway road."
+        }
+      },
+      "Point Lookout Trail": {
+        "fact_append": {
+          "Good to know": "Explore Asheville also warns of an active freight railroad near the top of the trail and tells walkers to stay off the tracks."
+        }
+      },
+      "Mountains-to-Sea Trail from the Folk Art Center": {
+        "fact_append": {
+          "Good to know": "Explore Asheville's trail page says the route crosses the Blue Ridge Parkway road on foot 1.1 miles in."
+        }
+      },
+      "Lookout Trail": {
+        "fact_append": {
+          "Good to know": "Montreat's hiking page carries a bear notice that asks hikers to keep children within sight and never to feed a bear."
+        }
+      },
+      "Graybeard Trail": {
+        "fact_append": {
+          "Good to know": "Montreat's hiking page carries a bear notice that asks hikers to keep children within sight and never to feed a bear."
+        }
+      }
+    },
+    "moved_to_also_worth_a_look": [],
+    "left_off": [],
+    "also_edits": {},
+    "also_left_off": []
+  },
+  "writer_notes": [
+    "Eleven places are listed in order of road miles. The first ten are the list and Old Fort Gateway Trails is the one spare. No twelfth place met the open-now rule.",
+    "Graybeard Trail is listed with moderate confidence on evidence older than 60 days for the trail itself: Montreat's hiking page updated August 28, 2026 and its bridge article of July 31, 2026, plus general Montreat posts through December 11, 2026. If the editor wants trail-specific evidence inside 60 days, move it to left out.",
+    "Montreat prohibits groups larger than ten without prior approval. This matters for a house that sleeps 19 and applies to Lookout Trail, Graybeard Trail and Lower Piney Trail.",
+    "Sites that could not be opened: ncarboretum.org refused automated requests with a 403 error, buncombenc.gov returned 403 so the county's PublicInput project page was used for Owen Park, appalachian.org returned 502 for its Bull Creek Preserve and events pages, smokies.live returned 429, alltrails.com returned 403, the g5trailcollective.org home page returned 429 though its Gateway and Helene pages opened, and the Friends of the Mountains-to-Sea Trail Helene page and fontaflorastatetrail.org did not respond.",
+    "Conflicts between sources that the editor should know: the visitor center loop is 1.2 miles per the National Park Service and 1.5 miles per Kids in Parks. Point Lookout Trail is 4 miles per the Forest Service, 3.62 per McDowell County tourism and 3.6 per TrailLink. The Lake Tomahawk path is crushed granite on one town page and paved in a town notice. Two older Explore Asheville pages still show closures for Lunch Rocks and Graybeard Trail that newer sources do not repeat. The earlier research reported the Catawba Falls upper platform as reopened, but the Forest Service page updated December 3, 2026 says it remains closed.",
+    "Drive figures were reused from the input file where the address was unchanged. New figures from the public OSRM router today: Veterans Park at 10 Veterans Park Drive is 3.7 miles and 7 minutes, and 209 Royal Gorge Road for Point Lookout Trail is 8.9 miles and 12 minutes against 8.8 in the input. All figures are free-flow estimates from the junction of US 70 and Whitson Avenue.",
+    "The routes to the Folk Art Center, the Parkway visitor center and the Ox Creek Road trailhead use short stretches of the Blue Ridge Parkway. The page to check on the day is the National Park Service Road Closures page at nps.gov/blri/planyourvisit/roadclosures.htm.",
+    "For the Forest Service sites the page to check on the day is each site's own page and the Helene recovery page at fs.usda.gov/r08/northcarolina/about-area/helene. For Montreat it is montreat.org/hiking-in-montreat.",
+    "Clock hours and dollar amounts were left out by rule. Montreat's suggested parking donation, the arboretum's parking fee and its winter hours are stated on the pages cited.",
+    "Montreat's own distances and difficulty ratings come from its trail map PDF, Edition 9, updated January 2024, downloaded today from montreat.org/trail-map-download. The map lists one way figures and predates Hurricane Helene. It lists Lower Piney Trail at 1.18 miles one way, while Montreat's February 2026 guide calls it just over one mile out and back.",
+    "The National Park Service trails page still carries a temporary closure note for the Mountains-to-Sea Trail near the I-26 bridge in Asheville, expected to last until late spring or early summer 2026. That is a different section from the ones listed here.",
+    "The Veterans Park entry rests on an undated town page for the statement that the walking trails are open. The dated signs from the last 60 days show the park in use but do not name the trails."
+  ],
+  "checker_missed": [
+    "Point Lookout Trail: guests from Swannanoa will use the Ridgecrest end, and McDowell County says parking there is at the Kitsuma Trail lot, 1 mile from the trail's upper gate. Explore Asheville says not to block the trail gates or park on the private road shoulders beside them. Sources: https://mcdowellnc.gov/departments/parks-and-recreation/point-lookout-trail and https://www.exploreasheville.com/article/point-lookout-trail (updated 28 July 2026).",
+    "Point Lookout Trail: Explore Asheville warns of an active freight railroad near the top of the trail and tells walkers to stay off the tracks. It also lists the trail as open dawn to dusk and advises wearing orange in hunting season. Source: https://www.exploreasheville.com/article/point-lookout-trail.",
+    "Catawba Falls: the status of the upper viewing platform is in conflict. The Forest Service page still lists it as closed, in wording that is more than a year old, while Smokies.LIVE (28 September 2026) and Blue Ridge Mountain Life (22 November 2026) say it was rebuilt and reopened. One call to the Grandfather Ranger District, 828-652-2144, would settle it before the page states either as fact. Sources: https://www.fs.usda.gov/r08/northcarolina/recreation/catawba-falls, https://smokies.live/2026/09/28/catawba-falls-upper-viewing-platform-reopens-after-helene-damage/, https://blueridgemountainlife.com/catawba-falls-nc/.",
+    "Catawba Falls: when the free lot is full, McDowell County tourism says not to park at the gate or along the road and to look for posted paid parking along Catawba River Road. Source: https://www.destinationmcdowell.com/attractions/catawba-falls/.",
+    "Rattlesnake Lodge Trail: the National Park Service says there are no facilities associated with this hike. Source: https://www.nps.gov/thingstodo/hike-to-rattlesnake-lodge.htm.",
+    "Rattlesnake Lodge Trail: the 22 minute drive to Ox Creek Road uses the Parkway between US 70 and Bull Gap (mileposts 381.9 to 375.7), which the NPS road table lists with its own open or closed status. It was open on 12 December 2026. When it is closed, Ox Creek Road has to be reached from the Weaverville or Elk Mountain side, a longer drive from Swannanoa. The road table is the source for the section status. The longer route is my reading of the map, not a sourced statement. Source: https://www.nps.gov/blri/planyourvisit/roadclosures.htm.",
+    "The North Carolina Arboretum: sources disagree on the street address. Explore Asheville lists 20 Frederick Law Olmsted Way. Kids in Parks and the Blue Ridge National Heritage Area list 100 Frederick Law Olmsted Way. Confirm on ncarboretum.org in a browser before publishing. Sources: https://www.exploreasheville.com/asheville/listing/attractions/north-carolina-arboretum, https://www.kidsinparks.com/north-carolina-arboretum, https://www.blueridgeheritage.com/destinations/north-carolina-arboretum/.",
+    "The North Carolina Arboretum: Explore Asheville says the evening Winter Lights show runs nightly through 3 January 2027 with its own ticket per vehicle and that many nights sell out. Its listing says daytime admission is free with a parking fee per personal vehicle, reduced on the first Tuesday of each month, and its group listing says group tours need an advance reservation with a deposit. Whether daytime visitors must leave before the light show could not be confirmed. Sources: https://www.exploreasheville.com/article/north-carolina-arboretums-winter-lights (updated 8 December 2026), https://www.exploreasheville.com/asheville/listing/attractions/north-carolina-arboretum, https://www.exploreasheville.com/travel-pros/asheville/listing/group-friendly-attractions/north-carolina-arboretum.",
+    "Old Fort Gateway Trails: reaching the trails may mean crossing Curtis Creek without the original bridge. The Forest Service said on 30 May 2025 that users had to rock-hop or ford the creek, and the G5 page (no date) describes an alternate crossing that keeps feet dry. The G5 page also says its second lot, the Allison Trailhead, has no access through Camp Grier from Memorial Day to Labor Day. No dog rule appears on the G5, Forest Service or tourism pages. Sources: https://www.fs.usda.gov/r08/northcarolina/newsroom/releases/usda-forest-service-opens-8-miles-new-trails-new-parking-old, https://www.g5trailcollective.org/gateway-trails.",
+    "Montreat trails (Lookout and Graybeard): Montreat's hiking page carries a bear notice that asks hikers to keep pets leashed and children within sight and never to feed a bear. It also says wilderness trails are for foot traffic only. Source: https://montreat.org/hiking-in-montreat (updated 28 August 2026).",
+    "Mountains-to-Sea Trail from the Folk Art Center: Explore Asheville's trail page says the route crosses the Blue Ridge Parkway on foot at 1.1 miles, which matters for groups with children. Source: https://www.exploreasheville.com/article/lunch-rocks-trail."
+  ],
+  "checker_notes": [
+    "Checked on 13 December 2026 (UTC). The writer's date was 12 December 2026. Where a verdict is fix, every statement not listed under problems was checked against a page I opened and holds as attributed.",
+    "ncarboretum.org answered HTTP 403 to an automated request. I did not retry or look for another way in, so nothing on the arboretum entry was checked against its own site. Every statement in that entry matches Explore Asheville. If someone opens ncarboretum.org in a browser and confirms the address, hours, parking fee and dog rules, the entry can move to ok or fix.",
+    "mountainstoseatrail.org could not be opened (connection errors with curl, empty reply through the fetch tool). I used the Friends of the MST trail status sheet instead, which shows all of Segment 3 open but has no date.",
+    "smokies.live (429 to curl) and southernhighlandguild.org (403 to curl) were read through the fetch tool, which returns a model-written summary, so wording from them is not guaranteed verbatim. The Smokies.LIVE report is backed by Blue Ridge Mountain Life, which I read directly and which links to it.",
+    "The Forest Service pages for Catawba Falls and Point Lookout Trail both show 'Last updated December 3, 2026'. The Catawba Falls conditions text is identical to text Explore Asheville's page carried on 13 November 2025, so the footer date does not show the conditions were reviewed.",
+    "Explore Asheville's own trail pages for Lunch Rocks (updated 18 September 2025) and Graybeard (updated 1 May 2025) still say 'currently closed', and the Lunch Rocks page shows '2 miles round trip'. Newer sources contradict both (NPS trails table of 9 November 2026, WLOS of 11 June 2026, Explore Asheville's winter article of 3 December 2026, Montreat's notices of September 2025 and July 2026). An AI assistant that follows the guide's sources may repeat the stale closures.",
+    "Graybeard Trail is marked ok on general evidence only. Its open_now text says exactly what I had and what I did not have.",
+    "The Town of Black Mountain greenways page has no date and is old. The town's pier notices call the Lake Tomahawk path 'paved', the greenways page says crushed granite and Explore Asheville says packed gravel. The entry attributes each correctly.",
+    "Lookout Trail address: Explore Asheville's directions say 'After .5 miles' without saying whether that is measured from Lake Susan or from the four-way stop. The entry reads it as from the stop. The trailhead is signed either way.",
+    "Visitor Center loop: Kids in Parks says 'there is a road crossing'. The entry's 'one crossing' is a reading of that, not a count the source gives.",
+    "Folk Art Center address matches the Southern Highland Craft Guild page, which gives no ZIP code. The National Park Service writes it as Milepost 382 Blue Ridge Parkway, Asheville, NC 28805.",
+    "Old Fort Gateway Trails: the phone number is the Forest Service Grandfather Ranger District, not the G5 Trail Collective, whose page lists only an email contact. That is the land manager's number and is correct.",
+    "The National Park Service trails page still shows a banner about a Mountains-to-Sea Trail closure near the I-26 bridge 'until late spring/early summer 2026'. That spot is several miles from mileposts 382 and 384 and does not affect these entries.",
+    "Road distances and drive times look plausible for all 11 places from Swannanoa, NC."
+  ]
+}

@@ -115,6 +115,22 @@
     },
     {
       "@type": "Question",
+      "name": "What is there to do near the house?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Black Mountain is about 15 minutes from the house by car and downtown Asheville about 20. The local guides on this website list restaurants, hikes and walks, and things to do near the house. Each entry gives the drive time from the house and what the place says about large groups, dogs and children."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Asheville area open to visitors after Hurricane Helene?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, according to the area's tourism office. When checked in December 2026, Explore Asheville said the Asheville area is open to visitors after Hurricane Helene of September 2024, and listed downtown Asheville's shops and restaurants, Black Mountain, Biltmore Estate and Asheville Regional Airport as open. Some trails are still closed after the storm, and the high sections of the Blue Ridge Parkway close in winter weather. The local guides on this website give the state of the main roads and of each place on the date it was checked."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Do we need a car?",
       "acceptedAnswer": {
         "@type": "Answer",

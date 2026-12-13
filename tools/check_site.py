@@ -359,10 +359,11 @@ if gindex:
     check(f'<link rel="canonical" href="{SITE}guides/">' in gi, 'guides/index.html: canonical')
     check(f'<title>{html.escape(gindex["title"])}</title>' in gi, 'guides/index.html: title differs from its data file')
     check(gi.count(f'content="{html.escape(gindex["description"], quote=True)}"') == 3, 'guides/index.html: description differs from its data file')
-    for para in gindex['intro'] + gindex['method'] + [gindex['drive_note'], gindex['teaser']]:
+    for para in gindex['intro'] + gindex['method'] + [gindex['drive_note'], gindex['teaser'], gindex['also_note']]:
         for fault in prose_faults(para):
             check(False, f'guides index text has {fault}: {para[:60]}')
-    for para in gindex['intro'] + gindex['method']:
+    # The drive times to the towns are the fact file's own sentence, so the guides and the homepage cannot disagree
+    for para in gindex['intro'] + gindex['method'] + [kit['summary']['drive_sentence']]:
         check(glue(para) in glue(gi_text), f'guides/index.html: text missing: {para[:60]}')
     check(glue(gindex['teaser']) in glued['index.html'], 'index.html: the line about the local guides is missing')
     check(f'<lastmod>{gindex["checked"]["time"]}</lastmod>' in sm and f'<loc>{SITE}guides/</loc>' in sm, 'sitemap.xml: the guides page or its date is missing')
@@ -370,6 +371,23 @@ if gindex:
         check(glue(item['text']) in glue(gi_text) and all(x['url'] in gi for x in item['sources']) and item['sources'], f'guides/index.html: status or its sources missing: {item["topic"]}')
         for fault in prose_faults(item['text']):
             check(False, f'guides status "{item["topic"]}" has {fault}')
+    # A sentence about the guides may name only guides that are on the site, and the answer that sends readers
+    # to the guides names every one of them. Both went wrong once, when a guide was written before it was published.
+    topics = {'restaurants': r'restaurant', 'hikes': r'\bhik', 'things-to-do': r'things to do', 'breweries': r'brewer',
+              'cocktail-bars': r'cocktail', 'art-and-culture': r'\bart and culture\b', 'outdoor-adventures': r'outdoor adventure'}
+    said = [('guides index', x) for x in gindex['intro'] + gindex['method'] + [gindex['teaser'], gindex['description']]]
+    said += [(f"guides/{g['slug']}", x) for g in guides for x in g['intro'] + g['method'] + [g['description'], g['card']]]
+    said += [('faq: ' + i['q'], i['a']) for i in kit['faq']['items']]
+    for where, words in said:
+        for sentence in re.split(r'(?<=[.?])\s+', words):
+            if 'guide' in sentence.lower():
+                for slug, pattern in topics.items():
+                    check(slug in gindex['order'] or not re.search(pattern, sentence, re.I), f'{where}: names a guide that is not on the site ({slug}): {sentence[:70]}')
+    to_guides = [i for i in kit['faq']['items'] if (i.get('link') or {}).get('page') == 'guides/']
+    check(len(to_guides) == 1, 'faq: one answer should link to the local guides page')
+    for i in to_guides:
+        for slug in gindex['order']:
+            check(re.search(topics.get(slug, slug.replace('-', ' ')), i['a'], re.I) is not None, f'faq: "{i["q"]}" does not name the guide {slug}')
     seen_names = {}
     for g in guides:
         f = f"guides/{g['slug']}/index.html"
@@ -416,12 +434,18 @@ if gindex:
             for field in ('address', 'phone'):
                 if p.get(field):
                     check(glue(p[field]) in glue(t), f'{f}: {name}: {field} missing')
+            if p.get('phone'):
+                check(f'href="tel:+1{re.sub(r"[^0-9]", "", p["phone"])[:10]}"' in raw, f'{f}: {name}: the phone link does not dial the number shown')
             check(p.get('url', '').startswith('https://') and f'href="{html.escape(p["url"], quote=True)}"' in raw, f'{f}: {name}: no link to its website')
             check(bool(p.get('area')) and bool(p.get('kind')), f'{f}: {name}: kind or area missing')
             for words in [p['summary'], p['kind'], p.get('helene', '')] + p.get('good_for', []) + [x for fact in p.get('facts', []) for x in (fact['label'], fact['value'])]:
                 for fault in prose_faults(words):
                     check(False, f'{f}: {name}: {fault} in: {words[:60]}')
+        if g.get('also_consider'):
+            check(glue(gindex['also_note']) in glue(t), f'{f}: the note above "Also worth a look" is missing')
+        check(not {a['name'] for a in g.get('also_consider', [])} & {p['name'] for p in places}, f'{f}: a place is both on the list and under "Also worth a look"')
         for a in g.get('also_consider', []):
+            check(a.get('url', '').startswith('https://') and f'href="{html.escape(a["url"], quote=True)}"' in raw, f'{f}: also worth a look: no link for {a["name"]}')
             check(glue(a['why']) in glue(t), f'{f}: also worth a look missing: {a["name"]}')
             for fault in prose_faults(a['why'] + ' ' + a['kind']):
                 check(False, f'{f}: {a["name"]}: {fault}')

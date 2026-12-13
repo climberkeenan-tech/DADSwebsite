@@ -5,14 +5,14 @@
 /about-asheville-vacation-rental /#welcome 301
 /home-amenities-asheville-vacation-rental /facts/#amenities 301
 /portfolio-asheville-vacation-rental /#highlights 301
-/local-links-asheville-vacation-rental /#location 301
+/local-links-asheville-vacation-rental /guides/ 301
 /contact /#book 301
 
 # The same addresses typed or linked with a slash at the end.
 /about-asheville-vacation-rental/ /#welcome 301
 /home-amenities-asheville-vacation-rental/ /facts/#amenities 301
 /portfolio-asheville-vacation-rental/ /#highlights 301
-/local-links-asheville-vacation-rental/ /#location 301
+/local-links-asheville-vacation-rental/ /guides/ 301
 /contact/ /#book 301
 
 # The old photo pages. A rule with * goes last.

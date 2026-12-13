@@ -1,0 +1,74 @@
+{
+  "title": "Local Guides to Swannanoa, Black Mountain and Asheville, NC | Swannanoa Sanctuary at Hope Views",
+  "h1": "Local guides: Swannanoa, Black Mountain and Asheville",
+  "description": "Guides to restaurants, hikes and things to do near Swannanoa, NC, between Asheville and Black Mountain. Each place was checked against its own website, with drive times from the house.",
+  "teaser": "Three lists of places near the house, each place checked against its own website: where to eat, where to walk and what to do. Drive times are from the house.",
+  "intro": [
+    "These guides cover the area around Swannanoa Sanctuary at Hope Views, a vacation rental house in Swannanoa, North Carolina, between Asheville and Black Mountain.",
+    "Each guide lists places in order of distance from the house and says what each place states about reservations, large groups, dogs and children, where it states anything."
+  ],
+  "order": [
+    "restaurants",
+    "hikes",
+    "things-to-do"
+  ],
+  "house_extra_minutes": 5,
+  "drive_note": "Drive times are estimates from the house by car without traffic, rounded to five minutes.",
+  "also_note": "The places in this section were checked more briefly than the numbered list above. Follow the link to each one for current details.",
+  "method": [
+    "Every place on these lists was checked against its own website and, where that was not enough, against other public sources such as official park pages and local news, on the date shown on each guide. A place is listed only if a source showed it open to the public at that time.",
+    "The lists are in order of distance and are not rankings. No place paid or asked to be listed. Hours, menus and rules change, so confirm with the place before you go."
+  ],
+  "checked": {
+    "date": "2026-12-13",
+    "time": "2026-12-13T02:40:00+00:00",
+    "shown": "December 13, 2026"
+  },
+  "status": {
+    "title": "Roads and the area after Hurricane Helene",
+    "as_of": {
+      "date": "2026-12-12",
+      "shown": "December 12, 2026"
+    },
+    "items": [
+      {
+        "topic": "The Asheville area",
+        "text": "Explore Asheville, the area's tourism office, says the Asheville area is open to visitors after Hurricane Helene of September 2024. It lists downtown shops and restaurants, the towns of Weaverville and Black Mountain, Biltmore Estate and Asheville Regional Airport as open, and says major highways into the area are open.",
+        "sources": [
+          {
+            "label": "Explore Asheville",
+            "url": "https://www.exploreasheville.com/travel-information-asheville-area-post-hurricane-helene"
+          }
+        ]
+      },
+      {
+        "topic": "Blue Ridge Parkway",
+        "text": "The National Park Service reopened the last section closed by the hurricane on November 21, 2026, from milepost 344 to Mount Mitchell State Park. The high sections still close in winter weather. On December 12, 2026 the park listed the section through Asheville as open, from Bull Gap at milepost 375.7 past the Folk Art Center to milepost 405.5, and listed the sections north toward Craggy Gardens and Mount Mitchell and south toward Mount Pisgah as closed for weather or maintenance.",
+        "sources": [
+          {
+            "label": "National Park Service road status",
+            "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm"
+          },
+          {
+            "label": "National Park Service news release",
+            "url": "https://www.nps.gov/blri/learn/news/blue-ridge-parkway-reopens-final-11-mile-stretch-closed-by-hurricane-helene.htm"
+          }
+        ]
+      },
+      {
+        "topic": "Interstate 40 to Tennessee",
+        "text": "The hurricane destroyed or badly damaged about five miles of Interstate 40 in the Pigeon River Gorge, near the Tennessee line. The North Carolina Department of Transportation restored traffic and is rebuilding the road while it stays in use. On September 2, 2026 the department said it expects all four lanes back by late 2029. Check DriveNC.gov before a trip to or from Tennessee.",
+        "sources": [
+          {
+            "label": "NCDOT news release",
+            "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-09-02-i-40-reconstruction-update.aspx"
+          },
+          {
+            "label": "DriveNC.gov",
+            "url": "https://www.drivenc.gov/"
+          }
+        ]
+      }
+    ]
+  }
+}

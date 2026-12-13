@@ -1,0 +1,497 @@
+{
+  "about": "Where each line of the guide comes from. One research agent wrote each place from live sources and a second one checked it. This file is not published. The page is built from ../things-to-do.json only.",
+  "checked": {
+    "date": "2026-12-13",
+    "time": "2026-12-13T02:40:00+00:00",
+    "shown": "December 13, 2026"
+  },
+  "places": [
+    {
+      "name": "Grovemont Park",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The park's own site lists Swannanoa Winterfest, a holiday market held at the park, for Sunday, December 13, 2026. The home page, read on 2026-12-12, says the park is open from dawn until dusk.",
+      "unknowns": [
+        "No phone number is published for the park. Its contact page gives a form and an email address only.",
+        "Whether a visit by a group of about 19 counts as a larger group that needs the council's permission.",
+        "Days and hours when the library building and its restroom are open.",
+        "Whether the park itself took storm damage. The site describes relief work only."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Yes. grovemontpark.org, read 2026-12-13 (UTC), says \"Open from dawn until dusk\" on every page and lists Swannanoa Winterfest at the park for Sunday, December 13, 2026. Its library page announces \"New Hours beginning January 2026\".",
+        "sources": [
+          "https://grovemontpark.org/",
+          "https://grovemontpark.org/rules",
+          "https://grovemontpark.org/grovemont-park-features",
+          "https://grovemontpark.org/pavilionreservations",
+          "https://grovemontpark.org/swannanoawinterfest",
+          "https://grovemontpark.org/helene",
+          "https://grovemontpark.org/contact-us",
+          "https://grovemontpark.org/swannanoa-library"
+        ]
+      }
+    },
+    {
+      "name": "Swannanoa Valley Museum & History Center",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The museum's site, read on 2026-12-12, lists a family craft event at the museum on Thursday, December 10, a date that is a Thursday in 2026, and carries a banner saying the 2027 Rim Hikes Series is now on sale. Its hours page gives Wednesday to Saturday opening through December.",
+      "unknowns": [
+        "Parking arrangements at the museum.",
+        "Whether dogs are allowed inside.",
+        "How long a visit takes.",
+        "Holiday closing days in late December.",
+        "Whether the building was affected by Hurricane Helene. Nothing was found on its site."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Yes. The museum's site, read 2026-12-13 (UTC), gives March to December opening Wednesday to Saturday, lists a family craft event at the museum on Thursday, December 10 (a Thursday in 2026), hikes on December 12 and 18, a lecture series starting January 13, and the banner \"The 2027 Rim Hikes Series is now on sale\". The current exhibit is dated May 2026 to May 2027. No holiday closing notice was found.",
+        "sources": [
+          "https://history.swannanoavalleymuseum.org/",
+          "https://history.swannanoavalleymuseum.org/hours/",
+          "https://history.swannanoavalleymuseum.org/about/location/",
+          "https://history.swannanoavalleymuseum.org/exhibits/",
+          "https://history.swannanoavalleymuseum.org/at-the-museum-children-family-events/",
+          "https://history.swannanoavalleymuseum.org/events-calendar/",
+          "https://history.swannanoavalleymuseum.org/about/",
+          "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc"
+        ]
+      }
+    },
+    {
+      "name": "Downtown Black Mountain",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The Valley Echo reported on 2026-12-05 that downtown businesses extended their hours on December 4, 2026 and that shoppers and the Christmas parade filled State Street on December 5, 2026.",
+      "unknowns": [
+        "Which shops and galleries allow dogs inside.",
+        "Opening days of individual shops.",
+        "Whether any downtown business is still closed after Hurricane Helene. No dated statement was found.",
+        "The phone number is the Black Mountain Swannanoa Chamber of Commerce at 201 E. State Street. Its opening days were not found.",
+        "Town Hardware and General Store is named by the tourism board but its own pages gave no store details today.",
+        "The drive figure is to Town Square. The walk from there to the shops on Cherry Street and State Street was not measured."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Yes. The Valley Echo, published 2026-12-05, reports the Christmas parade on State Street on December 5, 2026 and says downtown businesses extended their hours on December 4. Red House Gallery's site names a December spotlight artist and posts daily gallery hours. The town's page says Town Square restrooms are open year-round.",
+        "sources": [
+          "https://www.discoverblackmountain.org/things-to-do",
+          "https://www.discoverblackmountain.org/about",
+          "https://www.discoverblackmountain.org/contact",
+          "https://www.townofblackmountain.org/2483/Town-Square",
+          "https://www.townofblackmountain.org/2484/Veterans-Park",
+          "https://www.blackmountainarts.org/faq",
+          "https://www.redhousegallery.org/",
+          "https://sevensistersgallery.com/",
+          "https://www.explorethevalley.org/",
+          "https://www.thevalleyecho.com/all-news/annual-parade-heralds-a-holly-jolly-christmas-in-the-swannanoa-valley",
+          "https://www.thevalleyecho.com/all-news/black-mountain-celebrates-a-holly-jolly-christmas-with-weekend-of-festivities",
+          "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc"
+        ]
+      }
+    },
+    {
+      "name": "North Carolina Glass Center, Black Mountain",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The center's public booking calendar, read on 2026-12-12, showed Black Mountain hot shop sessions open to book on December 13, 18, 19, 20, 26 and 27, 2026 and on Fridays to Sundays through January 2027. Its site lists the studio as open Wednesday to Monday.",
+      "unknowns": [
+        "Rule for dogs.",
+        "Whether the gallery can be visited without booking a class, and whether that is free.",
+        "The center's FAQ mentions a hot shop demonstration for groups of 12 on Mondays when space allows. It does not say which of its two studios hosts it, so it is not on the page.",
+        "Holiday closing days."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Yes. The center's public booking calendar, read 2026-12-13 (UTC), shows bookable Black Mountain hot shop sessions on December 13, 18, 19, 20, 26 and 27, 2026 and on Fridays to Sundays through January 2027. The site footer lists the Black Mountain studio as open Wednesday to Monday and closed Tuesday.",
+        "sources": [
+          "https://www.ncglasscenter.org/black-mountain",
+          "https://www.ncglasscenter.org/faqs",
+          "https://www.ncglasscenter.org/about",
+          "https://www.ncglasscenter.org/",
+          "https://fareharbor.com/api/v1/companies/ncglasscenter/items/?flow=1357757",
+          "https://fareharbor.com/api/v1/companies/ncglasscenter/items/554972/calendar/2026/12/?allow_grouped=yes",
+          "https://fareharbor.com/api/v1/companies/ncglasscenter/items/554972/calendar/2027/01/?allow_grouped=yes",
+          "https://fareharbor.com/api/v1/companies/ncglasscenter/items/554973/calendar/2026/12/?allow_grouped=yes",
+          "https://fareharbor.com/api/v1/companies/ncglasscenter/items/554979/calendar/2026/12/?allow_grouped=yes",
+          "https://www.thevalleyecho.com/all-news/nc-glass-center-fires-up-new-black-mountain-location"
+        ]
+      }
+    },
+    {
+      "name": "Black Mountain Golf Course",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The Valley Echo reported on 2026-11-16 that all 18 holes are in play, and the course's own site says all 18 holes are now open. The course's rate sheet is valid from July 1, 2026 to April 30, 2027.",
+      "unknowns": [
+        "Rule for dogs.",
+        "Rules or rates for junior golfers.",
+        "Whether hole 5 is back to full length.",
+        "How many players the course will take in one group booking.",
+        "The online tee time site could not be read today."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Yes. The course's own site, read 2026-12-13 (UTC), says \"All 18 holes are now open!\" and its rate sheet is valid July 1, 2026 to April 30, 2027. The Valley Echo, published 2026-11-16, reports that 18-hole play resumed in September 2026. The site says the course is open daily except Christmas, weather permitting.",
+        "sources": [
+          "https://www.blackmountaingolf.org/",
+          "https://www.blackmountaingolf.org/rates-1",
+          "https://www.thevalleyecho.com/all-news/black-mountain-golf-course-back-in-full-swing",
+          "https://www.thevalleyecho.com/all-news/black-mountain-golf-course-gets-back-into-the-swing-of-things",
+          "https://www.townofblackmountain.org/DocumentCenter/View/6151/TOBM-Newsletter---Nov-Dec-2026-Final-"
+        ]
+      }
+    },
+    {
+      "name": "Folk Art Center",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The Guild's page, read on 2026-12-12, says the center is open daily and shows a December 2026 calendar uploaded on 2026-12-01. A Guild news item dated September 29, 2026 announces holiday sale markets in the center's auditorium on December 5 and 12. The National Park Service road status dated 2026-12-12 shows the Parkway open from Bull Gap to the Folk Art Center and ungated from there to US 70.",
+      "unknowns": [
+        "Rule for dogs inside the building.",
+        "How long a visit takes.",
+        "Whether groups or tour buses need to book.",
+        "Anything set up for children.",
+        "The Guild site lists a second number, 828-523-4110, for the center's shop."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Yes. The Guild's Folk Art Center page, read 2026-12-13 (UTC), says \"OPEN DAILY\" and shows a December 2026 calendar image uploaded 2026/12/01. The National Park Service road status \"as of 4:40 P.M, Saturday, December 12, 2026\" lists Bull Gap to the Folk Art Center as open and the Folk Art Center to Highway 70 as ungated. National Park Service data lists the next closed days as 2026-12-25 and 2027-01-01.",
+        "sources": [
+          "https://southernhighlandguild.org/folk-art-center/",
+          "https://southernhighlandguild.org/news-stories/holiday-sales/",
+          "https://southernhighlandguild.org/contact/",
+          "https://www.nps.gov/blri/planyourvisit/folk-art-center.htm",
+          "https://developer.nps.gov/api/v1/visitorcenters?parkCode=blri&limit=50&api_key=DEMO_KEY",
+          "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+          "https://www.wfae.org/2024-11-06/part-of-blue-ridge-parkway-near-asheville-reopens-after-hurricane-helene"
+        ]
+      }
+    },
+    {
+      "name": "WNC Nature Center",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The center's visit page showed an Open Today banner when read on 2026-12-12. Its schools and groups page was updated on 2026-12-02, and the City of Asheville published news about the center on 2026-11-18.",
+      "unknowns": [
+        "How long a visit takes.",
+        "Group rates or booking rules for a non-school group of about 19.",
+        "The drive figure comes from a router that may not reflect the post-storm bridge route, so the real drive may take a few minutes longer.",
+        "The center's home page could not be opened today. Its other pages opened normally."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Yes. The center's visit page showed an \"OPEN TODAY\" banner when read on 2026-12-13 (UTC, the evening of December 12 in Asheville). Its schools and groups page was modified 2026-12-02, its news page carries posts dated November 13 and October 30, 2026, and the City of Asheville published news about it on 2026-11-18.",
+        "sources": [
+          "https://wildwnc.org/plan-your-visit/",
+          "https://wildwnc.org/schools-groups/",
+          "https://wildwnc.org/events/",
+          "https://wildwnc.org/animals/",
+          "https://wildwnc.org/about/",
+          "https://wildwnc.org/latest-news/",
+          "https://www.ashevillenc.gov/news/wnc-nature-center-celebrates-the-official-opening-of-the-gateway-to-the-southern-appalachians/",
+          "https://www.ashevillenc.gov/news/wnc-nature-center-reopens-to-the-public-march-17/",
+          "https://www.ashevillenc.gov/news/category/wnc-nature-center/"
+        ]
+      }
+    },
+    {
+      "name": "Blue Ridge Parkway Visitor Center",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The National Park Service road status dated 2026-12-12 shows the Parkway open from US 70 to the visitor center. National Park Service data read the same day lists the center as open year-round, with its next closures on 2026-12-25 and 2027-01-01.",
+      "unknowns": [
+        "How long to allow for the exhibits and film.",
+        "Whether a large group or a bus needs to arrange anything in advance.",
+        "Whether pets may enter the building.",
+        "The road status changes daily. The closures named were those posted on the afternoon of 2026-12-12."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Yes. The National Park Service road status \"as of 4:40 P.M, Saturday, December 12, 2026\" (still the posted status when re-read on 2026-12-13 UTC) lists Highway 70 to Park Headquarters and Visitor Center as open. National Park Service data read the same day says \"Open year-round, except Thanksgiving, Christmas, and New Year's Day\" with the next closed days on 2026-12-25 and 2027-01-01.",
+        "sources": [
+          "https://www.nps.gov/blri/planyourvisit/blue-ridge-parkway-visitor-center.htm",
+          "https://www.nps.gov/blri/planyourvisit/visitorcenters.htm",
+          "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+          "https://developer.nps.gov/api/v1/visitorcenters?parkCode=blri&limit=50&api_key=DEMO_KEY",
+          "https://developer.nps.gov/api/v1/alerts?parkCode=blri&limit=100&api_key=DEMO_KEY",
+          "https://www.nps.gov/blri/planyourvisit/fees.htm",
+          "https://www.nps.gov/blri/faqs.htm",
+          "https://www.nps.gov/thingstodo/hike-the-vc-loop-trail.htm",
+          "https://www.nps.gov/places/haw-creek-valley-overlook.htm",
+          "https://www.wfae.org/2024-11-06/part-of-blue-ridge-parkway-near-asheville-reopens-after-hurricane-helene"
+        ]
+      }
+    },
+    {
+      "name": "Asheville Museum of Science",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The museum's visit page, read on 2026-12-12, carries a banner for an event on 12/11 and for winter camp registration. Its hours block lists extra Tuesday openings on 12/22 and 12/29, which are Tuesdays in 2026.",
+      "unknowns": [
+        "How long a visit takes.",
+        "Tuesday opening. The main schedule says closed on Tuesdays while an FAQ on the same page lists Tuesday hours.",
+        "Whether the museum was affected by Hurricane Helene. Nothing was found on its site."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Yes. The museum's home page, read 2026-12-13 (UTC), refers to its November 6 fundraiser as past, lists an event on Friday, December 4 (a Friday in 2026) and a 12/11 event, and its hours block adds Tuesday openings on 12/22 and 12/29, which are Tuesdays in 2026. Winter camp registration is open.",
+        "sources": [
+          "https://ashevillescience.org/visit/",
+          "https://ashevillescience.org/"
+        ]
+      }
+    },
+    {
+      "name": "Biltmore Estate",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "Biltmore's hours page, updated 2026-12-09, says the estate is open every day. Its tickets page, updated 2026-11-17, lists Candlelight Christmas Evenings from November 3, 2026 to January 9, 2027.",
+      "unknowns": [
+        "Minimum party size and terms for a group booking.",
+        "How long the house visit itself takes.",
+        "Current state of the Gate House Shop at the entrance, which the estate's storm post describes as under repair.",
+        "The drive figure is to the entrance on Lodge Street. Biltmore House is farther inside the estate and that drive was not measured."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Yes. Biltmore's hours page, modified 2026-12-09, says \"Biltmore is open every day. Hours vary daily.\" Its tickets page, modified 2026-11-17, sells Christmas House and Grounds tickets \"Now-January 10\" and Candlelight Christmas Evenings from November 3, 2026 to January 9, 2027. Its policies page was modified 2026-12-01.",
+        "sources": [
+          "https://www.biltmore.com/hours/hours-of-operation/",
+          "https://www.biltmore.com/visit/tickets-pricing/",
+          "https://www.biltmore.com/help-center/tickets/",
+          "https://www.biltmore.com/help-center/visitor-information/",
+          "https://www.biltmore.com/visit/visitor-information/policies/",
+          "https://www.biltmore.com/things-to-do/activities/kid-friendly/",
+          "https://www.biltmore.com/groups/",
+          "https://www.biltmore.com/groups/group-travel/",
+          "https://www.biltmore.com/groups/group-venues/group-visit-inquiries/",
+          "https://www.biltmore.com/blog/biltmore-recovers-from-helene/"
+        ]
+      }
+    },
+    {
+      "name": "River Arts District",
+      "on_the_page": false,
+      "confidence": "moderate",
+      "open_evidence": "The association's events page, read on 2026-12-12, lists 50 events from December 12, 2026 into February 2027, including classes on December 13, 2026. Its home page, updated 2026-10-29, invites visitors to the now open district.",
+      "unknowns": [
+        "The district has no single address or phone. The address given is one open studio building on the association's list, and the drive figure is measured to it.",
+        "Rule for dogs in studios.",
+        "Anything set up for children.",
+        "Whether a large group should split up or tell studios ahead.",
+        "How long a visit takes.",
+        "The building list is undated. It marked seven buildings as temporarily closed and one as opening soon when read today.",
+        "The association's FAQ points to a public restroom at 8 River Arts Place, but its building list marks that address as temporarily closed."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Yes. The association's home page, modified 2026-10-29, says \"COME VISIT US IN THE NOW OPEN RIVER ARTS DISTRICT\". Its events calendar, read 2026-12-13 (UTC), lists 50 events starting December 13, 2026 and running into 2027. Its building list marks 20 buildings open, one opening soon and seven temporarily closed.",
+        "sources": [
+          "https://www.riverartsdistrict.com/",
+          "https://www.riverartsdistrict.com/events/",
+          "https://www.riverartsdistrict.com/faqs/",
+          "https://www.riverartsdistrict.com/buildings/",
+          "https://www.riverartsdistrict.com/overview/",
+          "https://www.riverartsdistrict.com/donate/",
+          "https://www.riverartsdistrict.com/history/",
+          "https://www.riverartsdistrict.com/river-arts-district-map/",
+          "https://www.riverartsdistrict.com/contact-us/",
+          "https://www.riverartsdistrict.com/accessibility-guide/",
+          "https://artsavl.org/trolley/",
+          "https://artsavl.org/art-tours-trails/",
+          "https://www.exploreasheville.com/listings/river-arts-district/218/",
+          "https://wnctimes.com/article/the-river-arts-district-rises-a-dual-comeback-asheville"
+        ]
+      }
+    },
+    {
+      "name": "The Adventure Center of Asheville",
+      "on_the_page": false,
+      "confidence": "high",
+      "open_evidence": "The center's home page, updated 2026-12-08, shows Friday to Sunday opening, and its site lists the Winter Wonder Walk on December 11 to 13, 2026 with a night climb on December 12, 2026. A post dated 2026-11-30 and updated 2026-12-08 says it is open all year and that its welcome center is currently open Fridays to Sundays.",
+      "unknowns": [
+        "Rule for dogs.",
+        "Which winter days beyond Friday to Sunday it operates, and which activities run on a given winter day.",
+        "Whether the site was affected by Hurricane Helene. Nothing was found on its site."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Yes. The center's home page, modified 2026-12-08, shows \"Fri-Sun 10AM-5PM\" and a notice for the Winter Wonder Walk on December 11 to 13 with a night climb on December 12. A post dated 2026-11-30 and modified 2026-12-08 says \"we are open all year long\" and \"Our welcome center is currently open Fridays-Sundays\".",
+        "sources": [
+          "https://ashevilletreetopsadventurepark.com/",
+          "https://ashevilletreetopsadventurepark.com/2026-gift-guide/",
+          "https://ashevilletreetopsadventurepark.com/faqs/",
+          "https://ashevilletreetopsadventurepark.com/groups/",
+          "https://ashevilletreetopsadventurepark.com/asheville-treetops-adventure-park/",
+          "https://ashevilletreetopsadventurepark.com/asheville-zipline-canopy-adventure/",
+          "https://ashevilletreetopsadventurepark.com/winter-wonder-walks-2/"
+        ]
+      }
+    }
+  ],
+  "left_out": [
+    {
+      "name": "Beacon Park and Beacon Bike Park, Swannanoa",
+      "reason": "Not open yet. A Swannanoa community site post dated 2026-11-10 says the park is expected to open in late spring 2027 and that construction continues. A web search today found nothing newer."
+    },
+    {
+      "name": "Charles D. Owen Park, Swannanoa",
+      "reason": "Closed. Buncombe County's project page, read today, says the park has been closed since the storm and that as of November 2026 the county is still pursuing FEMA funding for the rebuild."
+    },
+    {
+      "name": "Zen Tubing",
+      "reason": "Closed for the winter. Its own FAQ still shows the 2026 season of May 23 to September 7 and gives no 2027 reopening date, so it does not meet the rule for seasonal places."
+    },
+    {
+      "name": "Gray Line Trolley Tours of Asheville",
+      "reason": "Its website could not be opened today by direct request or by the fetch tool, and no first-party booking listing was found, so it could not be shown to be operating."
+    },
+    {
+      "name": "Warren Wilson College farm and General Store",
+      "reason": "The college's campus recreation page was last modified on 2026-07-28. Nothing dated in the last 60 days was found, and its trails belong in the hikes guide."
+    },
+    {
+      "name": "Veterans Park and River Walk Park dog park, Black Mountain",
+      "reason": "The town's pages are undated. They say Veterans Park is still being restored with the front nine of the disc golf course and the Oaks Trail Greenway closed, and the River Walk Park page asks visitors to avoid construction areas. No dated source shows the dog park open."
+    },
+    {
+      "name": "Montreat: Lake Susan, Robert Lake Park and the Montreat Store",
+      "reason": "The conference center's recreation page is undated and no dated sign from the last 60 days was found today."
+    },
+    {
+      "name": "The North Carolina Arboretum",
+      "reason": "Its website returned an access error today, so nothing could be verified. It is also 19 miles from the centre of Swannanoa."
+    },
+    {
+      "name": "WNC Farmers Market",
+      "reason": "The state agriculture department's page says the market shops are open daily, but the page is undated and no second dated sign was found today."
+    },
+    {
+      "name": "The Omni Grove Park Inn gingerbread display, Presbyterian Heritage Center at Montreat, Black Mountain Tailgate Market",
+      "reason": "In the 2026-11-28 research but not rechecked today, so not shown to be open now."
+    },
+    {
+      "name": "Black Mountain Center for the Arts as its own entry",
+      "reason": "Used as a source inside the Downtown Black Mountain entry. Its exhibit calendar was not checked today."
+    },
+    {
+      "name": "Lake Tomahawk Park and hiking trails",
+      "reason": "Excluded by the brief. The hikes guide covers them."
+    },
+    {
+      "name": "Pisgah Brewing Company and other breweries, bars and restaurants",
+      "reason": "Excluded by the brief. Separate guides cover them."
+    },
+    {
+      "name": "LEAF Festival, Lake Julian Festival of Lights and other one-off events",
+      "reason": "Events with dates, not places. The page rules bar dates of one-off events."
+    },
+    {
+      "name": "Tarwheels Skateway, Asheville's Fun Depot, French Broad Outfitters, Navitat Canopy Adventures, Hickory Nut Gap Farm, French Broad Adventures, Swannanoa Farmers Market",
+      "reason": "Listed as closed, unverified, seasonal or far away in the 2026-11-28 research and not rechecked today."
+    },
+    {
+      "name": "Asheville Adventure Company, Asheville City Market, Asheville Botanical Garden, HomeTrust Park, Chimney Rock State Park",
+      "reason": "Runners-up in the 2026-11-28 research. Not rechecked today because closer verified places filled the list."
+    }
+  ],
+  "owner_should_confirm": [
+    "Grovemont Park: whether a visit by a group of about 19 needs the Swannanoa Community Council's permission, and when the library restroom is open. No phone is published. The park's site has a contact form.",
+    "Swannanoa Valley Museum & History Center, 828-669-9566: holiday closing days in late December, parking, whether dogs may come in, and how large a group it can take at once.",
+    "Downtown Black Mountain, Black Mountain Swannanoa Chamber of Commerce, 828-669-2300: which shops and galleries allow dogs, and the chamber office's opening days.",
+    "North Carolina Glass Center, Black Mountain, 828-357-8048: whether the Monday group demonstration for 12 is offered at the Black Mountain studio, whether the gallery is free to walk in, and the rule for dogs.",
+    "Black Mountain Golf Course, 828-669-2710: tee times for a large party, whether rental clubs are back, and whether hole 5 is at full length.",
+    "Folk Art Center, 828-298-7928: whether dogs may enter and whether a large group should call ahead.",
+    "WNC Nature Center, 828-259-8080: how long to allow, group rates for a non-school group, and how the drive in is signed since the bridge was lost.",
+    "Blue Ridge Parkway Visitor Center, 828-348-3550: road status on the day of the drive and whether pets may enter the building.",
+    "Asheville Museum of Science, 828-254-7162: whether it opens on Tuesdays. Its schedule says closed and its FAQ lists Tuesday hours.",
+    "Biltmore Estate, 800-411-3812, group sales 828-225-1400: minimum party size and terms for a group booking, and how long to allow for the house.",
+    "River Arts District: which buildings are open on the day and whether studios welcome dogs. The artists' association publishes no phone number, only a contact form.",
+    "The Adventure Center of Asheville, 828-225-2921: which winter days and activities are running, and the rule for dogs.",
+    "LaZoom Comedy Bus Tours: no phone number was found today because its own website would not open. Confirm tour times and private bus terms on its site or booking page."
+  ],
+  "editor_changes": {
+    "edits": {
+      "Downtown Black Mountain": {
+        "phone": ""
+      },
+      "Biltmore Estate": {
+        "fact_add": [
+          {
+            "label": "Good to know",
+            "value": "The drive time shown above is to the estate entrance on Lodge Street. Biltmore House itself is farther inside the estate, and the drive to it from Swannanoa Sanctuary at Hope Views takes about 30 minutes in all."
+          }
+        ]
+      },
+      "Grovemont Park": {
+        "fact_replace": {
+          "Large groups": [
+            "with a larger group or for an extended time.",
+            "with a larger group or for an extended time, and that the park does not host large events for outside groups."
+          ],
+          "Good to know": [
+            "The park is open from dawn until dusk.",
+            "The park is open from dawn until dusk, and its rules do not allow alcohol."
+          ]
+        }
+      }
+    },
+    "moved_to_also_worth_a_look": [
+      {
+        "name": "River Arts District",
+        "why": "A district of former industrial buildings by the French Broad River in Asheville where artists work in open studios and sell their work. The artists' association says most studios open on weekends and that parking is free. Its building list still marks several buildings as temporarily closed after the 2024 flood."
+      },
+      {
+        "name": "The Adventure Center of Asheville",
+        "why": "An outdoor adventure park with a treetop obstacle course, zipline tours and a zipline course built for children. When checked in December 2026 its site showed Friday to Sunday opening. It asks groups of 10 or more to email its group sales office."
+      }
+    ],
+    "left_off": [],
+    "also_edits": {},
+    "also_left_off": []
+  },
+  "writer_notes": [
+    "Order is by road miles from US 70 at Whitson Avenue in Swannanoa, nearest first. The first 10 are the list. River Arts District and The Adventure Center of Asheville are the spares. Downtown Black Mountain and the North Carolina Glass Center tie at 4.8 miles.",
+    "All drive figures are reused from the 2026-11-28 research files, which used the public OSRM router without traffic. No new figures could be computed today because the OpenStreetMap Nominatim geocoder returned an error and the Photon geocoder could not be reached.",
+    "Downtown Black Mountain is listed at Town Square, 106 Montreat Road, the address the town's own page gives for the park it calls the heart of downtown. Its figure of 4.8 miles and 9 minutes is the one the 2026-11-28 research measured to that address in its festivals entry. The phone number shown for it is the Black Mountain Swannanoa Chamber of Commerce at 201 E. State Street, not the park.",
+    "Biltmore's figure is to the entrance on Lodge Street. The WNC Nature Center figure may not reflect the post-storm bridge route. The River Arts District figure is to 140 Roberts Street.",
+    "Sites that could not be opened today: lazoomtours.com and graylineasheville.com, by direct request and by the fetch tool. The wildwnc.org home page, ncarboretum.org, the golf course's tee time site and a buncombenc.gov park page returned access errors. Town Hardware's store pages returned catalog text only.",
+    "LaZoom Comedy Bus Tours was moved to also_consider because its own website would not open. Its public FareHarbor booking listing, read today, showed its city tour bookable every day from December 13 to 31, 2026 except December 25.",
+    "Pages read only through the summarizing fetch tool, so their wording could not be compared with raw page text: three southernhighlandguild.org pages and one swannanoanc.org post about Beacon Park. The Guild pages were read a second time that way with word for word quotes requested.",
+    "National Park Service facts come from nps.gov pages and from the Park Service developer API with its public demo key. The API listed zero alerts for the Parkway today.",
+    "Booking calendars were read from public FareHarbor endpoints for the North Carolina Glass Center and LaZoom, and from a public Xola endpoint for Round Mountain Creamery, which showed open tour slots on December 18, 20 and 21, 2026.",
+    "Signs of being open for the also_consider places: White Horse posted new shows between December 8 and 10, 2026. The Asheville Art Museum home page, updated 2026-12-09, lists events on December 13, 16 and 17, 2026. Grove Arcade's home page shows posts for Sundays with Santa on December 6, 13 and 20. The Asheville Pinball Museum page shows a Thanksgiving week schedule and a 2026 copyright. These places were not checked in full.",
+    "The Blue Ridge Parkway entry names closures posted on 2026-12-12. The road was closed north of Bull Gap at Milepost 375.7 and south of Milepost 405.5, with weather given as the reason for most stretches and maintenance for the rest. That sentence will age and should be rechecked before a spring update. The only closure the road status page ties to Helene is the Linville Falls campground and picnic area, far north of this guide's area.",
+    "The Asheville Museum of Science page contradicts itself on Tuesdays. The entry follows the main schedule, which also lists extra Tuesday openings on December 22 and 29.",
+    "Hurricane Helene sentences for the Folk Art Center and the Parkway visitor center rest on a public radio report of 2024-11-06, and the Parkway sentence also on the road status page read today. The River Arts District sentence rests on a WNC Times report of 2026-03-18 and on the association's undated building list.",
+    "The machine clock read December 13 in UTC while the local date in North Carolina was still Saturday, December 12, 2026. All checks are recorded under 2026-12-12."
+  ],
+  "checker_missed": [
+    "WNC Nature Center: a Traffic Advisory on every page of the center's site warns of heavier traffic while a temporary bridge is built (completion expected around May 2027) and recommends the alternate route along Azalea Road East from Tunnel Road (US 70). Last admission is one hour before closing, and there are no refunds or rain checks for weather. Source: https://wildwnc.org/plan-your-visit/",
+    "Biltmore Estate: on Christmas Day estate entry begins at 1 p.m. for passholders and overnight guests and at 4 p.m. for everyone else, who need Candlelight tickets. Biltmore's ticket FAQ also says Candlelight evenings are not offered on December 24. Tickets are non-refundable but can be rebooked by phone at least 48 hours ahead, and Biltmore recommends one and a half to two hours for the house. Sources: https://www.biltmore.com/visit/tickets-pricing/ , https://www.biltmore.com/help-center/tickets/ , https://www.biltmore.com/help-center/visitor-information/",
+    "The Adventure Center of Asheville: every participant needs a waiver and a legal guardian must sign for anyone under 18, so children visiting with grandparents, other relatives or friends need it signed in advance. Guests must arrive 20 minutes early or may forfeit the trip. Cancellations are refunded only up to 72 hours ahead. Weight limits are 265 lbs for the treetop park and 70 to 250 lbs for ziplines, and guests may be weighed on arrival. Source: https://ashevilletreetopsadventurepark.com/faqs/",
+    "Asheville Museum of Science: open afternoons only on Sundays, closes early on Christmas Eve and New Year's Eve, and limits bookings to one adult for every five children. The home page lists extra Tuesday openings on December 22 and 29, 2026. Sources: https://ashevillescience.org/visit/ and https://ashevillescience.org/",
+    "Blue Ridge Parkway Visitor Center: the loop trail recommended for small children crosses the Parkway road surface near an on-ramp, and the Park Service asks walkers to \"use extreme caution\". It also has rock steps, narrow stretches and some grades over 20 percent, so it does not suit strollers. Source: https://www.nps.gov/thingstodo/hike-the-vc-loop-trail.htm",
+    "Blue Ridge Parkway: the road status dated December 12, 2026 notes single-lane daytime traffic control between Hendersonville Road and Brevard Road (Mileposts 388.8 to 393.6), south of the visitor center. Source: https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+    "River Arts District: the free Second Saturday trolley could not be confirmed as running (the association's trolley link is dead and no 2026 schedule was found). The public restroom the FAQ points to, at 8 River Arts Place, is in a building the association's own list marks as temporarily closed. Sources: https://www.riverartsdistrict.com/faqs/ , https://www.riverartsdistrict.com/buildings/ , https://artsavl.org/trolley/",
+    "Grovemont Park: the park rules ban alcohol, which matters for a group picnic. The council's library page lists the Swannanoa Library as closed on Sundays and Mondays (hours from January 2026), so on those days the only toilet is the portable one. The council also says the park does not host large events for outside groups. Sources: https://grovemontpark.org/rules , https://grovemontpark.org/swannanoa-library , https://grovemontpark.org/pavilionreservations"
+  ],
+  "checker_notes": [
+    "All pages were read on 2026-12-13 UTC (the evening of December 12 and early December 13 in Asheville). Nothing was checked by phone.",
+    "southernhighlandguild.org refused direct requests (HTTP 403), so the Folk Art Center, holiday sales and contact pages were read through the fetch tool, which returns extracted quotes, not raw HTML. One fetch of the holiday sales page showed no byline. The date \"September 29, 2026\" appears on the Folk Art Center page's listing of that item.",
+    "Folk Art Center phone: the Guild prints two numbers. 828-298-7928 (the entry's number) appears on the Folk Art Center page as the number to call for the demonstration schedule. The Guild's contact block and shop list give 828-523-4110. Neither was called, and the entry was left as it is.",
+    "wildwnc.org home page returned a bot wall (HTTP 403). Its other pages opened.",
+    "buncombenc.gov (Swannanoa Library page) returned HTTP 403 and the NC Cardinal catalog returned a bot wall, so library days come only from the Swannanoa Community Council's own page.",
+    "River Arts District: artsavl.org/trolley/ returned 404, riverartsdistrict.com/?p=10176 and ?p=7966 returned 404, and the Explore Asheville Second Saturday event page returned HTTP 500. The association's building list page carries a 2019 modified date in its metadata although its content is clearly newer, so it is effectively undated.",
+    "River Arts District artist counts differ by page: the association's FAQ says more than 550, its overview and donate pages say over 500 have returned, its home page says hundreds, and Explore Asheville's listing says 300+. The entry's figure is the FAQ's and was kept.",
+    "The NPS alerts API returned zero alerts on two tries, which may be a limit of the demo key. Closures were taken from the road status page dated 4:40 PM on December 12, 2026.",
+    "NPS visitor center data labels the Thanksgiving closure 2027-11-26, which is the day after Thanksgiving 2027. It is an upstream data quirk and does not affect the entries.",
+    "The NC Glass Center site is script-rendered. Text was recovered from data embedded in the pages and from the public FareHarbor booking data. The hot shop listing headline says \"Fri - Sat\" while its calendar also offers Sundays.",
+    "Asheville Museum of Science: the home page and the visit page hours block list Tuesdays as closed, while an FAQ on the visit page lists Tuesday hours. The entry follows the hours block, which is the dated one.",
+    "The museum's lecture series page was not found at the address tried (404). The lecture details were confirmed on the museum's home page instead.",
+    "The town's visitor site still says on its Things to Do page that the golf course \"is open on the Back Nine\", and its park status post is dated June 24, 2025. Both are out of date against the course's own site and should not be used as sources for the golf entry.",
+    "Road figures all look plausible. The Nature Center drive is likely a few minutes longer than listed because of the post-storm route."
+  ]
+}

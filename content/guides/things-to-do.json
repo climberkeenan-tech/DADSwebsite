@@ -1,0 +1,503 @@
+{
+  "slug": "things-to-do",
+  "nav_label": "Things to do",
+  "title": "10 Things to Do near Swannanoa, NC: Black Mountain, Asheville and the Blue Ridge Parkway",
+  "h1": "Ten things to do near Swannanoa, Black Mountain and Asheville",
+  "description": "Ten things to do within about 20 minutes of Swannanoa, NC, indoors and out, from a local history museum and a wildlife park to the Blue Ridge Parkway and Biltmore Estate. Each entry gives tickets, closed days, group booking and the rules for dogs and children.",
+  "card": "Museums, craft galleries, a wildlife park, the Blue Ridge Parkway and Biltmore Estate, with tickets, closed days and group booking",
+  "intro": [
+    "Ten things to do near Swannanoa Sanctuary at Hope Views, a vacation rental house in Swannanoa, North Carolina, between Asheville and Black Mountain. The nearest is about 5 minutes from the house by car and the farthest about 20.",
+    "The list mixes indoor places for a wet day with outdoor ones. Each entry says what the place itself states about tickets, closed days, large groups, dogs and children, where it states anything. Restaurants and hikes have their own guides."
+  ],
+  "checked": {
+    "date": "2026-12-13",
+    "time": "2026-12-13T02:40:00+00:00",
+    "shown": "December 13, 2026"
+  },
+  "places": [
+    {
+      "name": "Grovemont Park",
+      "kind": "community park and playground",
+      "area": "Swannanoa",
+      "summary": "A community park in Swannanoa with a playground, a rubberized walking track, a soccer field and a basketball court. The volunteer-led Swannanoa Community Council owns and maintains it, and the Swannanoa Library is in the park building.",
+      "good_for": [
+        "Children",
+        "Leashed dogs",
+        "A short walk",
+        "A quick stop in Swannanoa"
+      ],
+      "facts": [
+        {
+          "label": "Children",
+          "value": "The park has a playground, a soccer field, a basketball court and an outdoor classroom. The park rules recommend adult supervision."
+        },
+        {
+          "label": "Dogs",
+          "value": "The park rules say pets must be leashed and under control. Dogs are not allowed in the playground area."
+        },
+        {
+          "label": "Large groups",
+          "value": "The council says permission is required to use the park with a larger group or for an extended time, and that the park does not host large events for outside groups. Its pavilion can be reserved for a birthday party or small gathering."
+        },
+        {
+          "label": "Parking",
+          "value": "The council says parking is very limited and encourages carpooling."
+        },
+        {
+          "label": "Good to know",
+          "value": "The park is open from dawn until dusk, and its rules do not allow alcohol. The council says there is one portable toilet, no indoor restroom unless the library is open, and no public trash cans."
+        }
+      ],
+      "address": "251 Stonewall Ave, Swannanoa, NC 28778",
+      "phone": "",
+      "url": "https://grovemontpark.org/",
+      "miles_from_swannanoa_center": 0.9,
+      "minutes_from_swannanoa_center": 2,
+      "helene": "The Swannanoa Community Council says the park served as a relief hub offering food, water and medical help after the storm."
+    },
+    {
+      "name": "Swannanoa Valley Museum & History Center",
+      "kind": "local history museum",
+      "area": "Black Mountain",
+      "summary": "The local history museum for the Swannanoa Valley, housed in a former fire house built in 1921 on West State Street. A changing exhibit fills the first floor and a permanent valley history exhibit is upstairs.",
+      "good_for": [
+        "Rainy days",
+        "Local history",
+        "Children and family events",
+        "Groups by reservation"
+      ],
+      "facts": [
+        {
+          "label": "Tickets",
+          "value": "The museum asks for a suggested donation for admission."
+        },
+        {
+          "label": "Closed",
+          "value": "From March through December the museum opens Wednesday to Saturday. In January and February it opens on Saturdays only."
+        },
+        {
+          "label": "Large groups",
+          "value": "The museum takes group reservations by phone or email."
+        },
+        {
+          "label": "Children",
+          "value": "The museum runs a series of children and family events. It says most are walk-up and that children under 12 are typically free at them."
+        },
+        {
+          "label": "Good to know",
+          "value": "The museum says both floors meet accessibility standards and a lift serves the second floor. It also sells tickets for guided hikes and runs a history lecture series, held at Givens Highland Farms, on the second Wednesday of most months."
+        }
+      ],
+      "address": "223 West State Street, Black Mountain, NC 28711",
+      "phone": "828-669-9566",
+      "url": "https://history.swannanoavalleymuseum.org/",
+      "miles_from_swannanoa_center": 4.6,
+      "minutes_from_swannanoa_center": 9,
+      "helene": ""
+    },
+    {
+      "name": "Downtown Black Mountain",
+      "kind": "walkable downtown with shops and galleries",
+      "area": "Black Mountain",
+      "summary": "The center of Black Mountain around State Street and Cherry Street, with shops, craft galleries and the Town Square park. The town's visitor site describes the downtown as walkable.",
+      "good_for": [
+        "Strolling and shopping",
+        "Craft galleries",
+        "Leashed dogs outdoors",
+        "Splash pad in warm months"
+      ],
+      "facts": [
+        {
+          "label": "Tickets",
+          "value": "The Black Mountain Center for the Arts says its gallery and gift shop are free to enter on weekdays."
+        },
+        {
+          "label": "Parking",
+          "value": "The Black Mountain Center for the Arts says free public parking is available throughout downtown."
+        },
+        {
+          "label": "Dogs",
+          "value": "The town requires dogs to be on a leash on all town property, parks included. The Black Mountain Center for the Arts asks visitors to leave pets at home and admits service animals."
+        },
+        {
+          "label": "Children",
+          "value": "The town says Town Square has a splash pad that runs in the warm months, a covered picnic pavilion and public restrooms."
+        },
+        {
+          "label": "Good to know",
+          "value": "Galleries here include Red House Gallery and Studios at Cherry and State Streets and Seven Sisters Craft Gallery on Broadway Avenue. Seven Sisters says it is open seven days a week."
+        },
+        {
+          "label": "Visitor information",
+          "value": "The town's visitor site recommends the visitor center run by the Black Mountain-Swannanoa Chamber of Commerce. The chamber gives its address as 201 E. State Street and its phone as 828-669-2300."
+        }
+      ],
+      "address": "Town Square, 106 Montreat Rd, Black Mountain, NC 28711",
+      "phone": "",
+      "url": "https://www.discoverblackmountain.org/things-to-do",
+      "miles_from_swannanoa_center": 4.8,
+      "minutes_from_swannanoa_center": 9,
+      "helene": ""
+    },
+    {
+      "name": "North Carolina Glass Center, Black Mountain",
+      "kind": "glass studio and gallery",
+      "area": "Black Mountain",
+      "summary": "A nonprofit glass studio and gallery on East State Street that teaches short make-your-own sessions in glassblowing, flameworking and fused glass. Its gallery shows work by local glass artists.",
+      "good_for": [
+        "Rainy days",
+        "Hands-on craft",
+        "Children 8 and up",
+        "Small groups"
+      ],
+      "facts": [
+        {
+          "label": "Tickets",
+          "value": "Classes are booked ahead online for a set time, and each kind of session runs only on certain days. When checked in December 2026, the booking calendar offered hot shop sessions on Fridays, Saturdays and Sundays, flame shop sessions on Thursdays and Saturdays, and the fusing class on Mondays. The center asks guests to arrive 15 minutes early and requires closed-toe shoes. It says a class may be forfeited when a guest is more than five minutes late, that cancellations are accepted up to 48 hours before the class, and that the booking deposit is not refunded."
+        },
+        {
+          "label": "Time needed",
+          "value": "Make-your-own sessions in the hot shop and flame shop last 30 minutes, and the fused glass class lasts 50 minutes. The center says hot shop and flame shop pieces are ready the day after the session, and fused glass tiles are ready the Wednesday morning after the class. It ships finished pieces for a charge."
+        },
+        {
+          "label": "Children",
+          "value": "The center sets minimum ages of 13 for the hot shop, 11 for the flame shop and 8 for fused glass. It says students under 16 in the hot shop and flame shop must be accompanied by a parent or legal guardian, and children aged 8 to 12 in the fusing class must have an adult present."
+        },
+        {
+          "label": "Large groups",
+          "value": "Each hot shop or flame shop session is for one participant with up to two spectators, so a group books several time slots. The center describes its fusing class as suited to small groups of up to four people."
+        },
+        {
+          "label": "Closed",
+          "value": "The Black Mountain studio is closed on Tuesdays."
+        },
+        {
+          "label": "Parking",
+          "value": "The center says free parking is available in the lot across the street."
+        }
+      ],
+      "address": "112 East State St, Black Mountain, NC 28711",
+      "phone": "828-357-8048",
+      "url": "https://www.ncglasscenter.org/black-mountain",
+      "miles_from_swannanoa_center": 4.8,
+      "minutes_from_swannanoa_center": 9,
+      "helene": "The Valley Echo reported that the studio's planned opening was delayed by Hurricane Helene and that classes began in March 2025."
+    },
+    {
+      "name": "Black Mountain Golf Course",
+      "kind": "town-owned 18-hole golf course",
+      "area": "Black Mountain",
+      "summary": "An 18-hole golf course owned by the Town of Black Mountain, with a front nine first designed by Donald Ross. The course lists its 17th hole as a par 6 of 747 yards.",
+      "good_for": [
+        "Golfers",
+        "A group tee time",
+        "Outdoors without a hike"
+      ],
+      "facts": [
+        {
+          "label": "Tickets",
+          "value": "Tee times can be booked online up to seven days ahead or by calling the pro shop."
+        },
+        {
+          "label": "Large groups",
+          "value": "The course asks larger groups and anyone planning an event or tournament to call the pro shop."
+        },
+        {
+          "label": "Season",
+          "value": "The course says it is open daily except Christmas, weather permitting."
+        },
+        {
+          "label": "Good to know",
+          "value": "The course says no rental clubs are available at this time. Its rate sheet permits walking rounds only in the afternoon."
+        }
+      ],
+      "address": "17 Ross Drive, Black Mountain, NC 28711",
+      "phone": "828-669-2710",
+      "url": "https://www.blackmountaingolf.org/",
+      "miles_from_swannanoa_center": 5,
+      "minutes_from_swannanoa_center": 10,
+      "helene": "The Valley Echo reported in November 2026 that all 18 holes are back in play after storm damage, with hole 5 played as a par 3 while a town stormwater project is finished."
+    },
+    {
+      "name": "Folk Art Center",
+      "kind": "craft gallery and shop",
+      "area": "East Asheville",
+      "summary": "The Southern Highland Craft Guild's center at Milepost 382 on the Blue Ridge Parkway, with a craft shop, exhibition galleries and a craft library. A National Park Service bookstore and information desk are inside.",
+      "good_for": [
+        "Rainy days",
+        "Craft shopping",
+        "Free admission",
+        "A stop on a Parkway drive"
+      ],
+      "facts": [
+        {
+          "label": "Tickets",
+          "value": "The Guild says admission to the Folk Art Center is free."
+        },
+        {
+          "label": "Season",
+          "value": "The center is open daily all year. The Guild says its members demonstrate their crafts in the lobby from March to December."
+        },
+        {
+          "label": "Closed",
+          "value": "The National Park Service lists it as closed on Thanksgiving, Christmas Day and New Year's Day. It can also close for a time in bad weather."
+        },
+        {
+          "label": "Parking",
+          "value": "National Park Service data lists parking for cars and for buses and RVs, along with restrooms."
+        },
+        {
+          "label": "Good to know",
+          "value": "The Park Service warns that GPS can lead drivers up Riceville Road by mistake. From US 70, enter the Parkway, drive north a quarter mile and turn left into the driveway."
+        }
+      ],
+      "address": "Milepost 382 Blue Ridge Parkway, Asheville, NC 28805",
+      "phone": "828-298-7928",
+      "url": "https://southernhighlandguild.org/folk-art-center/",
+      "miles_from_swannanoa_center": 5.7,
+      "minutes_from_swannanoa_center": 10,
+      "helene": "A public radio report from November 2024 said the Parkway section here had reopened after the storm and the center was due to reopen that week."
+    },
+    {
+      "name": "WNC Nature Center",
+      "kind": "wildlife park and zoo",
+      "area": "Asheville",
+      "summary": "A 42-acre wildlife park in Asheville with more than 60 species of animals, among them black bears, river otters, red wolves, cougars and red pandas. The City of Asheville says a project opened in 2026 renovated its farmyard and added nature play areas.",
+      "good_for": [
+        "Children",
+        "Wildlife viewing",
+        "Outdoors without a hike",
+        "Private tours and group events"
+      ],
+      "facts": [
+        {
+          "label": "Tickets",
+          "value": "Tickets are sold online in advance or at the gate by card, and the ticket office does not take cash. The center says children 2 and under are free, tickets stay valid for 90 days, and it gives no refunds or rain checks for weather or animal availability."
+        },
+        {
+          "label": "Closed",
+          "value": "The center opens seven days a week and admits its last visitors one hour before closing. It lists Thanksgiving Day, Christmas Eve, Christmas Day and New Year's Day as closed days."
+        },
+        {
+          "label": "Dogs",
+          "value": "The center lists pets among the items that may not be brought in."
+        },
+        {
+          "label": "Children",
+          "value": "Guests under 16 must be with an adult, and the center says children must be supervised at all times."
+        },
+        {
+          "label": "Large groups",
+          "value": "The center offers private tours and hosts family and corporate gatherings. Student groups of 10 or more must send a reservation request at least two weeks ahead."
+        },
+        {
+          "label": "Parking",
+          "value": "Parking is free, and on busy days overflow parking is at the John B. Lewis Soccer Complex."
+        }
+      ],
+      "address": "75 Gashes Creek Road, Asheville, NC 28805",
+      "phone": "828-259-8080",
+      "url": "https://wildwnc.org/plan-your-visit/",
+      "miles_from_swannanoa_center": 6.4,
+      "minutes_from_swannanoa_center": 11,
+      "helene": "The center says the Gashes Creek Bridge was lost in the storm, so drivers follow Azalea Road to a roundabout and cross a one-way metal bridge with a traffic signal. It warns of heavier traffic while a temporary bridge is built, which it expects to last until about May 2027, and recommends the route along Azalea Road East from Tunnel Road (US 70) to avoid delays."
+    },
+    {
+      "name": "Blue Ridge Parkway Visitor Center",
+      "kind": "Blue Ridge Parkway visitor center",
+      "area": "Asheville",
+      "summary": "The National Park Service visitor center at Milepost 384 of the Blue Ridge Parkway, with exhibits, a film about the Parkway, an information desk and a store. It is a starting point for a scenic drive, and the Haw Creek Valley Overlook is four miles north at Milepost 380.",
+      "good_for": [
+        "A scenic drive",
+        "Leashed dogs",
+        "No entrance fee",
+        "Families with small children"
+      ],
+      "facts": [
+        {
+          "label": "Tickets",
+          "value": "The National Park Service says no entrance pass is required and no fee is charged to drive the Parkway."
+        },
+        {
+          "label": "Season",
+          "value": "The visitor center is open all year, and the Park Service says sections of the road can close for weather or maintenance. When checked in December 2026, the road north of Bull Gap toward Craggy Gardens and Mount Mitchell was closed, mostly for winter weather."
+        },
+        {
+          "label": "Closed",
+          "value": "The visitor center closes on Thanksgiving, Christmas Day and New Year's Day. It can also close for a time in bad weather."
+        },
+        {
+          "label": "Dogs",
+          "value": "The Park Service says dogs and other pets are allowed on the Parkway on a leash no longer than six feet."
+        },
+        {
+          "label": "Children",
+          "value": "A 1.3 mile loop trail starts at the parking lot. The Park Service calls it suitable for families with small children and allows 60 to 90 minutes for it. It says the trail crosses the Parkway road surface on the way back and asks walkers to use extreme caution there."
+        },
+        {
+          "label": "Parking",
+          "value": "National Park Service data lists parking for cars and for buses and RVs, along with restrooms and a picnic table."
+        }
+      ],
+      "address": "195 Hemphill Knob Rd, Asheville, NC 28803",
+      "phone": "828-348-3550",
+      "url": "https://www.nps.gov/blri/planyourvisit/blue-ridge-parkway-visitor-center.htm",
+      "miles_from_swannanoa_center": 7,
+      "minutes_from_swannanoa_center": 12,
+      "helene": "A public radio report said this stretch of the Parkway reopened and the visitor center resumed operations in early November 2024, and the Park Service road status listed no storm closure near Asheville when checked."
+    },
+    {
+      "name": "Asheville Museum of Science",
+      "kind": "hands-on science museum",
+      "area": "Downtown Asheville",
+      "summary": "A science museum on Patton Avenue in downtown Asheville with interactive, hands-on exhibits. The museum says its exhibits are for science lovers of all ages and suit children aged 3 to 12 especially.",
+      "good_for": [
+        "Rainy days",
+        "Children aged 3 to 12",
+        "Weekday group visits"
+      ],
+      "facts": [
+        {
+          "label": "Tickets",
+          "value": "Entry is by timed ticket with a 30 minute arrival window, and the museum says reserving online guarantees admission at busy times. Children 2 and under are free. The museum says tickets cannot be transferred or refunded."
+        },
+        {
+          "label": "Large groups",
+          "value": "The museum gives a discount to groups of at least 10 that book 15 days ahead by email, and it asks for payment in full before the visit by a single payment method. Group visits are booked on weekdays only."
+        },
+        {
+          "label": "Closed",
+          "value": "The museum's current schedule lists Tuesdays as closed and Sundays as open in the afternoon only. It also closes on New Year's Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Thanksgiving Day and Christmas Day, and it closes early on Christmas Eve and New Year's Eve. Its home page lists occasional extra Tuesday openings."
+        },
+        {
+          "label": "Children",
+          "value": "Children 16 and under must come with an adult, and the museum's ticket rules call for one adult for every five children. The museum has space to store strollers and allows same-day re-entry."
+        },
+        {
+          "label": "Dogs",
+          "value": "The museum admits service animals only."
+        },
+        {
+          "label": "Parking",
+          "value": "The museum has no parking of its own. It points visitors to city garages nearby, among them the Rankin Avenue garage within a tenth of a mile."
+        }
+      ],
+      "address": "43 Patton Ave., Asheville, NC 28801",
+      "phone": "828-254-7162",
+      "url": "https://ashevillescience.org/visit/",
+      "miles_from_swannanoa_center": 9.9,
+      "minutes_from_swannanoa_center": 16,
+      "helene": ""
+    },
+    {
+      "name": "Biltmore Estate",
+      "kind": "historic house and estate",
+      "area": "Biltmore Village",
+      "summary": "The Vanderbilt family's historic house on an 8,000-acre estate with gardens, grounds, a farmyard and Antler Hill Village and Winery. Biltmore says the house is a National Historic Landmark.",
+      "good_for": [
+        "A full-day outing",
+        "Leashed dogs on the grounds",
+        "Children",
+        "Group visits by request"
+      ],
+      "facts": [
+        {
+          "label": "Tickets",
+          "value": "A ticket with a reserved entry time is required every day for every guest entering Biltmore House. Biltmore says estate admission also covers the gardens and grounds, Antler Hill Village and Winery, and parking. It says tickets are non-refundable but can be rebooked for a later date by phone at least 48 hours before the visit."
+        },
+        {
+          "label": "Time needed",
+          "value": "Biltmore recommends allowing one and a half to two hours for the self-guided visit to the house. It encourages guests to arrive early on the day of their visit to see the gardens, grounds and shops, and its ticket FAQ talks of planning a full day or longer on the estate."
+        },
+        {
+          "label": "Large groups",
+          "value": "The estate has a group sales office and takes group visit requests through an online form."
+        },
+        {
+          "label": "Dogs",
+          "value": "Biltmore says leashed pets are welcome on the grounds. Only service animals may enter buildings, and Biltmore does not permit pets at Luminere, its outdoor evening light and sound show."
+        },
+        {
+          "label": "Children",
+          "value": "Biltmore's daytime House and Grounds tickets are free for ages 9 and under and discounted for ages 16 and under. Its evening Candlelight tickets and tickets that add an exhibition list a youth discount but no free child admission. The estate lists a playground, a kids' audio guide to the house and a farmyard."
+        },
+        {
+          "label": "Season",
+          "value": "Biltmore says it is open every day and that hours vary daily. On Christmas Day it says estate entry starts in the early afternoon for annual passholders and overnight guests, and in the late afternoon for other guests, who need a Candlelight ticket."
+        },
+        {
+          "label": "Good to know",
+          "value": "The drive time shown above is to the estate entrance on Lodge Street. Biltmore House itself is farther inside the estate, and the drive to it from Swannanoa Sanctuary at Hope Views takes about 30 minutes in all."
+        }
+      ],
+      "address": "1 Lodge Street, Asheville, NC 28803",
+      "phone": "800-411-3812",
+      "url": "https://www.biltmore.com/visit/tickets-pricing/",
+      "miles_from_swannanoa_center": 10,
+      "minutes_from_swannanoa_center": 14,
+      "helene": "Biltmore says it reopened in November 2024, that the house, gardens and winery had little or no storm damage, and that the tulip poplars lining its flooded main entrance were removed and replanted."
+    }
+  ],
+  "also_consider": [
+    {
+      "name": "River Arts District",
+      "kind": "artist studios and galleries",
+      "area": "Asheville",
+      "url": "https://www.riverartsdistrict.com/",
+      "why": "A district of former industrial buildings by the French Broad River in Asheville where artists work in open studios and sell their work. The artists' association says most studios open on weekends and that parking is free. Its building list still marks several buildings as temporarily closed after the 2024 flood."
+    },
+    {
+      "name": "The Adventure Center of Asheville",
+      "kind": "zipline and treetop adventure park",
+      "area": "Asheville",
+      "url": "https://ashevilletreetopsadventurepark.com/",
+      "why": "An outdoor adventure park with a treetop obstacle course, zipline tours and a zipline course built for children. When checked in December 2026 its site showed Friday to Sunday opening. It asks groups of 10 or more to email its group sales office."
+    },
+    {
+      "name": "White Horse Black Mountain",
+      "kind": "live music venue",
+      "area": "Black Mountain",
+      "url": "https://whitehorseblackmountain.org/events/",
+      "why": "A live music venue with concerts, open mic nights and jam sessions. The venue says most events are donate what you can and that shows are general admission with table seating at most of them."
+    },
+    {
+      "name": "Asheville Art Museum",
+      "kind": "art museum",
+      "area": "Downtown Asheville",
+      "url": "https://www.ashevilleart.org/visit/",
+      "why": "A museum of American art of the 20th and 21st centuries on Pack Square, an option for a rainy day downtown. The museum says it is closed Monday and Tuesday, admits children under 6 free and books group tours."
+    },
+    {
+      "name": "LaZoom Comedy Bus Tours",
+      "kind": "comedy bus tours",
+      "area": "Downtown Asheville",
+      "url": "https://fareharbor.com/embeds/book/lazoomtours/?full-items=yes",
+      "why": "The operator's booking page lists a 90 minute city comedy tour for ages 13 and up, a 60 minute tour written for ages 5 to 12, and private tours on a 40 seat bus. The listing gives 76 Biltmore Avenue as the location."
+    },
+    {
+      "name": "Grove Arcade",
+      "kind": "historic shopping arcade",
+      "area": "Downtown Asheville",
+      "url": "https://grovearcade.com/",
+      "why": "An indoor shopping arcade built in 1928 with locally owned shops and an artist market, an option for a wet day."
+    },
+    {
+      "name": "Asheville Pinball Museum",
+      "kind": "pinball and video game arcade",
+      "area": "Downtown Asheville",
+      "url": "https://ashevillepinball.com/",
+      "why": "Pinball machines and classic video games to play for a single entry price. The museum says it takes no reservations, admits 70 players at a time, closes on Tuesdays and does not allow dogs."
+    },
+    {
+      "name": "Round Mountain Creamery",
+      "kind": "goat dairy farm tours",
+      "area": "Black Mountain",
+      "url": "https://www.roundmountaincreamery.com/visit-us.html",
+      "why": "A working goat dairy that gives guided farm tours ending with a cheese tasting, by appointment only and rain or shine. The farm says large groups are welcome and asks parties of more than six to get in touch first."
+    }
+  ],
+  "method": [
+    "Each place was checked on December 13, 2026 against its own website and against dated sources such as the National Park Service, the City of Asheville and local news. A place is on this list only if those sources showed it open to visitors at that time.",
+    "Each fact names where it comes from. Where a place says nothing about a point, the entry leaves it out. No place paid or asked to be listed. Opening days, ticket rules and road conditions change, so check the linked website before you go."
+  ]
+}

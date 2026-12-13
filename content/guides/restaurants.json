@@ -1,0 +1,471 @@
+{
+  "slug": "restaurants",
+  "nav_label": "Restaurants",
+  "title": "10 Restaurants in Swannanoa, Black Mountain and Asheville, NC, with Notes for Large Groups",
+  "h1": "Ten restaurants in Swannanoa, Black Mountain and Asheville",
+  "description": "Ten restaurants within about 20 minutes of Swannanoa, NC, each checked against its own website. Each entry gives the food, what the restaurant says about large groups, reservations, dogs and children, and the drive time.",
+  "card": "Where to eat in Swannanoa, Black Mountain and Asheville, with what each place says about large groups, dogs and children",
+  "intro": [
+    "Ten places to eat near Swannanoa Sanctuary at Hope Views, a vacation rental house in Swannanoa, North Carolina, between Asheville and Black Mountain. The nearest is about 5 minutes from the house by car and the farthest about 20.",
+    "The house sleeps up to 19 guests, so each entry says what the restaurant itself states about large parties and reservations. It also says what the restaurant states about dogs and children, where it states anything."
+  ],
+  "checked": {
+    "date": "2026-12-13",
+    "time": "2026-12-13T02:40:00+00:00",
+    "shown": "December 13, 2026"
+  },
+  "places": [
+    {
+      "name": "Okie Dokies Smokehouse",
+      "kind": "barbecue smokehouse",
+      "area": "Swannanoa",
+      "summary": "Okie Dokies Smokehouse is a barbecue restaurant on US 70 in Swannanoa that cooks its meat in wood-fired smokers. It offers indoor dining, outdoor dining and take-out.",
+      "good_for": [
+        "Barbecue",
+        "Children",
+        "Outdoor dining",
+        "Pick-up orders for 20 or more"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The menu lists pulled pork, chopped brisket, ribs and turkey, with sides such as hushpuppies, collard greens and mac and cheese. It also lists Brunswick stew, fried pickles, a veggie platter and local and domestic beers."
+        },
+        {
+          "label": "Large groups",
+          "value": "The restaurant's catering page offers pick-up orders for 20 or more people, packed in disposable pans and ready to serve. The catering line is 828-778-4748."
+        },
+        {
+          "label": "Closed",
+          "value": "The restaurant's site lists service Wednesday through Saturday, ending in the early evening, so it is closed Sunday, Monday and Tuesday."
+        },
+        {
+          "label": "Children",
+          "value": "The menu lists kids meals of a pulled pork sandwich or chicken littles with one side."
+        }
+      ],
+      "address": "2375 US Hwy 70, Swannanoa, NC 28778",
+      "phone": "828-686-0050",
+      "url": "https://okiedokiesbbq.com/",
+      "miles_from_swannanoa_center": 0.2,
+      "minutes_from_swannanoa_center": 1,
+      "helene": "The restaurant flooded during Helene in September 2024 and reopened in December 2025 with a new kitchen and a porch enclosed for more indoor seating, according to the Valley Echo and WLOS."
+    },
+    {
+      "name": "Blunt Pretzels",
+      "kind": "pretzel bakery and beer garden",
+      "area": "Swannanoa",
+      "summary": "Blunt Pretzels is a bakery in downtown Swannanoa that makes German-style soft pretzels by hand and runs a beer garden with indoor and outdoor seating. The bakery says the space also serves as an arts and event space in the evening.",
+      "good_for": [
+        "Pretzels and sandwiches",
+        "Outdoor seating",
+        "Ping pong",
+        "Renting the space for a group"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The bakery says its pretzels are made with organic flour and are vegan. The posted menu lists pretzels with dips such as beer cheese and mustard, sandwiches on pretzel buns, hot dogs, charcuterie, coffee, beer and wine."
+        },
+        {
+          "label": "Large groups",
+          "value": "The bakery invites groups to rent its space and says it is available for private and public events outside shop hours. Event requests go through a form on its site, by email or by phone."
+        },
+        {
+          "label": "Closed",
+          "value": "The site lists shop hours Tuesday through Saturday, so the shop is closed Sunday and Monday. It shows two different closing times, and the bakery says closing times may vary for events or bad weather."
+        },
+        {
+          "label": "Dogs",
+          "value": "Explore Asheville's listing for the bakery shows outdoor seating and a pet friendly area."
+        },
+        {
+          "label": "Children",
+          "value": "Explore Asheville's listing marks the bakery as kid friendly. The bakery says guests can play ping pong and watch the bakers at work."
+        },
+        {
+          "label": "Parking",
+          "value": "The bakery says downtown Swannanoa has plenty of parking."
+        }
+      ],
+      "address": "120 Alexander Place, Swannanoa, NC 28778",
+      "phone": "828-619-0734",
+      "url": "https://bluntpretzels.com/",
+      "miles_from_swannanoa_center": 0.3,
+      "minutes_from_swannanoa_center": 1,
+      "helene": ""
+    },
+    {
+      "name": "Blue Ridge Biscuit Company",
+      "kind": "breakfast and biscuit restaurant",
+      "area": "Black Mountain",
+      "summary": "Blue Ridge Biscuit Company is a breakfast restaurant on West State Street in Black Mountain that has made biscuits since 2013. Guests can dine in or call in a to-go order.",
+      "good_for": [
+        "Breakfast",
+        "Dogs at outdoor tables",
+        "Gluten-free and vegan substitutions",
+        "Large catering orders"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The menu lists large buttermilk biscuits with eggs, meats and sausage or shiitake gravy, plus waffles and grits. The restaurant says gluten-free biscuits and vegan sausage can be substituted."
+        },
+        {
+          "label": "Large groups",
+          "value": "The restaurant says it can fill large orders of biscuits and pastries for events. Requests go through a form on its site, by email or by phone."
+        },
+        {
+          "label": "Closed",
+          "value": "The restaurant says it is open Wednesday through Sunday, so it is closed Monday and Tuesday."
+        },
+        {
+          "label": "Dogs",
+          "value": "The Visit Black Mountain website says the restaurant has outdoor tables where dogs can join their owners."
+        }
+      ],
+      "address": "601 W State Street Suite 4, Black Mountain, NC 28711",
+      "phone": "828-357-8501",
+      "url": "https://www.blueridgebiscuitcompany.com/",
+      "miles_from_swannanoa_center": 4,
+      "minutes_from_swannanoa_center": 7,
+      "helene": ""
+    },
+    {
+      "name": "My Father's Pizza & Pasta",
+      "kind": "pizza and pasta restaurant",
+      "area": "Black Mountain",
+      "summary": "My Father's Pizza & Pasta is a pizza and pasta restaurant on Cherry Street in downtown Black Mountain that opened in 1990. The restaurant describes its patio as three-season seating with views of downtown and the Seven Sisters mountain range.",
+      "good_for": [
+        "Groups and parties by phone",
+        "Children",
+        "Dogs at outdoor tables",
+        "Pizza and pasta"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The menu lists build-your-own pizzas, stromboli, hot subs, pasta, salads and appetizers. It also lists a gluten-free crust and a vegan cheese."
+        },
+        {
+          "label": "Reservations",
+          "value": "A pop-up notice on the restaurant's site says it is taking reservations and recommends booking ahead. The site has no online booking form. Its booking and party buttons dial the restaurant at 828-669-4944."
+        },
+        {
+          "label": "Large groups",
+          "value": "The restaurant's site has a Groups and Parties section that invites guests to call about space for an event. It also offers catering for parties. The site does not state the largest party it can seat."
+        },
+        {
+          "label": "Closed",
+          "value": "The site lists hours Wednesday through Monday, so it is closed on Tuesday."
+        },
+        {
+          "label": "Dogs",
+          "value": "The Visit Black Mountain website says the restaurant has a few outdoor tables where dogs can join their owners. Explore Asheville's listing shows a pet friendly area. The restaurant describes its patio as three-season seating."
+        },
+        {
+          "label": "Children",
+          "value": "The menu has a kids menu for children aged 12 and under."
+        }
+      ],
+      "address": "110 Cherry Street, Black Mountain, NC 28711",
+      "phone": "828-669-4944",
+      "url": "https://myfatherspizza.com/",
+      "miles_from_swannanoa_center": 4.6,
+      "minutes_from_swannanoa_center": 9,
+      "helene": ""
+    },
+    {
+      "name": "Hell or High Water",
+      "kind": "small plates restaurant and bar",
+      "area": "Black Mountain",
+      "summary": "Hell or High Water is a restaurant and bar from Foothills Farm and Butchery inside the Icehouse building in Black Mountain. It serves small plates and shareable meals with cocktails, wine and beer, and it has a rooftop patio.",
+      "good_for": [
+        "Shareable plates",
+        "Rooftop patio",
+        "Private parties",
+        "Online reservations"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The restaurant describes its menu as small plates and shareable meals made with locally sourced food. Its menu page shows a lunch menu of soup, salads and sandwiches, with small plates, pastas and larger plates in the evening. Drinks include seasonal cocktails, wine, beer and non-alcoholic options."
+        },
+        {
+          "label": "Reservations",
+          "value": "The restaurant's site links to online booking through OpenTable and Toast Tables."
+        },
+        {
+          "label": "Large groups",
+          "value": "The restaurant's private events page offers bookings that range from a small dinner to a buyout of the full room. Requests go through a form on that page. The form lists a 45-seat room, a 56-seat room, an 80-seat rooftop patio and partial group seating in a shared space."
+        },
+        {
+          "label": "Closed",
+          "value": "The site lists hours Wednesday through Sunday, so it is closed Monday and Tuesday."
+        },
+        {
+          "label": "Children",
+          "value": "The restaurant says its rooftop bar and dining area are for guests aged 16 and up. It says families and parties with young diners are welcome in the ground-floor dining room and patio."
+        }
+      ],
+      "address": "128 Broadway Ave., Black Mountain, NC 28711",
+      "phone": "",
+      "url": "https://foothillslocalmeats.com/hell-or-high-water",
+      "miles_from_swannanoa_center": 4.7,
+      "minutes_from_swannanoa_center": 9,
+      "helene": ""
+    },
+    {
+      "name": "Louise's Kitchen",
+      "kind": "counter-service breakfast and lunch restaurant",
+      "area": "Black Mountain",
+      "summary": "Louise's Kitchen is a breakfast and lunch restaurant in an old house on Black Mountain Avenue in Black Mountain. Guests order and pay at the counter, then staff bring the food to the table.",
+      "good_for": [
+        "Breakfast",
+        "Dogs in outdoor seating",
+        "Children",
+        "Vegetarian and vegan options"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The menu lists breakfast all day and lunch Monday through Saturday, with items such as pancakes, French toast, biscuits and gravy and sandwiches. The restaurant says it has a vegan menu on request and vegetarian and gluten-free options, though its kitchen is not gluten-free."
+        },
+        {
+          "label": "Large groups",
+          "value": "The restaurant says it is first come, first served and cannot reserve tables, so groups of six or more may have to split up when it is busy. It says large groups can usually sit near each other and that the space can be booked by phone for private events after closing."
+        },
+        {
+          "label": "Closed",
+          "value": "The site lists hours for every day of the week. A holiday notice on its home page names Thanksgiving and Christmas Day as closed. The same notice, which dates from an earlier winter, shows the restaurant closed for most of January for work on the house, and the site does not say whether that closure repeats each year."
+        },
+        {
+          "label": "Dogs",
+          "value": "The restaurant says leashed pets are welcome in any of its outdoor seating areas."
+        },
+        {
+          "label": "Children",
+          "value": "The restaurant says it has a kids menu."
+        },
+        {
+          "label": "Parking",
+          "value": "The restaurant says there is a small lot behind the building, street parking in front, a gravel lot across the street and a public parking area close by."
+        }
+      ],
+      "address": "115 Black Mountain Ave, Black Mountain, NC 28711",
+      "phone": "828-357-5446",
+      "url": "https://louisesblackmtn.com/",
+      "miles_from_swannanoa_center": 4.7,
+      "minutes_from_swannanoa_center": 9,
+      "helene": ""
+    },
+    {
+      "name": "Foothills Grange",
+      "kind": "burger restaurant with outdoor pavilion",
+      "area": "Black Mountain",
+      "summary": "Foothills Grange is a casual burger and hot dog restaurant from Foothills Farm and Butchery on Broadway Avenue in Black Mountain. It has an outdoor pavilion, picnic tables and a play area for children.",
+      "good_for": [
+        "Large groups",
+        "Children",
+        "Dogs outdoors",
+        "Burgers and hot dogs"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The Foothills site describes the food as smash burgers, hot dogs and other classics. A caption on the restaurant's page lists burgers, hot dogs, sausages, sandwiches, salads, fries and tater tots on the menu."
+        },
+        {
+          "label": "Large groups",
+          "value": "The restaurant takes party requests through a form on its site. It offers a whole picnic table for 6 to 8 people, a larger table for 8 to 12 adults, the pavilion for 24 to 32 or the whole space for up to 200."
+        },
+        {
+          "label": "Reservations",
+          "value": "The restaurant says a party booking covers a two-hour slot with table service and that the price depends on the size of the group. It says staff follow up on each request to finalize it and take a deposit."
+        },
+        {
+          "label": "Closed",
+          "value": "The site lists hours for every day of the week."
+        },
+        {
+          "label": "Dogs",
+          "value": "The Visit Black Mountain website says the outdoor seating area welcomes well-behaved dogs."
+        },
+        {
+          "label": "Children",
+          "value": "The Foothills site describes a family-friendly setting with room for children to run and play. Photo captions on the restaurant's page mention a sandbox, a play area and kids meals."
+        }
+      ],
+      "address": "120 Broadway Ave., Black Mountain, NC 28711",
+      "phone": "828-415-5977",
+      "url": "https://foothillslocalmeats.com/foothills-grange",
+      "miles_from_swannanoa_center": 4.8,
+      "minutes_from_swannanoa_center": 9,
+      "helene": ""
+    },
+    {
+      "name": "Ole's Guacamoles",
+      "kind": "Mexican restaurant",
+      "area": "Black Mountain",
+      "summary": "Ole's Guacamoles is a family-run Mexican restaurant on East State Street in Black Mountain. The restaurant says it is open for dine-in, carry-out and catering.",
+      "good_for": [
+        "Mexican food",
+        "Catering and party planning",
+        "Carry-out",
+        "Outdoor dining"
+      ],
+      "facts": [
+        {
+          "label": "Large groups",
+          "value": "The restaurant offers catering and party planning by phone at 828-707-4752."
+        },
+        {
+          "label": "Closed",
+          "value": "The site lists hours for every day of the week."
+        },
+        {
+          "label": "Good to know",
+          "value": "The Valley Echo reported in December 2025 that the renovated restaurant has indoor and outdoor dining, with a patio beside Flat Creek. The restaurant's site also takes online orders. Its site marks its Asheville branch on South Tunnel Road as temporarily closed."
+        }
+      ],
+      "address": "401 East State St., Black Mountain, NC 28711",
+      "phone": "828-419-5004",
+      "url": "https://www.olesguacamoles.com/black-mountain-nc.html",
+      "miles_from_swannanoa_center": 5,
+      "minutes_from_swannanoa_center": 10,
+      "helene": "The Valley Echo reported that up to four feet of floodwater filled the building during Helene and that the restaurant returned to it in December 2025 after 14 months at a smaller site."
+    },
+    {
+      "name": "Copper Crown",
+      "kind": "neighborhood dinner restaurant",
+      "area": "East Asheville",
+      "summary": "Copper Crown is a dinner restaurant with a full bar in Four Seasons Plaza on Tunnel Road in East Asheville. The restaurant says its menu draws on the American South, Italy and New Orleans.",
+      "good_for": [
+        "Parties of up to 8",
+        "Dogs on the patio",
+        "Children",
+        "Free parking"
+      ],
+      "facts": [
+        {
+          "label": "Reservations",
+          "value": "The restaurant recommends booking through Resy and says walk-in seating is limited. It asks for a card number for parties of 5 to 8 and says a cancellation fee applies."
+        },
+        {
+          "label": "Large groups",
+          "value": "The restaurant says it cannot seat parties larger than 8, even split across tables. It says a buyout of the whole restaurant can be discussed by email."
+        },
+        {
+          "label": "Closed",
+          "value": "The restaurant says it serves dinner seven nights a week. Its holiday notice lists Christmas Eve and Christmas Day as closed."
+        },
+        {
+          "label": "Dogs",
+          "value": "The restaurant says dogs that are friendly and on a leash are welcome on its covered, heated patio. It describes the patio as seasonal and says patio seating depends on the weather."
+        },
+        {
+          "label": "Children",
+          "value": "The menu has a kids section for children 12 and under."
+        },
+        {
+          "label": "Parking",
+          "value": "The restaurant says parking is free in the plaza lot, with overflow parking on the east side of the lot and a covered garage under the building."
+        }
+      ],
+      "address": "1011 Tunnel Road, Suite 100, Asheville, NC 28805",
+      "phone": "828-505-7531",
+      "url": "https://www.coppercrownavl.com/",
+      "miles_from_swannanoa_center": 5.7,
+      "minutes_from_swannanoa_center": 9,
+      "helene": ""
+    },
+    {
+      "name": "White Duck Taco Shop Downtown",
+      "kind": "counter-service taco shop",
+      "area": "Downtown Asheville",
+      "summary": "White Duck Taco Shop is a counter-service taco shop on Biltmore Avenue beside Pack Square in downtown Asheville. Guests order and get a number before taking a table.",
+      "good_for": [
+        "Tacos",
+        "Dogs in the courtyard",
+        "Outdoor seating",
+        "A meal in downtown Asheville"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The chain's menu page lists tacos such as Korean beef bulgogi, Bangkok shrimp, fish and mole roasted duck, along with vegetarian tacos, snacks, sides and a kids menu. It says tacos vary by location and season."
+        },
+        {
+          "label": "Large groups",
+          "value": "The shop asks groups to order and get a number before sitting at a table. It says the courtyard behind the restaurant seats 50."
+        },
+        {
+          "label": "Closed",
+          "value": "The site lists the downtown shop as open daily."
+        },
+        {
+          "label": "Dogs",
+          "value": "The shop says the courtyard behind the restaurant is pet friendly."
+        },
+        {
+          "label": "Parking",
+          "value": "The shop says the Biltmore Avenue parking garage is next door."
+        }
+      ],
+      "address": "12 Biltmore Avenue, Asheville, NC 28801",
+      "phone": "828-232-9191",
+      "url": "https://whiteducktacoshop.com/locations-hours/",
+      "miles_from_swannanoa_center": 9.9,
+      "minutes_from_swannanoa_center": 16,
+      "helene": "The chain's River Arts District shop is marked temporarily closed on its site after Helene damage reported by WLOS, while the downtown shop is open."
+    }
+  ],
+  "also_consider": [
+    {
+      "name": "La Bamba Sazon Latino",
+      "kind": "Mexican restaurant",
+      "area": "Swannanoa",
+      "url": "https://labambasazonlatinonc.com/",
+      "why": "A Mexican restaurant on US 70 in Swannanoa. Its site takes online orders for pickup and delivery and lists hours for every day except Wednesday."
+    },
+    {
+      "name": "Black Mountain Bistro",
+      "kind": "lunch and dinner restaurant",
+      "area": "Black Mountain",
+      "url": "https://www.exploreasheville.com/black-mountain/listing/food-drink/black-mountain-bistro",
+      "why": "Explore Asheville's listing shows a private dining room, a maximum group size of 50, outdoor seating and a pet friendly area. Its Taste of the Towns listing, updated December 2, 2026, says groups of six or more can call ahead to reserve a table. It is at 203 East State Street, phone 828-669-5041."
+    },
+    {
+      "name": "Corner Kitchen",
+      "kind": "brunch and dinner restaurant",
+      "area": "Biltmore Village",
+      "url": "https://thecornerkitchen.com/",
+      "why": "Its site, with a page updated December 7, 2026, shows brunch and dinner daily, a kids menu and a covered patio. Its FAQ says it cannot take reservations for large groups for now, so it suits smaller parties. WLOS reported that it flooded in Helene and reopened in August 2025. It is at 3 Boston Way, phone 828-274-2439."
+    },
+    {
+      "name": "The Bush Farmhouse",
+      "kind": "South African-inspired restaurant",
+      "area": "Black Mountain",
+      "url": "https://bushfarmhouse.com/",
+      "why": "Its site recommends reservations for parties of 6 or more, lists a kids section on the menu and says live music plays most days. The Visit Black Mountain guide of November 9, 2026 mentions a covered patio where dogs are welcome, and its Taste of the Towns listing was updated December 2, 2026. It is at 151 South Ridgeway Avenue, phone 828-357-5367."
+    },
+    {
+      "name": "Veranda Cafe & Gifts",
+      "kind": "lunch cafe and gift shop",
+      "area": "Black Mountain",
+      "url": "https://www.verandacafeandgifts.com/",
+      "why": "A lunch cafe at 119 Cherry Street with dine-in, carryout and a kids menu, according to its site. The Visit Black Mountain guide of November 9, 2026 mentions a back deck where dogs can sit, and its Taste of the Towns listing was updated December 2, 2026. Phone 828-669-8864."
+    },
+    {
+      "name": "Moments Coffee Bar & Eatery",
+      "kind": "coffee bar and breakfast spot",
+      "area": "Swannanoa",
+      "url": "https://swannanoanc.org/directory/restaurant/moments-coffee-bar-eatery/",
+      "why": "The Swannanoa community website's day guide, published October 30, 2026, names it for a full breakfast, with scones and breakfast sandwiches, at 2304 US-70. No website of its own was found, so its opening days are not confirmed here."
+    }
+  ],
+  "method": [
+    "Each restaurant was checked on December 13, 2026 against its own website and against dated local sources, such as the Explore Asheville tourism office and local news. A restaurant is on this list only if a dated source showed it open at that time.",
+    "Each fact names where it comes from. Where a restaurant says nothing about a point, the entry leaves it out. No restaurant paid or asked to be listed. Menus, opening days and rules change, so call the restaurant before you go, above all with a large party."
+  ]
+}

@@ -2456,6 +2456,9 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 .guide-cards--index { margin-top: clamp(1.5rem, 4vw, 2.5rem); }
 .places {
   display: grid;
+  /* One column that may be narrower than its longest word, so a long web address wraps inside its card
+     and cannot push every card past the edge of a small phone */
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--gap);
   margin-top: clamp(2rem, 5vw, 3.5rem);
 }
@@ -2516,6 +2519,8 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   line-height: 1.45;
 }
 .place__facts { margin-top: var(--s-5); }
+.place__facts dd,
+.also-list li { overflow-wrap: anywhere; }
 .place__facts > div:last-child { border-bottom: 0; padding-bottom: 0; }
 .also-list {
   margin: 0;

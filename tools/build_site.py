@@ -139,7 +139,8 @@ def host_of(url):
 
 
 def tel_of(phone):
-    digits = re.sub(r'\D', '', phone)
+    """The number to dial. An extension ('ext. 826') stays in the visible text and is left out of the link."""
+    digits = re.sub(r'\D', '', re.split(r'\b(?:ext|x)\b', phone, flags=re.I)[0])
     return '+1' + digits[-10:] if len(digits) >= 10 else ''
 
 
@@ -637,7 +638,7 @@ if guides:
 {crumbs([('Home', '../'), ('Local guides', '')])}
         <h1 class="page-title">{esc(gindex['h1'])}</h1>
         <span class="gold-rule" aria-hidden="true"></span>
-{paras(gindex['intro'], 'lead')}
+{paras(gindex['intro'] + [summ['drive_sentence']], 'lead')}
         <p class="facts__updated">Checked <time datetime="{checked['date']}">{esc(checked['shown'])}</time>. {esc(gindex['drive_note'])}</p>
       </header>
 
@@ -671,6 +672,7 @@ if guides:
         more = '' if not g.get('also_consider') else f'''
       <section class="facts__block" id="more" aria-labelledby="g-more">
         <h2 class="h2" id="g-more">Also worth a look</h2>
+        <p class="facts__note">{esc(gindex['also_note'])}</p>
         <ul class="also-list">
 ''' + '\n'.join(
             f"          <li><strong>{ext(a['url'], esc(a['name'])) if a.get('url') else esc(a['name'])}</strong>, {esc(a['kind'])}, {esc(a['area'])}. {text(a['why'])}</li>"

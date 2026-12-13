@@ -1,0 +1,479 @@
+{
+  "slug": "hikes",
+  "nav_label": "Hikes and walks",
+  "title": "10 Hikes and Walks near Swannanoa, NC: Black Mountain, Montreat and the Blue Ridge Parkway",
+  "h1": "Ten hikes and walks near Swannanoa, Black Mountain and Asheville",
+  "description": "Ten trails within about 30 minutes of Swannanoa, NC, from flat lake loops to summit hikes. Each entry gives the length, the difficulty, the dog rule, parking and the state of the trail after Hurricane Helene.",
+  "card": "Lake loops, forest trails, summit hikes and a waterfall, with length, difficulty and dog rules",
+  "intro": [
+    "Ten hikes and walks near Swannanoa Sanctuary at Hope Views, a vacation rental house in Swannanoa, North Carolina, between Asheville and Black Mountain. They run from a flat loop around a lake to a full-day climb, and the nearest trailhead is about 10 minutes from the house by car.",
+    "Hurricane Helene damaged many trails in this area in September 2024. Each entry says what the body that manages the trail states about its condition. Trails and the roads to them can close again after storms or in winter weather, so check the linked page on the day of the hike."
+  ],
+  "checked": {
+    "date": "2026-12-13",
+    "time": "2026-12-13T02:40:00+00:00",
+    "shown": "December 13, 2026"
+  },
+  "places": [
+    {
+      "name": "Veterans Park walking trails",
+      "kind": "riverside park walking loop",
+      "area": "Black Mountain",
+      "summary": "Black Mountain Veterans Park is a 27.2 acre town park beside the Swannanoa River with walking trails around its ball fields. The town says the park was badly damaged by Hurricane Helene and is slowly being restored, and that the walking trails, the playground and the picnic pavilion are open.",
+      "good_for": [
+        "Short level walk",
+        "Dogs on leash",
+        "Playground stop for children",
+        "Riverside setting"
+      ],
+      "facts": [
+        {
+          "label": "Distance",
+          "value": "The town's greenways page lists the River Loop Trail at about 0.5 mile, as a loop around the ball diamonds that also passes through the first half of the disc golf course. The town's park page lists the walking trails around the ball fields as open and the front nine holes of the disc golf course as closed."
+        },
+        {
+          "label": "Difficulty",
+          "value": "The town describes the River Loop Trail as unpaved and fairly level."
+        },
+        {
+          "label": "Dogs",
+          "value": "The town requires dogs to stay on a leash at all times on town property and asks owners to clean up after them."
+        },
+        {
+          "label": "Good to know",
+          "value": "The town lists the park hours as sunrise to sunset, or until the field lights go out. It says the Oaks Trail greenway and the front nine holes of the disc golf course are closed."
+        }
+      ],
+      "address": "10 Veterans Park Drive, Black Mountain, NC 28711",
+      "phone": "828-419-9300 ext. 826",
+      "url": "https://www.townofblackmountain.org/2484/Veterans-Park",
+      "miles_from_swannanoa_center": 3.7,
+      "minutes_from_swannanoa_center": 7,
+      "helene": "The town says Hurricane Helene devastated the park in 2024, that it is slowly being restored, and that the Oaks Trail greenway and the front nine holes of the disc golf course are closed."
+    },
+    {
+      "name": "Lake Tomahawk Park loop",
+      "kind": "flat lake loop walk",
+      "area": "Black Mountain",
+      "summary": "A 0.55 mile walking loop around an 8.9 acre lake in a town park in Black Mountain. The town says the path passes a playground, gardens, a picnic pavilion, benches and tennis courts, and that its south end crosses the dam with a view of the Seven Sisters range.",
+      "good_for": [
+        "Strollers and wheelchairs",
+        "Dogs on leash",
+        "Playground stop for children",
+        "Short easy walk",
+        "Mountain view from the dam"
+      ],
+      "facts": [
+        {
+          "label": "Distance",
+          "value": "The Town of Black Mountain lists the loop around the lake at 0.55 mile."
+        },
+        {
+          "label": "Difficulty",
+          "value": "The town's greenways page says strollers and wheelchairs can navigate the crushed granite path with ease. Explore Asheville describes a wide packed gravel surface with a gentle grade."
+        },
+        {
+          "label": "Parking",
+          "value": "Explore Asheville says the park has accessible parking on a paved lot."
+        },
+        {
+          "label": "Dogs",
+          "value": "The town requires dogs to stay on a leash at all times in its parks and asks owners to clean up after them."
+        },
+        {
+          "label": "Restrooms",
+          "value": "The town lists public restrooms among the park's amenities."
+        },
+        {
+          "label": "Good to know",
+          "value": "The town says the loop is not open to bicycles. The park also has a playground, a picnic pavilion, tennis courts and a fishing pier."
+        }
+      ],
+      "address": "401 Laurel Circle Drive, Black Mountain, NC 28711",
+      "phone": "828-419-9300 ext. 826",
+      "url": "https://www.townofblackmountain.org/2474/Lake-Tomahawk-Park",
+      "miles_from_swannanoa_center": 4.7,
+      "minutes_from_swannanoa_center": 9,
+      "helene": ""
+    },
+    {
+      "name": "Mountains-to-Sea Trail from the Folk Art Center",
+      "kind": "forest hike to valley view",
+      "area": "East Asheville",
+      "summary": "This hike follows the Mountains-to-Sea Trail from the Folk Art Center lot at milepost 382 of the Blue Ridge Parkway to Lunch Rocks, which Explore Asheville describes as a large rock outcrop looking west over the Haw Creek valley. The route goes out and back through woods, so a group can turn around at any point.",
+      "good_for": [
+        "Half-day hike",
+        "Dogs on leash",
+        "Valley views",
+        "Craft center at the trailhead"
+      ],
+      "facts": [
+        {
+          "label": "Distance",
+          "value": "Explore Asheville lists the hike to Lunch Rocks as a 4.9 mile round trip, out and back, with about 900 feet of climbing and 2 to 3 hours of walking."
+        },
+        {
+          "label": "Difficulty",
+          "value": "The National Park Service rates the Mountains-to-Sea Trail from the Folk Art Center toward Mount Mitchell as moderate to strenuous. Explore Asheville says the first 0.2 mile is a graveled nature trail with signs about native trees."
+        },
+        {
+          "label": "Trailhead",
+          "value": "Explore Asheville says to park in the Folk Art Center lot and follow the white circle blazes that pass in front of the building."
+        },
+        {
+          "label": "Dogs",
+          "value": "The National Park Service allows dogs on Parkway trails on a leash no longer than six feet."
+        },
+        {
+          "label": "Season",
+          "value": "The Park Service lists the Parkway between US 70 and the Folk Art Center as ungated, which it says means open except in emergencies. Its Road Closures page on nps.gov shows the status on the day."
+        },
+        {
+          "label": "Good to know",
+          "value": "Explore Asheville says there are no trash cans at the rocks and suggests browsing Appalachian crafts inside the Folk Art Center after the hike. The Park Service says the center is open daily except Thanksgiving, Christmas and New Year's Day. Explore Asheville's trail page says the route crosses the Blue Ridge Parkway road on foot 1.1 miles in."
+        }
+      ],
+      "address": "Folk Art Center, 382 Blue Ridge Parkway, Asheville, NC",
+      "phone": "828-298-7928",
+      "url": "https://www.nps.gov/blri/planyourvisit/nc-trails.htm",
+      "miles_from_swannanoa_center": 5.7,
+      "minutes_from_swannanoa_center": 10,
+      "helene": "WLOS reported in June 2026 that volunteers had reopened the Asheville section of the Mountains-to-Sea Trail after Helene, and the National Park Service still asks hikers to watch for storm hazards."
+    },
+    {
+      "name": "Blue Ridge Parkway Visitor Center loop trail",
+      "kind": "short forest loop walk",
+      "area": "East Asheville",
+      "summary": "A loop walk that starts at the far end of the parking lot at the Blue Ridge Parkway Visitor Center, milepost 384, and follows the Mountains-to-Sea Trail on both sides of the Parkway. Kids in Parks runs it as a TRACK Trail with brochure-led activities for children, and the National Park Service says the visitor center has maps, rangers and exhibits.",
+      "good_for": [
+        "Children's activity trail",
+        "Short loop walk",
+        "Dogs on leash",
+        "Restrooms and picnic tables",
+        "Visitor center exhibits"
+      ],
+      "facts": [
+        {
+          "label": "Distance",
+          "value": "The National Park Service lists the trail segment at the visitor center as 1.2 miles in its table of trails and describes the loop as 1.3 miles on its page for the hike. Kids in Parks describes the walk as a 1.5 mile loop."
+        },
+        {
+          "label": "Difficulty",
+          "value": "The Park Service rates it easy to moderate. Kids in Parks rates it easy, on a natural dirt surface that is not wheelchair accessible. The Park Service notes rock steps and narrow stretches, and asks walkers to use extreme caution where the loop crosses the Parkway road."
+        },
+        {
+          "label": "Parking",
+          "value": "Kids in Parks says the trail starts at the far end of the visitor center parking lot and notes one crossing of the Parkway road. The National Park Service charges no entrance fee for the Parkway."
+        },
+        {
+          "label": "Dogs",
+          "value": "Kids in Parks lists leashed pets as allowed, and the Park Service limits leashes to six feet."
+        },
+        {
+          "label": "Restrooms",
+          "value": "Kids in Parks lists restrooms, drinking water and picnic tables at the visitor center."
+        },
+        {
+          "label": "Season",
+          "value": "The Park Service says the visitor center is open year-round except Thanksgiving, Christmas and New Year's Day and may close in bad weather. Its Road Closures page on nps.gov shows whether this part of the Parkway is open on the day."
+        }
+      ],
+      "address": "195 Hemphill Knob Road, Asheville, NC 28803",
+      "phone": "828-348-3550",
+      "url": "https://www.nps.gov/blri/planyourvisit/blue-ridge-parkway-visitor-center.htm",
+      "miles_from_swannanoa_center": 7,
+      "minutes_from_swannanoa_center": 12,
+      "helene": "The National Park Service asks hikers on Parkway trails to use caution because storm damage from Helene may have left hazards that are hard to see."
+    },
+    {
+      "name": "Lookout Trail",
+      "kind": "short steep summit hike",
+      "area": "Montreat",
+      "summary": "A short, steep trail on private land that Montreat Conference Center opens to public hiking, ending at a rock outcrop with views of the Seven Sisters range. Montreat rates it moderate and says it includes some moderate to difficult sections.",
+      "good_for": [
+        "Short hike with a view",
+        "Dogs on leash",
+        "Parties of ten or fewer"
+      ],
+      "facts": [
+        {
+          "label": "Distance",
+          "value": "Montreat's trail map lists the trail at 0.57 mile and about 45 minutes one way. Explore Asheville lists 1.4 miles round trip, out and back, with 623 feet of climbing."
+        },
+        {
+          "label": "Difficulty",
+          "value": "Montreat's trail map rates it moderate and warns of steep, rocky terrain at the top. Explore Asheville describes steep wooden steps and a few rock scrambles near the top."
+        },
+        {
+          "label": "Parking",
+          "value": "Montreat says trailhead parking is limited, towing is enforced and a parking donation is suggested. It says free parking is always available at the Anderson Auditorium lot."
+        },
+        {
+          "label": "Dogs",
+          "value": "Montreat requires pets to be leashed at all times."
+        },
+        {
+          "label": "Restrooms",
+          "value": "Montreat says public toilets are open most days at the Moore Center beside Lake Susan."
+        },
+        {
+          "label": "Good to know",
+          "value": "Montreat does not allow groups larger than ten without prior approval, so a large party should contact the conference center first. Its trail map says public access may be restricted at times for safety or for its own programs. Montreat's hiking page carries a bear notice that asks hikers to keep children within sight and never to feed a bear."
+        }
+      ],
+      "address": "Lookout Trailhead, Lookout Road, Montreat, NC 28757, about 0.5 mile past the four-way stop above Lake Susan",
+      "phone": "828-669-2911",
+      "url": "https://montreat.org/hiking-in-montreat",
+      "miles_from_swannanoa_center": 7.9,
+      "minutes_from_swannanoa_center": 18,
+      "helene": "Montreat says it closed its trails for several weeks after Hurricane Helene and that the terrain on some trails has changed since the storm."
+    },
+    {
+      "name": "Graybeard Trail",
+      "kind": "long summit hike",
+      "area": "Montreat",
+      "summary": "A long trail from the Montreat valley to the top of Graybeard Mountain, which Montreat Conference Center calls the highest point in Montreat. Montreat describes its own guided hike on this route as a full-day, strenuous outing.",
+      "good_for": [
+        "Full-day hike",
+        "Strong hikers",
+        "Dogs on leash",
+        "Parties of ten or fewer"
+      ],
+      "facts": [
+        {
+          "label": "Distance",
+          "value": "Montreat's trail map lists the trail at 4.56 miles and about 4 hours one way. Explore Asheville lists 9.5 miles round trip, out and back, with about 2,400 feet of climbing."
+        },
+        {
+          "label": "Difficulty",
+          "value": "Montreat's trail map rates the trail moderate, and Montreat rates its guided full-day hike to the summit as strenuous. Explore Asheville rates the trail hard."
+        },
+        {
+          "label": "Parking",
+          "value": "Montreat's trail map says parking at this trailhead is extremely limited. Montreat suggests a parking donation and says free parking is always available at the Anderson Auditorium lot."
+        },
+        {
+          "label": "Dogs",
+          "value": "Montreat requires pets to be leashed at all times."
+        },
+        {
+          "label": "Season",
+          "value": "Montreat says some trails cross hunting grounds and asks hikers to wear blaze orange during hunting season."
+        },
+        {
+          "label": "Good to know",
+          "value": "Montreat does not allow groups larger than ten without prior approval. It said in February 2026 that the trail was still being developed after Hurricane Helene and asked hikers to take extra care on bridges, boardwalks and stairs. Montreat's hiking page carries a bear notice that asks hikers to keep children within sight and never to feed a bear."
+        }
+      ],
+      "address": "Graybeard Trailhead, gravel lot at the end of the pavement on Graybeard Trail, Montreat, NC 28757",
+      "phone": "828-669-2911",
+      "url": "https://montreat.org/hiking-in-montreat",
+      "miles_from_swannanoa_center": 8.3,
+      "minutes_from_swannanoa_center": 20,
+      "helene": "Montreat says the storm washed away the bridge at the foot of the trail, that the trail had reopened by late September 2025 and that the bridge was rebuilt in time for summer 2026."
+    },
+    {
+      "name": "Point Lookout Trail",
+      "kind": "paved trail on old highway",
+      "area": "Ridgecrest",
+      "summary": "A paved trail for walkers and cyclists that follows a former stretch of US 70 through Pisgah National Forest between Ridgecrest and Old Fort. Explore Asheville says it passes an overlook above the Royal Gorge about two miles from the Old Fort end and has benches along the way.",
+      "good_for": [
+        "Paved walking",
+        "Cycling",
+        "Dogs on leash",
+        "Walk of any length",
+        "Gorge views"
+      ],
+      "facts": [
+        {
+          "label": "Distance",
+          "value": "The Forest Service calls it a 4 mile paved trail, and McDowell County tourism measures it at 3.62 miles one way. Explore Asheville lists 7.3 miles round trip, and walkers can turn around at any point."
+        },
+        {
+          "label": "Difficulty",
+          "value": "Explore Asheville rates it moderate. McDowell County tourism says the trail rises about 1,000 feet, and TrailLink notes that the Ridgecrest end is the top, so a walk from there goes downhill first."
+        },
+        {
+          "label": "Parking",
+          "value": "McDowell County says parking on the Ridgecrest side is at the Kitsuma Trail lot, 1 mile from the trail's upper gate. Explore Asheville asks visitors not to block the trail gates or park on the private road shoulders beside them. At the Old Fort end, the Forest Service lists its Old Fort Picnic Area for use from April 1 to November 1, and Explore Asheville suggests the McDowell County Visitor Center in Old Fort at other times."
+        },
+        {
+          "label": "Dogs",
+          "value": "Explore Asheville says leashed dogs are welcome."
+        },
+        {
+          "label": "Restrooms",
+          "value": "Explore Asheville says there is no water or restroom on the trail."
+        },
+        {
+          "label": "Good to know",
+          "value": "Explore Asheville lists the trail as open from dawn to dusk and says a short marked section crosses private property. It says hunting is allowed on the surrounding public land and advises wearing orange in season. A TrailLink user review from October 2026 reports broken asphalt and potholes in places. Explore Asheville also warns of an active freight railroad near the top of the trail and tells walkers to stay off the tracks."
+        }
+      ],
+      "address": "TrailLink lists parking at 209 Royal Gorge Road in Ridgecrest, NC. McDowell County places the Ridgecrest parking at the Kitsuma Trail lot, 1 mile from the trail's upper gate. The east end is at the Forest Service gate at the end of Old US 70 W, Old Fort, NC, listed by McDowell County tourism as 2807 Old US 70 W.",
+      "phone": "828-652-2144",
+      "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/trails/point-lookout-trail",
+      "miles_from_swannanoa_center": 8.9,
+      "minutes_from_swannanoa_center": 12,
+      "helene": "Explore Asheville says the trail passes stretches where Hurricane Helene left its mark, and a TrailLink user review from October 2026 reports washed out areas near the shoulders."
+    },
+    {
+      "name": "Rattlesnake Lodge Trail",
+      "kind": "woodland hike to lodge ruins",
+      "area": "Weaverville",
+      "summary": "A wooded trail to the remains of the early 1900s summer retreat of Dr. Chase Ambler, reached from Ox Creek Road or from the Blue Ridge Parkway at milepost 374.4. The National Park Service calls it less traveled than many trails in the area.",
+      "good_for": [
+        "Hike of one to two hours",
+        "Dogs on leash",
+        "Local history",
+        "Quieter trail"
+      ],
+      "facts": [
+        {
+          "label": "Distance",
+          "value": "Explore Asheville lists 3 miles round trip, out and back, from the Ox Creek Road parking area, with about 600 feet of climbing and one to two hours of walking. From the Parkway trailhead the National Park Service describes a steady climb of about half a mile to the lodge site."
+        },
+        {
+          "label": "Difficulty",
+          "value": "Both the National Park Service and Explore Asheville rate it moderate."
+        },
+        {
+          "label": "Trailhead",
+          "value": "Explore Asheville directs hikers to the second parking area on the right, 0.7 mile along Ox Creek Road from the T-intersection near Bull Gap. The Parkway trailhead is a pair of dirt pull-offs at the south end of Tanbark Ridge Tunnel at milepost 374.4."
+        },
+        {
+          "label": "Dogs",
+          "value": "The National Park Service allows pets on a leash no longer than six feet."
+        },
+        {
+          "label": "Restrooms",
+          "value": "The National Park Service says there are no facilities associated with this hike."
+        },
+        {
+          "label": "Season",
+          "value": "The National Park Service lists the hike as open year-round and says winter closures of the Parkway sometimes limit access to the milepost 374.4 trailhead. Its Road Closures page on nps.gov lists that section of the Parkway and the Ox Creek access road on separate lines and shows the status of each on the day."
+        },
+        {
+          "label": "Good to know",
+          "value": "Explore Asheville says the route from Ox Creek Road follows the white circle blazes of the Mountains-to-Sea Trail along an old carriage road. It says a display board at the site shows a map and pictures of the old lodge."
+        }
+      ],
+      "address": "Ox Creek Road parking area, 0.7 mile from the T-intersection near Bull Gap, Weaverville, NC 28787. Parkway trailhead at milepost 374.4, south end of Tanbark Ridge Tunnel.",
+      "phone": "828-348-3400",
+      "url": "https://www.nps.gov/places/rattlesnake-lodge-trailhead.htm",
+      "miles_from_swannanoa_center": 12.8,
+      "minutes_from_swannanoa_center": 22,
+      "helene": "Explore Asheville says the trail has reopened since Hurricane Helene, and the National Park Service asks hikers to use caution because storm damage may have left hazards."
+    },
+    {
+      "name": "Catawba Falls",
+      "kind": "waterfall hike with stairs",
+      "area": "Old Fort",
+      "summary": "A Forest Service trail along the headwaters of the Catawba River to a cascading waterfall, with 580 stairs and a 60 foot observation tower leading on to the upper falls. The Forest Service page for the falls says the whole loop is open and still lists the upper viewing platform and the Wildflower Trail as closed after Hurricane Helene, while Smokies.LIVE reported in September 2026 that the upper platform had been rebuilt.",
+      "good_for": [
+        "Waterfall walk",
+        "Easy trail to the lower falls",
+        "Longer loop with stairs",
+        "Dogs on leash",
+        "Picnic tables"
+      ],
+      "facts": [
+        {
+          "label": "Distance",
+          "value": "The Forest Service lists the full loop at 3.5 miles, returning on the Catawba Falls Ridge Trail. McDowell County tourism says the lower falls are about 1.5 miles from the parking lot along the River Trail."
+        },
+        {
+          "label": "Difficulty",
+          "value": "The Forest Service rates the trail to the lower falls as easy and the climb to the upper falls and back as intermediate, comparing the stairs to a 30 story building. It asks hikers with medical conditions to use caution."
+        },
+        {
+          "label": "Parking",
+          "value": "McDowell County tourism says free parking at the trailhead is limited and that cars parked along Catawba River Road will be towed. It tells visitors to look along that road for posted paid parking when the lot is full."
+        },
+        {
+          "label": "Dogs",
+          "value": "McDowell County tourism says dogs must be on a lead no longer than six feet."
+        },
+        {
+          "label": "Restrooms",
+          "value": "Explore Asheville lists restrooms at the parking lot. The Forest Service lists picnic tables and says there is no drinking water at the site."
+        },
+        {
+          "label": "Good to know",
+          "value": "McDowell County tourism says public access is from dawn to dusk only. The Forest Service asks visitors to take extra care and to follow posted signs and closures."
+        }
+      ],
+      "address": "Catawba Falls parking lot at the end of Catawba River Road, Old Fort, NC, 3 miles from I-40 Exit 73",
+      "phone": "828-652-2144",
+      "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/catawba-falls",
+      "miles_from_swannanoa_center": 17.4,
+      "minutes_from_swannanoa_center": 26,
+      "helene": "The Forest Service page for the falls says the whole loop is open and still lists the upper viewing platform and the Wildflower Trail as closed following Hurricane Helene. Smokies.LIVE reported in September 2026 that the upper platform had been rebuilt, so the signs posted on the trail are the guide to what is open."
+    },
+    {
+      "name": "Old Fort Gateway Trails",
+      "kind": "shared-use forest trail loops",
+      "area": "Old Fort",
+      "summary": "A system of stacked loop trails in Pisgah National Forest off Curtis Creek Road near Old Fort, shared by hikers, mountain bikers and horse riders. The G5 Trail Collective, which helped build the trails with Forest Service support, says the easiest trails were built first and stay close to the parking area.",
+      "good_for": [
+        "Loop hikes of different lengths",
+        "Beginner loop",
+        "Mountain biking",
+        "Horse riding"
+      ],
+      "facts": [
+        {
+          "label": "Distance",
+          "value": "The G5 Trail Collective says the first 14 miles of the Gateway Trails are open, and the Forest Service said in May 2025 that 20 of a planned 42 miles in the wider Old Fort trail project were open. The Forest Service describes the Catawba View Trail there as a 1.5 mile loop."
+        },
+        {
+          "label": "Difficulty",
+          "value": "The G5 Trail Collective says the first trails built are the easiest in the system. The Forest Service calls the Catawba View Trail a beginner trail for hiking and mountain biking."
+        },
+        {
+          "label": "Trailhead",
+          "value": "McDowell County tourism lists the trail system at 1471 Curtis Creek Road, Old Fort."
+        },
+        {
+          "label": "Parking",
+          "value": "The G5 Trail Collective describes an alternate Gateway parking lot just before the original entrance, with an alternate crossing of Curtis Creek while the original bridge is replaced. The Forest Service said in May 2025 that the bridge before the trailhead was out and that users had to rock-hop or ford the creek."
+        },
+        {
+          "label": "Restrooms",
+          "value": "McDowell County tourism lists outdoor toilets and bear-safe trash cans at the parking area, in a listing that carries no date. The Forest Service said in May 2025 that the original Gateway Trailhead was awaiting reconstruction after the storm, and neither it nor the G5 Trail Collective says whether toilets are available at the alternate lot."
+        },
+        {
+          "label": "Good to know",
+          "value": "The trails are shared with mountain bikes and horses. The Forest Service still lists portions of the Meadows Loop Trail as closed after Helene."
+        }
+      ],
+      "address": "1471 Curtis Creek Road, Old Fort, NC",
+      "phone": "828-652-2144",
+      "url": "https://www.g5trailcollective.org/gateway-trails",
+      "miles_from_swannanoa_center": 19.2,
+      "minutes_from_swannanoa_center": 25,
+      "helene": "The Forest Service says flooding and landslides damaged the Gateway Trailhead, and it still lists portions of the Meadows Loop Trail as closed."
+    }
+  ],
+  "also_consider": [
+    {
+      "name": "Lower Piney Trail",
+      "kind": "easy forest walk",
+      "area": "Montreat",
+      "url": "https://montreat.org/beginners-guide-to-hiking",
+      "why": "Montreat Conference Center suggests it as an easier choice than Lookout Trail, and its trail map rates it easy at 1.18 miles and about 45 minutes one way. Montreat's rule on groups larger than ten applies here too."
+    },
+    {
+      "name": "River Walk Park and dog park",
+      "kind": "riverside park with dog park",
+      "area": "Black Mountain",
+      "url": "https://www.townofblackmountain.org/2482/River-walk-Park",
+      "why": "The Town of Black Mountain says this 2 acre park has a fenced dog park, the only place on town property where dogs may be off leash, and a half mile walking trail along the Swannanoa River. The town's page asks visitors to avoid construction areas."
+    }
+  ],
+  "method": [
+    "Each trail was checked on December 13, 2026 against the page of the body that manages it, such as the National Park Service, the US Forest Service, the Town of Black Mountain or Montreat Conference Center, and against dated local sources. A trail is on this list only if those sources showed it open at that time.",
+    "Lengths and difficulty ratings are quoted from the named source and can differ between sources. Pets are welcome at the house, so each entry gives the dog rule where one is stated. Montreat Conference Center does not allow groups larger than ten on its trails without prior approval."
+  ],
+  "address_label": "Location"
+}

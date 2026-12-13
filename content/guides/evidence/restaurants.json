@@ -1,0 +1,481 @@
+{
+  "about": "Where each line of the guide comes from. One research agent wrote each place from live sources and a second one checked it. This file is not published. The page is built from ../restaurants.json only.",
+  "checked": {
+    "date": "2026-12-13",
+    "time": "2026-12-13T02:40:00+00:00",
+    "shown": "December 13, 2026"
+  },
+  "places": [
+    {
+      "name": "Okie Dokies Smokehouse",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "Blue Ridge Public Radio reported that state and federal officials held a news conference at the restaurant on November 23, 2026 and that it reopened last year after Helene flooding. 828newsNOW reported the same event. The restaurant's own menu page was last modified on June 18, 2026.",
+      "unknowns": [
+        "Whether the restaurant takes reservations or seats a party of 10 to 19 together",
+        "Whether dogs are allowed at the outdoor tables",
+        "Parking details",
+        "The Swannanoa community directory entry, last modified June 27, 2026, still says temporarily closed, which conflicts with the November 2026 news reports"
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open. Blue Ridge Public Radio (published 2026-11-23) reports a news conference held at the restaurant that Monday and says it reopened last year. 828newsNOW (2026-11-23) quotes the owner on being able to reopen. Its own site, read 2026-12-13, offers indoor dining, outdoor dining and take-out, Wednesday through Saturday (home page last modified 2026-05-06, menu 2026-06-18).",
+        "sources": [
+          "https://okiedokiesbbq.com/",
+          "https://okiedokiesbbq.com/menu/",
+          "https://okiedokiesbbq.com/catering/",
+          "https://okiedokiesbbq.com/wp-json/wp/v2/pages?per_page=30&_fields=slug,modified,link,date",
+          "https://www.bpr.org/helene-recovery/2026-11-23/six-wnc-communities-share-37-8-million-in-helene-grants-to-restore-commercial-districts",
+          "https://828newsnow.com/news/228822-gov-stein-sen-budd-sen-elect-cooper-announce-nearly-38m-coming-to-wnc/",
+          "https://www.thevalleyecho.com/all-news/okie-dokies-gets-ready-to-fire-up-the-smoker-for-some-swannanoa-swine-dining",
+          "https://wlos.com/news/local/okie-dokies-smokehouse-reopens-swannanoa-14-months-hurricane-helene-flood-damage-floodwaters-storm-recovery-barbecue-bbq-us70-community-restaurant",
+          "https://swannanoanc.org/directory/restaurant/okie-dokies-smokehouse/"
+        ]
+      }
+    },
+    {
+      "name": "Blunt Pretzels",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The bakery's home page today carries a banner for holiday pretzel wreath orders with pickup until December 24, and its shop data shows that product was added on December 12, 2026. The Taste of the Towns listing for the bakery was updated on December 4, 2026.",
+      "unknowns": [
+        "The bakery's dog policy in its own words",
+        "Whether there is a kids menu",
+        "How many people the beer garden seats and whether 19 can sit together without renting the space",
+        "Whether the weekly evening events described on its contact page still run",
+        "The site shows two different sets of shop hours, both Tuesday through Saturday"
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Its shop data shows the holiday wreath product created on 2026-12-12, and the home page today carries the banner for wreath pickup until December 24. Its Taste of the Towns page (last modified 2026-12-04) lists it for the January 2027 Restaurant Week. Explore Asheville's listing shows Now Open.",
+        "sources": [
+          "https://bluntpretzels.com/",
+          "https://bluntpretzels.com/pages/menu",
+          "https://cdn.shopify.com/s/files/1/0368/3935/8523/files/IMG_9980.jpg?v=1778183692&width=1400",
+          "https://bluntpretzels.com/pages/contact-us",
+          "https://bluntpretzels.com/pages/catering-1",
+          "https://bluntpretzels.com/pages/blunt-pretzels-shop",
+          "https://bluntpretzels.com/products/blunt-pretzel-wreath.json",
+          "https://tasteofthetowns.com/restaurant-list/blunt-pretzels/",
+          "https://tasteofthetowns.com/restaurant-list-swannanoa/",
+          "https://tasteofthetowns.com/page-sitemap.xml",
+          "https://www.exploreasheville.com/swannanoa/listing/food-drink/blunt-pretzels",
+          "https://swannanoanc.org/a-day-in-swannanoa/"
+        ]
+      }
+    },
+    {
+      "name": "La Bamba Sazon Latino",
+      "on_the_page": false,
+      "confidence": "moderate",
+      "open_evidence": "The Taste of the Towns listing for the restaurant was updated on December 4, 2026. The Swannanoa community website's day guide, published October 30, 2026 and modified November 11, 2026, also names it. Its own site shows weekly hours and a 2026 copyright line.",
+      "unknowns": [
+        "Seating capacity and whether a party of 10 to 19 can be seated",
+        "Reservations",
+        "Dogs and outdoor seating",
+        "Kids menu",
+        "Parking",
+        "Any Helene impact",
+        "Older sources, including a 828newsNOW story of May 2026 and OpenStreetMap, call it La Bamba Burrito Express"
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Its Taste of the Towns page (last modified 2026-12-04) says it is preparing a special for the January 2027 Restaurant Week. The Swannanoa community site's day guide (published 2026-10-30, modified 2026-11-11) names it at 2298 US-70. Its own site, read 2026-12-13, shows weekly hours, online ordering for pickup and delivery and a 2026 copyright line.",
+        "sources": [
+          "https://labambasazonlatinonc.com/",
+          "https://labambasazonlatinonc.com/la-bamba-sazon-latino/locations/",
+          "https://tasteofthetowns.com/restaurant-list/la-bamba-sazon-latino/",
+          "https://tasteofthetowns.com/restaurant-list-swannanoa/",
+          "https://tasteofthetowns.com/page-sitemap.xml",
+          "https://swannanoanc.org/a-day-in-swannanoa/",
+          "https://swannanoanc.org/directory/restaurant/la-bamba-sazon-latino/"
+        ]
+      }
+    },
+    {
+      "name": "Blue Ridge Biscuit Company",
+      "on_the_page": true,
+      "confidence": "moderate",
+      "open_evidence": "The restaurant's own site data shows content last modified on December 7, 2026. The Visit Black Mountain dog-friendly guide, published November 9, 2026, names its outdoor tables, and Explore Asheville's Black Mountain itinerary, last updated October 13, 2026, also names it.",
+      "unknowns": [
+        "Whether it takes reservations or can seat 10 to 19 together",
+        "The restaurant's own statement on dogs",
+        "A kids menu. The menu shows only kids juice and milk",
+        "Parking",
+        "Whether the outdoor tables are available in winter"
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. The Visit Black Mountain dog guide published on 2026-11-09 names its outdoor tables. Its own sitemap shows a shop item changed on 2026-12-07. Explore Asheville's Black Mountain itinerary (last updated 10/13/2026) names it for breakfast. Its home page, read 2026-12-13, says it is open Wednesday through Sunday for dine-in and call-in to-go orders.",
+        "sources": [
+          "https://www.blueridgebiscuitcompany.com/",
+          "https://www.blueridgebiscuitcompany.com/menu",
+          "https://www.blueridgebiscuitcompany.com/catering",
+          "https://www.blueridgebiscuitcompany.com/our-story",
+          "https://www.blueridgebiscuitcompany.com/sitemap.xml",
+          "https://visitblackmountainnc.org/dog-friendly-black-mountain-nc-where-to-eat-drink-walk-and-stay-with-your-pup/",
+          "https://www.exploreasheville.com/article/five-days-black-mountain-itinerary"
+        ]
+      }
+    },
+    {
+      "name": "My Father's Pizza & Pasta",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "Explore Asheville's listing shows the restaurant as open and was updated on December 1, 2026. An Explore Asheville article on Black Mountain, last updated December 11, 2026, names it, and its Taste of the Towns listing was updated on December 6, 2026.",
+      "unknowns": [
+        "The largest party the restaurant will seat or reserve for",
+        "How online reservations work. The site says it takes them, but the button dials the restaurant",
+        "The restaurant's own dog policy. Only a customer review on its site mentions pets on the patio",
+        "Parking"
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open. Explore Asheville's listing shows Now Open and was last changed on 2026-12-02 UTC. Explore Asheville's Black Mountain article (last updated 12/11/2026) names it. Its Taste of the Towns page (last modified 2026-12-06) lists it for the January 2027 Restaurant Week. The Visit Black Mountain dog guide (2026-11-09) names its outdoor tables.",
+        "sources": [
+          "https://myfatherspizza.com/",
+          "https://myfatherspizza.com/black-mountain-my-fathers-pizza-about",
+          "https://myfatherspizza.com/black-mountain-my-fathers-pizza-food-menu",
+          "https://www.exploreasheville.com/black-mountain/listing/food-drink/my-fathers-pizza-and-pasta",
+          "https://www.exploreasheville.com/article/10-things-to-do-black-mountain-spring",
+          "https://www.exploreasheville.com/article/best-patio-dining-asheville",
+          "https://tasteofthetowns.com/restaurant-list/my-fathers-pizza/",
+          "https://tasteofthetowns.com/page-sitemap.xml",
+          "https://visitblackmountainnc.org/dog-friendly-black-mountain-nc-where-to-eat-drink-walk-and-stay-with-your-pup/",
+          "https://www.thevalleyecho.com/all-news/black-mountain-gets-back-to-business"
+        ]
+      }
+    },
+    {
+      "name": "Hell or High Water",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "An Explore Asheville article on Black Mountain, last updated December 11, 2026, names the restaurant among places to eat. Its page on the Foothills site was last modified on December 8, 2026, and its Taste of the Towns listing was updated on December 2, 2026.",
+      "unknowns": [
+        "A phone number. None is shown on its own pages",
+        "The largest party that can book online without a private event",
+        "Whether dogs are allowed on the ground-floor patio",
+        "A kids menu",
+        "Parking"
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open. Explore Asheville's Black Mountain article (last updated 12/11/2026) names it. Visit Black Mountain's Holly Jolly weekend guide (modified 2026-12-04) suggests a cocktail on its rooftop. Its page on the Foothills site was last modified on 2026-12-08 and shows hours Wednesday through Sunday. Its Taste of the Towns page (last modified 2026-12-02) lists it for the January 2027 Restaurant Week.",
+        "sources": [
+          "https://foothillslocalmeats.com/hell-or-high-water",
+          "https://foothillslocalmeats.com/ppe-hhw",
+          "https://foothillslocalmeats.com/hhw-food-menu",
+          "https://foothillslocalmeats.com/contact-us",
+          "https://foothillslocalmeats.com/sitemap.xml",
+          "https://www.exploreasheville.com/article/10-things-to-do-black-mountain-spring",
+          "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc",
+          "https://www.exploreasheville.com/black-mountain/listing/food-drink/hell-or-high-water",
+          "https://tasteofthetowns.com/restaurant-list/hell-or-high-water/",
+          "https://tasteofthetowns.com/page-sitemap.xml",
+          "https://visitblackmountainnc.org/holly-jolly-weekend-in-black-mountain-2026-edition/"
+        ]
+      }
+    },
+    {
+      "name": "Louise's Kitchen",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "Explore Asheville's holiday dining list, last updated December 2, 2026, names the restaurant as open on Christmas Eve, New Year's Eve and New Year's Day. The Visit Black Mountain dog-friendly guide, published November 9, 2026, also names it.",
+      "unknowns": [
+        "Whether the policies on the information page, last modified in July 2018, still apply in full",
+        "Whether the restaurant will close for part of January 2027",
+        "The year the house was built. The restaurant says 1904 and Explore Asheville says 1907",
+        "The holiday notice on the home page dates from last winter and shows a closure for most of January 2026"
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open. Explore Asheville's holiday dining list (last updated 12/02/2026) names it as open on Christmas Eve, New Year's Eve and New Year's Day. Explore Asheville's Black Mountain article (last updated 12/11/2026) and the Visit Black Mountain dog guide (2026-11-09) also name it. Its home page, read 2026-12-13, lists hours for every day.",
+        "sources": [
+          "https://louisesblackmtn.com/",
+          "https://louisesblackmtn.com/information",
+          "https://louisesblackmtn.com/events",
+          "https://louisesblackmtn.com/sitemap.xml",
+          "https://www.exploreasheville.com/article/asheville-restaurants-open-christmas-and-new-years",
+          "https://www.exploreasheville.com/black-mountain/listing/food-drink/louises-kitchen",
+          "https://www.exploreasheville.com/article/five-days-black-mountain-itinerary",
+          "https://www.exploreasheville.com/article/10-things-to-do-black-mountain-spring",
+          "https://visitblackmountainnc.org/dog-friendly-black-mountain-nc-where-to-eat-drink-walk-and-stay-with-your-pup/"
+        ]
+      }
+    },
+    {
+      "name": "Foothills Grange",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The Foothills sitemap shows the restaurant's page was last modified on December 8, 2026, and its Taste of the Towns listing was updated on December 2, 2026. The Visit Black Mountain dog-friendly guide, published November 9, 2026, also names it.",
+      "unknowns": [
+        "The deposit amount and any minimum spend for a party booking",
+        "Whether the pavilion is heated or enclosed in winter",
+        "The restaurant's own dog policy",
+        "Which phone number is current. Its own site shows 828-415-5977 and Explore Asheville's listing shows 828-357-8499",
+        "Parking"
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Its page on the Foothills site was last modified on 2026-12-08 and lists hours for every day, with a live online ordering link. Its Taste of the Towns page (last modified 2026-12-02) lists it for the January 2027 Restaurant Week. The Visit Black Mountain dog guide (2026-11-09) names its outdoor seating.",
+        "sources": [
+          "https://foothillslocalmeats.com/foothills-grange",
+          "https://foothillslocalmeats.com/grange-book-tables",
+          "https://foothillslocalmeats.com/foothills-grange-food",
+          "https://foothillslocalmeats.com/",
+          "https://foothillslocalmeats.com/sitemap.xml",
+          "https://tasteofthetowns.com/restaurant-list/foothills-grange/",
+          "https://tasteofthetowns.com/page-sitemap.xml",
+          "https://visitblackmountainnc.org/dog-friendly-black-mountain-nc-where-to-eat-drink-walk-and-stay-with-your-pup/",
+          "https://www.exploreasheville.com/black-mountain/listing/food-drink/foothills-grange"
+        ]
+      }
+    },
+    {
+      "name": "Ole's Guacamoles",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The restaurant's sitemap shows its Black Mountain page was republished on December 8, 2026, and its Taste of the Towns listing was updated on December 6, 2026. Explore Asheville's listing shows it as open.",
+      "unknowns": [
+        "Which phone number is current. Its own page shows 828-419-5004 and two listings show 828-669-0550",
+        "Whether it takes reservations and how a party of 10 to 19 should book a table",
+        "Dogs on the patio",
+        "Kids menu",
+        "Parking"
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Its site was republished on 2026-12-08 and the Black Mountain page lists hours for every day. Its Taste of the Towns page (last modified 2026-12-06) lists it for the January 2027 Restaurant Week. Explore Asheville's listing shows Now Open. The Valley Echo reported its return to 401 East State Street in December 2025.",
+        "sources": [
+          "https://www.olesguacamoles.com/black-mountain-nc.html",
+          "https://www.olesguacamoles.com/",
+          "https://www.olesguacamoles.com/about.html",
+          "https://www.olesguacamoles.com/sitemap.xml",
+          "https://tasteofthetowns.com/restaurant-list/oles-guacamoles/",
+          "https://tasteofthetowns.com/page-sitemap.xml",
+          "https://www.exploreasheville.com/black-mountain/listing/food-drink/oles-guacamoles",
+          "https://www.thevalleyecho.com/all-news/oles-guacamoles-celebrates-long-awaited-homecoming"
+        ]
+      }
+    },
+    {
+      "name": "Copper Crown",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The restaurant's home page today shows its holiday hours for Christmas and New Year, and its sitemap shows its pages were last modified on December 9, 2026. Explore Asheville's holiday dining list, last updated December 2, 2026, names it as open on New Year's Eve and New Year's Day.",
+      "unknowns": [
+        "Whether the patio is open to dogs in winter. The restaurant says patio reservations open as the forecast allows",
+        "Any Helene impact. Nothing was found"
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open. Its home page, read 2026-12-13, shows holiday hours for Christmas and New Year and says patio seating is open, and its sitemap shows every page last modified on 2026-12-09. Explore Asheville's holiday dining list (last updated 12/02/2026) names it as open on New Year's Eve and New Year's Day.",
+        "sources": [
+          "https://www.coppercrownavl.com/",
+          "https://www.coppercrownavl.com/about-copper-crown-restaurant",
+          "https://www.coppercrownavl.com/menu",
+          "https://www.coppercrownavl.com/east-asheville-restaurant",
+          "https://www.coppercrownavl.com/contact-copper-crown",
+          "https://www.coppercrownavl.com/pages-sitemap.xml",
+          "https://www.exploreasheville.com/article/asheville-restaurants-open-christmas-and-new-years",
+          "https://www.exploreasheville.com/asheville/listing/food-drink/copper-crown"
+        ]
+      }
+    },
+    {
+      "name": "White Duck Taco Shop Downtown",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "Explore Asheville's holiday dining list, last updated December 2, 2026, names White Duck Taco as open on Christmas Eve and New Year's Eve and links its downtown listing. An Explore Asheville brunch article, last updated November 11, 2026, says the downtown shop serves daily.",
+      "unknowns": [
+        "Reservations. None are mentioned, and guests order at the counter",
+        "Kids menu",
+        "Whether the courtyard is open in winter"
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open. Explore Asheville's holiday dining list (last updated 12/02/2026) names White Duck Taco as open on Christmas Eve and New Year's Eve. Explore Asheville's brunch article (last updated 11/11/2026) says it serves tacos daily at its downtown Biltmore Avenue shop. The chain's locations page, read 2026-12-13, lists the downtown shop with daily hours and marks only the River Arts District and Charlotte shops as temporarily closed.",
+        "sources": [
+          "https://whiteducktacoshop.com/locations-hours/",
+          "https://whiteducktacoshop.com/",
+          "https://whiteducktacoshop.com/menu/",
+          "https://whiteducktacoshop.com/wp-json/wp/v2/pages?per_page=30&_fields=slug,modified,link,date",
+          "https://www.exploreasheville.com/article/asheville-restaurants-open-christmas-and-new-years",
+          "https://www.exploreasheville.com/article/where-to-eat-brunch-asheville",
+          "https://www.exploreasheville.com/asheville/listing/food-drink/white-duck-taco-shop-downtown",
+          "https://wlos.com/news/local/morning-structure-fire-at-old-white-duck-taco-off-riverside-drive-backs-up-traffic-hurricane-helene-tropical-storm-damage-temporarily-closed-repairs"
+        ]
+      }
+    }
+  ],
+  "left_out": [
+    {
+      "name": "Daymakers Slider Bar",
+      "reason": "Already listed in the breweries and bars guide."
+    },
+    {
+      "name": "Creekside Taphouse",
+      "reason": "Already listed in the breweries and bars guide."
+    },
+    {
+      "name": "12 Bones Smokehouse South",
+      "reason": "It is about 15 miles and 24 minutes away in Arden, south of Asheville, outside the area this guide covers."
+    },
+    {
+      "name": "Bev's Steak",
+      "reason": "Explore Asheville's listing, updated October 23, 2026, shows this fine dining steakhouse at 117 Cherry Street as open. No website of its own was opened and nothing was found on large groups, children or dogs, so it was not listed."
+    },
+    {
+      "name": "The Breakfast Shoppe",
+      "reason": "The only source opened was a Swannanoa community directory entry dated June 27, 2026. No dated sign shows it operating now."
+    },
+    {
+      "name": "Athens Grille or Athens Pizza",
+      "reason": "Sources conflict on its name and address. A directory entry dated June 27, 2026 says it will reopen soon in a new location, a community news page says it reopened as Athens Grille at 2345 US 70, and a guide of October 30, 2026 lists Athens Pizza at 11 Patton Cove Road."
+    },
+    {
+      "name": "The Trailhead Restaurant",
+      "reason": "Dated guides name it, but the only web presence found is a Facebook page that could not be read."
+    },
+    {
+      "name": "East Village Grille",
+      "reason": "Its site is live, but nothing dated in the last 60 days was found to show it is open now."
+    },
+    {
+      "name": "Ole's Guacamoles Asheville",
+      "reason": "The restaurant's own site marks its South Tunnel Road location as temporarily closed."
+    },
+    {
+      "name": "White Duck Taco Shop River Arts District",
+      "reason": "The chain's own site marks this location as temporarily closed and under construction."
+    },
+    {
+      "name": "Terra Nova Beer Co. Swannanoa taproom",
+      "reason": "The research of 2026-11-28 reported it closed. It was not re-checked today."
+    },
+    {
+      "name": "Milton's Cuisine and Cocktails",
+      "reason": "The research of 2026-11-28 reported it as likely closed. It was not re-checked today."
+    },
+    {
+      "name": "Coach House",
+      "reason": "The research of 2026-11-28 cited a news report that it was still closed after Helene. It was not re-checked today."
+    }
+  ],
+  "owner_should_confirm": [
+    "Okie Dokies Smokehouse, 828-686-0050: ask whether it seats a party of 10 to 19 together, whether dogs may sit at the outdoor tables and whether it still serves Wednesday through Saturday only.",
+    "Blunt Pretzels, 828-619-0734: ask which hours the beer garden keeps, whether dogs are allowed, whether the weekly evening events on its contact page still run and what renting the space for 19 involves.",
+    "Good Company Pizza, 828-581-0132: confirm it is open now, ask when it reopened after Helene, whether it can hold tables for 10 to 19 and whether its street number is 2334 or 2336.",
+    "La Bamba Sazon Latino, 828-675-7050: ask how many people it seats, whether it has outdoor tables that allow dogs and whether it has a kids menu.",
+    "Blue Ridge Biscuit Company, 828-357-8501: ask whether it can seat 10 to 19 together and whether the outdoor tables for dogs are set out in winter.",
+    "My Father's Pizza & Pasta, 828-669-4944: ask the largest party it will reserve for, how its online reservations work and whether dogs are allowed on the patio.",
+    "Hell or High Water, no phone number found on its own pages: ask through its site what the largest table is without a private booking and whether dogs are allowed on the ground-floor patio.",
+    "Louise's Kitchen, 828-357-5446: ask whether the policies on its information page, last changed in 2018, still apply and whether it will close for part of January 2027 as it did in January 2026.",
+    "Foothills Grange, 828-415-5977: ask the deposit for a pavilion booking, whether the pavilion is usable in winter and what its own dog policy is. Explore Asheville's listing shows a different number, 828-357-8499.",
+    "Ole's Guacamoles, 828-419-5004 on its own page and 828-669-0550 on two listings: ask which number is current, how a party of 10 to 19 should book and whether dogs are allowed on the patio.",
+    "Copper Crown, 828-505-7531: ask whether the covered patio is open to dogs in winter. The restaurant says it does not seat parties larger than 8.",
+    "White Duck Taco Shop Downtown, 828-232-9191: ask whether the courtyard is open in winter and whether it offers anything for children."
+  ],
+  "editor_changes": {
+    "edits": {
+      "Blunt Pretzels": {
+        "fact_replace": {
+          "Large groups": [
+            "by email at events@bluntpretzels.com or by phone",
+            "by email or by phone"
+          ],
+          "Closed": [
+            "The bakery says closing times may vary for events or bad weather.",
+            "It shows two different closing times, and the bakery says closing times may vary for events or bad weather."
+          ]
+        }
+      },
+      "Okie Dokies Smokehouse": {
+        "fact_replace": {
+          "Closed": [
+            "lists service Wednesday through Saturday, so",
+            "lists service Wednesday through Saturday, ending in the early evening, so"
+          ]
+        }
+      },
+      "Foothills Grange": {
+        "fact_replace": {
+          "Large groups": [
+            "a whole picnic table for 6 to 8 people, the pavilion",
+            "a whole picnic table for 6 to 8 people, a larger table for 8 to 12 adults, the pavilion"
+          ],
+          "Reservations": [
+            "covers a two-hour slot with table service.",
+            "covers a two-hour slot with table service and that the price depends on the size of the group."
+          ]
+        }
+      },
+      "Ole's Guacamoles": {
+        "fact_append": {
+          "Good to know": "Its site marks its Asheville branch on South Tunnel Road as temporarily closed."
+        }
+      }
+    },
+    "moved_to_also_worth_a_look": [
+      {
+        "name": "La Bamba Sazon Latino",
+        "why": "A Mexican restaurant on US 70 in Swannanoa. Its site takes online orders for pickup and delivery and lists hours for every day except Wednesday."
+      }
+    ],
+    "left_off": [],
+    "also_edits": {
+      "Black Mountain Bistro": {
+        "why": "Explore Asheville's listing shows a private dining room, a maximum group size of 50, outdoor seating and a pet friendly area. Its Taste of the Towns listing, updated December 2, 2026, says groups of six or more can call ahead to reserve a table. It is at 203 East State Street, phone 828-669-5041."
+      },
+      "Corner Kitchen": {
+        "why": "Its site, with a page updated December 7, 2026, shows brunch and dinner daily, a kids menu and a covered patio. Its FAQ says it cannot take reservations for large groups for now, so it suits smaller parties. WLOS reported that it flooded in Helene and reopened in August 2025. It is at 3 Boston Way, phone 828-274-2439."
+      },
+      "Moments Coffee Bar & Eatery": {
+        "why": "The Swannanoa community website's day guide, published October 30, 2026, names it for a full breakfast, with scones and breakfast sandwiches, at 2304 US-70. No website of its own was found, so its opening days are not confirmed here."
+      }
+    },
+    "also_left_off": []
+  },
+  "writer_notes": [
+    "All twelve entries were re-opened from live sources on 2026-12-12 US Eastern time. The last few fetches fell just after midnight UTC, so server logs may show 2026-12-13.",
+    "Good Company Pizza has the weakest open evidence. The newest dated item that names it is Explore Asheville's itinerary updated October 13, 2026, which is 60 days old, and its own site was last modified August 28, 2026. No contrary sign was found, but a phone call should confirm it before it goes on the page.",
+    "Good Company Pizza's site says it reopened in December 2025, while the Valley Echo reported in April 2025 that it had already reopened the previous December. The page text therefore gives no reopening year.",
+    "Good Company Pizza's drive figure was re-measured today from the map pin on its own site as 0.4 miles and 1 minute. This replaces the 0.1 mile estimate in the input file.",
+    "La Bamba Sazon Latino is new since the input file. Its address was geocoded with OpenStreetMap Nominatim and routed with the public OSRM router, giving 0.6 miles and 1 minute. Its own site is thin, so the entry has little detail. Older sources call it La Bamba Burrito Express.",
+    "Drive figures for the other ten places were reused from the input file. Okie Dokies Smokehouse and Blunt Pretzels were re-routed today as a check and matched.",
+    "Hell or High Water and Louise's Kitchen are both 4.7 miles away. Hell or High Water is listed first because its route is a few metres shorter.",
+    "The Swannanoa community directory entry for Okie Dokies Smokehouse, last modified June 27, 2026, still says it is temporarily closed. Blue Ridge Public Radio and 828newsNOW reports of November 23, 2026 show it open.",
+    "Ole's Guacamoles shows 828-419-5004 on its own Black Mountain page, while the Explore Asheville and Taste of the Towns listings show 828-669-0550.",
+    "Foothills Grange shows 828-415-5977 on its own site and on Taste of the Towns, while Explore Asheville's listing shows 828-357-8499.",
+    "Louise's Kitchen's information page, the source of its group, dog, parking and reservation policies, was last modified in July 2018. The holiday notice on its home page dates from last winter and includes a closure for most of January 2026, so a January 2027 closure is possible.",
+    "Dog and child facts for several places come from Explore Asheville listings or the Visit Black Mountain dog-friendly guide of November 9, 2026, not from the restaurants themselves. Each such fact names its source.",
+    "Explore Asheville is the Buncombe County tourism board. Visit Black Mountain, the Swannanoa community website and Taste of the Towns are privately run local tourism sites, not official bodies.",
+    "Could not be opened: blackmountainbistro.com, Toast ordering pages, mountainx.com and buncombenc.gov refused automated requests with a 403 error, and stuhelmfoodfan.com returned a 429 error. Yelp and Facebook could not be read and Instagram was not tried. The state inspection portal returned no Buncombe County records.",
+    "The ten nearest verified places are all in Swannanoa and Black Mountain, so the two Asheville entries sit in spare positions 11 and 12. Copper Crown is the nearest Asheville option but says it does not seat parties larger than 8.",
+    "Places with a stated route for a large party are Foothills Grange, by picnic table or pavilion request, Hell or High Water, by private event inquiry, Blunt Pretzels, by renting the space, and My Father's Pizza & Pasta, by phone. White Duck Taco Shop says its courtyard seats 50. Louise's Kitchen says groups of six or more may have to split up, and Copper Crown says it does not seat more than 8. The rest mention catering only or say nothing about large parties."
+  ],
+  "checker_missed": [
+    "Good Company Pizza: no current sign of trading was found (newest is an Explore Asheville article last updated 10/13/2026). Someone should phone 828-581-0132 before it goes on the page. Source: https://www.exploreasheville.com/article/five-days-black-mountain-itinerary and https://www.goodcompanypizza.com/sitemap.xml",
+    "Louise's Kitchen closed for most of January last winter (January 5 to 28, 2026) for work on the house, according to the notice still on its home page. The site does not say whether it will close again in January 2027. Explore Asheville's holiday list has it open on New Year's Day 2027. A January visitor should check first. Source: https://louisesblackmtn.com/",
+    "My Father's Pizza & Pasta: the restaurant calls its patio three-season seating, and dogs are only welcome at the outdoor tables, so a winter guest with a dog should call first. The site has no online booking despite a notice about online reservations, so tables and parties are arranged by phone. Sources: https://myfatherspizza.com/black-mountain-my-fathers-pizza-about and https://myfatherspizza.com/",
+    "Copper Crown: patio seating is weather permitting, by call ahead or walk-in, and dogs are only allowed on the patio. Sources: https://www.coppercrownavl.com/ and https://www.coppercrownavl.com/about-copper-crown-restaurant",
+    "Hell or High Water: the private events form lists the spaces and sizes a group can ask for (a 45-seat room, a 56-seat room, both rooms for 101, an 80-seat rooftop patio, or partial group seating in a shared space). Lunch and evening menus differ. Sources: https://foothillslocalmeats.com/ppe-hhw and https://foothillslocalmeats.com/hhw-food-menu",
+    "Foothills Grange: the party request form also offers a larger picnic table for 8 to 12 adults, and the page says booking prices depend on group size. Source: https://foothillslocalmeats.com/grange-book-tables",
+    "Okie Dokies Smokehouse: its site lists service ending in the early evening, so it does not suit a late dinner. The guide gives closed days only. Source: https://okiedokiesbbq.com/",
+    "Blunt Pretzels: the bakery's site shows two different sets of shop hours (footer and pickup box) and Explore Asheville shows a third. All agree on Tuesday through Saturday but not on the closing time, so an evening visit should be checked first. Sources: https://bluntpretzels.com/pages/contact-us and https://www.exploreasheville.com/swannanoa/listing/food-drink/blunt-pretzels",
+    "Ole's Guacamoles: its home page marks the Asheville branch at 90 S Tunnel Road as temporarily closed, and the Valley Echo reported in December 2025 that the branch was permanently closed with a new one planned on Sweeten Creek Road. A guest looking for Ole's in east Asheville will not find it open. Sources: https://www.olesguacamoles.com/ and https://www.thevalleyecho.com/all-news/oles-guacamoles-celebrates-long-awaited-homecoming"
+  ],
+  "checker_notes": [
+    "All pages were read on 2026-12-13 UTC (the evening of December 12 in North Carolina). Summary of verdicts: 5 ok (Blunt Pretzels, La Bamba, Blue Ridge Biscuit, Foothills Grange, Ole's), 6 fix (Okie Dokies, My Father's, Hell or High Water, Louise's, Copper Crown, White Duck), 1 unverified (Good Company Pizza, on open status only).",
+    "Could not open: the OpenTable page for Hell or High Water (no response) and its Toast Tables page (bot challenge). The links exist on the restaurant's page, but the largest party that can book online is unknown.",
+    "County inspection lookup (public.cdpehs.com, Buncombe): the search form accepted my queries but returned zero rows every time, on five attempts. No inspection dates were obtained for any place.",
+    "Blocked or empty: web.archive.org (egress policy), mountainx.com and restaurantji.com (403), DuckDuckGo (bot challenge), Bing (script shell with no results), the Google Maps place page for Good Company Pizza (no readable data).",
+    "The ordering apps for Ole's Guacamoles and La Bamba need JavaScript. I read La Bamba's featured items from its ordering landing page, but no full menu for either place.",
+    "Ole's Guacamoles phone: its own page shows 828-419-5004, which matches the entry. Explore Asheville's listing and the Taste of the Towns page both show 828-669-0550. I could not tell which is current. The entry follows the restaurant's own site, as the task asks.",
+    "Okie Dokies: the Swannanoa community directory page (last modified 2026-06-27) still says closed temporarily due to the hurricane. The November 2026 news reports and the restaurant's own site contradict it, so I treated it as stale.",
+    "Good Company Pizza: its story page says it reopened in December 2025, while the Valley Echo reported in April 2025 that it had reopened the previous December. The entry gives no date, which is the safe choice.",
+    "Taste of the Towns (tasteofthetowns.com) is the sign-up directory for a Restaurant Week on January 10 to 17, 2027 in Black Mountain, Swannanoa and Old Fort. A page there means the restaurant signed up, which is why I counted it as a current sign of trading. It is a one-off event and should not go on the guide page.",
+    "Writing rules: I scanned every summary, good_for phrase, fact and helene line in the 12 entries, and all of my corrected text. No em dashes, semicolons, exclamation marks, dollar amounts, clock times, praise words or first person. The only wording fault found is the White Duck food sentence. Road figures are all plausible.",
+    "Useful for later checks: Squarespace form blocks can be read from the page source, which is how the Hell or High Water room sizes and the Foothills Grange seating options were found. Explore Asheville listing pages carry amenities and a Now Open flag in their page data."
+  ]
+}
