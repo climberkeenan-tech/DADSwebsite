@@ -1,0 +1,250 @@
+{
+ "restaurants": {
+  "slug": "restaurants",
+  "nav_label": "Restaurants",
+  "title": "{n} Restaurants in Swannanoa, Black Mountain and Asheville, NC, with Notes for Large Groups",
+  "h1": "{N} restaurants in Swannanoa, Black Mountain and Asheville",
+  "description": "{N} restaurants within about {max} minutes of Swannanoa, NC, each checked against its own website. Each entry gives the food, what the restaurant says about large groups, reservations, dogs and children, and the drive time.",
+  "card": "Where to eat in Swannanoa, Black Mountain and Asheville, with what each place says about large groups, dogs and children",
+  "intro": [
+   "{N} places to eat near Swannanoa Sanctuary at Hope Views, a vacation rental house in Swannanoa, North Carolina, between Asheville and Black Mountain. The nearest is about {min} minutes from the house by car and the farthest about {max}.",
+   "The house sleeps up to 19 guests, so each entry says what the restaurant itself states about large parties and reservations. It also says what the restaurant states about dogs and children, where it states anything."
+  ],
+  "method": [
+   "Each restaurant was checked on {shown} against its own website and against dated local sources, such as the Explore Asheville tourism office and local news. A restaurant is on this list only if a dated source showed it open at that time.",
+   "Each fact names where it comes from. Where a restaurant says nothing about a point, the entry leaves it out. No restaurant paid or asked to be listed. Menus, opening days and rules change, so call the restaurant before you go, above all with a large party."
+  ],
+  "drop": [],
+  "spare": [
+   {
+    "name": "La Bamba Sazon Latino",
+    "why": "A Mexican restaurant on US 70 in Swannanoa. Its site takes online orders for pickup and delivery and lists hours for every day except Wednesday."
+   }
+  ],
+  "also_drop": [],
+  "also_edits": {
+   "Black Mountain Bistro": {
+    "why": "Explore Asheville's listing shows a private dining room, a maximum group size of 50, outdoor seating and a pet friendly area. Its Taste of the Towns listing, updated December 2, 2026, says groups of six or more can call ahead to reserve a table. It is at 203 East State Street, phone 828-669-5041."
+   },
+   "Corner Kitchen": {
+    "why": "Its site, with a page updated December 7, 2026, shows brunch and dinner daily, a kids menu and a covered patio. Its FAQ says it cannot take reservations for large groups for now, so it suits smaller parties. WLOS reported that it flooded in Helene and reopened in August 2025. It is at 3 Boston Way, phone 828-274-2439."
+   },
+   "Moments Coffee Bar & Eatery": {
+    "why": "The Swannanoa community website's day guide, published October 30, 2026, names it for a full breakfast, with scones and breakfast sandwiches, at 2304 US-70. No website of its own was found, so its opening days are not confirmed here."
+   }
+  },
+  "also": [],
+  "edits": {
+   "Blunt Pretzels": {
+    "fact_replace": {
+     "Large groups": [
+      "by email at events@bluntpretzels.com or by phone",
+      "by email or by phone"
+     ],
+     "Closed": [
+      "The bakery says closing times may vary for events or bad weather.",
+      "It shows two different closing times, and the bakery says closing times may vary for events or bad weather."
+     ]
+    }
+   },
+   "Okie Dokies Smokehouse": {
+    "fact_replace": {
+     "Closed": [
+      "lists service Wednesday through Saturday, so",
+      "lists service Wednesday through Saturday, ending in the early evening, so"
+     ]
+    }
+   },
+   "Foothills Grange": {
+    "fact_replace": {
+     "Large groups": [
+      "a whole picnic table for 6 to 8 people, the pavilion",
+      "a whole picnic table for 6 to 8 people, a larger table for 8 to 12 adults, the pavilion"
+     ],
+     "Reservations": [
+      "covers a two-hour slot with table service.",
+      "covers a two-hour slot with table service and that the price depends on the size of the group."
+     ]
+    }
+   },
+   "Ole's Guacamoles": {
+    "fact_append": {
+     "Good to know": "Its site marks its Asheville branch on South Tunnel Road as temporarily closed."
+    }
+   }
+  },
+  "short": "restaurants"
+ },
+ "hikes": {
+  "slug": "hikes",
+  "nav_label": "Hikes and walks",
+  "title": "{n} Hikes and Walks near Swannanoa, NC: Black Mountain, Montreat and the Blue Ridge Parkway",
+  "h1": "{N} hikes and walks near Swannanoa, Black Mountain and Asheville",
+  "description": "{N} trails within about {max} minutes of Swannanoa, NC, from flat lake loops to summit hikes. Each entry gives the length, the difficulty, the dog rule, parking and the state of the trail after Hurricane Helene.",
+  "card": "Lake loops, forest trails, summit hikes and a waterfall, with length, difficulty and dog rules",
+  "address_label": "Location",
+  "intro": [
+   "{N} hikes and walks near Swannanoa Sanctuary at Hope Views, a vacation rental house in Swannanoa, North Carolina, between Asheville and Black Mountain. They run from a flat loop around a lake to a full-day climb, and the nearest trailhead is about {min} minutes from the house by car.",
+   "Hurricane Helene damaged many trails in this area in September 2024. Each entry says what the body that manages the trail states about its condition. Trails and the roads to them can close again after storms or in winter weather, so check the linked page on the day of the hike."
+  ],
+  "method": [
+   "Each trail was checked on {shown} against the page of the body that manages it, such as the National Park Service, the US Forest Service, the Town of Black Mountain or Montreat Conference Center, and against dated local sources. A trail is on this list only if those sources showed it open at that time.",
+   "Lengths and difficulty ratings are quoted from the named source and can differ between sources. Pets are welcome at the house, so each entry gives the dog rule where one is stated. Montreat Conference Center does not allow groups larger than ten on its trails without prior approval."
+  ],
+  "drop": [],
+  "spare": [],
+  "also_drop": [],
+  "also_edits": {},
+  "also": [],
+  "edits": {
+   "Blue Ridge Parkway Visitor Center loop trail": {
+    "fact_set": {
+     "Distance": "The National Park Service lists the trail segment at the visitor center as 1.2 miles in its table of trails and describes the loop as 1.3 miles on its page for the hike. Kids in Parks describes the walk as a 1.5 mile loop."
+    },
+    "fact_append": {
+     "Difficulty": "The Park Service notes rock steps and narrow stretches, and asks walkers to use extreme caution where the loop crosses the Parkway road."
+    }
+   },
+   "Point Lookout Trail": {
+    "fact_append": {
+     "Good to know": "Explore Asheville also warns of an active freight railroad near the top of the trail and tells walkers to stay off the tracks."
+    }
+   },
+   "Mountains-to-Sea Trail from the Folk Art Center": {
+    "fact_append": {
+     "Good to know": "Explore Asheville's trail page says the route crosses the Blue Ridge Parkway road on foot 1.1 miles in."
+    }
+   },
+   "Lookout Trail": {
+    "fact_append": {
+     "Good to know": "Montreat's hiking page carries a bear notice that asks hikers to keep children within sight and never to feed a bear."
+    }
+   },
+   "Graybeard Trail": {
+    "fact_append": {
+     "Good to know": "Montreat's hiking page carries a bear notice that asks hikers to keep children within sight and never to feed a bear."
+    }
+   }
+  },
+  "short": "hikes"
+ },
+ "things-to-do": {
+  "slug": "things-to-do",
+  "nav_label": "Things to do",
+  "title": "{n} Things to Do near Swannanoa, NC: Black Mountain, Asheville and the Blue Ridge Parkway",
+  "h1": "{N} things to do near Swannanoa, Black Mountain and Asheville",
+  "description": "{N} things to do within about {max} minutes of Swannanoa, NC, indoors and out, from a local history museum and a wildlife park to the Blue Ridge Parkway and Biltmore Estate. Each entry gives tickets, closed days, group booking and the rules for dogs and children.",
+  "card": "Museums, craft galleries, a wildlife park, the Blue Ridge Parkway and Biltmore Estate, with tickets, closed days and group booking",
+  "intro": [
+   "{N} things to do near Swannanoa Sanctuary at Hope Views, a vacation rental house in Swannanoa, North Carolina, between Asheville and Black Mountain. The nearest is about {min} minutes from the house by car and the farthest about {max}.",
+   "The list mixes indoor places for a wet day with outdoor ones. Each entry says what the place itself states about tickets, closed days, large groups, dogs and children, where it states anything. {Others} have their own guides."
+  ],
+  "method": [
+   "Each place was checked on {shown} against its own website and against dated sources such as the National Park Service, the City of Asheville and local news. A place is on this list only if those sources showed it open to visitors at that time.",
+   "Each fact names where it comes from. Where a place says nothing about a point, the entry leaves it out. No place paid or asked to be listed. Opening days, ticket rules and road conditions change, so check the linked website before you go."
+  ],
+  "drop": [],
+  "spare": [
+   {
+    "name": "River Arts District",
+    "why": "A district of former industrial buildings by the French Broad River in Asheville where artists work in open studios and sell their work. The artists' association says most studios open on weekends and that parking is free. Its building list still marks several buildings as temporarily closed after the 2024 flood."
+   },
+   {
+    "name": "The Adventure Center of Asheville",
+    "why": "An outdoor adventure park with a treetop obstacle course, zipline tours and a zipline course built for children. When checked in December 2026 its site showed Friday to Sunday opening. It asks groups of 10 or more to email its group sales office."
+   }
+  ],
+  "also_drop": [],
+  "also_edits": {},
+  "also": [],
+  "edits": {
+   "Downtown Black Mountain": {
+    "phone": ""
+   },
+   "Biltmore Estate": {
+    "fact_add": [
+     {
+      "label": "Good to know",
+      "value": "The drive time shown above is to the estate entrance on Lodge Street. Biltmore House itself is farther inside the estate, and the drive to it from Swannanoa Sanctuary at Hope Views takes about 30 minutes in all."
+     }
+    ]
+   },
+   "Grovemont Park": {
+    "fact_replace": {
+     "Large groups": [
+      "with a larger group or for an extended time.",
+      "with a larger group or for an extended time, and that the park does not host large events for outside groups."
+     ],
+     "Good to know": [
+      "The park is open from dawn until dusk.",
+      "The park is open from dawn until dusk, and its rules do not allow alcohol."
+     ]
+    }
+   }
+  },
+  "short": "things to do"
+ },
+ "breweries": {
+  "slug": "breweries",
+  "nav_label": "Breweries and bars",
+  "title": "{n} Breweries, Taprooms and Bars near Swannanoa, NC: Black Mountain and Asheville",
+  "h1": "{N} breweries, taprooms and bars near Swannanoa, Black Mountain and Asheville",
+  "description": "{N} breweries, taprooms and bars within about {max} minutes of Swannanoa, NC. Each entry gives the food on offer, what the place says about large groups, dogs and children, and its closed days.",
+  "card": "Breweries, taprooms and neighborhood bars near Swannanoa, Black Mountain and Asheville, with food, group space, dogs and children",
+  "intro": [
+   "{N} breweries, taprooms and bars near Swannanoa Sanctuary at Hope Views, a vacation rental house in Swannanoa, North Carolina, between Asheville and Black Mountain. The nearest is about {min} minutes from the house by car and the farthest about {max}.",
+   "The house sleeps up to 19 guests and pets are welcome, so each entry says what the place itself states about large groups, dogs and children, and whether food is served. Rideshare is scarce in the area, so plan the drive back before you go."
+  ],
+  "method": [
+   "Each place was checked on {shown} against its own website, the Explore Asheville tourism office and dated local news. A place is on this list only if a dated source showed it open at that time.",
+   "Each fact names where it comes from. Where a place says nothing about a point, the entry leaves it out. No place paid or asked to be listed. Taproom hours, food trucks and event nights change from week to week, so check the place's own website before you go."
+  ],
+  "drop": [],
+  "spare": [
+   {
+    "name": "Highland Brewing Company",
+    "why": "Explore Asheville describes it as the first craft brewery to open in Asheville since Prohibition, on a 40-acre campus in East Asheville with live music, sand volleyball, disc golf and trails. Explore Asheville lists the brewery as group friendly and kid friendly, with free parking, and says Oscar's Pizza has opened next to the taproom. A regional dog guide updated in July 2026 said the brewery planned to allow dogs only in its outdoor areas once its pizza kitchen opened. It is at 12 Old Charlotte Highway, phone 828-299-3370."
+   },
+   {
+    "name": "Urban Orchard Cider Company",
+    "why": "A family-owned cidery with a taproom in the South Slope district of downtown Asheville. The cidery says well-behaved dogs are allowed inside because it has no kitchen, and that its taproom can be rented for groups of 20 to 200 guests. Its home page, edited in November 2026, lists opening hours for all seven days. It is at 24 Buxton Avenue, phone 828-505-7243."
+   }
+  ],
+  "also_drop": [],
+  "also_edits": {},
+  "also": [],
+  "edits": {
+   "Wicked Weed Brewing Brew Pub": {
+    "fact_append": {
+     "Good to know": "The tours page says closed-toed shoes are required and pets may not join a tour."
+    }
+   },
+   "Pisgah Brewing Company": {
+    "fact_append": {
+     "Closed": "The brewery posts its taproom hours one week at a time at the top of its home page."
+    }
+   },
+   "Daymakers Slider Bar": {
+    "helene": "Daymakers opened in July 2026 in a Beacon Village building where an earlier taproom was cleaned and rebuilt after Helene flooded the area, according to Explore Asheville and The Valley Echo.",
+    "fact_replace": {
+     "Good to know": [
+      "The county tourism board lists a free weekly bluegrass jam",
+      "Explore Asheville lists a free weekly bluegrass jam"
+     ]
+    }
+   },
+   "Creekside Taphouse": {
+    "fact_replace": {
+     "Large groups": [
+      "The county tourism board lists it as group friendly.",
+      "Explore Asheville lists it as group friendly."
+     ]
+    }
+   },
+   "French Broad River Brewery": {
+    "helene": "The brewery was flooded by Helene and reopened at the same address in late April 2025, according to Explore Asheville and 828 News Now."
+   }
+  },
+  "short": "breweries"
+ }
+}
