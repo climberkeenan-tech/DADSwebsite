@@ -555,6 +555,16 @@ html:not(.js) .menu-toggle { display: none; }
   html:not(.js) { scroll-padding-top: 5.5rem; }
   html:not(.js) main > section[id] { scroll-margin-top: 0; }
   html:not(.js) .site-nav__meta { display: none; }
+  /* The Questions section has no top padding of its own, so under the two-row bar it needs a margin */
+  html:not(.js) main > section.faq { scroll-margin-top: 3rem; }
+  /* Pages without a menu (fact sheet, guides, the 404 page) load no script: they keep the one-row bar */
+  html.plain .site-header { height: var(--header-h); }
+  html.plain .site-header__bar {
+    flex-wrap: nowrap;
+    height: 100%;
+    padding-top: 0;
+  }
+  html.plain { scroll-padding-top: calc(var(--header-h) + .75rem); }
 }
 @media (min-width: 30em) and (max-width: 74.99em) {
   .menu-toggle__label { display: inline; }
@@ -1721,6 +1731,14 @@ main > section.faq { scroll-margin-top: var(--s-5); }
   text-underline-offset: .3em;
 }
 .book__alt a:hover { color: var(--gold-light); }
+.book__price a {
+  padding: .5rem 0;
+  color: var(--ivory);
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .3em;
+}
+.book__price a:hover { color: var(--gold-light); }
 .book__figure {
   position: relative;
   aspect-ratio: 3 / 2;
@@ -2216,7 +2234,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   margin: 0;
   padding-left: 1.1em;
 }
-.facts__text li + li { margin-top: .3rem; }
+.facts__text li + li { margin-top: .5rem; }
 .facts__text .btn { margin-block: var(--s-4); }
 @media (min-width: 44em) {
   .fact-list > div { grid-template-columns: minmax(9rem, 13rem) minmax(0, 1fr); }
@@ -2245,6 +2263,20 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   justify-content: center;
   margin-top: var(--s-5);
 }
+/* This link is long: on a narrow phone it wraps as centred text, with the arrow after the last word */
+.glance__more .text-link {
+  display: inline-block;
+  min-height: 0;
+  padding: .75rem 0;
+  line-height: 1.9;
+  text-align: center;
+  text-wrap: balance;
+}
+.glance__more .text-link svg {
+  display: inline-block;
+  vertical-align: -.2em;
+  margin-left: .5em;
+}
 
 /* Booking text: how pricing works sits under the first line */
 .book__text > p + p { margin-top: var(--s-4); }
@@ -2263,6 +2295,11 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   padding: 0;
   list-style: none;
 }
+.crumbs a {
+  display: inline-block;
+  padding: .625rem 0;
+  margin: -.625rem 0;
+}
 .crumbs li + li::before {
   content: "/";
   margin-right: .6em;
@@ -2280,8 +2317,13 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 }
 .facts__jump a {
   display: inline-block;
-  padding: .5rem 0;
+  padding: .625rem 0;
 }
+/* links inside text get a taller tap area, as on the homepage */
+.facts__text a:not(.btn),
+.facts__qa a,
+.facts__note a,
+.facts__updated a { padding: .5rem 0; }
 .facts__qa > div {
   padding: 1rem 0;
   border-bottom: 1px solid var(--rule);
@@ -2296,7 +2338,6 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   line-height: 1.3;
 }
 .facts__qa p { max-width: 40em; }
-.facts__block[id] { scroll-margin-top: calc(var(--header-h) + var(--s-4)); }
 
 /* ---------- The page for an address that does not exist ---------- */
 .lost {

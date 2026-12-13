@@ -351,7 +351,7 @@ def header(home_href, root):
 def page_top(title, description, url, up, ld_obj):
     """Everything from the doctype to the site header, the same on every plain page. 'up' leads to the site root."""
     return f'''<!doctype html>
-<html lang="en-US">
+<html lang="en-US" class="plain">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -495,7 +495,7 @@ facts = page_top(seo['facts_title'], seo['facts_description'], FACTS_URL, '../',
 
 # ---------------------------------------------------------------- 404
 lost = f'''<!doctype html>
-<html lang="en-US">
+<html lang="en-US" class="plain">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
