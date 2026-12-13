@@ -114,7 +114,8 @@ for page in pages:
             check(on(page, r['name']) and on(page, r['beds']), f'{page}: bedroom missing: {r["name"]}')
     a = kit['property']['address']
     check(a['street'] in text[page] and a['zip'] in text[page], f'{page}: the address is missing')
-    check('4.94 out of 5 from 48 reviews on Airbnb' in text[page], f'{page}: the rating sentence is missing')
+    check(f"{kit['rating']['score']} out of 5 from {kit['rating']['count']} reviews on Airbnb" in text[page] and f"Rating as of {kit['rating']['as_of']}" in text[page], f'{page}: the rating sentence or its date is missing')
+    check(not re.search(r'from (?!%d\b)\d+ reviews' % kit['rating']['count'], text[page]) and not re.search(r'all (?!%d\b)\d+ reviews' % kit['rating']['count'], text[page], re.I), f'{page}: a review count differs from the fact file')
     check(f'href="{kit["links"]["book_direct"]}"' in pages[page], f'{page}: no plain link to the booking page')
     check(f'href="{kit["links"]["quote"]}"' in pages[page], f'{page}: no plain link to the page that shows the quote')
     check(kit['updated']['shown'] in text[page] and f'datetime="{kit["updated"]["date"]}"' in pages[page], f'{page}: no Last updated date')

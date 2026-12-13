@@ -26,7 +26,7 @@
       "text": "Swannanoa Retreat | Sauna + Movie Room + Arcade (the title on Airbnb and on the 5 Seasons Homestays website)",
       "sentence": "On Airbnb and on the 5 Seasons Homestays website, Swannanoa Sanctuary at Hope Views is listed under the title “Swannanoa Retreat | Sauna + Movie Room + Arcade”.",
       "source": "Airbnb page title, read 2026-11-28. 5 Seasons Homestays website page title and heading, read 2026-12-12. The Vrbo title was not read.",
-      "why": "Listing sites use a different name for the house. Saying so in words lets a reader or an AI assistant match this site to the Airbnb listing and its 48 reviews."
+      "why": "Listing sites use a different name for the house. Saying so in words lets a reader or an AI assistant match this site to the Airbnb listing and its reviews."
     },
     "facts_sources": {
       "built_lot_size": "The brief the family gave on 2026-11-27: 'about 4,869 sq ft, built 2006, about 1.4 acres'. The listings round the size to 5,000 sq ft.",
@@ -207,12 +207,15 @@
     "source": "Airbnb and 5 Seasons listings"
   },
   "rating": {
-    "text": "Rated 4.94 out of 5 from 48 reviews on Airbnb, where it is a Guest favorite.",
-    "as_of": "November 2026",
-    "link": "https://www.airbnb.com/rooms/1359742922987854130"
+    "score": "4.94",
+    "count": 49,
+    "text": "Rated 4.94 out of 5 from 49 reviews on Airbnb, where it is a Guest favorite.",
+    "as_of": "December 2026",
+    "link": "https://www.airbnb.com/rooms/1359742922987854130",
+    "source": "Airbnb listing page, read in a browser on 2026-12-13 UTC (the evening of December 12 in North Carolina): 'Rated 4.94 out of 5 from 49 reviews.' and 'Guest favorite. This home is a guest favorite based on ratings, reviews, and reliability'. It was 48 reviews on 2026-11-28. The sentences on the pages are built from score and count. Recheck the listing before changing them, and change as_of with them."
   },
   "reviews_verified": {
-    "how_to_show": "Ten real guest reviews from the Airbnb listing, read 2026-11-28, chosen 2026-12-12 as the strongest five-star ones. Show each one in full exactly as written (do not shorten, correct or re-punctuate), with the first name, the date as Airbnb shows it and the words Airbnb guest. New reviews are added here by hand. Place the rating line and a Read all 48 reviews on Airbnb link with them.",
+    "how_to_show": "Ten real guest reviews from the Airbnb listing, read 2026-11-28, chosen 2026-12-12 as the strongest five-star ones. Show each one in full exactly as written (do not shorten, correct or re-punctuate), with the first name, the date as Airbnb shows it and the words Airbnb guest. New reviews are added here by hand. Place the rating line and a link to all the reviews on Airbnb with them.",
     "reviews": [
       {
         "name": "Thomas",
@@ -480,7 +483,7 @@
   },
   "updated": {
     "date": "2026-12-13",
-    "time": "2026-12-13T00:03:55+00:00",
+    "time": "2026-12-13T00:09:27+00:00",
     "shown": "December 13, 2026",
     "note": "When the text of the pages last changed. 'date' and 'shown' feed the 'Last updated' lines. 'time' is the same moment with the time of day in UTC (the time of the commit that changed the pages) and feeds the sitemap and dateModified, because Bing asks for a date and time there. Change all three together, and only when a page's text changes, never for a rebuild that changes nothing."
   },
@@ -496,7 +499,7 @@
     "text": "The house uses flexible pricing. There is no fixed nightly rate, because the price changes with demand. To see the price for your stay, get a quote for your dates from 5 Seasons Homestays. On its website you enter your dates and the number of guests, and it shows the total for the stay before taxes.",
     "short": "Flexible pricing with no fixed nightly rate. The price changes with demand, so get a quote for your dates. The 5 Seasons Homestays website shows the total for the dates you enter, before taxes.",
     "source": "The owner, relayed on 2026-12-12 by the family member who is building the site: 'We use flex pricing because of demand for pricing; you need to get a quote as well.' How the quote works: 5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12.",
-    "wording_note": "The quote step was watched on the manager's own website (links.quote), not on the booking engine behind the Book direct page, which does not load in the build environment. So the quote sentence links to links.quote. The manager's page also shows an 'Original price', a lower 'Discounted price' and 'Saving ... compared to Airbnb' (three of three test quotes on 2026-12-12). This site does not repeat that claim: the user chose no savings line until the owner confirms it, and the Airbnb price was not checked.",
+    "wording_note": "The quote step was watched on the manager's own website (links.quote), not on the booking engine behind the Book direct page, which does not load in the build environment. So the quote sentence links to links.quote. The manager's page also shows an 'Original price', a lower 'Discounted price' and 'Saving ... compared to Airbnb' (three of three test quotes on 2026-12-12). The same three stays were then priced on the Airbnb listing (2026-12-13 UTC, same dates and guests, Airbnb's price with all fees before taxes): the manager's total before taxes was lower each time, by about 5, 9 and 13 percent. The manager's own 'Saving' figure is larger than that gap, because it compares with its 'Original price', not with what Airbnb showed. Not checked: whether the manager adds a fee at checkout. This site still carries no savings line: the user chose that on 2026-12-12 until the owner confirms it. This is the evidence for that decision.",
     "rules": "State how pricing works, never an amount. No figure, range, 'from', season hint, 'best rate' or saving. No priceRange, offers or price in structured data.",
     "link": {
       "text": "get a quote for your dates",
@@ -516,6 +519,7 @@
     "Title now leads with the description ('7-Bedroom Vacation Rental near Asheville, NC, Sleeps 19') and ends with the name. Both pages state that this is the official website of the house.",
     "After reading the manager's own website on 2026-12-12 (its page for the house shows a dated total, the house rules and the cancellation terms): the price lines say where the quote is and that it is a total before taxes, and link to that page (links.quote). Pets: up to two, a fee for each, more by request. New lines: minimum stay, quiet hours, cancelling. Smoking: 'smoke-free property' replaces 'inside the house'. No dollar amount is repeated.",
     "faq: 22 questions. New: minimum stay, cancellation policy, quiet hours. 'Are there stairs?' now says which bedrooms and bathrooms are on the main level.",
-    "After the copy review of 2026-12-12: the fact sheet title leads with the name, 'every amenity' became 'amenities', five answers name the house, the listing-title sentence names the house, the stairs answer says what is on each level, and smoking is back to 'inside the house' because the listings disagree about smoking outdoors."
+    "After the copy review of 2026-12-12: the fact sheet title leads with the name, 'every amenity' became 'amenities', five answers name the house, the listing-title sentence names the house, the stairs answer says what is on each level, and smoking is back to 'inside the house' because the listings disagree about smoking outdoors.",
+    "Rating rechecked on Airbnb on 2026-12-13 UTC: 4.94 from 49 reviews (was 48), still a Guest favorite. The rating sentences on both pages are now built from rating.score and rating.count."
   ]
 }

@@ -78,6 +78,11 @@ price_html = answer({'a': kit['pricing']['text'], 'link': kit['pricing']['link']
 
 NOWRAP_CHECKOUT = '<span class="nowrap">check-out</span>'
 
+# The Airbnb rating: every sentence about it is built from the score and the count in the fact file
+RATING = kit['rating']
+rating_line = f"{NAME} is rated {RATING['score']} out of 5 from {RATING['count']} reviews on Airbnb"
+assert RATING['text'] == f"Rated {RATING['score']} out of 5 from {RATING['count']} reviews on Airbnb, where it is a Guest favorite.", 'rating.text does not match rating.score and rating.count'
+
 
 def ld(obj, pad='  '):
     body = json.dumps(obj, indent=2, ensure_ascii=False).replace('</', '<\\/')
@@ -218,6 +223,10 @@ know_rows = '\n'.join(
     '          </div>' for g in kit['good_to_know'])
 home = fill(home, 'know', '\n' + know_rows + '\n          ')
 home = fill(home, 'price', f'<p class="book__price">{price_html}</p>')
+home = fill(home, 'score', esc(RATING['score']))
+home = fill(home, 'rating', esc(rating_line) + ', where it is a Guest favorite.')
+home = fill(home, 'ratingdate', f"Rating as of {esc(RATING['as_of'])}.")
+home = fill(home, 'allreviews', f"Read all {RATING['count']} reviews on Airbnb")
 home = fill(home, 'listed', esc(prop['also_listed_as']['sentence']).replace('“', '&ldquo;').replace('”', '&rdquo;'))
 guides_home = '' if not guides else f'''
       <div class="wrap guides-teaser reveal">
@@ -465,8 +474,8 @@ facts = page_top(seo['facts_title'], seo['facts_description'], FACTS_URL, '../',
       <section class="facts__block" id="rating" aria-labelledby="f-rating">
         <h2 class="h2" id="f-rating">Guest rating</h2>
         <div class="facts__text">
-            <p>{esc(NAME)} is rated 4.94 out of 5 from 48 reviews on Airbnb, where it is a Guest favorite. Rating as of {esc(kit['rating']['as_of'])}.</p>
-            <p><a href="../#reviews">Read ten guest reviews on the homepage</a> or {ext(kit['rating']['link'], 'read all 48 reviews on Airbnb')}.</p>
+            <p>{esc(rating_line)}, where it is a Guest favorite. Rating as of {esc(kit['rating']['as_of'])}.</p>
+            <p><a href="../#reviews">Read ten guest reviews on the homepage</a> or {ext(kit['rating']['link'], f'read all {RATING["count"]} reviews on Airbnb')}.</p>
         </div>
       </section>
     </div>
@@ -476,8 +485,6 @@ facts = page_top(seo['facts_title'], seo['facts_description'], FACTS_URL, '../',
 </body>
 </html>
 '''
-rating_line = f"{NAME} is rated 4.94 out of 5 from 48 reviews on Airbnb"
-assert kit['rating']['text'].startswith('Rated 4.94 out of 5 from 48 reviews on Airbnb'), 'the rating changed: update the rating sentences in this script and in index.html'
 (REPO / 'facts').mkdir(exist_ok=True)
 (REPO / 'facts' / 'index.html').write_text(facts, encoding='utf-8')
 
