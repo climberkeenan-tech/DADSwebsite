@@ -64,7 +64,11 @@ def answer(item, up=''):
         assert needle in out, f"link text not in answer: {link['text']}"
         tag = f'<a href="{up}{link["page"]}">{needle}</a>' if 'page' in link else ext(links[link['to']], needle)
         out = out.replace(needle, tag, 1)
-    return out
+    # The address form for a dated quote is plain text, not a link (its placeholders lead nowhere), and may wrap anywhere
+    return out.replace(text(links['quote_pattern']), ADDR_FORM)
+
+
+ADDR_FORM = f'<span class="addr">{text(links["quote_pattern"])}</span>'
 
 
 def host_path(url):
@@ -412,6 +416,7 @@ facts = page_top(seo['facts_title'], seo['facts_description'], FACTS_URL, '../',
               <li>Email: <!--email_off--><a href="mailto:{esc(prop['email'])}">{esc(prop['email'])}</a><!--/email_off--></li>
               <li>Book direct: {ext(links['book_direct'], host_path(links['book_direct']))}</li>
               <li>Price for your dates: {ext(links['quote'], host_path(links['quote']))}</li>
+              <li>The same page with dates in its address: {ADDR_FORM}</li>
               <li>On Airbnb: {ext(links['airbnb'], host_path(links['airbnb']))}</li>
               <li>On Vrbo: {ext(links['vrbo'], host_path(links['vrbo']))}</li>
             </ul>

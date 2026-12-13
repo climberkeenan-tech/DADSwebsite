@@ -118,6 +118,7 @@ for page in pages:
     check(not re.search(r'from (?!%d\b)\d+ reviews' % kit['rating']['count'], text[page]) and not re.search(r'all (?!%d\b)\d+ reviews' % kit['rating']['count'], text[page], re.I), f'{page}: a review count differs from the fact file')
     check(f'href="{kit["links"]["book_direct"]}"' in pages[page], f'{page}: no plain link to the booking page')
     check(f'href="{kit["links"]["quote"]}"' in pages[page], f'{page}: no plain link to the page that shows the quote')
+    check(kit['links']['quote_pattern'] in text[page], f'{page}: the address form for a dated quote is missing')
     check(kit['updated']['shown'] in text[page] and f'datetime="{kit["updated"]["date"]}"' in pages[page], f'{page}: no Last updated date')
     check(on(page, kit['property']['also_listed_as']['sentence']), f'{page}: the Airbnb listing title is missing')
     check(on(page, kit['property']['official']['sentence']), f'{page}: the official-website sentence is missing')
@@ -207,6 +208,15 @@ for url in rental['image']:
     stem = local.rsplit('-', 1)[0]
     check(stem in pages['index.html'], f'rental data: image not shown on the page: {local}')
 check(kit['links']['quote'] in rental['sameAs'] and kit['links']['quote'].endswith('/' + rental['identifier']), "rental data: the manager's page for the house is not in sameAs, or its id differs from the identifier")
+# The address form for a dated quote: the manager's page plus three fields, printed with placeholders, as text
+form = kit['links']['quote_pattern']
+check(form == kit['links']['quote'] + '?checkin=YYYY-MM-DD&checkout=YYYY-MM-DD&num_guests=N', 'links.quote_pattern is not the quote page plus the check-in, check-out and guest fields')
+check(form in kit['faq']['items'][0]['a'] and 'cost' in kit['faq']['items'][0]['q'], 'the cost answer does not give the address form for a dated quote')
+check(form not in kit['pricing']['text'], 'pricing.text (the Book section) holds the address form: it belongs in the cost answer and on the fact sheet')
+for page, raw in every_page.items():
+    check(not re.search(r'check-?(in|out)=\d', raw, re.I), f'{page}: prints a dated quote address with real dates (they go stale): only the form with placeholders is allowed')
+    check('checkin=YYYY-MM-DD' not in ''.join(re.findall(r'href="[^"]*"', raw)), f'{page}: the address form is a link (its placeholders lead nowhere)')
+    check(raw.count(html.escape(form)) == raw.count('<span class="addr">' + html.escape(form) + '</span>'), f'{page}: the address form is printed outside the span that lets it wrap on a phone')
 for url in rental['sameAs'] + [rental['potentialAction']['target']]:
     check(url in pages['index.html'], f'rental data: link not on the page: {url}')
 facts_blocks = [json.loads(b) for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', pages['facts/index.html'], re.S)]

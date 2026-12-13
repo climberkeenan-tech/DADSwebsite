@@ -165,6 +165,8 @@ section:focus { outline: none; }
 }
 /* Words with hyphens that must not break across lines (Wi-Fi, Pack-n-Play, check-out) */
 .nowrap { white-space: nowrap; }
+/* a long web address printed as text: it may break at any character, so it never pushes a phone screen wider */
+.addr { overflow-wrap: anywhere; }
 
 /* ---------- Layout primitives ---------- */
 .wrap {

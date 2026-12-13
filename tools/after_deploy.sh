@@ -5,7 +5,7 @@
 #   bash tools/after_deploy.sh --ping    the same, then tells IndexNow (Bing and others) that the pages changed
 #   PAGES_DEV=name.pages.dev bash tools/after_deploy.sh     also checks the host's free address is kept out of search
 #
-# Needs: curl, and dist/ built by tools/build_dist.py (for the robots.txt comparison).
+# Needs: curl, python3 (to read the fact file), and dist/ built by tools/build_dist.py (for the robots.txt comparison).
 set -u
 REAL="https://www.ashevilleviews.com"
 SITE="${SITE:-$REAL}"      # set SITE=http://127.0.0.1:PORT to try the script on a local copy
@@ -16,6 +16,11 @@ paths=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed -e 's/<[^>]*>//g' -e "s#^$R
 [ -n "$paths" ] || { echo "sitemap.xml lists no pages"; exit 1; }
 ok()   { printf '  ok    %s\n' "$1"; }
 bad()  { printf '  FAIL  %s\n' "$1"; fail=1; }
+warn() { printf '  WARN  %s\n' "$1"; warned=1; }      # something outside this site to look at: it does not fail the run
+warned=0
+fact() { python3 -c 'import json,sys; v=json.load(open("content/content.json"))
+for k in sys.argv[1].split("."): v=v[k]
+print(v)' "$1"; }                                     # one value from the fact file, such as: fact rating.count
 code() { curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$@"; }
 
 echo "1. Each crawler gets the pages (status 200, no challenge page)"
@@ -39,7 +44,8 @@ AGENTS
 echo "2. The facts are in the raw HTML (no script needed)"
 home=$(curl -s --max-time 30 "$SITE/")
 facts=$(curl -s --max-time 30 "$SITE/facts/")
-for words in "sleeps up to 19 guests" "flexible pricing" "get a quote" "4.94 out of 5 from 48 reviews" "properties.5seasonshomestays.com/29hopeview" "official website of Swannanoa Sanctuary at Hope Views"; do
+rating="$(fact rating.score) out of 5 from $(fact rating.count) reviews"      # from the fact file, so it never falls behind the page
+for words in "sleeps up to 19 guests" "flexible pricing" "get a quote" "$rating" "properties.5seasonshomestays.com/29hopeview" "official website of Swannanoa Sanctuary at Hope Views"; do
   printf '%s' "$home" | grep -q "$words" && ok "homepage says: $words" || bad "homepage does not say: $words"
 done
 # Cloudflare hides email addresses by default: the address becomes a code that only script can read
@@ -96,8 +102,33 @@ if [ -n "${PAGES_DEV:-}" ]; then
   printf '%s' "$head" | grep -qi "^x-robots-tag:.*noindex" && ok "$PAGES_DEV sends noindex" || bad "$PAGES_DEV does not send noindex (is _headers in the published folder?)"
 fi
 
+echo "8. The 5 Seasons Homestays website still gives a quote at a dated address (warnings only: it is not our site)"
+# The cost answer prints the form of that address. If the manager's website changes it, the form must come out of the pages.
+form=$(fact links.quote_pattern)
+browser="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+helper="Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot"
+printf '%s' "$home" | grep -q "checkin=YYYY-MM-DD&amp;checkout=YYYY-MM-DD&amp;num_guests=N" && ok "the homepage prints the address form" || bad "the homepage does not print the address form for a dated quote"
+# Eight five-night stays from a Monday, 6 to 36 weeks ahead: five nights meets every minimum stay, and one free week is enough
+stays=$(python3 -c 'import datetime as d
+t = d.date.today()
+for w in (6, 10, 14, 18, 22, 26, 30, 36):
+    a = t + d.timedelta(weeks=w); a += d.timedelta(days=(7 - a.weekday()) % 7)
+    print(f"{a}|{a + d.timedelta(days=5)}")')
+found=""
+for stay in $stays; do
+  url=$(printf '%s' "$form" | sed -e "s/checkin=YYYY-MM-DD/checkin=${stay%%|*}/" -e "s/checkout=YYYY-MM-DD/checkout=${stay#*|}/" -e "s/num_guests=N/num_guests=4/")
+  if curl -s --max-time 40 -A "$browser" "$url" | grep -q "Exact quote for"; then found="$url"; break; fi
+done
+if [ -n "$found" ]; then
+  ok "a dated address returns a quote in its raw HTML"
+  curl -s --max-time 40 -A "$helper" "$found" | grep -q "Exact quote for" && ok "an AI assistant's fetcher (ChatGPT-User) gets the same quote" || warn "a browser gets the quote, the ChatGPT-User fetcher does not: $found"
+else
+  warn "none of 8 test stays returned a quote. Open one in a browser to see why: $url"
+  warn "if that page no longer takes dates in its address, take the address form out of the cost answer in content/content.json"
+fi
+
 if [ "${1:-}" = "--ping" ]; then
-  echo "8. IndexNow"
+  echo "9. IndexNow"
   key=$(ls | grep -E '^[0-9a-f]{32}\.txt$' | head -1); key=${key%.txt}
   # A ping asks for an immediate recrawl, so it goes out only for the real address and only when everything above passed
   if [ "$fail" != "0" ]; then echo "  Not telling IndexNow: fix the failures above first."
@@ -114,5 +145,7 @@ if [ "${1:-}" = "--ping" ]; then
     fi
   fi
 fi
-[ "$fail" = "0" ] && echo "All live checks passed." || echo "Some live checks failed."
+if [ "$fail" != "0" ]; then echo "Some live checks failed."
+elif [ "$warned" != "0" ]; then echo "All live checks passed, with warnings to look at."
+else echo "All live checks passed."; fi
 exit $fail

@@ -14,7 +14,7 @@
       "name": "How much does it cost to stay at Swannanoa Sanctuary at Hope Views?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The house uses flexible pricing. There is no fixed nightly rate, because the price changes with demand. To see the price for your stay, get a quote for your dates from 5 Seasons Homestays. On its website you enter your dates and the number of guests, and it shows the total for the stay before taxes."
+        "text": "The house uses flexible pricing. There is no fixed nightly rate, because the price changes with demand. To see the price for your stay, get a quote for your dates from 5 Seasons Homestays. On its website you enter your dates and the number of guests, and it shows the total for the stay before taxes. You can also put your dates and the number of guests into the address of that page, in this form: https://www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW?checkin=YYYY-MM-DD&checkout=YYYY-MM-DD&num_guests=N (dates written year-month-day, N for the number of guests)."
       }
     },
     {

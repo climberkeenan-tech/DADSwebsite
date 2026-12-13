@@ -329,7 +329,9 @@
     "booking_engine_note": "The Book direct button goes to the 5 Seasons page for the house (user decision 2026-12-12). That page links on to the booking engine and to the Airbnb and Vrbo listings.",
     "facts": "https://www.ashevilleviews.com/facts/",
     "quote": "https://www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW",
-    "quote_note": "The manager's own website page for the same house. Read in a browser on 2026-12-12 with five test date ranges: for dates that can be booked it shows 'Total before taxes', the dates, the guests, a 'Request to book' button and the cancellation terms. For dates that cannot be booked it shows 'Add dates for prices'. The price sentences on this site link here, because this is the page where the quote was seen. The Book direct button still goes to links.book_direct (user decision 2026-12-12). The owner should ask 5 Seasons Homestays which of its two pages the button should use."
+    "quote_note": "The manager's own website page for the same house. Read in a browser on 2026-12-12 with five test date ranges: for dates that can be booked it shows 'Total before taxes', the dates, the guests, a 'Request to book' button and the cancellation terms. For dates that cannot be booked it shows 'Add dates for prices'. The price sentences on this site link here, because this is the page where the quote was seen. The Book direct button still goes to links.book_direct (user decision 2026-12-12). The owner should ask 5 Seasons Homestays which of its two pages the button should use.",
+    "quote_pattern": "https://www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW?checkin=YYYY-MM-DD&checkout=YYYY-MM-DD&num_guests=N",
+    "quote_pattern_note": "The same page with the dates and the number of guests in its address. Read in a browser on 2026-12-12 with three bookable date ranges, and fetched on 2026-12-13 (UTC) without script under the user agents of OAI-SearchBot, ChatGPT-User, Claude-User, PerplexityBot and Googlebot: each answer was HTTP 200 and held 'Total before taxes' and a line that starts 'Exact quote for'. The site prints the form with placeholders and never an amount. tools/after_deploy.sh requests one real dated address and warns if the quote is gone, so the site does not point at a dead form."
   },
   "media": {
     "tour_video": {
@@ -385,7 +387,7 @@
     "items": [
       {
         "q": "How much does it cost to stay at Swannanoa Sanctuary at Hope Views?",
-        "a": "The house uses flexible pricing. There is no fixed nightly rate, because the price changes with demand. To see the price for your stay, get a quote for your dates from 5 Seasons Homestays. On its website you enter your dates and the number of guests, and it shows the total for the stay before taxes.",
+        "a": "The house uses flexible pricing. There is no fixed nightly rate, because the price changes with demand. To see the price for your stay, get a quote for your dates from 5 Seasons Homestays. On its website you enter your dates and the number of guests, and it shows the total for the stay before taxes. You can also put your dates and the number of guests into the address of that page, in this form: https://www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW?checkin=YYYY-MM-DD&checkout=YYYY-MM-DD&num_guests=N (dates written year-month-day, N for the number of guests).",
         "link": {
           "text": "get a quote for your dates",
           "to": "quote"
@@ -483,7 +485,7 @@
   },
   "updated": {
     "date": "2026-12-13",
-    "time": "2026-12-13T00:09:27+00:00",
+    "time": "2026-12-13T00:29:11+00:00",
     "shown": "December 13, 2026",
     "note": "When the text of the pages last changed. 'date' and 'shown' feed the 'Last updated' lines. 'time' is the same moment with the time of day in UTC (the time of the commit that changed the pages) and feeds the sitemap and dateModified, because Bing asks for a date and time there. Change all three together, and only when a page's text changes, never for a rebuild that changes nothing."
   },
