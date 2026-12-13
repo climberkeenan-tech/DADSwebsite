@@ -447,7 +447,7 @@
       },
       {
         "q": "What is there to do near the house?",
-        "a": "Black Mountain is about 15 minutes from the house by car and downtown Asheville about 20. The local guides on this website list restaurants, hikes and walks, and things to do near the house. Each entry gives the drive time from the house and what the place says about large groups, dogs and children.",
+        "a": "Black Mountain is about 15 minutes from the house by car and downtown Asheville about 20. The local guides on this website list restaurants, hikes and walks, things to do, and breweries and bars near the house. Each entry gives the drive time from the house and what the place says about large groups, dogs and children.",
         "link": {
           "text": "local guides",
           "page": "guides/"
@@ -501,7 +501,7 @@
   },
   "updated": {
     "date": "2026-12-13",
-    "time": "2026-12-13T02:40:14+00:00",
+    "time": "2026-12-13T02:53:28+00:00",
     "shown": "December 13, 2026",
     "note": "When the text of the pages last changed. 'date' and 'shown' feed the 'Last updated' lines. 'time' is the same moment with the time of day in UTC (the time of the commit that changed the pages) and feeds the sitemap and dateModified, because Bing asks for a date and time there. Change all three together, and only when a page's text changes, never for a rebuild that changes nothing."
   },

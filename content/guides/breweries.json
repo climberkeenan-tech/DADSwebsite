@@ -1,0 +1,478 @@
+{
+  "slug": "breweries",
+  "nav_label": "Breweries and bars",
+  "title": "10 Breweries, Taprooms and Bars near Swannanoa, NC: Black Mountain and Asheville",
+  "h1": "Ten breweries, taprooms and bars near Swannanoa, Black Mountain and Asheville",
+  "description": "Ten breweries, taprooms and bars within about 25 minutes of Swannanoa, NC. Each entry gives the food on offer, what the place says about large groups, dogs and children, and its closed days.",
+  "card": "Breweries, taprooms and neighborhood bars near Swannanoa, Black Mountain and Asheville, with food, group space, dogs and children",
+  "intro": [
+    "Ten breweries, taprooms and bars near Swannanoa Sanctuary at Hope Views, a vacation rental house in Swannanoa, North Carolina, between Asheville and Black Mountain. The nearest is about 5 minutes from the house by car and the farthest about 25.",
+    "The house sleeps up to 19 guests and pets are welcome, so each entry says what the place itself states about large groups, dogs and children, and whether food is served. Rideshare is scarce in the area, so plan the drive back before you go."
+  ],
+  "checked": {
+    "date": "2026-12-13",
+    "time": "2026-12-13T02:53:00+00:00",
+    "shown": "December 13, 2026"
+  },
+  "places": [
+    {
+      "name": "Daymakers Slider Bar",
+      "kind": "slider restaurant and bar",
+      "area": "Swannanoa",
+      "summary": "A casual restaurant and bar in Beacon Village, in the center of Swannanoa, serving sliders, wings, salads and sides at lunch and dinner. It opened in July 2026 and has a beer and wine bar.",
+      "good_for": [
+        "Large groups",
+        "Children",
+        "Sliders and wings",
+        "Monday bluegrass jam",
+        "Heated covered patio"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The menu posted on the restaurant's site lists sliders, wings, salads, sides and desserts, with a children's section. It says sliders can be served on a gluten-free bun or a lettuce wrap."
+        },
+        {
+          "label": "Large groups",
+          "value": "The restaurant says it is made for big groups and takes private event inquiries through its site. The inquiry form lists a dining room, a heated covered patio, a bar room, a game room and a backyard, as a private or a shared space."
+        },
+        {
+          "label": "Children",
+          "value": "The menu has a children's section, and the restaurant's site mentions bringing the family by after school."
+        },
+        {
+          "label": "Closed",
+          "value": "The restaurant says it is open daily except Tuesdays."
+        },
+        {
+          "label": "Good to know",
+          "value": "Explore Asheville lists a free weekly bluegrass jam on Monday evenings on the heated patio. The listing says dinner service carries on during the jam."
+        }
+      ],
+      "address": "204 Whitson Ave, Swannanoa, NC 28778",
+      "phone": "828-581-0091",
+      "url": "https://daymakersliderbar.com/",
+      "miles_from_swannanoa_center": 0.1,
+      "minutes_from_swannanoa_center": 1,
+      "helene": "Daymakers opened in July 2026 in a Beacon Village building where an earlier taproom was cleaned and rebuilt after Helene flooded the area, according to Explore Asheville and The Valley Echo."
+    },
+    {
+      "name": "Pisgah Brewing Company",
+      "kind": "brewery taproom and music venue",
+      "area": "Black Mountain",
+      "summary": "A brewery on US 70 in Black Mountain, founded in 2005, with an indoor taproom and stage that run all year and an outdoor stage used in summer and fall. The brewery says it uses organic grain as the base of all its beers.",
+      "good_for": [
+        "Live music",
+        "Free shows",
+        "Dogs in the field",
+        "Children",
+        "Free parking"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The brewery's FAQ says rotating food trucks serve its outdoor concerts. Outside food and alcohol are on its list of items not allowed at those concerts."
+        },
+        {
+          "label": "Dogs",
+          "value": "The brewery says well-behaved, supervised dogs are welcome in the field during regular bar hours. It says no dogs are allowed at ticketed events."
+        },
+        {
+          "label": "Children",
+          "value": "The brewery says well-behaved, supervised children are welcome in the field during regular bar hours, and that children under 12 attend ticketed events free. It lists its Sunday jam as an all ages show."
+        },
+        {
+          "label": "Closed",
+          "value": "The brewery's posted hours show the taproom closed on Mondays. The brewery posts its taproom hours one week at a time at the top of its home page."
+        },
+        {
+          "label": "Parking",
+          "value": "The brewery says on-site parking is free. When its lot fills, it uses an overflow lot at Hopey & Co at 3018 US Highway 70."
+        },
+        {
+          "label": "Good to know",
+          "value": "Most shows on the taproom stage are listed as free, and some need a ticket. A bluegrass open jam is listed on Tuesdays and a jam session on Sundays."
+        }
+      ],
+      "address": "2948 US Highway 70, Black Mountain, NC 28711",
+      "phone": "828-669-0190",
+      "url": "https://pisgahbrewing.com/",
+      "miles_from_swannanoa_center": 2.5,
+      "minutes_from_swannanoa_center": 4,
+      "helene": ""
+    },
+    {
+      "name": "Old Town District",
+      "kind": "neighborhood bar with food trucks",
+      "area": "Black Mountain",
+      "summary": "A neighborhood bar on Black Mountain Avenue in the middle of Black Mountain, with 16 local beers on draft, wine and cocktails. Two food trucks serve food on site, and the bar hosts live music and trivia.",
+      "good_for": [
+        "Food trucks on site",
+        "Wine and cocktails",
+        "Trivia on Mondays",
+        "Live music",
+        "Sports on TV"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The bar says two food trucks serve food on site: Che Fai, which makes Italian food, and Kidane's Mediterranean Food Truck. Its calendar lists free soup and bread every Tuesday evening, first come first served."
+        },
+        {
+          "label": "Large groups",
+          "value": "The Valley Echo reported in 2024 that plans for the bar included a 600-square-foot indoor seating area beside a courtyard with an outdoor bar and tables. The bar's calendar shows it has closed to the public for a private event."
+        },
+        {
+          "label": "Children",
+          "value": "The bar's site states no rule for children. Before the bar opened in 2024, an owner told The Valley Echo the aim was a family-friendly place."
+        },
+        {
+          "label": "Closed",
+          "value": "The bar lists opening hours for all seven days of the week."
+        },
+        {
+          "label": "Good to know",
+          "value": "The bar's calendar lists trivia on Monday evenings and live music on Thursday evenings, with more music on some weekend days. The bar says games are shown on its TVs."
+        }
+      ],
+      "address": "110 Black Mountain Ave, Black Mountain, NC 28711",
+      "phone": "",
+      "url": "https://www.oldtownbmt.com/",
+      "miles_from_swannanoa_center": 4.7,
+      "minutes_from_swannanoa_center": 9,
+      "helene": ""
+    },
+    {
+      "name": "Black Mountain Brewing",
+      "kind": "brewery taproom",
+      "area": "Black Mountain",
+      "summary": "An independent microbrewery and taproom in downtown Black Mountain, founded in 2017 and first opened in 2018, which also writes its name BLK MTN Brewing. The brewery says gluten-free options are available and non-alcoholic options are always offered.",
+      "good_for": [
+        "Dogs",
+        "Gluten-free options",
+        "Non-alcoholic options"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The brewery says food from Berliner Kindl can be ordered online and picked up at its bar. Its draft list also shows cider, wine, non-alcoholic beer, soda and juice boxes."
+        },
+        {
+          "label": "Large groups",
+          "value": "The brewery describes its taproom as intimate. Its contact page invites people planning an event to get in touch by email."
+        },
+        {
+          "label": "Dogs",
+          "value": "The brewery says its taproom is dog friendly and that leashed, friendly dogs are welcome."
+        },
+        {
+          "label": "Closed",
+          "value": "The brewery's home page, edited in December 2026, lists Mondays as closed. An older page on the same site still shows Monday hours."
+        },
+        {
+          "label": "Good to know",
+          "value": "The Valley Echo reported in December 2026 that the town ordered the brewery's upper deck closed in 2025. The brewery's site does not say whether the deck is open now."
+        }
+      ],
+      "address": "131 Broadway Ave, Black Mountain, NC 28711",
+      "phone": "828-357-5010",
+      "url": "https://blkmtnbrewing.com/",
+      "miles_from_swannanoa_center": 4.8,
+      "minutes_from_swannanoa_center": 9,
+      "helene": ""
+    },
+    {
+      "name": "Lookout Brewing Company",
+      "kind": "brewery taproom",
+      "area": "Black Mountain",
+      "summary": "A small-batch brewery and taproom on South Ridgeway Avenue in Black Mountain that opened in 2013. Food trucks visit on set days, and the taproom runs weekly trivia and music bingo.",
+      "good_for": [
+        "Group reservations",
+        "Food trucks",
+        "Trivia on Tuesdays",
+        "Music bingo on Thursdays",
+        "Wine and cider"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The brewery's calendar lists Mac's Burgers & Cheesesteaks on Tuesdays and Thursdays, and Thai and Indian food trucks on alternating Mondays."
+        },
+        {
+          "label": "Large groups",
+          "value": "The brewery takes requests for group reservations and private parties through a form on its site. The form offers party sizes from 6 to 30 people and lists family reunions among the occasions."
+        },
+        {
+          "label": "Reservations",
+          "value": "The brewery says it will try to accommodate the requested date and any requests made on the form."
+        },
+        {
+          "label": "Closed",
+          "value": "The brewery lists opening hours for all seven days of the week."
+        },
+        {
+          "label": "Good to know",
+          "value": "Team trivia runs every Tuesday evening and music bingo every Thursday evening. The brewery says the taproom also has wine, cider, mocktails and non-alcoholic beer."
+        }
+      ],
+      "address": "103 South Ridgeway Avenue, Black Mountain, NC 28711",
+      "phone": "828-357-5169",
+      "url": "https://lookoutbrewing.com/",
+      "miles_from_swannanoa_center": 4.9,
+      "minutes_from_swannanoa_center": 10,
+      "helene": ""
+    },
+    {
+      "name": "Creekside Taphouse",
+      "kind": "neighborhood bar and restaurant",
+      "area": "East Asheville",
+      "summary": "A neighborhood bar and restaurant in the Haw Creek area of East Asheville, on more than 2 acres beside a creek. It has more than 20 craft beers on draft, cocktails and a menu built around burgers, wings and pizza.",
+      "good_for": [
+        "Children",
+        "Dogs outdoors",
+        "Full meals",
+        "Sports on TV",
+        "Live music and trivia"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The bar says it specializes in burgers, wings and pizza, and its menu also lists appetizers, sandwiches, salads and a children's section. It offers takeout and delivery."
+        },
+        {
+          "label": "Large groups",
+          "value": "The bar says it has one of the largest outdoor seating areas. Explore Asheville lists it as group friendly."
+        },
+        {
+          "label": "Dogs",
+          "value": "The bar says dogs are welcome in its outdoor seating area."
+        },
+        {
+          "label": "Children",
+          "value": "The bar calls itself family friendly and says it has a playground area for children."
+        },
+        {
+          "label": "Closed",
+          "value": "No Monday hours are listed. The home page and the footer of the bar's site list Tuesday to Sunday, while the hours on its contact page start on Wednesday. The bar says it closes on Thanksgiving Day, Christmas Eve and Christmas Day."
+        },
+        {
+          "label": "Good to know",
+          "value": "The bar's calendar lists live music on Wednesday and Saturday evenings and trivia on Thursday evenings. The bar says it has 10 TVs showing games, 8 inside and 2 outside."
+        }
+      ],
+      "address": "8 Beverly Road, Asheville, NC 28805",
+      "phone": "828-575-2880",
+      "url": "https://www.creeksidetaphouse.com/",
+      "miles_from_swannanoa_center": 6.5,
+      "minutes_from_swannanoa_center": 10,
+      "helene": ""
+    },
+    {
+      "name": "French Broad River Brewery",
+      "kind": "brewery taproom with pizzeria",
+      "area": "Biltmore Village",
+      "summary": "A brewery taproom at the edge of Biltmore Village, which says it has served craft beer in Asheville since 2000 and has an attached pizzeria, French Broad River Pizza. The brewery says its weekly events, which include live music on several days and trivia on Tuesdays, are free to attend.",
+      "good_for": [
+        "Large groups",
+        "Children",
+        "Dogs",
+        "Pizza",
+        "Free live music"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The attached pizzeria, French Broad River Pizza, serves hand-tossed pizza seven days a week, to eat in the taproom or take out. The brewery says a brunch menu is offered during its Saturday jazz brunch."
+        },
+        {
+          "label": "Large groups",
+          "value": "The brewery's private events page describes more than 3,000 square feet of space for up to 150 guests, with seating for 85. It says areas can be booked for private or semi-private events through an inquiry form."
+        },
+        {
+          "label": "Dogs",
+          "value": "The brewery says friendly pets are welcome and calls itself dog friendly."
+        },
+        {
+          "label": "Children",
+          "value": "The brewery says children are welcome any time with a guardian. It says Tuesday trivia has adult themes, and that Wednesdays and Sundays usually suit families."
+        },
+        {
+          "label": "Closed",
+          "value": "The brewery says it is open daily."
+        },
+        {
+          "label": "Parking",
+          "value": "The brewery says it has two parking lots on site, so guests do not need to find street parking or pay to park."
+        }
+      ],
+      "address": "101 Fairview Rd # D, Asheville, NC 28803",
+      "phone": "828-277-0222",
+      "url": "https://www.frenchbroadbrewery.com/",
+      "miles_from_swannanoa_center": 9.6,
+      "minutes_from_swannanoa_center": 13,
+      "helene": "The brewery was flooded by Helene and reopened at the same address in late April 2025, according to Explore Asheville and 828 News Now."
+    },
+    {
+      "name": "Wicked Weed Brewing Brew Pub",
+      "kind": "brewpub with restaurant and taproom",
+      "area": "Downtown Asheville",
+      "summary": "The original Wicked Weed Brewing location in downtown Asheville, with a full restaurant upstairs and a taproom, beer garden and working brewery downstairs. It also serves wine and cocktails and has a bottle shop.",
+      "good_for": [
+        "Full meals",
+        "Children",
+        "Dogs on the patios",
+        "Free brewery tours",
+        "Open every day"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The upstairs level is a full restaurant, and a pub food menu serves the downstairs taproom and beer garden. A kids menu is posted on the Brew Pub page."
+        },
+        {
+          "label": "Large groups",
+          "value": "Wicked Weed says the Brew Pub does not accept reservations or call-ahead seating. Its private event page offers rooms at its Funkatorium and Cultura site on Coxe Avenue and lists none at the Brew Pub."
+        },
+        {
+          "label": "Dogs",
+          "value": "Wicked Weed says the Brew Pub has two pet-friendly outdoor patios. It describes the outdoor seating at the upstairs restaurant as pet friendly."
+        },
+        {
+          "label": "Children",
+          "value": "Wicked Weed says the Brew Pub is family friendly. On Tuesday evenings it offers a free kids meal with each adult meal bought, for children 12 and younger."
+        },
+        {
+          "label": "Closed",
+          "value": "The Brew Pub lists opening hours for all seven days of the week."
+        },
+        {
+          "label": "Good to know",
+          "value": "Wicked Weed's tours page offers free brewery tours at the Brew Pub on Fridays, Saturdays and Sundays for guests aged 21 and over, with sign-up up to three days ahead. The Brew Pub page lists live music downstairs on Thursday evenings. The tours page says closed-toed shoes are required and pets may not join a tour."
+        }
+      ],
+      "address": "91 Biltmore Ave., Asheville, NC 28801",
+      "phone": "828-575-9599",
+      "url": "https://www.wickedweedbrewing.com/location/brewpub/",
+      "miles_from_swannanoa_center": 10.1,
+      "minutes_from_swannanoa_center": 16,
+      "helene": ""
+    },
+    {
+      "name": "Hi-Wire Brewing RAD Beer Garden",
+      "kind": "brewery taproom and beer garden",
+      "area": "River Arts District",
+      "summary": "A Hi-Wire Brewing taproom and beer garden on Lyman Street in Asheville's River Arts District, with indoor seating, covered outdoor seating and more than 20 beers on tap plus cider, wine and cocktails. The campus has bar games and a separately owned social sports club, Ace & Eagle, with pickleball courts, golf simulators and billiards.",
+      "good_for": [
+        "Large groups",
+        "Children",
+        "Dogs",
+        "Games and pickleball",
+        "Free parking"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The brewery says local food trucks serve during open hours seven days a week. It says outside food is welcome but outside drinks are not."
+        },
+        {
+          "label": "Large groups",
+          "value": "The brewery says a table or an area of the taproom can be reserved for a group on any day of the week when available, through a request form on its site. It says reservations are not required."
+        },
+        {
+          "label": "Dogs",
+          "value": "The brewery says well-behaved, leashed dogs are welcome."
+        },
+        {
+          "label": "Children",
+          "value": "The brewery says children are always welcome and that it has non-alcoholic drinks for children and adults."
+        },
+        {
+          "label": "Closed",
+          "value": "The brewery lists the same opening hours for every day of the week."
+        },
+        {
+          "label": "Parking",
+          "value": "The brewery says parking is free."
+        }
+      ],
+      "address": "284 Lyman St., Asheville, NC 28801",
+      "phone": "828-738-2454",
+      "url": "https://hiwirebrewing.com/rad-beer-garden-asheville/",
+      "miles_from_swannanoa_center": 12.4,
+      "minutes_from_swannanoa_center": 18,
+      "helene": "The brewery says this taproom was submerged by floodwater from Helene in September 2024, and its calendar shows a grand reopening in May 2025."
+    },
+    {
+      "name": "Whistle Hop Brewing Company",
+      "kind": "brewery taproom with outdoor grounds",
+      "area": "Fairview",
+      "summary": "A small-batch brewery in Fairview that brews on site, with a taproom, train cars, a beer garden, mini golf and play areas. The brewery says its venue was designed to be family and pet friendly.",
+      "good_for": [
+        "Children",
+        "Dogs",
+        "Large groups",
+        "Food trucks",
+        "Mini golf"
+      ],
+      "facts": [
+        {
+          "label": "Food",
+          "value": "The brewery's December 2026 calendar lists a food truck for each day it is open. The brewery says outside snacks are welcome if guests clean up afterward."
+        },
+        {
+          "label": "Large groups",
+          "value": "The brewery says it cannot host private events or accept reservations, and that tables are first come, first served. It says group celebrations such as family reunions and children's birthday parties are welcome."
+        },
+        {
+          "label": "Dogs",
+          "value": "The brewery says leashed dogs are always welcome and that it puts out water bowls."
+        },
+        {
+          "label": "Children",
+          "value": "The brewery says its venue was designed for families, with play areas and mini golf on the grounds. It says it has plenty of non-alcoholic drinks."
+        },
+        {
+          "label": "Closed",
+          "value": "The brewery lists opening hours for all seven days of the week. Its calendar shows it closed on Christmas Eve and Christmas Day."
+        },
+        {
+          "label": "Good to know",
+          "value": "The brewery's calendar lists trivia on Tuesdays, music bingo on Thursdays and video game nights on Mondays and Wednesdays."
+        }
+      ],
+      "address": "1290 Charlotte Hwy., Fairview, NC 28730",
+      "phone": "828-338-9447",
+      "url": "https://whistlehop.com/",
+      "miles_from_swannanoa_center": 12.7,
+      "minutes_from_swannanoa_center": 19,
+      "helene": ""
+    }
+  ],
+  "also_consider": [
+    {
+      "name": "Highland Brewing Company",
+      "kind": "brewery taproom and campus",
+      "area": "East Asheville",
+      "url": "https://highlandbrewing.com/",
+      "why": "Explore Asheville describes it as the first craft brewery to open in Asheville since Prohibition, on a 40-acre campus in East Asheville with live music, sand volleyball, disc golf and trails. Explore Asheville lists the brewery as group friendly and kid friendly, with free parking, and says Oscar's Pizza has opened next to the taproom. A regional dog guide updated in July 2026 said the brewery planned to allow dogs only in its outdoor areas once its pizza kitchen opened. It is at 12 Old Charlotte Highway, phone 828-299-3370."
+    },
+    {
+      "name": "Urban Orchard Cider Company",
+      "kind": "cidery taproom",
+      "area": "Downtown Asheville",
+      "url": "https://www.urbanorchardcider.com/",
+      "why": "A family-owned cidery with a taproom in the South Slope district of downtown Asheville. The cidery says well-behaved dogs are allowed inside because it has no kitchen, and that its taproom can be rented for groups of 20 to 200 guests. Its home page, edited in November 2026, lists opening hours for all seven days. It is at 24 Buxton Avenue, phone 828-505-7243."
+    },
+    {
+      "name": "Little Jumbo",
+      "kind": "cocktail bar",
+      "area": "North Asheville",
+      "url": "https://www.littlejumbobar.com/",
+      "why": "A small cocktail bar near downtown Asheville that says it is open seven days a week from late afternoon, with free live music on Mondays and Tuesdays. The bar says it takes no reservations, seats guests first come, first served, and arranges private buyouts by email. It says the room becomes a tropical pop-up bar for part of each winter."
+    }
+  ],
+  "method": [
+    "Each place was checked on December 13, 2026 against its own website, the Explore Asheville tourism office and dated local news. A place is on this list only if a dated source showed it open at that time.",
+    "Each fact names where it comes from. Where a place says nothing about a point, the entry leaves it out. No place paid or asked to be listed. Taproom hours, food trucks and event nights change from week to week, so check the place's own website before you go."
+  ]
+}

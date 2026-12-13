@@ -1,8 +1,8 @@
 {
   "title": "Local Guides to Swannanoa, Black Mountain and Asheville, NC | Swannanoa Sanctuary at Hope Views",
   "h1": "Local guides: Swannanoa, Black Mountain and Asheville",
-  "description": "Guides to restaurants, hikes and things to do near Swannanoa, NC, between Asheville and Black Mountain. Each place was checked against its own website, with drive times from the house.",
-  "teaser": "Three lists of places near the house, each place checked against its own website: where to eat, where to walk and what to do. Drive times are from the house.",
+  "description": "Guides to restaurants, hikes, things to do, and breweries and bars near Swannanoa, NC, between Asheville and Black Mountain. Each place was checked against its own website, with drive times from the house.",
+  "teaser": "Four lists of places near the house, each place checked against its own website: where to eat, where to walk, what to do and where to drink. Drive times are from the house.",
   "intro": [
     "These guides cover the area around Swannanoa Sanctuary at Hope Views, a vacation rental house in Swannanoa, North Carolina, between Asheville and Black Mountain.",
     "Each guide lists places in order of distance from the house and says what each place states about reservations, large groups, dogs and children, where it states anything."
@@ -10,7 +10,8 @@
   "order": [
     "restaurants",
     "hikes",
-    "things-to-do"
+    "things-to-do",
+    "breweries"
   ],
   "house_extra_minutes": 5,
   "drive_note": "Drive times are estimates from the house by car without traffic, rounded to five minutes.",
@@ -21,7 +22,7 @@
   ],
   "checked": {
     "date": "2026-12-13",
-    "time": "2026-12-13T02:40:00+00:00",
+    "time": "2026-12-13T02:53:00+00:00",
     "shown": "December 13, 2026"
   },
   "status": {

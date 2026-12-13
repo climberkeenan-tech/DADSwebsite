@@ -1,0 +1,479 @@
+{
+  "about": "Where each line of the guide comes from. One research agent wrote each place from live sources and a second one checked it. This file is not published. The page is built from ../breweries.json only.",
+  "checked": {
+    "date": "2026-12-13",
+    "time": "2026-12-13T02:53:00+00:00",
+    "shown": "December 13, 2026"
+  },
+  "places": [
+    {
+      "name": "Daymakers Slider Bar",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The county tourism board lists a weekly bluegrass jam at the restaurant with dates on 14, 21 and 28 December 2026, in a listing updated on 9 December 2026. The restaurant's own site says it is open daily except Tuesdays, and its site data shows the home page was last edited on 8 December 2026.",
+      "unknowns": [
+        "Rule for dogs, including on the heated patio and in the backyard. Nothing is stated on the site.",
+        "Parking. Nothing is stated on the site.",
+        "Whether a table for a large party can be booked or called ahead for an ordinary meal. Only the private event inquiry form was found.",
+        "Whether liquor is served. The event form lists beer and wine, and the tourism board describes a wine and beer bar.",
+        "The menu file on the site is the opening menu from July 2026, so current items may differ.",
+        "The tourism board listing shows jam dates only through 28 December 2026, so whether the jam continues in 2027 is not confirmed.",
+        "The site address 204 Whitson Ave is given without a ZIP code. The ZIP code 28778 comes from the tourism board listing.",
+        "The Toast online ordering page was not read.",
+        "The site carries a banner saying a new website is coming, so page addresses may change."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Checked 2026-12-13: the restaurant's home page says 'Serving Lunch & Dinner' and 'Open Daily ... (closed Tues)', and its site data shows the home page and the private events page were last edited on 8 December 2026. The county tourism board's listing for the weekly bluegrass jam at the restaurant was changed on 9 December 2026 and shows dates of 14, 21 and 28 December 2026.",
+        "sources": [
+          "https://daymakersliderbar.com/",
+          "https://daymakersliderbar.com/private-events/",
+          "https://daymakersliderbar.com/catering/",
+          "https://daymakersliderbar.com/wp-content/uploads/2026/07/DaymakersSliderBar-Menu-Opening.pdf",
+          "https://daymakersliderbar.com/wp-json/wp/v2/pages?per_page=50&_fields=slug,modified,link,title",
+          "https://www.exploreasheville.com/swannanoa/events/bluegrass-jam-mark-schimick-andrew-wakefield",
+          "https://www.exploreasheville.com/article/whats-new-to-eat-asheville-nc-fall",
+          "https://www.exploreasheville.com/article/how-are-black-mountain-swannanoa-doing-one-year-after-helene",
+          "https://www.thevalleyecho.com/all-news/new-swannanoa-gathering-spot-wants-to-make-your-day",
+          "https://www.thevalleyecho.com/api/search/GeneralSearch?q=Terra%20Nova%20Beer"
+        ]
+      }
+    },
+    {
+      "name": "Pisgah Brewing Company",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The brewery's home page, modified on 10 December 2026, posts taproom hours for the week of 7 to 13 December 2026 and lists taproom shows from 12 to 29 December 2026.",
+      "unknowns": [
+        "Whether food is sold on a winter evening with no outdoor concert. The FAQ ties food trucks to outdoor concerts.",
+        "Whether dogs may come inside the taproom. The stated rule covers the field.",
+        "Whether a large group can reserve space. Nothing is stated.",
+        "Hours change week to week. The notice at the top of the home page is the current one.",
+        "The outdoor stage has no upcoming events listed, which fits its summer and fall season.",
+        "The tourism board listing shows different opening days from the brewery's own site and was last changed in July 2026."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Checked 2026-12-13: the brewery's home page (last edited 10 December 2026 per its site data) posts taproom hours for the 'Week of 12/7-12/13' with Monday closed, and lists taproom shows from 12 to 29 December 2026 (eight marked 'Free Show', one ticketed). The outdoor venue shows no upcoming events, which fits its summer and fall season.",
+        "sources": [
+          "https://pisgahbrewing.com/",
+          "https://pisgahbrewing.com/faq/",
+          "https://pisgahbrewing.com/about/",
+          "https://pisgahbrewing.com/contact/",
+          "https://pisgahbrewing.com/event/sunday-jam-spiro-and-friends-8/taproom-stage/black-mountain-north-carolina/",
+          "https://pisgahbrewing.com/wp-json/wp/v2/pages",
+          "https://www.exploreasheville.com/black-mountain/listing/food-drink/pisgah-brewing-company"
+        ]
+      }
+    },
+    {
+      "name": "Old Town District",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The bar's events calendar lists live music on 12 and 13 December 2026, trivia on 14 December 2026 and events through 31 December 2026. Lookout Brewing's events page also names it among the bars taking part in a downtown holiday event on 19 December 2026.",
+      "unknowns": [
+        "Rule for dogs. Nothing is stated on the bar's site.",
+        "Current rule for children. Only the 2024 statement by an owner was found.",
+        "Whether a large group can reserve space and on what terms. The site gives an email address only.",
+        "Phone number. None is listed on the site. The email address on the site is oldtowndistrictbmt@gmail.com.",
+        "Parking. Nothing is stated on the site.",
+        "How much of the courtyard is usable in winter.",
+        "Whether the 2024 plan for the indoor room and the courtyard matches what was built."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Checked 2026-12-13: the bar's events calendar lists live music on 12 and 13 December 2026, trivia on 14 and 21 December 2026, weekly Tuesday soup and Thursday music, and an event on 31 December 2026. Its site data shows content last modified on 4 December 2026. Lookout Brewing's events page names Old Town District among the bars in a downtown event on 19 December 2026.",
+        "sources": [
+          "https://www.oldtownbmt.com/",
+          "https://www.oldtownbmt.com/?format=json",
+          "https://www.oldtownbmt.com/events",
+          "https://www.oldtownbmt.com/visit",
+          "https://www.oldtownbmt.com/news-such",
+          "https://www.oldtownbmt.com/gallery",
+          "https://www.thevalleyecho.com/all-news/new-beer-garden-toasts-local-history-and-community",
+          "https://visitblackmountainnc.org/directory/drinks/old-town-district/",
+          "https://lookoutbrewing.com/black-mountain-lookout-brewing-company-events"
+        ]
+      }
+    },
+    {
+      "name": "Black Mountain Brewing",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The brewery's site data shows its home page, which lists current hours, was last edited on 1 December 2026, and the draft list embedded on it carries an update stamp of December 4. Lookout Brewing's events page names the brewery among the bars taking part in a downtown holiday event on 19 December 2026.",
+      "unknowns": [
+        "Whether the upper deck has reopened. The newest report found says only that the town ordered it closed in 2025 and that lawsuits are pending.",
+        "Whether Thursday trivia and Friday live music still run. They appear only on a contact page last edited in May 2026, whose hours no longer match the home page.",
+        "Whether Monday is closed all year or only for the winter. The home page text still says seven days a week next to an hours list that shows Monday closed.",
+        "Rule for children. Nothing is stated.",
+        "Reservations and how many people the taproom holds.",
+        "Parking. Nothing is stated on the site.",
+        "The draft list stamp prints no year."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Checked 2026-12-13: the brewery's home page, which lists current hours with Monday closed, was last edited on 1 December 2026 per its site data. The draft list embedded on it is stamped 'Updated on Dec 4' (no year printed). Lookout Brewing's events page names Black Mountain Brewing among the bars in a downtown event on 19 December 2026. The Valley Echo of 10 December 2026 reports the dispute over its upper deck and says nothing of the taproom closing.",
+        "sources": [
+          "https://blkmtnbrewing.com/",
+          "https://blkmtnbrewing.com/about/",
+          "https://blkmtnbrewing.com/contact/",
+          "https://blkmtnbrewing.com/wp-json/wp/v2/pages?per_page=50&_fields=slug,modified,link",
+          "https://business.untappd.com/locations/26335/themes/100982/js",
+          "https://www.thevalleyecho.com/all-news/turbulence-and-turnover-define-2026-for-town-of-black-mountain",
+          "https://visitblackmountainnc.org/drinks/",
+          "https://lookoutbrewing.com/black-mountain-lookout-brewing-company-events"
+        ]
+      }
+    },
+    {
+      "name": "Lookout Brewing Company",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The brewery's drink menu page is marked as updated on 9 December 2026, and its events page lists weekly events and food trucks through December 2026 and into January 2027. The county tourism board also lists an event at the brewery on 16 December 2026.",
+      "unknowns": [
+        "Rule for dogs. The site states none. A customer review shown on the home page calls the place dog friendly.",
+        "Rule for children. The site states none. The brewery calls its annual holiday market a family friendly event.",
+        "Any fee, minimum spend or limit for a group reservation.",
+        "Parking. Nothing is stated on the site.",
+        "The events page gives two different dates for its holiday market."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Checked 2026-12-13: the brewery's drink menu page is marked 'Updated: 12/9/26'. Its events page lists weekly trivia, music bingo and food trucks through December 2026 and into January 2027, including events on 19 and 31 December 2026. The county tourism board lists an event at the brewery on 16 December 2026.",
+        "sources": [
+          "https://lookoutbrewing.com/",
+          "https://lookoutbrewing.com/black-mountain-lookout-brewing-company-events",
+          "https://lookoutbrewing.com/party",
+          "https://tmt.spotapps.co/private-parties?spot_id=170142",
+          "https://lookoutbrewing.com/about-us",
+          "https://lookoutbrewing.com/drink-menu",
+          "https://www.exploreasheville.com/black-mountain/listing/food-drink/lookout-brewing-co",
+          "https://www.exploreasheville.com/black-mountain/events/vintage-holiday-truck-lookout-brewing"
+        ]
+      }
+    },
+    {
+      "name": "Creekside Taphouse",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The bar's events page lists live music on 12, 16 and 19 December 2026 and trivia on 17 December 2026. Its home page says it will close on Christmas Eve and Christmas Day, and its site data shows content last modified on 6 November 2026.",
+      "unknowns": [
+        "Whether it opens on Tuesdays. The home page and footer say Tuesday to Sunday, the contact page says Wednesday to Sunday, and the tourism board listing shows Monday and Tuesday closed.",
+        "Whether tables can be reserved for a large group. Nothing is stated.",
+        "Parking for cars. The tourism board listing mentions motorcoach parking only.",
+        "How much of the outdoor seating is usable in winter."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open. Checked 2026-12-13: the bar's events page lists live music on 16, 19, 23, 26 and 30 December 2026 and trivia on 17 and 31 December 2026, with more dates through January 2027. Its home page carries a notice that it closes on 'Thanksgiving Day 11/26, Christmas Eve and Christmas Day', and its site data shows home page content last updated on 6 November 2026.",
+        "sources": [
+          "https://www.creeksidetaphouse.com/",
+          "https://www.creeksidetaphouse.com/?format=json",
+          "https://www.creeksidetaphouse.com/special-events",
+          "https://www.creeksidetaphouse.com/contact-us",
+          "https://www.creeksidetaphouse.com/contact-us?format=json",
+          "https://www.creeksidetaphouse.com/menu",
+          "https://www.exploreasheville.com/asheville/listing/food-drink/creekside-taphouse"
+        ]
+      }
+    },
+    {
+      "name": "Highland Brewing Company",
+      "on_the_page": false,
+      "confidence": "moderate",
+      "open_evidence": "The county tourism board lists a weekly music series at the brewery with dates on 16, 23 and 30 December 2026, in a listing updated on 11 December 2026. A tourism board release published on 30 November 2026 and updated on 9 December 2026 says the brewery has opened Oscar's Pizza next to its taproom.",
+      "unknowns": [
+        "The brewery's own site returned a 403 error to automated requests, so nothing on this entry was read first hand, and the url field was not opened.",
+        "Whether dogs are still allowed inside the taproom now that the pizza restaurant has opened. The only statement found is the dog guide from July 2026.",
+        "The 28 November file recorded a search engine summary saying pets were not permitted inside the taproom from 6 November 2026. That page could still not be opened, so the statement stays unconfirmed and is not used.",
+        "Which days the taproom and Oscar's Pizza are open. The tourism board listing shows hours for Thursday only, and an undated regional guide says seven days a week.",
+        "The grand opening date for Oscar's Pizza. 828 News Now said on 1 December 2026 that it was still to be announced.",
+        "How a group books space, and any fee or minimum.",
+        "Whether food trucks still visit now that the pizza restaurant is open.",
+        "Whether brewery tours run in winter. An undated regional guide says tours must be booked in advance.",
+        "Whether the rooftop is open in winter."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open, on secondary sources only. The brewery's own site returned HTTP 403 on 2026-12-13 and was not read. The county tourism board's listing for a weekly music series at the brewery, changed on 11 December 2026, shows dates of 16, 23 and 30 December 2026 in the taproom or the meadow. A tourism board release published on 30 November 2026 and changed on 9 December 2026 says the brewery 'has opened Oscar's Pizza next to its East Asheville taproom'. 828 News Now on 1 December 2026 gives the same address and phone number.",
+        "sources": [
+          "https://highlandbrewing.com/ (HTTP 403, not read)",
+          "https://www.exploreasheville.com/asheville/events/matt-smiths-well-crafted-music-series-highland-brewing",
+          "https://www.exploreasheville.com/asheville/listing/food-drink/highland-brewing-company",
+          "https://www.exploreasheville.com/meetings/asheville/listing/unique-venues/highland-brewing-company",
+          "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection",
+          "https://www.exploreasheville.com/article/how-ashevilles-foodtopia-doing-one-year-after-helene",
+          "https://828newsnow.com/news/228822-new-restaurants-highlighted-by-james-beard-award-winners-the-pepperweed/",
+          "https://wlos.com/news/local/oscars-pizza-named-in-honor-of-highland-brewing-founder-wong-to-open-soon-oscar-beer-gaelic-ale-cold-mountain-anniversary-weekend-soft-opening-italy-pizzeria",
+          "https://www.yahoo.com/lifestyle/articles/asheville-food-bites-oscars-pizza-100520245.html",
+          "https://carolinaepicurean.com/highland-brewing-opening-oscars-pizza-honoring-founder-oscar-wong/",
+          "https://www.fsrmagazine.com/industry-news/highland-brewing-to-open-oscars-pizza-honoring-founder-and-oscar-wong/",
+          "https://www.romanticasheville.com/highland-brewing",
+          "https://ashevilleinsidersguide.com/the-17-best-dog-friendly-breweries-near-asheville-nc/"
+        ]
+      }
+    },
+    {
+      "name": "French Broad River Brewery",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The brewery's events page lists shows from 11 December 2026 through the end of the month, and its home page says it is open daily. The county tourism board lists its Saturday jazz brunch in a listing updated on 7 December 2026.",
+      "unknowns": [
+        "The parking and children statements are on the visit page, last modified on 16 September 2024, before the flood. They are still on the site but were not confirmed again.",
+        "Capacity figures differ. The visit page says up to 200 guests, and the private events page says up to 150 with seating for 85.",
+        "Whether a large group can hold tables without a private booking.",
+        "The tourism board says the brewery opened in 2001, while the brewery's site says since 2000.",
+        "The weekly events page was last modified in May 2026 and the private events page in January 2025."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Checked 2026-12-13: the brewery's events page lists shows from 11 December 2026 into late January 2027, and its home page shows this week's events for 11 to 14 December 2026 and says 'Open Daily'. The county tourism board's listing for its Saturday jazz brunch was changed on 7 December 2026.",
+        "sources": [
+          "https://www.frenchbroadbrewery.com/",
+          "https://www.frenchbroadbrewery.com/events/",
+          "https://www.frenchbroadbrewery.com/weekly-events/",
+          "https://www.frenchbroadbrewery.com/visit/",
+          "https://www.frenchbroadbrewery.com/private-events/",
+          "https://www.frenchbroadbrewery.com/pizza/",
+          "https://frenchbroadriverpizza.com/",
+          "https://www.frenchbroadbrewery.com/wp-json/wp/v2/pages",
+          "https://www.exploreasheville.com/asheville/events/jazz-brunch-french-broad-river-brewery",
+          "https://www.exploreasheville.com/asheville/listing/food-drink/french-broad-river-brewery",
+          "https://www.exploreasheville.com/article/how-ashevilles-foodtopia-doing-one-year-after-helene",
+          "https://828newsnow.com/news/228822-group-hug-french-broad-river-brewery-celebrates-25-years-at-grand-reopening/"
+        ]
+      }
+    },
+    {
+      "name": "Wicked Weed Brewing Brew Pub",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "Wicked Weed's own site lists a holiday bar at the Brew Pub from 21 November 2026 to 9 January 2027, on a page modified on 2 December 2026, and an anniversary party at the Brew Pub on 28 December 2026, on a page published on 2 December 2026. The Brew Pub page lists opening hours for all seven days.",
+      "unknowns": [
+        "Parking. Nothing is stated on the Brew Pub page.",
+        "How long a large party waits for tables, given the rule against reservations.",
+        "Whether dogs are allowed indoors. Only the outdoor patios are described as pet friendly.",
+        "The tours page carries no date.",
+        "The kids menu file is named for summer 2026 and was last changed on 2 November 2026.",
+        "The Brew Pub page was last modified in May 2026."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Checked 2026-12-13: the Brew Pub page showed 'Open today' with hours listed for all seven days. Wicked Weed's site lists a holiday bar at the Brew Pub running from 21 November 2026 to 9 January 2027 and an anniversary party at the Brew Pub on 28 December 2026.",
+        "sources": [
+          "https://www.wickedweedbrewing.com/location/brewpub/",
+          "https://www.wickedweedbrewing.com/events/",
+          "https://www.wickedweedbrewing.com/event/humbug-hideout-holiday-bar-2026-11-21/",
+          "https://www.wickedweedbrewing.com/event/14th-anniversary-party-2026-12-28/",
+          "https://www.wickedweedbrewing.com/host-an-event/",
+          "https://www.wickedweedbrewing.com/tours/brewpub-tours/",
+          "https://www.wickedweedbrewing.com/contact/",
+          "https://www.exploreasheville.com/asheville/listing/food-drink/wicked-weed-brewing"
+        ]
+      }
+    },
+    {
+      "name": "Urban Orchard Cider Company",
+      "on_the_page": false,
+      "confidence": "moderate",
+      "open_evidence": "The cidery's site data shows its home page, which lists opening hours for all seven days, was last edited on 10 November 2026, along with nine menu items. The county tourism board listing, updated on 2 September 2026, carries its open status, and Lookout Brewing's drink menu, marked as updated on 9 December 2026, lists Urban Orchard cider on draft. No item dated December 2026 was found for the taproom itself.",
+      "unknowns": [
+        "No calendar entry, notice or news item dated December 2026 was found for the taproom. Both event calendars on its site returned no events.",
+        "The contact page, last modified in February 2026, says current temporary hours are every day from mid afternoon, while the home page lists hours day by day.",
+        "The cidery's own rule for children. Only the tourism board listing calls it kid friendly.",
+        "Parking on days other than Tuesday. Nothing is stated.",
+        "Whether a large group can hold tables without renting the space.",
+        "Whether Wednesday trivia has resumed. The contact page says it is paused.",
+        "The tourism board says 30 taps and the rental page says 20 taps.",
+        "The Toast ordering page returned a 403 error and was not read."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open, on weaker evidence than the others. Checked 2026-12-13: the cidery's site data shows its home page, which lists opening hours for all seven days plus weekly tango and bachata nights, was last edited on 10 November 2026, on the same day as nine menu items and two ticketing pages. The county tourism board listing, changed on 2 September 2026, shows the taproom as open. No item dated December 2026 was found for the taproom itself, and one web search found no report of a closure.",
+        "sources": [
+          "https://www.urbanorchardcider.com/",
+          "https://www.urbanorchardcider.com/contact/",
+          "https://www.urbanorchardcider.com/sustenance/",
+          "https://www.urbanorchardcider.com/event-space-for-rent-asheville/",
+          "https://www.urbanorchardcider.com/about-us/",
+          "https://www.urbanorchardcider.com/cider-menu/cider-menu-south-slope-downtown/",
+          "https://www.urbanorchardcider.com/wp-json/wp/v2/pages?per_page=50&orderby=modified&_fields=slug,modified,link",
+          "https://www.urbanorchardcider.com/wp-json/wp/v2/fdm-menu-item?per_page=10&orderby=modified&_fields=date,modified,link,title",
+          "https://www.urbanorchardcider.com/wp-json/wp/v2/posts?per_page=5&_fields=date,modified,link,title",
+          "https://www.urbanorchardcider.com/wp-json/wp/v2/media?per_page=8&orderby=date&_fields=date,modified,source_url,title",
+          "https://www.exploreasheville.com/asheville/listing/food-drink/urban-orchard-cider-co-south-slope",
+          "https://www.exploreasheville.com/meetings/asheville/listing/unique-venues/urban-orchard-cider-co-south-slope",
+          "https://lookoutbrewing.com/drink-menu"
+        ]
+      }
+    },
+    {
+      "name": "Hi-Wire Brewing RAD Beer Garden",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "Hi-Wire's Asheville events calendar lists events at the RAD Beer Garden on 11, 16 and 19 December 2026, plus weekly trivia on Tuesdays and music bingo on Mondays. Its page for this taproom lists opening hours for every day.",
+      "unknowns": [
+        "Whether a reserved table or area carries a fee or a minimum spend.",
+        "Which food truck is on site on a given day. The brewery posts a monthly schedule.",
+        "Prices and booking for the Ace & Eagle courts, simulators and billiards, which the brewery says it does not own.",
+        "The taproom page was last modified in September 2026.",
+        "The tourism board listing gives no hours or amenities."
+      ],
+      "check": {
+        "verdict": "fix",
+        "open_now": "Open. Checked 2026-12-13: Hi-Wire's Asheville events calendar data lists events at the RAD Beer Garden on 11, 16 and 19 December 2026, plus weekly music bingo on Mondays and trivia on Tuesdays. The page for this taproom (last edited 14 September 2026 per site data) lists the same opening hours for every day.",
+        "sources": [
+          "https://hiwirebrewing.com/rad-beer-garden-asheville/",
+          "https://hiwirebrewing.com/events-asheville/",
+          "https://core.service.elfsight.com/p/boot/?page=https%3A%2F%2Fhiwirebrewing.com%2Fevents-asheville%2F&w=8429c894-f77e-478b-b21e-85ecb18dfa55",
+          "https://hiwirebrewing.com/avl-reservations/",
+          "https://hiwirebrewing.com/reservations-asheville-nc/",
+          "https://hiwirebrewing.com/wp-json/wp/v2/pages",
+          "https://www.exploreasheville.com/asheville/listing/food-drink/hi-wire-brewing-rad-beer-garden"
+        ]
+      }
+    },
+    {
+      "name": "Whistle Hop Brewing Company",
+      "on_the_page": true,
+      "confidence": "high",
+      "open_evidence": "The brewery's own calendar data lists a food truck or an event on every day of December 2026 except 24 and 25 December, which it marks as closed. Its home page lists opening hours for all seven days.",
+      "unknowns": [
+        "The tourism board listing, last changed in July 2026, shows Tuesday and Wednesday closed, while the brewery's own site lists hours for all seven days.",
+        "The tourism board gives the address as 1288 Charlotte Highway, while the brewery's own site says 1290 Charlotte Hwy.",
+        "Parking. Only the tourism board listing mentions it, as free parking.",
+        "How much of the grounds, mini golf and play areas is in use in winter.",
+        "How much indoor seating there is for a large group in cold weather.",
+        "The home page and events page carry no date. The dated evidence is the calendar data."
+      ],
+      "check": {
+        "verdict": "ok",
+        "open_now": "Open. Checked 2026-12-13: the brewery's own calendar data lists a food truck on every day of December 2026 except 24 and 25 December, which are marked 'Closed for Christmas Eve' and 'Closed for Christmas', and weekly events through 31 December 2026. Its home page lists opening hours for all seven days.",
+        "sources": [
+          "https://whistlehop.com/",
+          "https://whistlehop.com/events",
+          "https://whistlehop.com/data/events.json",
+          "https://whistlehop.com/activities",
+          "https://www.exploreasheville.com/fairview/listing/food-drink/whistle-hop-brewing-company"
+        ]
+      }
+    }
+  ],
+  "left_out": [
+    {
+      "name": "Oak & Grist Distilling Company, Black Mountain",
+      "reason": "Open for outdoor service only, as far as could be confirmed. The Valley Echo reported on 23 November 2026 that a town order has kept customers out of its indoor room since 14 July 2026 and that it closed for three days in November because of the cold. Its own site, edited on 10 December 2026, lists hours from Tuesday to Saturday and no tours, and does not say whether the indoor room has reopened, so it was not used as a spare on a winter page."
+    },
+    {
+      "name": "Black Mountain Cider + Mead, Black Mountain",
+      "reason": "No sign of activity in 2026 on its own site. The footer is dated 2025, the newest event listed is from 20 December 2025 and the newest sitemap date is 1 December 2025. It was already dropped in the 28 November file and nothing new was found."
+    },
+    {
+      "name": "Burial Beer Co. South Slope taproom, Asheville",
+      "reason": "Not needed as a spare. Its own South Slope page shows hours for every day and a Christmas season banner but carries no date, its events blog is empty and its FAQ states no rules for dogs, children or groups. The tourism board listing was last changed on 6 November 2026."
+    },
+    {
+      "name": "Coldies Beverage Market, Black Mountain",
+      "reason": "Not open yet. The Valley Echo reported on 7 December 2026 that this bottle shop, tasting room and bar will open on 16 December 2026 at 401 West State Street."
+    },
+    {
+      "name": "The Cheeseboard, Black Mountain",
+      "reason": "Not a bar. It is a board game cafe at 400 East State Street that opened on 4 December 2026, and The Valley Echo reported on 11 December 2026 that beer and wine were still to come."
+    }
+  ],
+  "owner_should_confirm": [
+    "Daymakers Slider Bar, 828-581-0091: whether dogs are allowed on the patio or in the backyard, where to park, and whether a table for a party of about 19 can be held for an ordinary dinner without a private event booking.",
+    "Pisgah Brewing Company, 828-669-0190: whether food is sold on winter evenings when there is no outdoor concert, whether dogs may come inside the taproom, and whether a large group can reserve space.",
+    "Old Town District, no phone listed, email oldtowndistrictbmt@gmail.com: its rules for dogs and children, whether a group can reserve the indoor room or the courtyard, and where to park.",
+    "Black Mountain Brewing, 828-357-5010: whether the upper deck has reopened, whether Monday closing is permanent, whether Thursday trivia and Friday music still run, and its rule for children.",
+    "Lookout Brewing Company, 828-357-5169: its rules for dogs and children, and any fee or minimum for a group reservation of up to 30 people.",
+    "Creekside Taphouse, 828-575-2880: whether it opens on Tuesdays, whether a large group can reserve tables, and where cars park.",
+    "Highland Brewing Company, 828-299-3370: whether dogs are still allowed inside the taproom now that Oscar's Pizza has opened, which days the taproom and the pizza restaurant are open, and how a group books space.",
+    "French Broad River Brewery, 828-277-0222: whether the two on-site parking lots and the group capacity figures on its site still hold after the 2025 reopening.",
+    "Wicked Weed Brewing Brew Pub, 828-575-9599: how long a party of about 19 should expect to wait given the rule against reservations, and where to park downtown.",
+    "Urban Orchard Cider Company, 828-505-7243: that the taproom is open on the hours shown on its home page, its rule for children, and where to park.",
+    "Hi-Wire Brewing RAD Beer Garden, 828-738-2454: whether reserving a table or area for a group carries a fee or a minimum spend.",
+    "Whistle Hop Brewing Company, 828-338-9447: whether it opens on Tuesdays and Wednesdays in winter, because the tourism board listing shows those days closed while its own site lists all seven days.",
+    "Little Jumbo, 828-417-4783: its rules for dogs and for guests under 21.",
+    "Oak & Grist Distilling Company, 828-357-5750: whether indoor service has resumed.",
+    "Black Mountain Cider + Mead, 828-419-0089: whether it is still in business."
+  ],
+  "editor_changes": {
+    "edits": {
+      "Wicked Weed Brewing Brew Pub": {
+        "fact_append": {
+          "Good to know": "The tours page says closed-toed shoes are required and pets may not join a tour."
+        }
+      },
+      "Pisgah Brewing Company": {
+        "fact_append": {
+          "Closed": "The brewery posts its taproom hours one week at a time at the top of its home page."
+        }
+      },
+      "Daymakers Slider Bar": {
+        "helene": "Daymakers opened in July 2026 in a Beacon Village building where an earlier taproom was cleaned and rebuilt after Helene flooded the area, according to Explore Asheville and The Valley Echo.",
+        "fact_replace": {
+          "Good to know": [
+            "The county tourism board lists a free weekly bluegrass jam",
+            "Explore Asheville lists a free weekly bluegrass jam"
+          ]
+        }
+      },
+      "Creekside Taphouse": {
+        "fact_replace": {
+          "Large groups": [
+            "The county tourism board lists it as group friendly.",
+            "Explore Asheville lists it as group friendly."
+          ]
+        }
+      },
+      "French Broad River Brewery": {
+        "helene": "The brewery was flooded by Helene and reopened at the same address in late April 2025, according to Explore Asheville and 828 News Now."
+      }
+    },
+    "moved_to_also_worth_a_look": [
+      {
+        "name": "Highland Brewing Company",
+        "why": "Explore Asheville describes it as the first craft brewery to open in Asheville since Prohibition, on a 40-acre campus in East Asheville with live music, sand volleyball, disc golf and trails. Explore Asheville lists the brewery as group friendly and kid friendly, with free parking, and says Oscar's Pizza has opened next to the taproom. A regional dog guide updated in July 2026 said the brewery planned to allow dogs only in its outdoor areas once its pizza kitchen opened. It is at 12 Old Charlotte Highway, phone 828-299-3370."
+      },
+      {
+        "name": "Urban Orchard Cider Company",
+        "why": "A family-owned cidery with a taproom in the South Slope district of downtown Asheville. The cidery says well-behaved dogs are allowed inside because it has no kitchen, and that its taproom can be rented for groups of 20 to 200 guests. Its home page, edited in November 2026, lists opening hours for all seven days. It is at 24 Buxton Avenue, phone 828-505-7243."
+      }
+    ],
+    "left_off": [],
+    "also_edits": {},
+    "also_left_off": []
+  },
+  "writer_notes": [
+    "Checked on Saturday 12 December 2026 by opening each place's own site, then the county tourism board, then dated local news. All ten places from the 28 November file were found open again, so the same ten are kept. They are ordered strictly by road miles, which puts Black Mountain Brewing at 4.8 miles ahead of Lookout Brewing at 4.9 miles, a swap of the earlier positions 4 and 5.",
+    "Spares 11 and 12 are Hi-Wire Brewing RAD Beer Garden and Whistle Hop Brewing Company, both from the alternates list. Both are farther than place 10, and both state their own rules for groups, children and dogs. Little Jumbo, the third alternate verified open, is under also_consider.",
+    "Highland Brewing: highlandbrewing.com refused automated requests with a 403 error, so no page on the brewery's own site was read, including its Oscar's Pizza page. Every Highland fact comes from the county tourism board, dated local news or two regional guides, and the entry is marked moderate. The url field points to the brewery's own site, which was not opened.",
+    "Highland flags from 28 November. Pizza restaurant: a tourism board release published on 30 November 2026 and updated on 9 December 2026 says Oscar's Pizza has opened, and 828 News Now said on 1 December 2026 that a grand opening date in December was still to be announced. Dogs indoors: not confirmed. The only statement opened is a regional dog guide updated on 24 July 2026, which says Highland planned to limit dogs to outdoor areas once the pizza kitchen opened. The earlier search summary saying pets were barred from the taproom from 6 November 2026 could still not be opened and is not used.",
+    "Black Mountain Brewing has changed since 28 November. Its home page, edited on 1 December 2026, now lists Monday as closed and shorter hours, while its contact page from May 2026 still shows Monday hours, Thursday trivia and Friday music. Only the December home page was used. Upper deck: The Valley Echo of 10 December 2026 repeats that the town ordered it closed before Labor Day weekend 2025 and says lawsuits by the owner's companies are pending. Nothing found says the deck has reopened.",
+    "Creekside Taphouse opening days are unchanged and still conflict. The home page and footer say Tuesday to Sunday, the contact page says Wednesday to Sunday, and the tourism board listing shows Monday and Tuesday closed.",
+    "French Broad River Brewery: its visit and private events pages, which returned a bot check on 28 November, were read today, so the group terms are now first hand. The parking, children and 200-guest statements are on the visit page, which was last modified on 16 September 2024, before the flood. The private events page, modified on 31 January 2025, gives 150 guests and seating for 85, and that figure was used. The tourism board says the brewery opened in 2001, while the brewery says it has served beer since 2000.",
+    "Daymakers Slider Bar shows a banner saying a new website is coming, so its page addresses may change. The menu file on its site is the opening menu from July 2026. Its Helene sentence joins two sources: The Valley Echo says the building was earlier home to Terra Nova Beer Co., and the tourism board says Terra Nova cleaned and rebuilt its space after the flood.",
+    "Old Town District lists no phone number, only an email address. Its rules for dogs and children are not stated on its site.",
+    "Whistle Hop: the tourism board listing shows Tuesday and Wednesday closed and gives the address as 1288 Charlotte Highway, while the brewery's own site lists hours for all seven days at 1290 Charlotte Hwy. The brewery's own site was followed.",
+    "Wicked Weed: its own event page and the tourism board listing both name the wrong weekday for the anniversary party on 28 December 2026, so only the date was used.",
+    "Tourism board listings were used for area names, amenities and open status. Their opening hours were often out of step with the places' own sites, so hours and closed days follow each place's own site.",
+    "Drive miles and minutes are reused from the 28 November file because no address changed. No new place was geocoded or routed. The figures are router estimates without traffic from the public point in the center of Swannanoa, not from the house.",
+    "Little Jumbo: its site says a winter pop-up called the Tropilachia Club is coming in February 2027, when the room is restyled. Its rules for dogs and for guests under 21 are not stated.",
+    "Leads not checked: Peri Social House, The Station, Que Sera, The Swan and Side B Bar are named on Lookout Brewing's events page as taking part in a downtown Black Mountain event on 19 December 2026."
+  ],
+  "checker_missed": [
+    "Highland Brewing Company: dogs are probably no longer allowed inside the taproom. A regional dog guide (updated July 2026) says the brewery planned to make dogs outdoor-only once its pizza kitchen opened, and the county tourism board says Oscar's Pizza has opened. A search engine summary of the brewery's own FAQ says pets are not permitted inside the taproom from Friday 6 November, but that page returned 403 and was not opened, so this is unconfirmed. Sources: https://ashevilleinsidersguide.com/the-17-best-dog-friendly-breweries-near-asheville-nc/ and https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection (opened). https://highlandbrewing.com/faq (not opened).",
+    "Creekside Taphouse: live music is also listed every Wednesday evening (a bluegrass night), not only on Saturdays. Source: https://www.creeksidetaphouse.com/special-events",
+    "Wicked Weed Brewing Brew Pub: the free brewery tours require closed-toed shoes and allow no children and no pets, and guests are asked to arrive 10 minutes before the tour. The guide gives the age limit and the sign-up window but not the shoe rule. Source: https://www.wickedweedbrewing.com/tours/brewpub-tours/",
+    "Pisgah Brewing Company: the brewery posts its taproom hours one week at a time at the top of its home page, so the days and hours can change from week to week. Its stated rule for dogs and children covers the field only. The FAQ does not say whether dogs may come into the indoor taproom, where winter shows are held, and it mentions food trucks only for outdoor concerts. Sources: https://pisgahbrewing.com/ and https://pisgahbrewing.com/faq/"
+  ],
+  "checker_notes": [
+    "Other pages that returned 403 and were not read: the Brewbound and Mountain Xpress articles on Oscar's Pizza, a BringFido listing for Highland, and the Toast ordering page for Daymakers (https://order.toasttab.com/online/daymakersliderbar). The Highland press release was read instead as republished by Carolina Epicurean and FSR magazine. It says nothing about dogs.",
+    "Script-rendered pages that showed no usable content: Urban Orchard's event calendar at events.scenethink.com and the county tourism board's site search. For Urban Orchard the newest dated evidence is the home page edit of 10 November 2026. Its newest blog post is from 2024 and its newest upload from February 2026.",
+    "Small inconsistencies on the places' own sites that do not affect the guide text: the phone link behind the number shown on Hi-Wire's RAD page dials a number ending 2451 while the number shown ends 2454 (the tourism board lists 2454, which matches the guide). The phone link on Urban Orchard's home page is a template placeholder while the number shown matches the guide. Lookout's events page gives two dates for its holiday market. Wicked Weed's anniversary page names a weekday that does not match 28 December 2026. The Untappd stamp on Black Mountain Brewing's draft list prints no year. Black Mountain Brewing's home page text still says seven days a week next to an hours list that shows Monday closed.",
+    "Statements that are true today but will date: the Daymakers bluegrass jam listing shows dates only through 28 December 2026, and the Daymakers site says a new website is coming, so its page addresses may change. Whistle Hop's calendar data ends on 31 December 2026, so its food truck statement is checked for December 2026 only. French Broad River Brewery's parking and children statements come from a visit page last edited on 16 September 2024, before the flood, which is still live on its site. Urban Orchard's validated parking statement comes from a contact page last edited in February 2026.",
+    "The Daymakers ZIP code 28778 is not on the restaurant's own site, which gives the street address without one. It comes from the county tourism board listing.",
+    "Road figures: all twelve are plausible for the distances involved. Writing rules: a scripted scan of every summary, good_for, facts and helene field found no em dashes, semicolons, exclamation marks, praise words, 'we' or 'our', dollar amounts, clock times or day-and-month dates."
+  ]
+}
