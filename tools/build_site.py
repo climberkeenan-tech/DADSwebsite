@@ -67,6 +67,18 @@ def answer(item, up=''):
     return out
 
 
+def host_path(url):
+    """An address as it is shown in a list: without the scheme and the leading www."""
+    return esc(re.sub(r'^https?://(www\.)?', '', url).rstrip('/'))
+
+
+# The pricing explanation, with its link to the page where the quote is shown
+price_html = answer({'a': kit['pricing']['text'], 'link': kit['pricing']['link']})
+
+
+NOWRAP_CHECKOUT = '<span class="nowrap">check-out</span>'
+
+
 def ld(obj, pad='  '):
     body = json.dumps(obj, indent=2, ensure_ascii=False).replace('</', '<\\/')
     body = '\n'.join(pad + line for line in body.split('\n'))
@@ -198,6 +210,15 @@ home = home_path.read_text(encoding='utf-8')
 home = fill(home, 'jsonld', '\n' + '\n'.join([ld(rental), ld(site_ld), ld(faq_ld)]) + '\n  ')
 home = fill(home, 'faq', '\n' + faq_rows + '\n          ')
 home = fill(home, 'updated', f'<p>Last updated <time datetime="{UPDATED}">{esc(UPDATED_SHOWN)}</time></p>')
+# House rules, the pricing explanation and the listing-title sentence: the same words as the fact file, never typed twice
+know_rows = '\n'.join(
+    '          <div>\n'
+    f"            <dt>{text(g['topic']).replace('check-out', NOWRAP_CHECKOUT)}</dt>\n"
+    f"            <dd>{text(g['text'])}</dd>\n"
+    '          </div>' for g in kit['good_to_know'])
+home = fill(home, 'know', '\n' + know_rows + '\n          ')
+home = fill(home, 'price', f'<p class="book__price">{price_html}</p>')
+home = fill(home, 'listed', esc(prop['also_listed_as']['sentence']).replace('“', '&ldquo;').replace('”', '&rdquo;'))
 guides_home = '' if not guides else f'''
       <div class="wrap guides-teaser reveal">
         <h3 class="guides-teaser__title">Local guides</h3>
@@ -237,9 +258,11 @@ glance = [
     ('Size', f"{esc(key['Square feet'])} square feet on three levels"),
     ('Built', esc(prop['built'])),
     ('Lot', esc(prop['lot'].capitalize())),
-    ('Pets', 'Welcome. A pet fee and a limit on the number of pets apply.'),
+    ('Pets', 'Welcome, up to two pets. A non-refundable fee applies for each pet.'),
     ('Check-in', esc(kit['check_in_out']['check_in'].capitalize())),
     ('Check-out', esc(kit['check_in_out']['check_out'].capitalize())),
+    ('Minimum stay', 'Two to five nights, depending on the dates'),
+    ('Quiet hours', '10:00 pm to 6:00 am'),
     ('Parking', 'Free, for 4 cars'),
     ('Price', esc(kit['pricing']['short'])),
     ('Managed by', esc(prop['manager'])),
@@ -247,7 +270,9 @@ glance = [
 ]
 know_text = {g['topic']: g['text'] for g in kit['good_to_know']}
 assert 'six kings, three queens and a day bed' in kit['bedrooms_summary']['text'], 'the beds changed: update the Beds row in this script'
-assert 'A pet fee and a limit on the number of pets apply.' in know_text['Pets'], 'the pet rule changed: update the Pets row in this script'
+assert 'Up to two pets can stay, and a non-refundable fee applies for each pet.' in know_text['Pets'], 'the pet rule changed: update the Pets row in this script'
+assert 'It ranges from two to five nights' in know_text['Minimum stay'], 'the minimum stay changed: update the Minimum stay row in this script'
+assert 'from 10:00 pm to 6:00 am' in know_text['Quiet hours'], 'the quiet hours changed: update the Quiet hours row in this script'
 assert 'free parking for 4 cars' in know_text['Parking and driveway'], 'the parking changed: update the Parking row in this script'
 drives = [(d['place'], esc(d['time'].capitalize()) + ' by car') for d in kit['drive_times']]
 
@@ -371,11 +396,12 @@ facts = page_top(seo['facts_title'], seo['facts_description'], FACTS_URL, '../',
       <section class="facts__block" id="price" aria-labelledby="f-price">
         <h2 class="h2" id="f-price">Price and booking</h2>
         <div class="facts__text">
-            <p>{text(kit['pricing']['text'])}</p>
+            <p>{price_html}</p>
             <p>{esc(prop['official']['sentence'])} Reservations are handled by {esc(prop['manager'])}, the company that manages the house.</p>
             <p><a class="btn btn--gold" href="{esc(links['book_direct'])}" target="_blank" rel="noopener">Book direct{ARROW}{NEW_TAB}</a></p>
             <ul>
               <li>Email: <!--email_off--><a href="mailto:{esc(prop['email'])}">{esc(prop['email'])}</a><!--/email_off--></li>
+              <li>Price for your dates, on the 5 Seasons Homestays website: {ext(links['quote'], host_path(links['quote']))}</li>
               <li>The same house on Airbnb: {ext(links['airbnb'], 'airbnb.com/rooms/1359742922987854130')}</li>
               <li>The same house on Vrbo: {ext(links['vrbo'], 'vrbo.com/4444457')}</li>
             </ul>
