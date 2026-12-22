@@ -500,9 +500,9 @@
     ]
   },
   "updated": {
-    "date": "2026-12-13",
-    "time": "2026-12-13T02:53:28+00:00",
-    "shown": "December 13, 2026",
+    "date": "2026-12-22",
+    "time": "2026-12-22T02:24:50+00:00",
+    "shown": "December 22, 2026",
     "note": "When the text of the pages last changed. 'date' and 'shown' feed the 'Last updated' lines. 'time' is the same moment with the time of day in UTC (the time of the commit that changed the pages) and feeds the sitemap and dateModified, because Bing asks for a date and time there. Change all three together, and only when a page's text changes, never for a rebuild that changes nothing."
   },
   "summary": {
@@ -543,5 +543,9 @@
   "_changes_1213": [
     "faq: two new questions after the one on distance. 'What is there to do near the house?' points to the local guides. 'Is the Asheville area open to visitors after Hurricane Helene?' repeats only what Explore Asheville's travel page said when read on 2026-12-13 (https://www.exploreasheville.com/travel-information-asheville-area-post-hurricane-helene), plus two lines backed by the hikes guide's sources (trails still closed, high Parkway sections closed in winter weather). Neither says anything about the house itself after the storm: that waits for the owner.",
     "Both answers name the guides that exist. When a guide is added or removed, change the first answer to match (content/guides/index.json: order)."
+  ],
+  "_changes_1222": [
+    "Homepage wording only, no fact changed. The paragraph on booking and pricing was taken out of the About the house block at the owner's request. The same facts stay under Price and booking, in the questions and on the fact sheet, so it does not go back into that block.",
+    "The line above the room cards now reads '10 highlights of the house' in place of 'Ten parts of the house'. The page has ten room cards: change the number if a card is added or removed."
   ]
 }
