@@ -1,0 +1,989 @@
+{
+ "slug": "fine-dining",
+ "intro": "Somebody else is cooking tonight. It could be a James Beard winner in a barn you have to yourselves, or a chef with 18 seats at the top of a red staircase. One dinner starts with a candle you eat. One needs a ticket to the Vanderbilt estate. Four of the ten can seat all 19 of you in one room.",
+ "places": [
+  {
+   "id": "montgomery-sky-farm",
+   "name": "Montgomery Sky Farm",
+   "kind": "Chef's dinner on a working farm",
+   "area": "Leicester, northwest of Asheville",
+   "hook": "One barn, five courses, one James Beard winner, and nobody there but your group.",
+   "story": [
+    "Taylor Montgomery once ran through his house with a flake of hay in a stockpot. Boiled, it turned floral and sweet, so he built a broth on it with roasted duck and served the two with turnip greens and yams. He is the one cooking your dinner. The table stands in an open barn on his 50-acre farm in the Turkey Creek valley, the menu follows what the fields gave up that week, and guests go home with seeds to plant. Two rescued capybaras, Cornbread and Crouton, live here too.",
+    "He calls it \"just a small farm in Leicester.\" In June 2026 it won him the James Beard Award for Best Chef: Southeast, and the rest of the year sold out. There is no nightly service and no walking in. Buy seats at a public harvest dinner and you share long tables with strangers. Reserve the barn and the night belongs to one group, with the wine and the tip already in the price. With a full house, take the barn."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Reserve the barn",
+     "why": "Five courses for your group alone, $450 a guest with drink pairings and gratuity in the price, up to 20 people."
+    },
+    {
+     "name": "Join a harvest dinner",
+     "why": "Five courses at communal tables of 8, April to October, $295 a seat with drinks paired and gratuity extra."
+    },
+    {
+     "name": "Try an Unbound Gardens Sunday",
+     "why": "Only 14 seats, small plates to share and no set menu, because the garden decides. $195, drinks extra."
+    }
+   ],
+   "tip": "Set an alarm for February 1 at 10 am, when summer 2027 opens. By late December, every April and May dinner on the farm's site was already marked sold out.",
+   "best_for": [
+    "Whole house",
+    "Celebration",
+    "Splurge",
+    "Spring"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Reserve the barn for up to 20, one group a night. The listed price for 14 people is $6,300 before tax, with pairings and gratuity included."
+   },
+   "facts": {
+    "price": "Private barn $450 a guest with pairings and gratuity, tax extra, $2,700 minimum. Harvest dinners $295, Unbound Gardens $195.",
+    "hours": "No nightly service. Dinners start at 6 pm on set dates. Check the calendar on the farm's site.",
+    "booking": "Online only. Choose your party size and a date, then send drink choices and food allergies. No drop-ins.",
+    "kids": "No child price is listed for dinner. In the daytime, ages 5 and up can book 30 minutes with the capybaras, $100 a person.",
+    "dogs": "No dogs. Rescue animals and livestock guardian dogs live here.",
+    "time_needed": "2 to 2.5 hours at the farm. The farm puts itself 20 to 25 minutes from downtown Asheville.",
+    "season": "Harvest dinners run April to October. Summer 2027 reservations open February 1 at 10 am.",
+    "weather": "The barn is open to the air. Heaters run on cool nights, and the farm still says to dress warmly.",
+    "wear": "Casual is fine. Bring a warm layer and flat shoes for gravel and uneven ground.",
+    "food": "Allergies are handled if you list them when you book. Likes and dislikes are not."
+   },
+   "address": "Turkey Creek Road, Leicester, NC 28748 (exact address sent after you book)",
+   "phone": null,
+   "url": "https://www.montgomeryskyfarm.com/",
+   "book": {
+    "label": "Reserve the barn",
+    "url": "https://montgomeryskyfarm.com/products/private-dining"
+   },
+   "parking": {
+    "name": "At the farm, directions come after you book",
+    "text": "The farm prints no street number and no parking map, and Explore Asheville says the address is shared after booking. Look for it in your confirmation, and ask where to leave the cars when you send in your allergies. The ground is gravel and uneven. Share rides, and leave the heels at the house.",
+    "address": null,
+    "near": null
+   },
+   "proof": [
+    {
+     "text": "Taylor Montgomery won the 2026 James Beard Award for Best Chef: Southeast",
+     "url": "https://www.bpr.org/arts-performance/2026-06-16/montgomery-sky-farms-taylor-montgomery-brings-a-james-beard-award-to-wnc"
+    },
+    {
+     "text": "Sold out through the end of 2026 after the win, says the farm",
+     "url": "https://montgomeryskyfarm.com/pages/the-experiences"
+    },
+    {
+     "text": "The Charlotte Ledger, June 2026: best chef from an unlikely place",
+     "url": "https://www.thecharlotteledger.com/p/the-southeast-s-best-chef-from-an-unlikely-place"
+    }
+   ],
+   "open": {
+    "what": "Private barn dinners for 2027 went on sale December 1, 2026, and the booking page was updated this week.",
+    "date": "2026-12-27",
+    "url": "https://montgomeryskyfarm.com/products/private-dining"
+   },
+   "sources": [
+    "https://montgomeryskyfarm.com/products/private-dining",
+    "https://montgomeryskyfarm.com/pages/the-experiences",
+    "https://montgomeryskyfarm.com/pages/upcoming-events",
+    "https://montgomeryskyfarm.com/pages/faqs",
+    "https://montgomeryskyfarm.com/pages/the-people",
+    "https://montgomeryskyfarm.com/products/the-pepperweed",
+    "https://montgomeryskyfarm.com/pages/bookyourvisit",
+    "https://montgomeryskyfarm.com/products/farm-visit",
+    "https://www.bpr.org/arts-performance/2026-06-16/montgomery-sky-farms-taylor-montgomery-brings-a-james-beard-award-to-wnc",
+    "https://cardinalpine.com/local/this-north-carolina-chef-earns-james-beard-award-nod-with-farm-to-table-model/",
+    "https://www.thecharlotteledger.com/p/the-southeast-s-best-chef-from-an-unlikely-place"
+   ],
+   "unsure": [
+    "Open dates on the private dining calendar were not checked. Look before you promise the group a night.",
+    "Two prices exist for a private dinner. The farm's experiences page says 3 courses from $275 or 5 courses from $350 before tax, service and gratuity, with a staffing fee for 8 or more. The bookable page, published December 1, 2026, says $450 with gratuity, and this entry follows it.",
+    "The Charlotte Ledger, June 22, 2026, gives $225 for harvest dinners. The farm's own booking pages now show $295, and this entry follows them.",
+    "No parking instructions or street number are published by the farm. A newspaper listing for its weekend market gives 336 Turkey Creek Road.",
+    "The farm publishes no phone number, only info@montgomeryskyfarm.com.",
+    "The gravel and uneven ground warning comes from the page for the new chef's table, which opens in spring 2027. That page says 12 seats, a banner on the same site says six."
+   ]
+  },
+  {
+   "id": "curate-bar-de-tapas",
+   "name": "Cúrate Bar de Tapas",
+   "kind": "Spanish tapas with an open kitchen",
+   "area": "Downtown Asheville",
+   "hook": "Fried eggplant with honey sounds wrong until the plate comes back empty.",
+   "story": [
+    "Learn one word before you go: sobremesa, the long talk around the table after the food is gone. It has its own section on the drinks menu here. Until then the table fills with small things to pass around: octopus over Yukon Gold purée, jamón Ibérico, anchovies with olives, thin noodles cooked like paella. The room was a bus depot in the 1920s. Now it has a marble bar and about 20 seats that face the open kitchen. Order 4 plates, see which one starts a fight, and order again.",
+    "Katie Button and Félix Meana opened Cúrate in 2011. He had run the front of the house at elBulli, Ferran Adrià's restaurant in Spain, which helps explain the prize: in 2022 the James Beard Foundation gave this place its national award for Outstanding Hospitality. It has since grown to about twice its first size, and there is a private Wine Cellar with room for your whole house. Plan nothing for afterwards. The talking is part of dinner."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Berenjenas con miel",
+     "why": "The fried eggplant, with local honey and rosemary. It turns up in review after review, and two plates is the safe order."
+    },
+    {
+     "name": "Gambas al ajillo",
+     "why": "Shrimp in sherry broth with garlic and árbol chili. Get pan con tomate too, for bread to drag through it."
+    },
+    {
+     "name": "Macarrones del cardenal",
+     "why": "Spanish mac and cheese from the wood oven, with chorizo sofrito and ibérico pork. Point the kids at this one."
+    }
+   ],
+   "tip": "Tables open 60 days ahead, and walk-ins get hard in the busy months. The doors stay open from 11 am straight through to closing, so a late lunch is the way in when dinner is full.",
+   "best_for": [
+    "Whole house",
+    "Celebration",
+    "Couples",
+    "Rainy day"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "The Wine Cellar seats up to 36 for a private tapas dinner. Send the private events form, because online tables stop at 11 people."
+   },
+   "facts": {
+    "price": "The Cúrate Experience set menu is $80 a guest, wine pairing $45, and the whole table takes part. Or order plate by plate.",
+    "hours": "Tuesday to Thursday and Sunday 11 am to 9:30 pm, Friday and Saturday 11 am to 10:30 pm. No Monday hours are listed.",
+    "booking": "OpenTable through the restaurant's site for parties under 12, up to 60 days ahead. Parties of 12 or more use the private events form.",
+    "kids": "All ages welcome, with high chairs and boosters. No kids menu, but servers will point out easy plates.",
+    "dogs": "Service animals only. All seating is indoors.",
+    "wear": "No dress code. The restaurant says to wear whatever you like.",
+    "food": "Vegan, gluten-free, dairy-free and nut-free plates are marked on the menu. Corkage is $25 a bottle."
+   },
+   "address": "13 Biltmore Avenue, Asheville, NC 28801",
+   "phone": "(828) 239-2946",
+   "url": "https://www.curatetapasbar.com/",
+   "book": {
+    "label": "Reserve on OpenTable",
+    "url": "https://www.opentable.com/r/curatebardetapas"
+   },
+   "parking": {
+    "name": "Biltmore Avenue Garage, 61 South Lexington Avenue",
+    "text": "The restaurant has no lot and no valet. This city garage is the closest one: first hour free, then $2 an hour, $15 a day at most. If it is full, use the county deck at 11 Sears Alley, open day and night, $12 a day at most. Street meters are free after 6 pm and all day Sunday.",
+    "address": "61 S Lexington Avenue, Asheville, NC 28801",
+    "near": "Biltmore Avenue Garage"
+   },
+   "proof": [
+    {
+     "text": "2022 James Beard Award for Outstanding Hospitality",
+     "url": "https://www.exploreasheville.com/article/here-are-ashevilles-2026-james-beard-finalists"
+    },
+    {
+     "text": "Recommended in the MICHELIN Guide American South, 2026",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "text": "No. 1 on Time Out's best restaurants in Asheville, September 2025",
+     "url": "https://www.timeout.com/usa/restaurants/best-restaurants-in-asheville"
+    }
+   ],
+   "open": {
+    "what": "Holiday hours are posted through January 1, 2027, including open until midnight on December 31.",
+    "date": "2026-11",
+    "url": "https://airasheville.org/2026-holiday-hours-at-air-member-restaurants/"
+   },
+   "sources": [
+    "https://www.curatetapasbar.com/location/curate-bar-de-tapas/",
+    "https://www.curatetapasbar.com/menus/",
+    "https://www.curatetapasbar.com/private-events/",
+    "https://www.curatetapasbar.com/our-people/",
+    "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina",
+    "https://www.yahoo.com/lifestyle/articles/15-years-later-c-rate-181000636.html",
+    "https://www.exploreasheville.com/article/here-are-ashevilles-2026-james-beard-finalists",
+    "https://www.exploreasheville.com/plan-your-trip/parking-information"
+   ],
+   "unsure": [
+    "The FAQ still names Resy, but every reservation button on the site opens OpenTable. This entry follows the buttons.",
+    "The site lists no Monday hours and does not say the word closed.",
+    "The price of a private Wine Cellar dinner is not published. Ask in the events form.",
+    "Explore Asheville's listing gives 32 seats in the Wine Cellar. The restaurant's own page says 36, and this entry follows it. Either way 19 fit."
+   ]
+  },
+  {
+   "id": "luminosa",
+   "name": "Luminosa",
+   "kind": "Wood-fired Italian with mountain ingredients",
+   "area": "The Flat Iron Hotel, downtown Asheville",
+   "hook": "Tater tots with bone marrow, in a dining room shaped like the tip of an iron.",
+   "story": [
+    "Follow the dining room to its far end and it narrows to a point, because the building does. This is a nine-story wedge from 1926, and one table for 6 sits in the thinnest part of it, among dark wood, leather, brass and old terrazzo. Then the food loosens its tie. The tots wear horseradish aioli and pickled red onion, the half chicken has a sauce made from caramelized chicken skin, and a lion's mane mushroom comes off the wood fire in brown butter.",
+    "Chef Graham House grew up in Brevard and took a dishwashing job at a barbecue joint at 15 to save for a car. Now his cooks butcher whole cows, make pasta by hand and work from a menu printed fresh each day, and no dish comes back from the year before. In 2026 MICHELIN gave Luminosa a Bib Gourmand, its mark for good food at a fair price. If you are a party of 6, call and ask for the table in the point."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Lemon pizza",
+     "why": "Smoked mozzarella, ricotta, fennel and arugula, $22 at dinner and $18 at Sunday brunch. A crowd favorite, according to The Infatuation."
+    },
+    {
+     "name": "32-ounce bone-in ribeye",
+     "why": "$150 with whipped herbed tallow. Divide it, then fill the table with pasta at about $30 a plate."
+    },
+    {
+     "name": "Sweet potato rice pudding",
+     "why": "Murasaki sweet potato, brown butter and toasted sorghum meringue, $17, for the person who always says no to dessert."
+    }
+   ],
+   "tip": "Sunday brunch, 11 am to 2 pm, is the cheap seat: the burger is $18 and the sourdough cinnamon roll is $6. At dinner the half chicken takes 40 minutes. Order it the moment you sit down.",
+   "best_for": [
+    "Whole house",
+    "Couples",
+    "Celebration",
+    "Rainy day"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "The semi-private Lower Dining Room holds 20. Use the events form on luminosaavl.com, or call Monday, Wednesday or Friday between noon and 2:30 pm."
+   },
+   "facts": {
+    "price": "Pizzas $20 to $26, pastas $28 to $33, most mains $32 to $55, cocktails $16 to $18. The two big steaks are $115 and $150.",
+    "hours": "Dinner Sunday to Thursday 5 to 9 pm, Friday and Saturday 5 to 10 pm. Brunch Sunday 11 am to 2 pm.",
+    "booking": "OpenTable for regular tables. The phone is answered Monday, Wednesday and Friday, noon to 2:30 pm.",
+    "wear": "Business casual, according to its OpenTable page.",
+    "food": "Meatless choices go past salad: lion's mane mushroom off the wood fire, gnocchi with gorgonzola, several pizzas."
+   },
+   "address": "20 Battery Park Avenue, Floor 1, Asheville, NC 28801",
+   "phone": "(828) 271-9808",
+   "url": "https://www.luminosaavl.com/",
+   "book": {
+    "label": "Reserve on OpenTable",
+    "url": "https://www.opentable.com/r/luminosa-asheville"
+   },
+   "parking": {
+    "name": "Wall Street Garage, 45 Wall Street",
+    "text": "The easy version is the valet stand at The Flat Iron, which the restaurant says is complimentary. If you would rather keep your keys, it names this city garage as the closest: nothing for the first hour, $2 for each one after, and a flat $12 on nights with a big arena event.",
+    "address": "45 Wall Street, Asheville, NC 28801",
+    "near": "Wall Street Garage"
+   },
+   "proof": [
+    {
+     "text": "Bib Gourmand in the MICHELIN Guide American South, 2026",
+     "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
+    },
+    {
+     "text": "One of 39 USA TODAY Restaurants of the Year, 2026",
+     "url": "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/"
+    },
+    {
+     "text": "Graham House named Best Chef by The Local Palate, August 2026",
+     "url": "https://thelocalpalate.com/articles/the-ultimate-north-carolina-dining-guide-2026/"
+    },
+    {
+     "text": "5 out of 5 stars from Time Out, September 2025",
+     "url": "https://www.timeout.com/asheville/restaurants/luminosa"
+    }
+   ],
+   "open": {
+    "what": "Named a Bib Gourmand in the MICHELIN selection announced in October 2026, with a winter menu up on its own site.",
+    "date": "2026-10-22",
+    "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
+   },
+   "sources": [
+    "https://www.luminosaavl.com/location/luminosa/",
+    "https://www.luminosaavl.com/menus/",
+    "https://www.luminosaavl.com/events-and-private-dining/",
+    "https://www.luminosaavl.com/about/",
+    "https://www.timeout.com/asheville/restaurants/luminosa",
+    "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina",
+    "https://www.fsrmagazine.com/feature/graham-house-honors-his-appalachian-roots-at-luminosa/",
+    "https://en.wikipedia.org/wiki/Flat_Iron_Building_(Asheville,_North_Carolina)",
+    "https://www.exploreasheville.com/plan-your-trip/parking-information"
+   ],
+   "unsure": [
+    "Never link flatironhotel.com. It now forwards to an unrelated site. The restaurant's own site is luminosaavl.com.",
+    "The menu is printed daily, so dishes and prices move.",
+    "Its page puts the Rankin Avenue garage at 68 Rankin Avenue. The city lists that number as the arena garage, and Rankin at 12 Rankin Avenue.",
+    "An older OpenTable line gives 24 for private dining. The restaurant's own page says 20 for the Lower Dining Room, and this entry follows it."
+   ]
+  },
+  {
+   "id": "the-bull-and-beggar",
+   "name": "The Bull and Beggar",
+   "kind": "French-style steaks and seafood",
+   "area": "River Arts District, Asheville",
+   "hook": "Helene put nearly 2 feet of river in this dining room. The 30-ounce ribeye is back.",
+   "story": [
+    "Snails come in their shells, raclette melts over potato, anchovy toasts get truffle butter, and nobody has mentioned the steak yet. Then somebody mentions the steak: 30 ounces of bone-in ribeye, dry aged for 45 days, with roast potatoes and gorgonzola, $180 for the table to divide. The whole show hides on the dock side of Wedge Studios, a building it shares with a brewery and a crowd of working artists.",
+    "When the French Broad River came through in September 2024, it closed the doors for 4 months. Chef and owner Matt Dawes says the choice to rebuild was easy, because nine staff and partners were \"already mopping mud.\" They cooked again on January 31, 2025, and less than a year later he was a James Beard semifinalist for Best Chef: Southeast. Bring 7 or more people and everyone eats from a set menu, 4 courses for $85, which is less than half the price of that ribeye."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Steak and cheddar pie",
+     "why": "Stout gravy and celeriac mash, $49. This is what a cold day on a trail is for."
+    },
+    {
+     "name": "Cassoulet",
+     "why": "Tarbais beans, ham hock, pork belly and duck confit in one dish, $50. Do your hiking before dinner, not after."
+    },
+    {
+     "name": "Steak haché frites",
+     "why": "The $28 way to eat steak here: 8 ounces, chopped, with fries and pepper sauce."
+    }
+   ],
+   "tip": "For 7 or more, skip Resy and fill in the form on the contact page. On Fridays and Saturdays the group menu starts at 5 pm only. If your crew likes to eat late, pick another night.",
+   "best_for": [
+    "Celebration",
+    "Couples",
+    "Winter",
+    "Splurge"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Groups of 7 or more get a 4-course set menu at $85 a guest. Ask through the contact page form, because no upper limit is published."
+   },
+   "facts": {
+    "price": "Starters $12 to $28, mains $28 to $80, the big ribeye $180, cocktails $13 to $18. Group menu $85 a guest.",
+    "hours": "Dinner from 5 pm, to 9 pm Sunday, Monday, Tuesday and Thursday, to 10 pm Friday and Saturday. Closed Wednesday. Check Resy before you go.",
+    "booking": "Resy only, up to 60 days ahead. No phone or email reservations. Walk-ins are welcome.",
+    "wear": "Casual, according to its OpenTable listing.",
+    "food": "The one meatless main is soft polenta with mushrooms, chestnut honey and white truffle, $34."
+   },
+   "address": "37 Paynes Way, Asheville, NC 28801",
+   "phone": "(828) 575-9443",
+   "url": "https://thebullandbeggar.com/",
+   "book": {
+    "label": "Reserve on Resy",
+    "url": "https://resy.com/cities/asheville-nc/venues/the-bull-and-beggar"
+   },
+   "parking": {
+    "name": "Wedge Studios lot, 37 Paynes Way",
+    "text": "Park in the lot you share with the brewery and the artists, then walk around to the dock side of the building, where the restaurant's door is. Reviewers describe gravel, very little light and plenty of room. Bring a phone flashlight, and look for a pay sign, since no price is published.",
+    "address": "37 Paynes Way, Asheville, NC 28801",
+    "near": "Wedge Studios"
+   },
+   "proof": [
+    {
+     "text": "Matt Dawes, 2026 James Beard semifinalist, Best Chef: Southeast",
+     "url": "https://www.bpr.org/arts-performance/2026-01-21/three-james-beard-semi-finalists-hail-from-western-north-carolina"
+    },
+    {
+     "text": "Explore Asheville, July 2026: a moody, memorable dinner spot near the river",
+     "url": "https://www.exploreasheville.com/article/how-to-spend-day-ashevilles-river-arts-district"
+    },
+    {
+     "text": "Reopened January 31, 2025 after Helene flooded the building",
+     "url": "https://www.exploreasheville.com/article/how-ashevilles-foodtopia-doing-one-year-after-helene"
+    }
+   ],
+   "open": {
+    "what": "A New Year's Eve menu is posted on its own site beside the winter dinner menu.",
+    "date": "2026-12",
+    "url": "https://thebullandbeggar.com/"
+   },
+   "sources": [
+    "https://thebullandbeggar.com/",
+    "https://www.thebullandbeggar.com/new-page-2",
+    "https://www.thebullandbeggar.com/reservations",
+    "https://www.thebullandbeggar.com/s/food.pdf",
+    "https://www.thebullandbeggar.com/s/drinks.pdf",
+    "https://www.yelp.com/biz/bull-and-beggar-asheville",
+    "https://www.yahoo.com/news/bull-beggar-marches-toward-reopening-100652084.html",
+    "https://www.exploreasheville.com/article/how-ashevilles-foodtopia-doing-one-year-after-helene",
+    "https://wedgebrewing.com/locations/wedge-studios/"
+   ],
+   "unsure": [
+    "The restaurant does not print its hours. These come from its Yelp page and two more listings that agree, so check Resy for the night you want.",
+    "The largest group it will seat is not published.",
+    "Whether the Wedge Studios lot is free could not be confirmed. Gravel, poor light and plenty of room come from reviewers.",
+    "The casual dress note comes from a listing, not from the restaurant."
+   ]
+  },
+  {
+   "id": "bevs-steak",
+   "name": "Bev's Steak",
+   "kind": "Basement steakhouse with a Japanese streak",
+   "area": "Downtown Black Mountain",
+   "hook": "Take the stairs under Cherry Street to a steakhouse named for the chef's grandmother.",
+   "story": [
+    "Down here the tartare has yuzu kosho and a 64-degree egg, the dumplings are wagyu in coconut curry, and there is gochujang in the creamed kale. The room is a 1920s basement of exposed brick, leather and dark wood, and the steakhouse in it refuses to act like one. Order the rolls for the bone marrow butter. Some steaks soak in koji first, which chef Jake Whitman says gives them a flavor close to dry aging.",
+    "Bev was Beverly, Jake's late grandmother, who had him cooking when he was 5 or 6. He helped run The Admiral and Zambra in Asheville before he and his wife, Ali, a Black Mountain native, opened this one on December 2, 2025. They met in a restaurant, and \"now we're raising our son in our restaurant,\" he told the Valley Echo. Wednesday is ramen until it runs out. Friday is prime rib. From a house in Swannanoa, this is the big night out with the short drive home."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Okonomiyaki",
+     "why": "A pancake of blue corn flour with pork belly, bonito, chow chow and popped sorghum, $17. Japan meets the county fair."
+    },
+    {
+     "name": "16-ounce Brasstown ribeye",
+     "why": "Grass-fed North Carolina beef with compound butter, $75. Sauces are $2 each, and creamy horseradish is one of them."
+    },
+    {
+     "name": "Sweet potato aligot",
+     "why": "Murasaki sweet potato with comté cheese and chives, $8. Put one at each end of the table."
+    }
+   ],
+   "tip": "Pay with a debit card. Credit cards add 3% here and debit cards do not. Parties of 6 or more already have a 20% tip on the bill, so read it before you add another.",
+   "best_for": [
+    "Close to the house",
+    "Couples",
+    "Celebration",
+    "Last night"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "It seats 58, counting the bar and the warm-weather patio, and takes private events. Call (828) 357-5222 about a set menu or a buffet for your group."
+   },
+   "facts": {
+    "price": "Sample menu: starters $7 to $21, mains $34 to $75, sides $7 to $10, desserts $8 to $12.",
+    "hours": "Dinner Tuesday to Saturday, 4 to 9 pm. Closed Sunday and Monday.",
+    "booking": "The Reservations button on its site opens Toast Tables. For a big group, call (828) 357-5222.",
+    "wear": "Nothing is asked of you. The owners describe the room as intimate, welcoming and relaxed.",
+    "limits": "Stairs lead down from Cherry Street. If someone cannot do them, call and ask whether the patio door from the parking lot is open."
+   },
+   "address": "117 Cherry Street, Suite C, Black Mountain, NC 28711",
+   "phone": "(828) 357-5222",
+   "url": "https://www.bevsrestaurant.com/",
+   "book": {
+    "label": "Reserve on Toast",
+    "url": "https://tables.toasttab.com/restaurants/d0592de3-4cf7-4e43-8c12-eff557bfc65f/findTime"
+   },
+   "parking": {
+    "name": "Public lot between Cherry and Broadway Streets",
+    "text": "The restaurant points you to this public lot behind the building, where the basement patio door is. That door saves you the staircase on Cherry Street. Keep a card handy, because the price of the lot could not be confirmed.",
+    "address": null,
+    "near": "Cherry Street, downtown Black Mountain"
+   },
+   "proof": [
+    {
+     "text": "The Valley Echo, December 2025: fine dining below Cherry Street",
+     "url": "https://www.thevalleyecho.com/all-news/bevs-steak-introduces-fine-dining-experience-below-cherry-street"
+    },
+    {
+     "text": "Explore Asheville's pick for a farewell dinner in Black Mountain, October 2026",
+     "url": "https://www.exploreasheville.com/article/five-days-black-mountain-itinerary"
+    },
+    {
+     "text": "Opened December 2025 by a chef with leadership roles at The Admiral and Zambra, says its site",
+     "url": "https://www.bevsrestaurant.com/about"
+    }
+   ],
+   "open": {
+    "what": "It announced a six-course wine dinner for November 23, 2026, and lists current dinner hours on its site.",
+    "date": "2026-11",
+    "url": "https://www.bevsrestaurant.com/post/surf-turf-wine-dinner"
+   },
+   "sources": [
+    "https://www.bevsrestaurant.com/",
+    "https://www.bevsrestaurant.com/about",
+    "https://www.bevsrestaurant.com/our-menu",
+    "https://www.bevsrestaurant.com/post/surf-turf-wine-dinner",
+    "https://www.thevalleyecho.com/all-news/bevs-steak-introduces-fine-dining-experience-below-cherry-street",
+    "https://www.exploreasheville.com/article/five-days-black-mountain-itinerary"
+   ],
+   "unsure": [
+    "No dress code is published.",
+    "Its publicist says it won Best New Business in the Mountain Xpress Best of WNC 2026 readers' vote and made an Eater list. No independent page could be opened to confirm either, so neither is used here.",
+    "The largest party it takes online is not published.",
+    "Whether the public lot between Cherry and Broadway Streets is free could not be confirmed.",
+    "Whether the patio door stays open in winter is not stated.",
+    "The menu on the site is marked as a sample, so dishes and prices may change."
+   ]
+  },
+  {
+   "id": "ember",
+   "name": "Ember",
+   "kind": "Candlelit dinner over live fire",
+   "area": "Downtown Asheville",
+   "hook": "The bread comes with a lit candle. Then you eat the candle.",
+   "story": [
+    "It is made of brown butter, beef tallow and maple, and as it melts you drag soft milk rolls through the pool. Dinner at Ember opens this way, and nearly everything after it has met coal, flame or ash. Six oysters sit on the grill until their garlic butter bubbles. A cauliflower is roasted until its edges caramelize and served like a steak. For the ending, warm chocolate is poured at the table over the Campfire, a dark shell with toasted marshmallow inside.",
+    "Ember is the newest name on this list. It opened on December 3, 2026 inside BRÜ, which serves brunch in the same long, narrow room by day. After dark the lights go low and candles take over. Layla Neuroth mixed drinks for 30 years before she moved to the stove, and it shows in a cocktail list where every drink names the dish it was made for. No awards yet, only early reviews, and walk-ins are still welcome. The owners' cocktail lounge, Färməsē, is down in the basement."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Ember Clouds",
+     "why": "The rolls and the candle, lit at your table and finished with ember salt, $9. Have the phones ready for the match."
+    },
+    {
+     "name": "Smoke & Yolk",
+     "why": "Eggs stained ruby in beet juice and filled with chorizo yolk, $13. Think deviled eggs that went to art school."
+    },
+    {
+     "name": "Coal & Sea",
+     "why": "Miso-glazed black cod over wasabi avocado purée, with coconut black rice, $39. Order it if this list has fed you enough steak."
+    }
+   ],
+   "tip": "Choose the cocktail first and let it pick your dinner. Each one lists its match: grilled grapefruit tequila with the oysters, brown butter rum with the pistachio cannoli.",
+   "best_for": [
+    "Couples",
+    "Celebration",
+    "Winter",
+    "First night"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Resy takes parties of 1 to 8. For more, email emberinavl@gmail.com early, because the whole room has 48 seats."
+   },
+   "facts": {
+    "price": "Starters $9 to $20, mains $26 to $54, desserts $14 to $16, cocktails $15 to $18.",
+    "hours": "Wednesday to Sunday, 5 to 10 pm.",
+    "booking": "Resy for 1 to 8 people, email for larger parties. Walk-ins are welcome.",
+    "wear": "The owners built it for date nights and special occasions, so this is a good excuse for the nice jacket.",
+    "food": "Meatless main: a roasted cauliflower steak with romesco and macadamia crumble, $26. Gluten-free dishes are marked on the menu."
+   },
+   "address": "5 Biltmore Avenue, Suite 105, Asheville, NC 28801",
+   "phone": null,
+   "url": "https://emberavl.com/",
+   "book": {
+    "label": "Reserve on Resy",
+    "url": "https://resy.com/cities/asheville-nc/venues/ember-nc"
+   },
+   "parking": {
+    "name": "Rankin Avenue Garage, 12 Rankin Avenue",
+    "text": "The closest city garage, by a small margin. A 3-hour dinner costs $4 here, because the first hour is free and the rest are $2 each. On big arena nights it can switch to a flat $12, and then the county deck at 164 College Street is the calmer choice, open day and night.",
+    "address": "12 Rankin Avenue, Asheville, NC 28801",
+    "near": "Rankin Avenue Garage"
+   },
+   "proof": [
+    {
+     "text": "The Adventurist, December 13, 2026: dinner starts with a candle you can eat",
+     "url": "https://www.theadventuristmagazine.com/restaurant-news/the-south/north-carolina/asheville/ember-restaurant"
+    },
+    {
+     "text": "The Citizen Times previewed its live-fire menu in October 2026",
+     "url": "https://www.yahoo.com/lifestyle/articles/bru-introduces-live-fire-restaurant-090204163.html"
+    },
+    {
+     "text": "Among the new openings Explore Asheville announced on November 30, 2026",
+     "url": "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection"
+    }
+   ],
+   "open": {
+    "what": "It opened on December 3, 2026 and was written up on December 13, 2026.",
+    "date": "2026-12-13",
+    "url": "https://www.theadventuristmagazine.com/restaurant-news/the-south/north-carolina/asheville/ember-restaurant"
+   },
+   "sources": [
+    "https://emberavl.com/",
+    "https://emberavl.com/menu",
+    "https://emberavl.com/reserve",
+    "https://www.theadventuristmagazine.com/restaurant-news/the-south/north-carolina/asheville/ember-restaurant",
+    "https://www.yahoo.com/lifestyle/articles/bru-introduces-live-fire-restaurant-090204163.html",
+    "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection",
+    "https://www.exploreasheville.com/plan-your-trip/parking-information"
+   ],
+   "unsure": [
+    "No dress code is published.",
+    "Less than a month old on the day this was written, so hours, menu and prices may still move.",
+    "The largest group it will take is not published, and no phone number is given.",
+    "The 48-seat count comes from Explore Asheville, not from the restaurant.",
+    "Hours for Färməsē, the lounge downstairs, were not checked."
+   ]
+  },
+  {
+   "id": "neng-jrs",
+   "name": "Neng Jr.'s",
+   "kind": "Filipino cooking in an 18-seat room",
+   "area": "West Asheville",
+   "hook": "Find the mural, follow the alley, climb the red stairs, and eat an oyster dressed like adobo.",
+   "story": [
+    "The address says Haywood Road, but the door is in the alley behind it. Look for The Fabulous Neng Jr.'s painted on Jarrett Street and let the mural lead you there. What waits upstairs is a former arcade with 18 seats, an open kitchen, emerald tile, a red counter and a large painting of the chef's mother. Then the adobo oyster lands, \"briny, silky\" in the words of Edible Asheville, with a cured quail egg yolk sitting in the shell.",
+    "Silver Iocovozzi enrolled at A-B Tech to learn drafting and become an architect. A job washing dishes at a Japanese restaurant changed the plan. He grew up in North Carolina with a Filipino mother and an American father, and adobo duck has shared this menu with Brunswick stew. He opened the room in July 2022 with his husband, Cherry. A year later The New York Times put it among the 50 best restaurants in the country. Now the hard part: it seats parties of 4 at most. Draw straws."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Adobo oyster",
+     "why": "Adobo mignonette, sea grapes and that cured yolk in one shell. Order one each. Oysters do not split."
+    },
+    {
+     "name": "Pork lumpia",
+     "why": "It was on the first menu in 2022, and it stays put while the dishes around it change from week to week."
+    },
+    {
+     "name": "Queso ice cream",
+     "why": "Funky, says The Infatuation, which counts it among the staples. Get one bowl and 4 spoons, and watch the faces."
+    }
+   ],
+   "tip": "Tables open on Tock at 10 am, exactly 14 days ahead, one day at a time. Count back from your dinner date and be there on the minute. If you miss, switch on Tock's notify feature or call about walk-ins.",
+   "best_for": [
+    "Couples",
+    "Celebration"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "The dining room takes 4 at a time. For 6 or more, email info@nengjrs.com about a private booking in Harmony, its wine bar up the stairs."
+   },
+   "facts": {
+    "hours": "Wednesday to Saturday, 5 to 10 pm.",
+    "booking": "Tock for parties of up to 4. Walk-ins by phone, (828) 552-3880. Cancel 24 hours ahead or it costs $30 a guest.",
+    "kids": "Welcome. Count each child as a guest when you book.",
+    "time_needed": "The table is yours for 1 hour and 45 minutes.",
+    "limits": "The way in is a flight of stairs. Call ahead and the staff will bring you through an entrance without them.",
+    "food": "Most allergies can be handled. Vegan and vegetarian diets cannot. A duck breast braised in adobo was on the menu in August 2026.",
+    "wear": "No dress code is posted. You arrive through an alley and climb a flight of stairs, and that should decide the shoes."
+   },
+   "address": "701 Haywood Road, Suite 102, Asheville, NC 28806",
+   "phone": "(828) 552-3880",
+   "url": "https://www.nengjrs.com/",
+   "book": {
+    "label": "Reserve on Tock",
+    "url": "https://www.exploretock.com/neng-jrs-asheville/"
+   },
+   "parking": {
+    "name": "Paid lot beside Grace Baptist Church, Haywood Road",
+    "text": "The restaurant names two paid lots: one across Haywood Road, directly next to Grace Baptist Church, and one across Dunwell Avenue, behind the Isis building. It asks you to try both before you park on Jarrett Street. Neither price is posted on its site, so read the sign, then walk around to the alley.",
+    "address": null,
+    "near": "Grace Baptist Church, Haywood Road, West Asheville"
+   },
+   "proof": [
+    {
+     "text": "James Beard finalist: Best New Restaurant 2023, Best Chef: Southeast 2025",
+     "url": "https://www.exploreasheville.com/article/asheville-chefs-restaurants-earn-2025-james-beard-nod"
+    },
+    {
+     "text": "Among The New York Times' 50 best restaurants in the country, 2023",
+     "url": "https://www.exploreasheville.com/article/press-release-silver-iocovozzi-nominated-2025-james-beard-award"
+    },
+    {
+     "text": "One of USA TODAY's first Restaurants of the Year, 2024",
+     "url": "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/"
+    },
+    {
+     "text": "On The Infatuation's best Asheville restaurants, May 2026",
+     "url": "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    }
+   ],
+   "open": {
+    "what": "Cardinal & Pine described its current dishes on August 18, 2026, and its own site takes bookings Wednesday to Saturday.",
+    "date": "2026-08-18",
+    "url": "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/"
+   },
+   "sources": [
+    "https://www.nengjrs.com/",
+    "https://www.nengjrs.com/about",
+    "https://www.nengjrs.com/faq",
+    "https://www.edibleasheville.com/silver-cousler-iocovozzi/",
+    "https://www.exploreasheville.com/article/press-release-silver-iocovozzi-nominated-2025-james-beard-award",
+    "https://www.exploreasheville.com/article/asheville-chefs-restaurants-earn-2025-james-beard-nod",
+    "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina",
+    "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/",
+    "https://www.exploreasheville.com/asheville/listing/food-drink/neng-jrs"
+   ],
+   "unsure": [
+    "No prices are posted on its site, and no current price could be confirmed. Ask when you book.",
+    "No dress code is posted either.",
+    "The restaurant counts 18 seats and The Infatuation counts 17. This entry follows the restaurant.",
+    "Size and price of a private booking in Harmony are not published. Email info@nengjrs.com.",
+    "The price of the two paid parking lots is not stated.",
+    "The newest dated sign that it is open is from August 2026. Its Tock page could not be opened to look at tables."
+   ]
+  },
+  {
+   "id": "ukiah-japanese-smokehouse",
+   "name": "Ukiah Japanese Smokehouse",
+   "kind": "Japanese small plates and Southern smoke",
+   "area": "Downtown Asheville, across from The Orange Peel",
+   "hook": "16 of you, one table, and nobody has to open a menu.",
+   "story": [
+    "Every big group has one person who needs 20 minutes with a menu. Here that person gets none. At 10 people or more the kitchen takes over and sends 8 to 10 dishes to the middle of the table. The version on its website runs from crispy rice with salmon and wagyu skewers with wasabi to smoked Carolina pork shoulder. Everything off the smoker comes with toasted rye, fire-roasted kimchi and yuzu pickles, so your pork stops in New York, Korea and Japan on its way to you.",
+    "Michael Lewis left Baltimore for New York at 13, ran a kitchen for Jean-Georges by 25, and later looked after Zuma restaurants from Hong Kong to Istanbul. In 2021 he and a few friends opened this one in Asheville and pointed all that training at a smoker. The name is haiku spelled backwards. The brisket gets a pastrami brine, the baby back ribs come crispy, and after all those famous dining rooms, dessert is a coconut cake from his mom's recipe."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Smoked bone-in short rib",
+     "why": "$65 with rye, kimchi and yuzu pickles. Co-owner Lizzy Maynes puts it on her own short list of favorites."
+    },
+    {
+     "name": "Crispy shrimp",
+     "why": "Chili butter and gorgonzola, $17. Shrimp and blue cheese have no business on one plate, which is the reason to order it."
+    },
+    {
+     "name": "Japanese sweet potato",
+     "why": "Miso butter, brown sugar, parmesan and umami salt, $12. A side dish that thinks it is dessert."
+    }
+   ],
+   "tip": "Groups of 10 or more get two arrival times: 5 or 7:30 pm Sunday to Thursday, 5 or 8 pm Friday and Saturday. With kids, take the 5 pm table and ask for it up to 30 days ahead.",
+   "best_for": [
+    "Whole house",
+    "Celebration",
+    "Kids"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "10 to 16 share one large table on the tasting menu. For 17 to 36 you rent the semi-private North Dining Room. Use the group form."
+   },
+   "facts": {
+    "price": "Tasting menu $85 a person, the whole table takes part. Small plates $10 to $24, smoked meats $30 to $65, ramen $18 and $21.",
+    "hours": "Sunday to Thursday 5 to 9 pm, Friday and Saturday 5 to 9:30 pm. Last seating is 30 minutes before closing.",
+    "booking": "OpenTable on its site for small tables. For 8 or more, call (828) 470-7480. For 10 or more, send the group form.",
+    "kids": "No kids menu, but there are high chairs, coloring sheets and crayons, and the staff will point out dishes for little ones.",
+    "dogs": "On the patio only, and the patio is closed until spring.",
+    "limits": "Renting the room for 17 or more: Sunday to Thursday only, $500 deposit, $2,000 minimum from November to April, says its group sheet.",
+    "wear": "Its own FAQ answers this one: \"Come as you are.\"",
+    "food": "Vegan and gluten-free plates are on the menu. Bring your own birthday cake for $5 a person."
+   },
+   "address": "121 Biltmore Avenue, Asheville, NC 28801",
+   "phone": "(828) 470-7480",
+   "url": "https://www.ukiahrestaurant.com/",
+   "book": {
+    "label": "Book a group table",
+    "url": "https://www.ukiahrestaurant.com/asheville-group-bookings/"
+   },
+   "parking": {
+    "name": "Biltmore Avenue Garage, 61 South Lexington Avenue",
+    "text": "There is no lot and no valet. Use the city garage a short walk away, where the first hour is free and each one after is $2, about $4 for a long dinner. The Orange Peel music hall is across the street. Look at its calendar first and come early on a show night.",
+    "address": "61 S Lexington Avenue, Asheville, NC 28801",
+    "near": "Biltmore Avenue Garage"
+   },
+   "proof": [
+    {
+     "text": "Recommended in the MICHELIN Guide American South, 2026",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "text": "The chef's Miami restaurant KYU was a 2017 James Beard nominee, says his bio",
+     "url": "https://www.ukiahrestaurant.com/team-member/chef-michael-lewis/"
+    }
+   ],
+   "open": {
+    "what": "Recommended in the MICHELIN selection announced in October 2026, and its own site says it now opens Mondays too.",
+    "date": "2026-10-22",
+    "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
+   },
+   "sources": [
+    "https://www.ukiahrestaurant.com/location/asheville/",
+    "https://www.ukiahrestaurant.com/asheville-menus/",
+    "https://www.ukiahrestaurant.com/menu/tasting-menu/",
+    "https://www.ukiahrestaurant.com/asheville-group-bookings/",
+    "https://www.ukiahrestaurant.com/faqs/",
+    "https://www.ukiahrestaurant.com/about/",
+    "https://www.ukiahrestaurant.com/team-member/chef-michael-lewis/",
+    "https://www.exploreasheville.com/meetings/asheville/listing/group-dining/ukiah-japanese-smokehouse",
+    "https://www.exploreasheville.com/plan-your-trip/parking-information"
+   ],
+   "unsure": [
+    "Two tasting menu prices are on its site. The dinner menu says $85 a person, a separate tasting page says $65 for the one version now offered. This entry follows the dinner menu.",
+    "Group arrival times, the 30-day window, the $500 deposit and the $2,000 minimum come from sheets on its site that were made in August 2024. Confirm them when you book.",
+    "Its group page gives 10 to 17 for one table. The sheets and Explore Asheville's listing say 16 at most, and this entry follows those."
+   ]
+  },
+  {
+   "id": "the-dining-room-inn-on-biltmore",
+   "name": "The Dining Room at The Inn on Biltmore Estate",
+   "kind": "White-linen dinner on the Biltmore Estate",
+   "area": "Biltmore Estate, Asheville",
+   "hook": "Dinner is on the Vanderbilt estate, and the dress code starts at age 9.",
+   "story": [
+    "Everyone in this dining room has a ticket to the estate, a pass, or a bed on it. The rule turns dinner into the last stop of a very good day. You tour the house in the afternoon, change your shirt, and sit down to white linen, crystal and oversized windows over the grounds. The kitchen dresses up too. It sends out rabbit roulade with apple farro and squab with raspberry jus, and for $25 more it adds a poached lobster tail to your filet.",
+    "Forbes Travel Guide has given the room Four Stars 9 years in a row. Now the bill. Mains run from $36 to $82, an Old Fashioned smoked with hickory is $40, and the ticket page has no dining-only option, which puts estate admission on top. The fix is simple: never make this a separate trip. Put it on the day you see Biltmore House, when your ticket already covers you. And watch the calendar. Unless you sleep at The Inn or its Cottages, you can book only 3 days out."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "She crab soup",
+     "why": "Crab toast, piquillo jam, sherry gel and truffle powder, $18. It is one of the gentlest prices on the dinner menu."
+    },
+    {
+     "name": "Cioppino",
+     "why": "Mussels, lobster and tiger prawns in saffron and fennel broth, $76, for whoever came here to be spoiled."
+    },
+    {
+     "name": "Dessert sampler",
+     "why": "Three desserts on one $22 plate, chocolate peppermint gateau among them. Ordered one by one they would cost $54."
+    }
+   ],
+   "tip": "Drive yourselves in. Uber, Lyft and taxis may drop you only at the Park & Ride Building, 79 Old Shiloh Road, and the estate roads have no sidewalks. When you book, ask for a window table, which is what Forbes advises.",
+   "best_for": [
+    "Celebration",
+    "Splurge",
+    "Couples",
+    "Last night"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Three days is short notice for 19 people. Call (828) 225-1699 to ask how many it can seat together, and be ready to take two or three tables."
+   },
+   "facts": {
+    "price": "First courses $16 to $50, mains $36 to $82, desserts $15 to $22, cocktails $20 to $40. Estate admission is extra.",
+    "hours": "Dinner 5 to 8:45 pm, breakfast 7 to 11 am. Hours can change. Check the restaurant's page on biltmore.com for your date.",
+    "booking": "On the restaurant's page at biltmore.com or by phone, within 3 days of dining. Guests of The Inn and the Cottages can book earlier.",
+    "limits": "You need estate admission, an annual pass or a stay. Grounds tickets start at $85, house tickets at $105, or at $70 from January 11.",
+    "kids": "The dress code starts at age 9. Kids 9 and under get in free with a daytime house or grounds ticket.",
+    "wear": "Casual elegant or cocktail attire: collared shirts, slacks or neat jeans, dresses. Leave shorts, flip-flops, hats and gym clothes at the house.",
+    "food": "Meatless mains are on the list: spinach gnocchi with squash and pesto, $36, and pumpkin risotto with whiskey-braised fennel, $38."
+   },
+   "address": "1 Lodge Street, Asheville, NC 28803",
+   "phone": "(828) 225-1699",
+   "url": "https://www.biltmore.com/restaurant/the-dining-room/",
+   "book": {
+    "label": "Reserve on biltmore.com",
+    "url": "https://www.biltmore.com/restaurant/the-dining-room/"
+   },
+   "parking": {
+    "name": "The Inn's parking lot, Biltmore Estate",
+    "text": "Set the GPS to 1 Lodge Street, because other addresses can lead you to the wrong entrance. Past the gate, follow the signs to The Inn, about 3 miles on. Parking comes with every estate ticket and you can park the car yourself for free. Valet costs extra.",
+    "address": "1 Lodge Street, Asheville, NC 28803",
+    "near": "The Inn on Biltmore Estate"
+   },
+   "proof": [
+    {
+     "text": "Four-Star Restaurant, Forbes Travel Guide, 2026",
+     "url": "https://forbestravelguide.com/restaurants/asheville-highlands-north-carolina/dining-room-at-inn-on-biltmore-estate"
+    },
+    {
+     "text": "Forbes Four Stars 9 years running through 2026, says Biltmore",
+     "url": "https://www.biltmore.com/restaurant/the-dining-room/"
+    },
+    {
+     "text": "Wine Spectator Award of Excellence every year since 2006, says Biltmore",
+     "url": "https://www.biltmore.com/restaurant/the-dining-room/"
+    }
+   ],
+   "open": {
+    "what": "Its page listed breakfast and dinner hours for Sunday, December 27, 2026.",
+    "date": "2026-12-27",
+    "url": "https://www.biltmore.com/restaurant/the-dining-room/"
+   },
+   "sources": [
+    "https://www.biltmore.com/restaurant/the-dining-room/",
+    "https://www.biltmore.com/restaurant/the-dining-room/menu/",
+    "https://www.biltmore.com/visit/tickets-pricing/",
+    "https://www.biltmore.com/help-center/directions-and-parking/",
+    "https://www.biltmore.com/help-center/dining/",
+    "https://www.biltmore.com/stay/the-inn/inn-information/",
+    "https://forbestravelguide.com/restaurants/asheville-highlands-north-carolina/dining-room-at-inn-on-biltmore-estate"
+   ],
+   "unsure": [
+    "The largest party it will seat is not published, and neither is any exception to the 3-day rule for groups.",
+    "Some tickets come with free grounds access the next day. Whether that counts for a dinner booking is not stated, so ask.",
+    "The menu follows the season, so dishes and prices will move."
+   ]
+  },
+  {
+   "id": "golden-hour",
+   "name": "Golden Hour",
+   "kind": "Wood-fired chophouse in a hotel basement",
+   "area": "River Arts District, Asheville",
+   "hook": "Pappy's cornbread goes in the oven when you order it, not a minute before.",
+   "story": [
+    "While the cornbread bakes, look around. You are in the basement of The Radical, a cereal factory in the 1920s and now a hotel of exposed brick and street-art murals, with cooks working a wood fire in the open. Time Out calls the room \"buzzy and often crowded, but still soulful.\" Pass a few things in the meantime: polenta fries under lots of cheese, beets roasted in ash, grilled broccoli with boiled and fried peanuts. The cornbread costs $12, and you should have ordered it first.",
+    "Chef Jacob Sessoms opened Golden Hour in October 2023. Eleven months later Helene left the hotel's machinery underwater. His team cooked for about 1,000 people a day until World Central Kitchen arrived, while this kitchen stayed dark for 3 months. The fire is lit again, and MICHELIN recommends the place. Start at the top of the building and finish at the bottom: a drink on the roof while the sun goes down over the French Broad River, then dinner by the fire."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "NC crab beignets",
+     "why": "Crab fritters with house Old Bay mayo, $18. Take yours before you pass the plate."
+    },
+    {
+     "name": "Western NC steak",
+     "why": "The splurge, $81 with cowboy butter. The $43 hanger steak frites with bordelaise is the same idea at about half the price."
+    },
+    {
+     "name": "RAD Burger & Fries",
+     "why": "The $23 order that lets a teenager sit down to dinner next to your $81 steak."
+    }
+   ],
+   "tip": "The hotel says its rooftop bar, The Roof, opens every day, and every spot up there faces west. Sunset is about 5:25 pm at New Year's and 8:50 pm in late June. Book your table around it and go up first.",
+   "best_for": [
+    "Couples",
+    "Teens",
+    "Sunset",
+    "Celebration"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "There is semi-private space and even a full buyout, but no sizes are printed. Ask through the Events page on goldenhouravl.com or call (828) 407-1800."
+   },
+   "facts": {
+    "price": "Small plates $12 to $26, mains $23 for the burger to $81 for the steak, sides $7 to $12, desserts $10 to $13.",
+    "hours": "Monday to Saturday, 5 to 9 pm. No Sunday hours are listed.",
+    "booking": "The Reservations button on its site opens OpenTable. For a group, use the Events page or call (828) 407-1800.",
+    "food": "Mushroom people get their own main: Dave's polenta with Jay's mushrooms, $32. Ask how it is cooked if you eat no meat.",
+    "wear": "No dress code is posted. If you start on the roof, bring a jacket you can take off by the fire."
+   },
+   "address": "95 Roberts Street, Asheville, NC 28801",
+   "phone": "(828) 407-1800",
+   "url": "https://www.goldenhouravl.com/",
+   "book": {
+    "label": "Reserve on OpenTable",
+    "url": "https://www.opentable.com/r/golden-hour-reservations-asheville"
+   },
+   "parking": {
+    "name": "The Radical Lot, 96 Roberts Street",
+    "text": "Turn in across the street from the hotel. AirGarage runs this lot for customers of Golden Hour and the hotel's two bars, day and night, $4 an hour or $16 a day. You pay by phone and cash is not accepted. Skip spaces marked Reserved, and type your plate correctly, because a mismatch can mean a tow.",
+    "address": "96 Roberts Street, Asheville, NC 28801",
+    "near": "The Radical, Roberts Street"
+   },
+   "proof": [
+    {
+     "text": "Recommended in the MICHELIN Guide American South, 2026",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "text": "No. 7 on Time Out's best restaurants in Asheville, September 2025",
+     "url": "https://www.timeout.com/usa/restaurants/best-restaurants-in-asheville"
+    }
+   ],
+   "open": {
+    "what": "It served a holiday family dinner on December 25, 2026, from 4 to 9 pm.",
+    "date": "2026-12-25",
+    "url": "https://www.exploreasheville.com/asheville/events/holiday-family-dinner-golden-hour"
+   },
+   "sources": [
+    "https://www.goldenhouravl.com/",
+    "https://www.goldenhouravl.com/dinnermenu",
+    "https://www.goldenhouravl.com/hours",
+    "https://www.goldenhouravl.com/events",
+    "https://www.exploreasheville.com/asheville/listing/places-to-stay/radical-asheville-tapestry-collection-hilton",
+    "https://www.exploreasheville.com/meetings/article/restaurants-asheville-private-semi-private-dining",
+    "https://www.timeout.com/usa/restaurants/best-restaurants-in-asheville",
+    "https://www.fsrmagazine.com/feature/restaurateur-jacob-sessoms-on-resilience-community-and-rebuilding-asheville-after-hurricane-helene/",
+    "https://wlos.com/features/wnc-food-scene/a-new-hotel-in-river-arts-district-opens-rooftop-bar-and-restaurant",
+    "https://www.airgarage.com/location/the-radical-overnight-asheville-nc",
+    "https://www.airgarage.com/parking/asheville",
+    "https://spothero.com/facility/97534/95-roberts-st-parking",
+    "https://api.sunrise-sunset.org/json?lat=35.5874&lng=-82.5674&date=2026-12-27"
+   ],
+   "unsure": [
+    "Its hours page links Resy while every Reservations button opens OpenTable. This entry follows the buttons.",
+    "The operator's page prints the parking rate without a decimal point, as 400 and 1600. SpotHero's \"starting at $4\" and Hilton's $16 a day for self-parking agree with reading it as $4 and $16.",
+    "One driver's review on the operator's page mentions 1.5 free hours. Read the sign before you pay.",
+    "How many people fit in the semi-private space is not published, and neither is a dress code.",
+    "Hours for The Roof in winter were not confirmed. The hotel's own listing says it opens every day."
+   ]
+  }
+ ],
+ "bench": [
+  {
+   "name": "The Admiral",
+   "area": "Haywood Road, West Asheville",
+   "why": "MICHELIN recommends it. Groups of 7 to 16 eat a greatest hits menu in the sunroom at 5 pm, $90 before drinks and tip.",
+   "url": "https://www.theadmiralasheville.com/reservations"
+  },
+  {
+   "name": "Xico Cocina de Fuego",
+   "area": "Biltmore Avenue, South Slope, Asheville",
+   "why": "Mexican cooking over live fire, guacamole pounded in the molcajete, and a private room under a chandelier for 12 to 24 of you.",
+   "url": "https://www.xicoasheville.com/privateparties"
+  },
+  {
+   "name": "The Market Place",
+   "area": "Wall Street, downtown Asheville",
+   "why": "Chef William Dissen cooks from farms within 100 miles, and the private mezzanine upstairs seats up to 50. Closed Sunday.",
+   "url": "https://marketplace-restaurant.com/private-dining"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Which fine dining restaurants near Asheville can seat a group of 10 to 20 people?",
+   "a": "Four have a room for it. Cúrate's Wine Cellar seats up to 36, Luminosa's Lower Dining Room holds 20, and Ukiah Japanese Smokehouse puts up to 16 at one table or 17 to 36 in a semi-private room. Montgomery Sky Farm in Leicester rents its barn to one group of up to 20. Ask through each one's private dining page, not the regular reservation button."
+  },
+  {
+   "q": "What is the best fine dining near Swannanoa and Black Mountain, without driving into Asheville?",
+   "a": "Bev's Steak, in a 1920s basement under Cherry Street in downtown Black Mountain. Chef Jake Whitman gives steaks a Japanese streak, with koji marinades and a blue corn okonomiyaki, and the 16-ounce North Carolina ribeye is $75. Dinner runs Tuesday to Saturday, 4 to 9 pm. The place seats 58, so for a big group call (828) 357-5222 first."
+  },
+  {
+   "q": "How much does a big group dinner at a nice restaurant in Asheville cost per person?",
+   "a": "Set menus land close together: $80 at Cúrate, and $85 at both Ukiah Japanese Smokehouse and The Bull and Beggar, before drinks, tax and tip. The top of the range is a private barn dinner at Montgomery Sky Farm, $450 a guest with drink pairings and gratuity included. For less, share $20 to $26 wood-fired pizzas at Luminosa."
+  },
+  {
+   "q": "Do you need a Biltmore ticket to eat at The Dining Room at The Inn?",
+   "a": "Yes. To reserve at The Dining Room at The Inn on Biltmore Estate you need estate admission, a Biltmore Annual Pass or an overnight stay on the estate. Day visitors can book only within 3 days of dinner, online or at (828) 225-1699. Mains cost $36 to $82 and the dress is casual elegant or cocktail. Go on the day you tour the house."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+"""The thirty hikes: where to park, where the trail goes. Every point is a feature in OpenStreetMap.
+Keys are the ids of the entries in content/guides/hikes-*.json.
+mode 'ob': out and back, the line is one way. mode 'loop': the line is the whole walk. marks: named points for the map.
+end: the mile at the end of the line where the entry's last step is not the turnaround. lead: a walk across a campground or lot, before the trail."""
+H = {
+ 'craggy-pinnacle': dict(mode='ob', pts=[(35.70425,-82.37363),(35.70325,-82.37740)], marks=[(35.70325,-82.37740,'Craggy Pinnacle')]),
+ 'max-patch': dict(mode='loop', pts=[(35.79636,-82.96263),(35.79802,-82.95879),(35.79705,-82.95681),(35.79471,-82.96059),(35.79636,-82.96263)], marks=[(35.79705,-82.95681,'Max Patch')]),
+ 'moore-cove-falls': dict(mode='ob', pts=[(35.30536,-82.77446),(35.31189,-82.77773)], marks=[(35.31189,-82.77773,'Moore Cove Falls')]),
+ 'linville-falls': dict(mode='ob', pts=[(35.95547,-81.92812),(35.94973,-81.92773)], marks=[(35.94973,-81.92773,'First overlook')]),
+ 'graveyard-fields': dict(mode='loop', pts=[(35.32019,-82.84724),(35.32262,-82.84637),(35.32243,-82.84717),(35.32203,-82.84755),(35.32114,-82.85347),(35.32001,-82.84764),(35.32019,-82.84724)], marks=[(35.32262,-82.84637,'Second Falls')]),
+ 'mount-mitchell-balsam-trail': dict(mode='loop', pts=[(35.7669,-82.26484),(35.76578,-82.26413),(35.76292,-82.26166),(35.76496,-82.26517),(35.7669,-82.26484)], marks=[(35.76496,-82.26517,'Summit tower')]),
+ 'toms-creek-falls': dict(mode='ob', pts=[(35.7746,-82.05674),(35.77765,-82.06244)], marks=[(35.77765,-82.06244,'Toms Creek Falls')]),
+ 'hooker-falls': dict(mode='ob', pts=[(35.20211,-82.62024),(35.20183,-82.62343)], marks=[(35.20183,-82.62343,'Hooker Falls')]),
+ 'looking-glass-falls': dict(mode='ob', pts=[(35.29581,-82.77053),(35.29622,-82.76876)], marks=[(35.29622,-82.76876,'Looking Glass Falls')]),
+ 'bridal-veil-falls': dict(mode='ob', pts=[(35.19155,-82.62205),(35.19227,-82.61336),(35.18303,-82.60877),(35.17837,-82.61057),(35.17724,-82.61715),(35.17720,-82.61901)], marks=[(35.19227,-82.61336,'Covered bridge'),(35.17720,-82.61901,'Bridal Veil Falls')]),
+ 'looking-glass-rock': dict(mode='ob', pts=[(35.29098,-82.77668),(35.30398,-82.79283)], marks=[(35.30398,-82.79283,'Looking Glass Rock')]),
+ 'black-balsam-tennent': dict(mode='ob', pts=[(35.3208,-82.87615),(35.32785,-82.87448),(35.33705,-82.86902)], marks=[(35.32785,-82.87448,'Black Balsam Knob'),(35.33705,-82.86902,'Tennent Mountain')]),
+ 'catawba-falls': dict(mode='loop', pts=[(35.61326,-82.23086),(35.61122,-82.23404),(35.60566,-82.24511),(35.60383,-82.24574),(35.60213,-82.24736),(35.60702,-82.23373),(35.61238,-82.23078),(35.61326,-82.23086)], marks=[(35.60566,-82.24511,'Lower falls'),(35.60399,-82.24525,'Steps and tower'),(35.60213,-82.24736,'Upper falls')]),
+ 'lookout-trail-montreat': dict(mode='ob', pts=[(35.64299,-82.29084),(35.63889,-82.28913)], marks=[(35.63889,-82.28913,'Lookout Rocks')]),
+ 'grassy-ridge-carvers-gap': dict(mode='ob', pts=[(36.10634,-82.11110),(36.10706,-82.10401),(36.10601,-82.09335),(36.09984,-82.08040)], marks=[(36.10706,-82.10401,'Round Bald'),(36.10601,-82.09335,'Jane Bald'),(36.09984,-82.08040,'Grassy Ridge Bald')]),
+ 'hawksbill-mountain': dict(mode='ob', pts=[(35.9147,-81.87828),(35.91318,-81.88622)], marks=[(35.91318,-81.88622,'Hawksbill')]),
+ 'triple-falls-high-falls': dict(mode='ob', pts=[(35.20297,-82.61917),(35.19996,-82.61796),(35.19374,-82.61492)], avoid=('w172513970',), marks=[(35.19843,-82.61688,'Triple Falls'),(35.19265,-82.61365,'High Falls')]),
+ 'rainbow-turtleback-falls': dict(mode='ob', pts=[(35.08915,-82.95181),(35.09037,-82.96499),(35.09253,-82.96619)], marks=[(35.09086,-82.96600,'Rainbow Falls'),(35.09253,-82.96619,'Turtleback Falls')]),
+ 'bearwallow-mountain': dict(mode='loop', pts=[(35.46066,-82.36791),(35.46122,-82.36029),(35.46095,-82.35690),(35.46185,-82.35802),(35.46363,-82.36081),(35.46063,-82.36790)], marks=[(35.46091,-82.35715,'Fire tower')]),
+ 'crabtree-falls': dict(mode='ob', lead=[(35.81268,-82.14374),(35.81259,-82.14342),(35.81376,-82.14349),(35.81402,-82.14492),(35.81500,-82.14580)], pts=[(35.81552,-82.14551),(35.81962,-82.14979)], marks=[(35.81962,-82.14979,'Crabtree Falls')]),
+ 'mount-mitchell-trail': dict(mode='ob', pts=[(35.75102,-82.22011),(35.76496,-82.26512)], marks=[(35.76496,-82.26512,'Mount Mitchell')]),
+ 'grandfather-trail': dict(mode='ob', pts=[(36.09596,-81.83157),(36.10170,-81.82250),(36.10317,-81.82061),(36.11155,-81.81031)], marks=[(36.10170,-81.82250,'MacRae Peak'),(36.10317,-81.82061,'Attic Window Peak'),(36.11155,-81.81031,'Calloway Peak')]),
+ 'mount-craig-big-tom': dict(mode='ob', pts=[(35.7669,-82.26484),(35.77762,-82.26179),(35.77984,-82.25984),(35.78538,-82.25828)], marks=[(35.77762,-82.26179,'Mount Craig'),(35.77984,-82.25984,'Big Tom'),(35.78538,-82.25828,'Big Tom Gap')]),
+ 'shortoff-mountain': dict(mode='ob', pts=[(35.82409,-81.88943),(35.82838,-81.89803),(35.83689,-81.89653)], marks=[(35.83689,-81.89653,'Summit pond')]),
+ 'graybeard-trail': dict(mode='ob', end=4.75, pts=[(35.65951,-82.29598),(35.67501,-82.28996),(35.68429,-82.29505)], marks=[(35.67503,-82.28511,'Graybeard Falls'),(35.67501,-82.28996,"Walker's Knob"),(35.68429,-82.29505,'Graybeard Mountain')]),
+ 'cold-mountain': dict(mode='ob', pts=[(35.38699,-82.89575),(35.40955,-82.85624)], marks=[(35.40955,-82.85624,'Cold Mountain')]),
+ 'the-pinnacle': dict(mode='ob', end=3.3, pts=[(35.42267,-83.19123),(35.43025,-83.20101)], marks=[(35.43025,-83.20101,'The Pinnacle')]),
+ 'table-rock-chimneys': dict(mode='ob', pts=[(35.9036,-81.8789),(35.89096,-81.88289),(35.87735,-81.88844)], marks=[(35.89096,-81.88289,'Table Rock'),(35.87735,-81.88844,'The Chimneys')]),
+ 'babel-tower': dict(mode='ob', end=1.2, pts=[(35.91858,-81.91954),(35.93041,-81.91056)], marks=[(35.93041,-81.91056,'Babel Tower')]),
+ 'lane-pinnacle': dict(mode='ob', pts=[(35.64801,-82.49171),(35.68123,-82.42179)], marks=[(35.68123,-82.42179,'Lane Pinnacle')]),
+}

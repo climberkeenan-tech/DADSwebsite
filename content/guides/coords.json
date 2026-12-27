@@ -1,0 +1,1763 @@
+{
+ "casual-family-dining/chai-pani": {
+  "mode": "street",
+  "pos": [
+   35.58911,
+   -82.55333
+  ],
+  "pos_from": "w403093656",
+  "lot": [
+   35.59183,
+   -82.55465
+  ],
+  "lot_from": "w897243235"
+ },
+ "casual-family-dining/good-hot-fish": {
+  "mode": "street",
+  "pos": [
+   35.58835,
+   -82.55392
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59117,
+   -82.55448
+  ],
+  "lot_from": "w897243241"
+ },
+ "casual-family-dining/little-chango": {
+  "mode": "street",
+  "pos": [
+   35.58978,
+   -82.55472
+  ],
+  "pos_from": "w1157620132",
+  "lot": [
+   35.59183,
+   -82.55465
+  ],
+  "lot_from": "w897243235"
+ },
+ "casual-family-dining/bears-smokehouse-bbq": {
+  "mode": "street",
+  "pos": [
+   35.58988,
+   -82.55528
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59117,
+   -82.55448
+  ],
+  "lot_from": "w897243241"
+ },
+ "casual-family-dining/the-bush-farmhouse": {
+  "mode": "street",
+  "pos": [
+   35.61722,
+   -82.31708
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.617,
+   -82.31725
+  ],
+  "lot_from": "osm Sutton Avenue w863207875 at South Ridgeway Avenue"
+ },
+ "casual-family-dining/okie-dokies-smokehouse": {
+  "mode": "street",
+  "pos": [
+   35.60048,
+   -82.40089
+  ],
+  "pos_from": "w380076457",
+  "lot": [
+   35.60048,
+   -82.40089
+  ],
+  "lot_from": "w380076457"
+ },
+ "casual-family-dining/baby-bull": {
+  "mode": "street",
+  "pos": [
+   35.59028,
+   -82.5692
+  ],
+  "pos_from": "n2364357626",
+  "lot": [
+   35.5901,
+   -82.56951
+  ],
+  "lot_from": "w1303336035"
+ },
+ "casual-family-dining/all-souls-pizza": {
+  "mode": "street",
+  "pos": [
+   35.58813,
+   -82.56472
+  ],
+  "pos_from": "w377687896",
+  "lot": [
+   35.58813,
+   -82.56472
+  ],
+  "lot_from": "w377687896"
+ },
+ "casual-family-dining/foothills-grange": {
+  "mode": "street",
+  "pos": [
+   35.61659,
+   -82.31996
+  ],
+  "pos_from": "n11964884569",
+  "lot": [
+   35.61543,
+   -82.31887
+  ],
+  "lot_from": "address"
+ },
+ "casual-family-dining/vinnies-neighborhood-italian": {
+  "mode": "street",
+  "pos": [
+   35.62117,
+   -82.55419
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.62117,
+   -82.55419
+  ],
+  "lot_from": "address"
+ },
+ "fine-dining/montgomery-sky-farm": {
+  "mode": "area",
+  "pos": [
+   35.6865,
+   -82.709
+  ],
+  "src": "Turkey Creek Road, Leicester (road in OpenStreetMap). The farm sends its address after you book"
+ },
+ "fine-dining/curate-bar-de-tapas": {
+  "mode": "street",
+  "pos": [
+   35.59424,
+   -82.5518
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59277,
+   -82.55163
+  ],
+  "lot_from": "w1390547953"
+ },
+ "fine-dining/luminosa": {
+  "mode": "street",
+  "pos": [
+   35.59494,
+   -82.55522
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59471,
+   -82.55633
+  ],
+  "lot_from": "w202110619"
+ },
+ "fine-dining/the-bull-and-beggar": {
+  "mode": "street",
+  "pos": [
+   35.58653,
+   -82.56662
+  ],
+  "pos_from": "w1075009392",
+  "lot": [
+   35.58653,
+   -82.56662
+  ],
+  "lot_from": "w1075009392"
+ },
+ "fine-dining/bevs-steak": {
+  "mode": "street",
+  "pos": [
+   35.61671,
+   -82.32061
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.61672,
+   -82.3203
+  ],
+  "lot_from": "entry: the public lot behind the building, between Cherry Street and Broadway"
+ },
+ "fine-dining/ember": {
+  "mode": "street",
+  "pos": [
+   35.59463,
+   -82.5517
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59578,
+   -82.55384
+  ],
+  "lot_from": "w202105397"
+ },
+ "fine-dining/neng-jrs": {
+  "mode": "street",
+  "pos": [
+   35.57757,
+   -82.59186
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.57777,
+   -82.59143
+  ],
+  "lot_from": "w1085455457"
+ },
+ "fine-dining/ukiah-japanese-smokehouse": {
+  "mode": "street",
+  "pos": [
+   35.5908,
+   -82.55092
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59277,
+   -82.55163
+  ],
+  "lot_from": "w1390547953"
+ },
+ "fine-dining/the-dining-room-inn-on-biltmore": {
+  "mode": "street",
+  "pos": [
+   35.55787,
+   -82.58083
+  ],
+  "pos_from": "w435580899",
+  "lot": [
+   35.55877,
+   -82.58224
+  ],
+  "lot_from": "osm w435580899, lot w830182893"
+ },
+ "fine-dining/golden-hour": {
+  "mode": "street",
+  "pos": [
+   35.58742,
+   -82.5674
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.5871,
+   -82.56661
+  ],
+  "lot_from": "address"
+ },
+ "coffee-breakfast/butterpunk": {
+  "mode": "street",
+  "pos": [
+   35.58062,
+   -82.56383
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.58004,
+   -82.56412
+  ],
+  "lot_from": "n11300578599"
+ },
+ "coffee-breakfast/sunny-point-cafe": {
+  "mode": "street",
+  "pos": [
+   35.57859,
+   -82.58885
+  ],
+  "pos_from": "w377691897",
+  "lot": [
+   35.5789,
+   -82.58878
+  ],
+  "lot_from": "entry: directly across Haywood Road from the cafe"
+ },
+ "coffee-breakfast/short-sleeves-coffee": {
+  "mode": "street",
+  "pos": [
+   35.60067,
+   -82.39729
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.60067,
+   -82.39729
+  ],
+  "lot_from": "address"
+ },
+ "coffee-breakfast/biscuit-head": {
+  "mode": "street",
+  "pos": [
+   35.58126,
+   -82.55146
+  ],
+  "pos_from": "n5987516307",
+  "lot": [
+   35.58126,
+   -82.55146
+  ],
+  "lot_from": "n5987516307"
+ },
+ "coffee-breakfast/hole-doughnuts": {
+  "mode": "street",
+  "pos": [
+   35.58073,
+   -82.57327
+  ],
+  "pos_from": "w1173561319",
+  "lot": [
+   35.58073,
+   -82.57327
+  ],
+  "lot_from": "w1173561319"
+ },
+ "coffee-breakfast/owl-bakery": {
+  "mode": "street",
+  "pos": [
+   35.60594,
+   -82.5465
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.60594,
+   -82.5465
+  ],
+  "lot_from": "address"
+ },
+ "coffee-breakfast/open-oven": {
+  "mode": "street",
+  "pos": [
+   35.6175,
+   -82.32159
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.61863,
+   -82.32018
+  ],
+  "lot_from": "https://www.openstreetmap.org/way/996730815"
+ },
+ "coffee-breakfast/mother": {
+  "mode": "street",
+  "pos": [
+   35.58669,
+   -82.55282
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.5887,
+   -82.55568
+  ],
+  "lot_from": "https://www.openstreetmap.org/way/1258399745"
+ },
+ "coffee-breakfast/beradu": {
+  "mode": "street",
+  "pos": [
+   35.60325,
+   -82.31864
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.60325,
+   -82.31864
+  ],
+  "lot_from": "address"
+ },
+ "coffee-breakfast/dripolator": {
+  "mode": "street",
+  "pos": [
+   35.61628,
+   -82.32138
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.61628,
+   -82.32138
+  ],
+  "lot_from": "address"
+ },
+ "hikes-easy/craggy-pinnacle": {
+  "mode": "trail",
+  "lot": [
+   35.70425,
+   -82.37364
+  ],
+  "src": "https://www.openstreetmap.org/way/97110816"
+ },
+ "hikes-easy/max-patch": {
+  "mode": "trail",
+  "lot": [
+   35.7964,
+   -82.96262
+  ],
+  "src": "https://www.openstreetmap.org/way/501397900"
+ },
+ "hikes-easy/moore-cove-falls": {
+  "mode": "trail",
+  "lot": [
+   35.30535,
+   -82.77447
+  ],
+  "src": "https://www.openstreetmap.org/way/267296569"
+ },
+ "hikes-easy/linville-falls": {
+  "mode": "trail",
+  "lot": [
+   35.95536,
+   -81.92814
+  ],
+  "src": "https://www.openstreetmap.org/way/267166145"
+ },
+ "hikes-easy/graveyard-fields": {
+  "mode": "trail",
+  "lot": [
+   35.32018,
+   -82.84718
+  ],
+  "src": "https://www.openstreetmap.org/way/267262213"
+ },
+ "hikes-easy/mount-mitchell-balsam-trail": {
+  "mode": "trail",
+  "lot": [
+   35.76672,
+   -82.26488
+  ],
+  "src": "https://www.openstreetmap.org/way/125685526"
+ },
+ "hikes-easy/toms-creek-falls": {
+  "mode": "trail",
+  "lot": [
+   35.77462,
+   -82.05675
+  ],
+  "src": "https://www.openstreetmap.org/way/267111939"
+ },
+ "hikes-easy/hooker-falls": {
+  "mode": "trail",
+  "lot": [
+   35.20211,
+   -82.62024
+  ],
+  "src": "https://www.openstreetmap.org/way/275490324"
+ },
+ "hikes-easy/looking-glass-falls": {
+  "mode": "trail",
+  "lot": [
+   35.29596,
+   -82.77026
+  ],
+  "src": "https://www.openstreetmap.org/way/267298475"
+ },
+ "hikes-easy/bridal-veil-falls": {
+  "mode": "trail",
+  "lot": [
+   35.19155,
+   -82.62205
+  ],
+  "src": "https://www.openstreetmap.org/way/973008255"
+ },
+ "hikes-medium/looking-glass-rock": {
+  "mode": "trail",
+  "lot": [
+   35.290937,
+   -82.776548
+  ],
+  "src": "https://www.exploreasheville.com/article/looking-glass-rock-trail"
+ },
+ "hikes-medium/black-balsam-tennent": {
+  "mode": "trail",
+  "lot": [
+   35.320609,
+   -82.876243
+  ],
+  "src": "https://www.exploreasheville.com/article/black-balsam-hike-art-loeb-trail"
+ },
+ "hikes-medium/catawba-falls": {
+  "mode": "trail",
+  "lot": [
+   35.613256,
+   -82.23087
+  ],
+  "src": "https://ncwaterfalls.com/waterfalls/upper-catawba-falls"
+ },
+ "hikes-medium/lookout-trail-montreat": {
+  "mode": "trail",
+  "lot": [
+   35.64269,
+   -82.29094
+  ],
+  "src": "https://www.exploreasheville.com/article/lookout-trail-hike-montreat"
+ },
+ "hikes-medium/grassy-ridge-carvers-gap": {
+  "mode": "trail",
+  "lot": [
+   36.106386,
+   -82.110335
+  ],
+  "src": "https://www.exploreasheville.com/article/roan-mountain-hike-appalachian-trail"
+ },
+ "hikes-medium/hawksbill-mountain": {
+  "mode": "trail",
+  "lot": [
+   35.9145,
+   -81.8785
+  ],
+  "src": "https://www.exploreasheville.com/article/hawksbill-mountain-trail"
+ },
+ "hikes-medium/triple-falls-high-falls": {
+  "mode": "trail",
+  "lot": [
+   35.2028758,
+   -82.6187987
+  ],
+  "src": "https://www.romanticasheville.com/dupont_hooker_falls.htm"
+ },
+ "hikes-medium/rainbow-turtleback-falls": {
+  "mode": "trail",
+  "lot": [
+   35.088764,
+   -82.95187
+  ],
+  "src": "https://ncwaterfalls.com/waterfalls/rainbow-falls-horsepasture-river"
+ },
+ "hikes-medium/bearwallow-mountain": {
+  "mode": "trail",
+  "lot": [
+   35.4607,
+   -82.3681
+  ],
+  "src": "https://www.exploreasheville.com/article/bearwallow-mountain-trail"
+ },
+ "hikes-medium/crabtree-falls": {
+  "mode": "trail",
+  "lot": [
+   35.81268,
+   -82.14374
+  ],
+  "src": "osm lot w267775045 beside the old visitor center"
+ },
+ "hikes-hard/mount-mitchell-trail": {
+  "mode": "trail",
+  "lot": [
+   35.75103,
+   -82.22008
+  ],
+  "src": "https://www.openstreetmap.org/way/267820803"
+ },
+ "hikes-hard/grandfather-trail": {
+  "mode": "trail",
+  "lot": [
+   36.09595,
+   -81.83159
+  ],
+  "src": "https://www.openstreetmap.org/way/131356824"
+ },
+ "hikes-hard/mount-craig-big-tom": {
+  "mode": "trail",
+  "lot": [
+   35.76735,
+   -82.264683
+  ],
+  "src": "https://ashevilletrails.com/mount-mitchell-state-park/mount-mitchell-deep-gap-trail-mount-craig/"
+ },
+ "hikes-hard/shortoff-mountain": {
+  "mode": "trail",
+  "lot": [
+   35.8242,
+   -81.889717
+  ],
+  "src": "https://ashevilletrails.com/linville-gorge/shortoff-mountain-trail/"
+ },
+ "hikes-hard/graybeard-trail": {
+  "mode": "trail",
+  "lot": [
+   35.65954,
+   -82.29599
+  ],
+  "src": "https://adventurenerds.com/article/montreat-hiking-trails/"
+ },
+ "hikes-hard/cold-mountain": {
+  "mode": "trail",
+  "lot": [
+   35.387025,
+   -82.895856
+  ],
+  "src": "https://ashevilletrails.com/shining-rock-wilderness/cold-mountain-hiking-art-loeb-trail/"
+ },
+ "hikes-hard/the-pinnacle": {
+  "mode": "trail",
+  "lot": [
+   35.422617,
+   -83.191217
+  ],
+  "src": "https://ashevilletrails.com/nantahala-national-forest/pinnacle-park-sylva-nc-the-pinnacle/"
+ },
+ "hikes-hard/table-rock-chimneys": {
+  "mode": "trail",
+  "lot": [
+   35.90358,
+   -81.87889
+  ],
+  "src": "https://www.openstreetmap.org/way/808814308"
+ },
+ "hikes-hard/babel-tower": {
+  "mode": "trail",
+  "lot": [
+   35.918567,
+   -81.919583
+  ],
+  "src": "https://ashevilletrails.com/linville-gorge/babel-tower-trail/"
+ },
+ "hikes-hard/lane-pinnacle": {
+  "mode": "trail",
+  "lot": [
+   35.64801,
+   -82.49174
+  ],
+  "src": "https://www.openstreetmap.org/way/692060071"
+ },
+ "arts-culture/river-arts-district": {
+  "mode": "street",
+  "pos": [
+   35.58238,
+   -82.56449
+  ],
+  "pos_from": "osm address, 342 Depot Street",
+  "lot": [
+   35.5822,
+   -82.56433
+  ],
+  "lot_from": "w987512878"
+ },
+ "arts-culture/north-carolina-glass-center": {
+  "mode": "street",
+  "pos": [
+   35.58605,
+   -82.5659
+  ],
+  "pos_from": "w952348416",
+  "lot": [
+   35.58605,
+   -82.5659
+  ],
+  "lot_from": "w952348416"
+ },
+ "arts-culture/jack-of-the-wood": {
+  "mode": "street",
+  "pos": [
+   35.59449,
+   -82.55583
+  ],
+  "pos_from": "w379470279",
+  "lot": [
+   35.59471,
+   -82.55633
+  ],
+  "lot_from": "w202110619"
+ },
+ "arts-culture/white-horse-black-mountain": {
+  "mode": "street",
+  "pos": [
+   35.61786,
+   -82.32116
+  ],
+  "pos_from": "w727516087",
+  "lot": [
+   35.61786,
+   -82.32116
+  ],
+  "lot_from": "w727516087"
+ },
+ "arts-culture/the-orange-peel": {
+  "mode": "street",
+  "pos": [
+   35.59141,
+   -82.55116
+  ],
+  "pos_from": "w237757592",
+  "lot": [
+   35.59277,
+   -82.55163
+  ],
+  "lot_from": "w1390547953"
+ },
+ "arts-culture/black-mountain-college-museum": {
+  "mode": "street",
+  "pos": [
+   35.59609,
+   -82.55051
+  ],
+  "pos_from": "w490446943",
+  "lot": [
+   35.59724,
+   -82.54908
+  ],
+  "lot_from": "w490446954"
+ },
+ "arts-culture/asheville-art-museum": {
+  "mode": "street",
+  "pos": [
+   35.59457,
+   -82.55112
+  ],
+  "pos_from": "w379472904",
+  "lot": [
+   35.59277,
+   -82.55163
+  ],
+  "lot_from": "w1390547953"
+ },
+ "arts-culture/museum-of-the-cherokee-people": {
+  "mode": "street",
+  "pos": [
+   35.48454,
+   -83.31637
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.48454,
+   -83.31637
+  ],
+  "lot_from": "address"
+ },
+ "arts-culture/folk-art-center": {
+  "mode": "street",
+  "pos": [
+   35.59278,
+   -82.48194
+  ],
+  "pos_from": "w269011373",
+  "lot": [
+   35.5923,
+   -82.48115
+  ],
+  "lot_from": "w269011408"
+ },
+ "arts-culture/moogseum": {
+  "mode": "street",
+  "pos": [
+   35.59732,
+   -82.55214
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59681,
+   -82.55429
+  ],
+  "lot_from": "w202105396"
+ },
+ "family-fun/adventure-center-asheville": {
+  "mode": "street",
+  "pos": [
+   35.59308,
+   -82.5835
+  ],
+  "pos_from": "osm lot w1303299097",
+  "lot": [
+   35.5931,
+   -82.58332
+  ],
+  "lot_from": "osm lot w1303299097"
+ },
+ "family-fun/sliding-rock": {
+  "mode": "street",
+  "pos": [
+   35.31108,
+   -82.78663
+  ],
+  "pos_from": "osm n2727786885, lot w267310952",
+  "lot": [
+   35.31208,
+   -82.78786
+  ],
+  "lot_from": "osm n2727786885, lot w267310952"
+ },
+ "family-fun/wnc-nature-center": {
+  "mode": "street",
+  "pos": [
+   35.57977,
+   -82.49454
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.57991,
+   -82.4938
+  ],
+  "lot_from": "osm lot w265696787"
+ },
+ "family-fun/elijah-mountain-gem-mine": {
+  "mode": "street",
+  "pos": [
+   35.32443,
+   -82.50382
+  ],
+  "pos_from": "osm w1094391690",
+  "lot": [
+   35.32443,
+   -82.50382
+  ],
+  "lot_from": "osm w1094391690"
+ },
+ "family-fun/black-bear-snow-tubing": {
+  "mode": "street",
+  "pos": [
+   35.38593,
+   -82.29567
+  ],
+  "pos_from": "US Census address file, 373 Kerr Rd",
+  "lot": [
+   35.38593,
+   -82.29567
+  ],
+  "lot_from": "US Census address file, 373 Kerr Rd"
+ },
+ "family-fun/wilderness-run-alpine-coaster": {
+  "mode": "street",
+  "pos": [
+   36.13178,
+   -81.84418
+  ],
+  "pos_from": "w1478466488",
+  "lot": [
+   36.13178,
+   -81.84418
+  ],
+  "lot_from": "w1478466488"
+ },
+ "family-fun/zen-tubing": {
+  "mode": "street",
+  "pos": [
+   35.49541,
+   -82.59073
+  ],
+  "pos_from": "the tourism office listing, 1648 Brevard Road",
+  "lot": [
+   35.49541,
+   -82.59073
+  ],
+  "lot_from": "the tourism office listing, 1648 Brevard Road"
+ },
+ "family-fun/great-smoky-mountains-railroad": {
+  "mode": "street",
+  "pos": [
+   35.43052,
+   -83.44681
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.42937,
+   -83.44789
+  ],
+  "lot_from": "osm railroad parking w272607902"
+ },
+ "family-fun/asheville-tourists-hometrust-park": {
+  "mode": "street",
+  "pos": [
+   35.58742,
+   -82.54913
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.58875,
+   -82.55574
+  ],
+  "lot_from": "https://www.openstreetmap.org/way/1258399745"
+ },
+ "family-fun/lake-lure-beach-water-park": {
+  "mode": "street",
+  "pos": [
+   35.43002,
+   -82.2289
+  ],
+  "pos_from": "n6847896156",
+  "lot": [
+   35.43002,
+   -82.2289
+  ],
+  "lot_from": "n6847896156"
+ },
+ "breweries-wineries/sierra-nevada-mills-river": {
+  "mode": "street",
+  "pos": [
+   35.43088,
+   -82.55354
+  ],
+  "pos_from": "n6172084983",
+  "lot": [
+   35.43088,
+   -82.55354
+  ],
+  "lot_from": "n6172084983"
+ },
+ "breweries-wineries/burial-forestry-camp": {
+  "mode": "street",
+  "pos": [
+   35.5632,
+   -82.53711
+  ],
+  "pos_from": "osm w987463585",
+  "lot": [
+   35.5632,
+   -82.53711
+  ],
+  "lot_from": "osm w987463585"
+ },
+ "breweries-wineries/point-lookout-vineyards": {
+  "mode": "street",
+  "pos": [
+   35.39047,
+   -82.30723
+  ],
+  "pos_from": "w732146814",
+  "lot": [
+   35.38949,
+   -82.30718
+  ],
+  "lot_from": "w732146815"
+ },
+ "breweries-wineries/highland-brewing-oscars-pizza": {
+  "mode": "street",
+  "pos": [
+   35.57093,
+   -82.49816
+  ],
+  "pos_from": "w604525243",
+  "lot": [
+   35.57093,
+   -82.49816
+  ],
+  "lot_from": "w604525243"
+ },
+ "breweries-wineries/marked-tree-vineyard": {
+  "mode": "street",
+  "pos": [
+   35.31358,
+   -82.36428
+  ],
+  "pos_from": "US Census address file, 623 Deep Gap Rd",
+  "lot": [
+   35.31358,
+   -82.36428
+  ],
+  "lot_from": "US Census address file, 623 Deep Gap Rd"
+ },
+ "breweries-wineries/pisgah-brewing-company": {
+  "mode": "street",
+  "pos": [
+   35.60661,
+   -82.3567
+  ],
+  "pos_from": "n11492011842",
+  "lot": [
+   35.60661,
+   -82.3567
+  ],
+  "lot_from": "n11492011842"
+ },
+ "breweries-wineries/wicked-weed-funkatorium": {
+  "mode": "street",
+  "pos": [
+   35.58928,
+   -82.55523
+  ],
+  "pos_from": "w548423415",
+  "lot": [
+   35.59356,
+   -82.55473
+  ],
+  "lot_from": "w827504557"
+ },
+ "breweries-wineries/stone-ashe-vineyards": {
+  "mode": "street",
+  "pos": [
+   35.41175,
+   -82.396
+  ],
+  "pos_from": "US Census address file, 736 Green Mountain Rd",
+  "lot": [
+   35.41175,
+   -82.396
+  ],
+  "lot_from": "US Census address file, 736 Green Mountain Rd"
+ },
+ "breweries-wineries/riverside-rhapsody-iron-and-oak": {
+  "mode": "street",
+  "pos": [
+   35.62545,
+   -82.57962
+  ],
+  "pos_from": "address w687878134",
+  "lot": [
+   35.62545,
+   -82.57962
+  ],
+  "lot_from": "address w687878134"
+ },
+ "breweries-wineries/biltmore-winery": {
+  "mode": "street",
+  "pos": [
+   35.55565,
+   -82.58295
+  ],
+  "pos_from": "osm Antler Hill Village n4333123501, biltmore.com estate map",
+  "lot": [
+   35.55434,
+   -82.58251
+  ],
+  "lot_from": "osm Antler Hill Village n4333123501, biltmore.com estate map"
+ },
+ "rainy-day/asheville-pinball-museum": {
+  "mode": "street",
+  "pos": [
+   35.59643,
+   -82.55663
+  ],
+  "pos_from": "n12018305515",
+  "lot": [
+   35.59471,
+   -82.55633
+  ],
+  "lot_from": "https://www.openstreetmap.org/way/202110619"
+ },
+ "rainy-day/blue-ridge-putt-way": {
+  "mode": "street",
+  "pos": [
+   35.57,
+   -82.50572
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.57,
+   -82.50572
+  ],
+  "lot_from": "address"
+ },
+ "rainy-day/french-broad-chocolate-factory-tour": {
+  "mode": "street",
+  "pos": [
+   35.61301,
+   -82.57534
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.61266,
+   -82.57539
+  ],
+  "lot_from": "w1306403796"
+ },
+ "rainy-day/titanic-the-human-story": {
+  "mode": "street",
+  "pos": [
+   35.55038,
+   -82.55935
+  ],
+  "pos_from": "osm Lioncrest w435580898, lot w435580892",
+  "lot": [
+   35.55095,
+   -82.55974
+  ],
+  "lot_from": "osm Lioncrest w435580898, lot w435580892"
+ },
+ "rainy-day/linville-caverns": {
+  "mode": "street",
+  "pos": [
+   35.91917,
+   -81.93866
+  ],
+  "pos_from": "w284118832",
+  "lot": [
+   35.91913,
+   -81.93838
+  ],
+  "lot_from": "https://www.openstreetmap.org/way/284118842"
+ },
+ "rainy-day/breakout-games-asheville": {
+  "mode": "street",
+  "pos": [
+   35.59434,
+   -82.55405
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59471,
+   -82.55633
+  ],
+  "lot_from": "https://www.openstreetmap.org/way/202110619"
+ },
+ "rainy-day/well-played-board-game-cafe": {
+  "mode": "street",
+  "pos": [
+   35.58866,
+   -82.55453
+  ],
+  "pos_from": "n11304343951",
+  "lot": [
+   35.58875,
+   -82.55574
+  ],
+  "lot_from": "https://www.openstreetmap.org/way/1258399745"
+ },
+ "rainy-day/cultivate-climbing-foundy-street": {
+  "mode": "street",
+  "pos": [
+   35.57584,
+   -82.56544
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.57584,
+   -82.56544
+  ],
+  "lot_from": "address"
+ },
+ "rainy-day/asheville-pizza-brewing-movie-theater": {
+  "mode": "street",
+  "pos": [
+   35.62213,
+   -82.55367
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.62206,
+   -82.5543
+  ],
+  "lot_from": "https://www.openstreetmap.org/way/705790195"
+ },
+ "rainy-day/asheville-mountain-kitchen": {
+  "mode": "street",
+  "pos": [
+   35.6232,
+   -82.49722
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.6232,
+   -82.49722
+  ],
+  "lot_from": "address"
+ },
+ "shopping/antique-tobacco-barn": {
+  "mode": "street",
+  "pos": [
+   35.57117,
+   -82.53806
+  ],
+  "pos_from": "w604492549",
+  "lot": [
+   35.57117,
+   -82.53806
+  ],
+  "lot_from": "w604492549"
+ },
+ "shopping/marquee-asheville": {
+  "mode": "street",
+  "pos": [
+   35.57591,
+   -82.56601
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.57591,
+   -82.56601
+  ],
+  "lot_from": "address"
+ },
+ "shopping/downtown-black-mountain": {
+  "mode": "street",
+  "pos": [
+   35.61754,
+   -82.3207
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.61863,
+   -82.32018
+  ],
+  "lot_from": "osm Town Square lot w996730815"
+ },
+ "shopping/battery-park-book-exchange": {
+  "mode": "street",
+  "pos": [
+   35.59554,
+   -82.55661
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59471,
+   -82.55633
+  ],
+  "lot_from": "w202110619"
+ },
+ "shopping/woolworth-walk": {
+  "mode": "street",
+  "pos": [
+   35.59547,
+   -82.55443
+  ],
+  "pos_from": "n2799216877",
+  "lot": [
+   35.59578,
+   -82.55384
+  ],
+  "lot_from": "w202105397"
+ },
+ "shopping/grove-arcade": {
+  "mode": "street",
+  "pos": [
+   35.59539,
+   -82.55655
+  ],
+  "pos_from": "w202110622",
+  "lot": [
+   35.59471,
+   -82.55633
+  ],
+  "lot_from": "w202110619"
+ },
+ "shopping/haywood-road-vintage-crawl": {
+  "mode": "street",
+  "pos": [
+   35.57828,
+   -82.58433
+  ],
+  "pos_from": "n9416373453",
+  "lot": [
+   35.57748,
+   -82.59222
+  ],
+  "lot_from": "osm address, 714 Haywood Road"
+ },
+ "shopping/east-fork": {
+  "mode": "street",
+  "pos": [
+   35.59628,
+   -82.55412
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59578,
+   -82.55384
+  ],
+  "lot_from": "w202105397"
+ },
+ "shopping/mast-general-store": {
+  "mode": "street",
+  "pos": [
+   35.59405,
+   -82.55181
+  ],
+  "pos_from": "w469231396",
+  "lot": [
+   35.59277,
+   -82.55163
+  ],
+  "lot_from": "w1390547953"
+ },
+ "shopping/malaprops": {
+  "mode": "street",
+  "pos": [
+   35.59614,
+   -82.55485
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59578,
+   -82.55384
+  ],
+  "lot_from": "w202105397"
+ },
+ "happy-hours/tall-johns": {
+  "mode": "street",
+  "pos": [
+   35.60046,
+   -82.56309
+  ],
+  "pos_from": "w819551149",
+  "lot": [
+   35.60046,
+   -82.56309
+  ],
+  "lot_from": "street parking on Montford Avenue"
+ },
+ "happy-hours/antidote-at-chemist-spirits": {
+  "mode": "street",
+  "pos": [
+   35.58902,
+   -82.55507
+  ],
+  "pos_from": "w831922188",
+  "lot": [
+   35.59277,
+   -82.55163
+  ],
+  "lot_from": "w1390547953"
+ },
+ "happy-hours/the-montford-rooftop-bar": {
+  "mode": "street",
+  "pos": [
+   35.59608,
+   -82.56005
+  ],
+  "pos_from": "n10099303134",
+  "lot": [
+   35.59584,
+   -82.56018
+  ],
+  "lot_from": "w1103662986"
+ },
+ "happy-hours/little-jumbo": {
+  "mode": "street",
+  "pos": [
+   35.60238,
+   -82.55674
+  ],
+  "pos_from": "n9293858041",
+  "lot": [
+   35.60299,
+   -82.55674
+  ],
+  "lot_from": "w1086461219"
+ },
+ "happy-hours/capella-on-9": {
+  "mode": "street",
+  "pos": [
+   35.59584,
+   -82.55127
+  ],
+  "pos_from": "n9333543290",
+  "lot": [
+   35.59578,
+   -82.55384
+  ],
+  "lot_from": "w202105397"
+ },
+ "happy-hours/hell-or-high-water": {
+  "mode": "street",
+  "pos": [
+   35.61639,
+   -82.31981
+  ],
+  "pos_from": "osm name, gravel lot on NC 9 just south of the tracks",
+  "lot": [
+   35.61543,
+   -82.31887
+  ],
+  "lot_from": "osm name, gravel lot on NC 9 just south of the tracks"
+ },
+ "happy-hours/leos-house-of-thirst": {
+  "mode": "street",
+  "pos": [
+   35.58236,
+   -82.60456
+  ],
+  "pos_from": "w987519553",
+  "lot": [
+   35.58236,
+   -82.60456
+  ],
+  "lot_from": "its own lot at the building, entered from Greenbriar Road w117355586"
+ },
+ "happy-hours/wildwood-still": {
+  "mode": "street",
+  "pos": [
+   35.5925,
+   -82.55141
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59277,
+   -82.55163
+  ],
+  "lot_from": "w1390547953"
+ },
+ "happy-hours/character-study": {
+  "mode": "street",
+  "pos": [
+   35.57904,
+   -82.59521
+  ],
+  "pos_from": "n11466239007",
+  "lot": [
+   35.57748,
+   -82.59222
+  ],
+  "lot_from": "address"
+ },
+ "happy-hours/bears-smokehouse-bbq": {
+  "mode": "street",
+  "pos": [
+   35.58988,
+   -82.55528
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59277,
+   -82.55163
+  ],
+  "lot_from": "w1390547953"
+ },
+ "must-do/biltmore-house-titanic": {
+  "mode": "street",
+  "pos": [
+   35.54082,
+   -82.55305
+  ],
+  "pos_from": "w225453264",
+  "lot": [
+   35.54221,
+   -82.54913
+  ],
+  "lot_from": "osm Walking Lot B w320222862"
+ },
+ "must-do/blue-ridge-parkway-craggy-gardens": {
+  "mode": "street",
+  "pos": [
+   35.70325,
+   -82.3774
+  ],
+  "pos_from": "osm Craggy Dome Overlook w97110816",
+  "lot": [
+   35.70425,
+   -82.37363
+  ],
+  "lot_from": "osm Craggy Dome Overlook w97110816"
+ },
+ "must-do/lazoom-comedy-bus": {
+  "mode": "street",
+  "pos": [
+   35.59224,
+   -82.55057
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59277,
+   -82.55163
+  ],
+  "lot_from": "w1390547953"
+ },
+ "must-do/mount-mitchell-summit": {
+  "mode": "street",
+  "pos": [
+   35.76496,
+   -82.26517
+  ],
+  "pos_from": "osm summit tower, summit parking w125685526",
+  "lot": [
+   35.7669,
+   -82.26484
+  ],
+  "lot_from": "osm summit tower, summit parking w125685526"
+ },
+ "must-do/chimney-rock-hickory-nut-falls": {
+  "mode": "street",
+  "pos": [
+   35.43273,
+   -82.25031
+  ],
+  "pos_from": "osm Chimney Rock n891127575, end of Chimney Rock Park Road w75489501",
+  "lot": [
+   35.4327,
+   -82.24965
+  ],
+  "lot_from": "osm Chimney Rock n891127575, end of Chimney Rock Park Road w75489501"
+ },
+ "must-do/river-arts-district": {
+  "mode": "street",
+  "pos": [
+   35.58605,
+   -82.5659
+  ],
+  "pos_from": "osm North Carolina Glass Center",
+  "lot": [
+   35.58605,
+   -82.5659
+  ],
+  "lot_from": "w952348416"
+ },
+ "must-do/omni-grove-park-inn-sunset": {
+  "mode": "street",
+  "pos": [
+   35.62041,
+   -82.54245
+  ],
+  "pos_from": "w456113421",
+  "lot": [
+   35.62041,
+   -82.54245
+  ],
+  "lot_from": "w456113421"
+ },
+ "must-do/mile-high-swinging-bridge": {
+  "mode": "street",
+  "pos": [
+   36.095,
+   -81.83225
+  ],
+  "pos_from": "osm bridge w131358196, Top Shop lot w131356824",
+  "lot": [
+   36.09595,
+   -81.83159
+  ],
+  "lot_from": "osm bridge w131358196, Top Shop lot w131356824"
+ },
+ "must-do/asheville-drum-circle": {
+  "mode": "street",
+  "pos": [
+   35.59442,
+   -82.5545
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59471,
+   -82.55633
+  ],
+  "lot_from": "w202110619"
+ },
+ "must-do/dupont-forest-waterfalls": {
+  "mode": "street",
+  "pos": [
+   35.20183,
+   -82.62343
+  ],
+  "pos_from": "osm Hooker Falls n551857993, lot w275490323",
+  "lot": [
+   35.20297,
+   -82.61917
+  ],
+  "lot_from": "osm Hooker Falls n551857993, lot w275490323"
+ },
+ "girls-weekend/asheville-rooftop-bar-tours": {
+  "mode": "street",
+  "pos": [
+   35.59578,
+   -82.55384
+  ],
+  "pos_from": "osm Rankin Avenue garage w202105397. The guide sends the meeting point that morning",
+  "lot": [
+   35.59578,
+   -82.55384
+  ],
+  "lot_from": "osm Rankin Avenue garage w202105397. The guide sends the meeting point that morning",
+  "lot_only": true
+ },
+ "girls-weekend/shoji-spa": {
+  "mode": "street",
+  "pos": [
+   35.54635,
+   -82.49661
+  ],
+  "pos_from": "w952366943",
+  "lot": [
+   35.54635,
+   -82.49661
+  ],
+  "lot_from": "w952366943"
+ },
+ "girls-weekend/lazoom-fender-bender": {
+  "mode": "street",
+  "pos": [
+   35.59224,
+   -82.55057
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59277,
+   -82.55163
+  ],
+  "lot_from": "w1390547953"
+ },
+ "girls-weekend/drip-sauna": {
+  "mode": "street",
+  "pos": [
+   35.6297,
+   -82.60423
+  ],
+  "pos_from": "osm n12468964238, foot of Flow State Vista w1347998091",
+  "lot": [
+   35.62961,
+   -82.6033
+  ],
+  "lot_from": "osm n12468964238, foot of Flow State Vista w1347998091"
+ },
+ "girls-weekend/asheville-wine-tours": {
+  "mode": "home"
+ },
+ "girls-weekend/sassy-rose-tea-parlor": {
+  "mode": "street",
+  "pos": [
+   35.59631,
+   -82.55523
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59578,
+   -82.55384
+  ],
+  "lot_from": "w202105397"
+ },
+ "girls-weekend/asheville-drag-brunch": {
+  "mode": "street",
+  "pos": [
+   35.58907,
+   -82.55336
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59356,
+   -82.55473
+  ],
+  "lot_from": "w827504557"
+ },
+ "girls-weekend/goat-yoga-asheville-wellness-tours": {
+  "mode": "street",
+  "pos": [
+   35.56322,
+   -82.6884
+  ],
+  "pos_from": "osm and US Census address, 984 Monte Vista Rd",
+  "lot": [
+   35.56322,
+   -82.6884
+  ],
+  "lot_from": "osm and US Census address, 984 Monte Vista Rd"
+ },
+ "girls-weekend/blue-ghost-firefly-night-tour": {
+  "mode": "area",
+  "pos": [
+   35.3885,
+   -82.621
+  ],
+  "src": "Mills River valley. The meeting point goes to ticket holders only"
+ },
+ "girls-weekend/ignite-jewelry-studios": {
+  "mode": "street",
+  "pos": [
+   35.59598,
+   -82.55462
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.59578,
+   -82.55384
+  ],
+  "lot_from": "w202105397"
+ },
+ "guys-weekend/french-broad-adventures-rafting": {
+  "mode": "street",
+  "pos": [
+   35.84405,
+   -82.72361
+  ],
+  "pos_from": "osm Good Adventures Lane w16655126",
+  "lot": [
+   35.84405,
+   -82.72361
+  ],
+  "lot_from": "osm Good Adventures Lane w16655126"
+ },
+ "guys-weekend/adventure-mountain-off-road-tours": {
+  "mode": "street",
+  "pos": [
+   35.74946,
+   -82.46116
+  ],
+  "pos_from": "US Census address file, 369 Paint Fork Rd",
+  "lot": [
+   35.74946,
+   -82.46116
+  ],
+  "lot_from": "US Census address file, 369 Paint Fork Rd"
+ },
+ "guys-weekend/the-gorge-zipline": {
+  "mode": "street",
+  "pos": [
+   35.25295,
+   -82.32435
+  ],
+  "pos_from": "w1055429129",
+  "lot": [
+   35.25295,
+   -82.32435
+  ],
+  "lot_from": "w1055429129"
+ },
+ "guys-weekend/bmw-performance-driving-school": {
+  "mode": "street",
+  "pos": [
+   34.90495,
+   -82.17872
+  ],
+  "pos_from": "address",
+  "lot": [
+   34.90495,
+   -82.17872
+  ],
+  "lot_from": "address"
+ },
+ "guys-weekend/southern-appalachian-anglers": {
+  "mode": "home"
+ },
+ "guys-weekend/asheville-barbecue-crawl": {
+  "mode": "street",
+  "pos": [
+   35.46609,
+   -82.51633
+  ],
+  "pos_from": "address",
+  "lot": [
+   35.46609,
+   -82.51633
+  ],
+  "lot_from": "address"
+ },
+ "guys-weekend/ride-kanuga-bike-park": {
+  "mode": "street",
+  "pos": [
+   35.26765,
+   -82.51406
+  ],
+  "pos_from": "US Census address file, 1249 Kanuga Lake Rd",
+  "lot": [
+   35.26765,
+   -82.51406
+  ],
+  "lot_from": "US Census address file, 1249 Kanuga Lake Rd"
+ },
+ "guys-weekend/black-mountain-golf-course": {
+  "mode": "street",
+  "pos": [
+   35.62814,
+   -82.33522
+  ],
+  "pos_from": "w464635976",
+  "lot": [
+   35.62814,
+   -82.33522
+  ],
+  "lot_from": "w464635976"
+ },
+ "guys-weekend/french-broad-adventures-canyoneering": {
+  "mode": "street",
+  "pos": [
+   35.59805,
+   -82.59933
+  ],
+  "pos_from": "US Census address file, 103 Westside Dr",
+  "lot": [
+   35.59805,
+   -82.59933
+  ],
+  "lot_from": "US Census address file, 103 Westside Dr"
+ },
+ "guys-weekend/damn-good-beer-bus": {
+  "mode": "home"
+ }
+}

@@ -1,0 +1,1034 @@
+{
+ "slug": "girls-weekend",
+ "intro": "You book these 10, so somebody else does the driving, the pouring and the planning. A band rides along on your bus. Goats ruin your yoga. A tarot reader comes to the kitchen table. One only happens in May, after dark. Each entry says what it costs a head and what to do when there are 14 of you and not 4.",
+ "places": [
+  {
+   "id": "asheville-rooftop-bar-tours",
+   "name": "Asheville Rooftop Bar Tours",
+   "kind": "Guided rooftop cocktail tour",
+   "area": "Downtown Asheville",
+   "hook": "3 rooftops, 3 drinks, and a guide who already has your table.",
+   "story": [
+    "Try to get 14 seats on a rooftop at sunset. This tour does it 3 times in one evening. A guide walks your group from roof to roof through downtown, and at every stop the seats are held and the bar has already picked your drink. Between roofs you hear the stories of the buildings you were just looking down on. The guide takes the group photo too, so for once all of you are in it.",
+    "Kaye Bentley started the tours in 2018 with branded T-shirts and one shuttle van. Hurricane Helene shut them down for 9 months and nearly for good. Ron Wagner, who grew up in Hendersonville, bought the company in October 2025, and in September 2026 a public vote named it the best tour in Asheville. Some routes stop at the Capital Club, a private event terrace you cannot walk into on an ordinary night."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Rooftop Sunset Tour",
+     "why": "The 4 pm classic, offered all year. In winter the sun goes down while you are still on it."
+    },
+    {
+     "name": "Sunset and City Lights Tour",
+     "why": "The 5 pm winter tour. You start in the last daylight and finish above a lit-up downtown."
+    },
+    {
+     "name": "South Slope Tour",
+     "why": "New in 2026. Local beer, natural wine and cocktails on brewery district roofs, some reached only by stairs."
+    }
+   ],
+   "tip": "Sunset in January falls between about 5:30 and 6 pm, so the 4 pm tour has you settled on a roof before it starts. Online booking closes 6 hours ahead. After that, call, because they still sell leftover seats by phone.",
+   "best_for": [
+    "Whole house",
+    "Celebration",
+    "Sunset",
+    "First night"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "A private tour takes up to 20, with your own start time and food ordered ahead. Ask early through the Get In Touch page. Replies take 24 to 48 hours."
+   },
+   "facts": {
+    "price": "$89 a person for a public tour, 3 drinks and reserved seats included. Extra rounds, food and the guide's tip are yours. Private tours are quoted by group.",
+    "hours": "Winter tours start at 4 pm and 5 pm. Check the online calendar for which days run.",
+    "booking": "Online up to 6 hours before the tour. For the same day or a private tour, call (828) 774-7785.",
+    "time_needed": "About 3 hours. Be there 15 minutes early. The walk leaves on time.",
+    "limits": "21 and up with a government photo ID at every stop. Everybody signs a waiver first.",
+    "weather": "Runs rain or shine. Every rooftop has covered outdoor seats and a room indoors.",
+    "wear": "Flat shoes and a warm layer. Stops are up to 0.9 miles apart, with hills. Downtown roofs all have elevators.",
+    "food": "Most of the rooftops serve a full menu. Mocktails are poured for anyone who is not drinking."
+   },
+   "address": "45 S. French Broad Ave., Suite 170, Asheville, NC 28801",
+   "phone": "(828) 774-7785",
+   "url": "https://www.ashevillerooftopbartours.com/",
+   "book": {
+    "label": "Book a tour",
+    "url": "https://www.ashevillerooftopbartours.com/book-now"
+   },
+   "parking": {
+    "name": "Rankin Avenue Garage",
+    "text": "The address above is an office. The guide sends the real meeting spot that morning, always downtown. Read it, then use the city's Rankin Avenue Garage: 230 spaces, $2 an hour, $15 a day at most, or a flat $12 on arena event nights. Street meters stop at 2 hours, too short for this.",
+    "address": "12 Rankin Avenue, Asheville, NC 28801",
+    "near": "Rankin Avenue Garage"
+   },
+   "proof": [
+    {
+     "text": "Gold for Best Tour, Best of Asheville 2026 public vote",
+     "url": "https://bestofavl.com/listings/things-to-do/?cat=428&listings_campaign=7nbHg8"
+    },
+    {
+     "text": "4.8 on Tripadvisor from about 396 reviews, seen December 2026",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g60742-d14799916-Reviews-Asheville_Rooftop_Bar_Tours-Asheville_North_Carolina.html"
+    }
+   ],
+   "open": {
+    "what": "Winter tours are on sale, and the Sunset and City Lights Tour came back on November 1, 2026.",
+    "date": "2026-11-01",
+    "url": "https://www.ashevillerooftopbartours.com/"
+   },
+   "sources": [
+    "https://www.ashevillerooftopbartours.com/",
+    "https://www.ashevillerooftopbartours.com/faq",
+    "https://www.ashevillerooftopbartours.com/the-tours",
+    "https://www.ashevillerooftopbartours.com/book-now",
+    "https://www.ashevillerooftopbartours.com/private-group-tours",
+    "https://www.ashevillerooftopbartours.com/get-in-touch",
+    "https://www.ashevillerooftopbartours.com/rooftop-partners",
+    "https://www.ashevillerooftopbartours.com/about-us",
+    "https://www.ashevillerooftopbartours.com/news",
+    "https://www.ashevillerooftopbartours.com/news/best-tour-asheville-2026",
+    "https://bestofavl.com/listings/things-to-do/?cat=428&listings_campaign=7nbHg8",
+    "https://www.exploreasheville.com/asheville/listing/tours/asheville-rooftop-bar-tours",
+    "https://www.tripadvisor.com/Attraction_Review-g60742-d14799916-Reviews-Asheville_Rooftop_Bar_Tours-Asheville_North_Carolina.html",
+    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
+    "https://www.ashevillenc.gov/service/park-on-the-street/",
+    "https://api.sunrise-sunset.org/json?lat=35.5951&lng=-82.5515&date=2027-01-15&formatted=0"
+   ],
+   "unsure": [
+    "Which days of the week the 4 pm and 5 pm tours run: the site prints only start times and the booking calendar does not allow automated visits. Ask at (828) 774-7785.",
+    "Price of a private tour and any minimum headcount are not printed.",
+    "The site gives 15 minutes (FAQ) and 20 minutes (tours page) for early arrival, and 6 hours or 4 hours for the online cutoff. The FAQ version is used.",
+    "Tripadvisor pages refuse direct visits, so the rating comes from search results seen December 27, 2026."
+   ]
+  },
+  {
+   "id": "shoji-spa",
+   "name": "Shoji Spa & Retreat",
+   "kind": "Private outdoor hot tubs",
+   "area": "Mountainside east of downtown Asheville",
+   "hook": "An open-air hot tub facing the national forest, with a lock on the door.",
+   "story": [
+    "You follow a wooded path in a cotton robe and sandals, lock the door behind you, and find 3 walls and no fourth. The open side looks straight into Pisgah National Forest. The salt water is hot, the jets are on, and there is no roof over the tub, so when it rains, it rains on your face. The spa's advice is to bring a hat. Swimsuits are optional. Only the trees can see in.",
+    "Roberta Jordan opened Shoji in 2006 after traveling in Japan, and the manners came along. You shower before you soak. You bake in the cedar sauna at 180 degrees or more, stand under the open-air cold showers, and go back to your tub. Voices stay low and music is banned. So this is the soft morning after, for pairs and foursomes, not the party itself. Downtown is about 10 minutes away."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "The 90-minute soak",
+     "why": "$135 each. Long enough for tub, sauna, cold shower and tub again without watching a clock."
+    },
+    {
+     "name": "Tub-side tea service",
+     "why": "The house tea blend with local honey and Japanese tea crackers, carried to your tub. $14 for a small pot."
+    },
+    {
+     "name": "Ashi foot soak",
+     "why": "A sweet orange foot bath with foot, hand and shoulder massage, hot tea and chocolate. $175 each."
+    }
+   ],
+   "tip": "Call 2 to 4 weeks ahead instead of clicking. The spa says some times never show online. Ask how many tubs you can have at one hour, then arrive 30 minutes early. The shower before the soak is required, and the lockers are out of use.",
+   "best_for": [
+    "Couples",
+    "Winter",
+    "Splurge",
+    "Rainy day"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "There are 5 tubs, and the spa's own checklist stops groups at 4, weekdays only. Call (828) 299-0999, book pairs and foursomes at staggered times, and carpool."
+   },
+   "facts": {
+    "price": "$90 a person for 60 minutes, $135 for 90, $180 for 2 hours. A 20% service charge applies. Half is due when you book.",
+    "hours": "Daily, from noon on Tuesday. Closes at 8 pm, later on Friday and Saturday. Check by phone, its own pages disagree on opening times.",
+    "booking": "By phone at (828) 299-0999, call or text, or online through the Book Online button. Cancel 48 hours ahead for a full refund.",
+    "limits": "18 and up. Pregnant guests may not use the tubs or the sauna. No smoking and no pets, even in the parking lot.",
+    "food": "Nothing from outside, wine included. The spa sells tea, juice and hot chocolate.",
+    "wear": "Robe, sandals and towels are handed out. A swimsuit is optional in your tub, and you cover up in the shared sauna.",
+    "weather": "Open in rain. They stop for lightning and bad roads."
+   },
+   "address": "96 Avondale Heights, Asheville, NC 28803",
+   "phone": "(828) 299-0999",
+   "url": "https://shojispa.com/",
+   "book": {
+    "label": "Book online",
+    "url": "https://go.booker.com/location/shojispalodge"
+   },
+   "parking": {
+    "name": "Shoji Spa's own lot",
+    "text": "Park at the spa. Follow the signs up from Avondale Road and the directions in your confirmation email. The spa warns that GPS can get this one wrong. The lot is small, one space per car. SUVs and trucks go in the parallel spaces: circle the lot and park facing the exit. Bring 1 car, not 4.",
+    "address": "96 Avondale Heights, Asheville, NC 28803",
+    "near": "Shoji Spa & Retreat"
+   },
+   "proof": [
+    {
+     "text": "2nd place for Spa, Mountain Xpress Best of WNC readers' poll, 2025",
+     "url": "https://issuu.com/mountainx/docs/mountain_xpress_08.20.25"
+    },
+    {
+     "text": "In Explore Asheville's spa guide, updated December 22, 2026",
+     "url": "https://www.exploreasheville.com/article/spa-wellness-experiences-asheville-twist"
+    },
+    {
+     "text": "4.1 on Tripadvisor from 317 reviews, 2026: praise for the tubs, complaints about price",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g60742-d1135193-Reviews-Shoji_Spa_Lodge-Asheville_North_Carolina.html"
+    }
+   ],
+   "open": {
+    "what": "In the tourism board's spa guide updated December 22, 2026, and selling packages for any weekday in 2027.",
+    "date": "2026-12-22",
+    "url": "https://www.exploreasheville.com/article/spa-wellness-experiences-asheville-twist"
+   },
+   "sources": [
+    "https://shojispa.com/",
+    "https://shojispa.com/soak/",
+    "https://shojispa.com/frequently-asked-questions/",
+    "https://shojispa.com/pre-arrival-checklist/",
+    "https://shojispa.com/packages/",
+    "https://shojispa.com/add-on-services/",
+    "https://shojispa.com/contact/",
+    "https://shojispa.com/about-us/",
+    "https://www.romanticasheville.com/shoji.htm",
+    "https://www.exploreasheville.com/article/spa-wellness-experiences-asheville-twist",
+    "https://www.exploreasheville.com/weddings/asheville/listing/services/shoji-spa-and-lodge",
+    "https://themarissadaily.com/2021/02/17/the-ultimate-guide-to-shoji-spa-retreat-asheville/",
+    "https://issuu.com/mountainx/docs/mountain_xpress_08.20.25",
+    "https://www.tripadvisor.com/Attraction_Review-g60742-d1135193-Reviews-Shoji_Spa_Lodge-Asheville_North_Carolina.html"
+   ],
+   "unsure": [
+    "Group rule: the pre-arrival checklist caps groups at 4, weekdays only, and calls it a covid rule. Explore Asheville's wedding listing says groups can reserve several tubs. The owner should phone (828) 299-0999 and ask how many tubs a party of 12 can have at one hour.",
+    "Hours: the FAQ has Monday, Wednesday and Thursday from 9 am and Friday and Saturday to 10 pm. The contact page has other opening times and 9 pm on weekends.",
+    "People per tub is not on the spa's site. Older directory listings say up to 6.",
+    "Cold plunge: Explore Asheville and older reviews mention one. The spa's own page lists cold showers only, so only those are named.",
+    "Whether parking is free is not stated anywhere, though no charge is mentioned.",
+    "The 2025 poll result was read in the PDF of the August 20, 2025 issue. The Issuu page of the same issue refuses automated visits."
+   ]
+  },
+  {
+   "id": "lazoom-fender-bender",
+   "name": "LaZoom Tours",
+   "kind": "Live-band and comedy buses",
+   "area": "Downtown Asheville",
+   "hook": "A live band plays up front while a purple bus drives you to 3 breweries.",
+   "story": [
+    "A guitarist in a red sequin shirt is playing one of your favorite songs, and the bride is pouring wine into a bandmate's mouth. Both scenes are in LaZoom's own photos of Fender Bender, its 3-hour beer ride. A local band rides along between Highland, New Belgium and The Wedge, with half an hour at each. You buy a beer at the LaZoom Room and take it on board. LaZoom calls it Asheville's \"most unsophisticated brewery tour\" and warns off anybody who came to learn how beer is made.",
+    "Jimmy and Jen Lauzon have put comedians on purple buses for nearly 20 years. Jokes need a quiet crowd, and LaZoom learned what a bachelorette party does to that, so it does not allow them on the public comedy tours. They get Fender Bender, where you are asked to be loud, or a bus of their own. No bride in the group? Then Ghosted is open to you: an hour with an undead guide, old Asheville murders and R-rated punch lines."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Fender Bender",
+     "why": "Live local band, 3 breweries, 3 hours, 21 and up. Seats start at $57 and sell out early."
+    },
+    {
+     "name": "Ghosted",
+     "why": "60 minutes of hangings, scandal and filthy jokes from guides like Bones Boudreaux and Lorelei Killsmore. From $44."
+    },
+    {
+     "name": "The private bus",
+     "why": "Pick any of the shows and fill it with only your people, up to 40. Tips and taxes are in the price."
+    }
+   ],
+   "tip": "Rent the whole bus and LaZoom can pick you up at a rental house for an extra fee, which settles the driving and the parking in one go. Email admin@lazoomtours.com with the address. Half is due at booking, refundable until 30 days before.",
+   "best_for": [
+    "Whole house",
+    "Celebration",
+    "Live music",
+    "Rainy day"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Book the private bus: one flat rate for up to 40 people. Or buy Fender Bender seats together a few weeks ahead and board early to sit in one block."
+   },
+   "facts": {
+    "price": "Fender Bender from $57, Ghosted from $44. Code GETONTHEBUS takes 11% off midweek Ghosted seats. The private bus is a flat rate, shown when you pick a date.",
+    "hours": "Ghosted runs evenings, daily. Fender Bender is listed weekly through 2027. Check the booking calendar for exact times.",
+    "booking": "Online or by phone at (828) 225-6932. Full refund up to 48 hours before a public tour.",
+    "limits": "Fender Bender is 21 and up, Ghosted 17 and up, no exceptions. Seating is first come, first served. Buses are not wheelchair accessible.",
+    "weather": "Runs in the rain. Windows close and the heat comes on when it is cold, but dress for it anyway.",
+    "food": "Bring wrapped snacks. Beer and wine must come from the LaZoom Room or the brewery stops.",
+    "dogs": "Lap dogs under 20 pounds may ride. Bigger dogs stay home."
+   },
+   "address": "76 Biltmore Avenue, Asheville, NC 28801",
+   "phone": "(828) 225-6932",
+   "url": "https://www.lazoomtours.com/",
+   "book": {
+    "label": "Book the beer bus",
+    "url": "https://www.lazoomtours.com/asheville-beer-tour/"
+   },
+   "parking": {
+    "name": "Biltmore Avenue Garage",
+    "text": "Every bus leaves from the LaZoom Room, which has no parking of its own. Use the city's Biltmore Avenue Garage, a block up the street: 351 spaces, $2 an hour, $15 a day at most. The lot wrapped around the LaZoom Room has only 25 spaces at $3 an hour. Get downtown 30 minutes early.",
+    "address": "61 South Lexington Avenue, Asheville, NC 28801",
+    "near": "Biltmore Avenue Garage"
+   },
+   "proof": [
+    {
+     "text": "1st place, Improv Group or Comedy Troupe, Mountain Xpress Best of WNC, 2025",
+     "url": "https://issuu.com/mountainx/docs/mountain_xpress_08.20.25"
+    },
+    {
+     "text": "4.8 on Tripadvisor from more than 5,500 reviews, 2026",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g60742-d1114024-Reviews-LaZoom_Tours_Asheville-Asheville_North_Carolina.html"
+    },
+    {
+     "text": "Fender Bender alone: 4.9 on Tripadvisor from 56 reviews, 2026",
+     "url": "https://www.tripadvisor.com/AttractionProductReview-g60742-d14759134-LaZoom_Band_and_Beer_Tour-Asheville_North_Carolina.html"
+    }
+   ],
+   "open": {
+    "what": "Fender Bender is listed weekly from January 2 to December 31, 2027 on the tourism board's calendar.",
+    "date": "2026-12",
+    "url": "https://www.exploreasheville.com/asheville/events/lazoom-fender-bender-band-and-beer-tour-1"
+   },
+   "sources": [
+    "https://www.lazoomtours.com/",
+    "https://www.lazoomtours.com/asheville-beer-tour/",
+    "https://www.lazoomtours.com/ghosted-haunted-comedy-tour/",
+    "https://www.lazoomtours.com/private-bus-tours/",
+    "https://www.lazoomtours.com/faq/",
+    "https://www.lazoomtours.com/cancellation-policy/",
+    "https://www.lazoomtours.com/parking/",
+    "https://www.lazoomtours.com/promo/",
+    "https://www.exploreasheville.com/asheville/events/lazoom-fender-bender-band-and-beer-tour-1",
+    "https://www.exploreasheville.com/asheville/events/lazoom-ghosted-adult-only-haunted-comedy-tour-1",
+    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
+    "https://issuu.com/mountainx/docs/mountain_xpress_08.20.25",
+    "https://www.tripadvisor.com/Attraction_Review-g60742-d1114024-Reviews-LaZoom_Tours_Asheville-Asheville_North_Carolina.html",
+    "https://www.tripadvisor.com/AttractionProductReview-g60742-d14759134-LaZoom_Band_and_Beer_Tour-Asheville_North_Carolina.html"
+   ],
+   "unsure": [
+    "Fender Bender departure times: the tourism calendar shows a 4 to 8 pm window, the private-tour form offers 1:30 and 5:30 pm, and the booking calendar does not allow automated visits. Ask at (828) 225-6932.",
+    "Price of the private bus and the surcharge for a pickup in Swannanoa are not printed.",
+    "LaZoom's parking page says construction may close the garage at 61 South Lexington. The city's garage pages, reviewed in July and October 2026, list it as open.",
+    "The terms page for code GETONTHEBUS still shows a 2025 end date, while the homepage banner advertises the code now."
+   ]
+  },
+  {
+   "id": "drip-sauna",
+   "name": "Drip Sauna",
+   "kind": "Wood-fired saunas and cold plunges",
+   "area": "Above the French Broad River, near Woodfin",
+   "hook": "You sweat beside a wood fire, then your friends talk you into the cold tub.",
+   "story": [
+    "Somebody has to go first. She climbs out of a cedar barrel with a real log fire inside, crosses the hillside in her swimsuit, and lowers herself into cold water while everyone else watches. Then it is your turn. Drip has 5 of these barrels and 6 cold plunges on a slope above the French Broad River, all outdoors, with a fire pit in the middle for the brave talk between rounds.",
+    "Evan and Daniel, 2 friends who explore mountain swimming holes together, started Drip and promised to leave out the wellness jargon. The staff are called fire tenders. One of them, a DJ known as Captain Hyperdrive, has broken more axes splitting wood than anybody else on the team. They feed the stoves, turn the heat up or down for you, and coach you through your first plunge. Everything is optional. The friend who only wants to sit by the fire still belongs."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Private sauna, 90 minutes",
+     "why": "$200 for 6 people, towels included, and $25 for each extra person up to 8."
+    },
+    {
+     "name": "The whole site",
+     "why": "4 or 5 saunas, the plunges, the fire pit and the sound system, only for you. From $950 for 2 hours."
+    },
+    {
+     "name": "Sunday Sauna Social",
+     "why": "Sundays from 11 am to 2 pm, with music and coffee between the hot and the cold."
+    }
+   ],
+   "tip": "Do the math before you book single seats at $35. 12 of you in 2 private saunas pay about $33 each, with no strangers on the bench. 19 of you get the whole site for about $66 each on weekends, or $50 Monday to Thursday before 4 pm.",
+   "best_for": [
+    "Whole house",
+    "Winter",
+    "Celebration"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Book 2 private saunas for 9 to 14 people, or 3 for up to 18. For 19, or for the hill to yourselves, send the group form and take the full site."
+   },
+   "facts": {
+    "price": "$35 a person for a community session. Private sauna $200 for 6. Whole site, 2 hours: $950 Monday to Thursday before 4 pm, $1,250 at any other time.",
+    "hours": "Daily, mostly 3 to 7:30 pm, and from 10 am on Friday and Saturday. Hours change with the season. Check the live schedule when you book.",
+    "booking": "Saunas online, the full site by form or at (828) 771-6018. Monday to Thursday before 4 pm has the most openings. Private sessions are refunded until 12 hours before.",
+    "kids": "13 and up in a private session with an adult. 16 and up in community sessions.",
+    "wear": "A swimsuit and sandals. A robe helps in winter. Bring your own towel and water bottle to community sessions.",
+    "limits": "No alcohol, glass or phones in the saunas, and no dogs. If you are pregnant or have a heart condition, ask your doctor first.",
+    "food": "Private groups may bring food and use the picnic tables. A full-site rental includes an extra hour to set up.",
+    "weather": "Runs in rain. Lightning, high wind or bad roads can cancel a session, and you get a credit."
+   },
+   "address": "123 Flow State Vista, Asheville, NC 28804",
+   "phone": "(828) 771-6018",
+   "url": "https://www.drip-sauna.com/",
+   "book": {
+    "label": "Book a sauna",
+    "url": "https://www.drip-sauna.com/book"
+   },
+   "parking": {
+    "name": "Dog Tag Art lot, below the saunas",
+    "text": "The road up to the saunas is gravel, and Drip wants only AWD or 4WD cars on it. Everybody else parks at the bottom, in the lot of the Dog Tag Art building, and walks the short hill to check in. Navigate with Google Maps. Apple Maps may have the address wrong. Neither lot mentions a fee.",
+    "address": "106 Flow State Vista, Asheville, NC 28804",
+    "near": "Dog Tag Art"
+   },
+   "proof": [
+    {
+     "text": "In Explore Asheville's spa guide, updated December 22, 2026",
+     "url": "https://www.exploreasheville.com/article/spa-wellness-experiences-asheville-twist"
+    },
+    {
+     "text": "In the Mountain Xpress Field Guide's wellness picks, 2026-27",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "text": "Asheville's first wood-fired sauna, by its own account, 2026",
+     "url": "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection"
+    }
+   ],
+   "open": {
+    "what": "Opened a second site at Seven Acres, with $25 drop-ins advertised there through December 31, 2026.",
+    "date": "2026-12",
+    "url": "https://www.drip-sauna.com/"
+   },
+   "sources": [
+    "https://www.drip-sauna.com/",
+    "https://www.drip-sauna.com/book",
+    "https://www.drip-sauna.com/groups",
+    "https://www.drip-sauna.com/venue-rental",
+    "https://www.drip-sauna.com/faq",
+    "https://www.drip-sauna.com/about",
+    "https://www.drip-sauna.com/events",
+    "https://www.drip-sauna.com/sevenacres",
+    "https://www.dogtagart.com/policies/privacy-policy",
+    "https://www.exploreasheville.com/article/spa-wellness-experiences-asheville-twist",
+    "https://www.exploreasheville.com/meetings/asheville/listing/group-friendly-activities/drip-sauna",
+    "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection",
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+   ],
+   "unsure": [
+    "The full-site rental page says 4 to 5 saunas are included, while the groups page counts 5 on the property.",
+    "With private saunas only, the booking page says the fire pit and lounge may be shared with other guests. The groups page says private bookings do not share. Ask at (828) 771-6018 when booking for 9 to 18.",
+    "Whether the pop-up at Seven Acres, 105 Fairview Road, keeps the $25 price or the same hours in 2027. The entry covers the original site only.",
+    "Explore Asheville lists another phone number for Drip. The number on Drip's own site is used.",
+    "Mobile saunas can be delivered in the Asheville area for bookings of several days. No price is printed, and Swannanoa is not named."
+   ]
+  },
+  {
+   "id": "asheville-wine-tours",
+   "name": "Asheville Wine Tours",
+   "kind": "Private vineyard day by van",
+   "area": "Vineyards around Hendersonville and Tryon",
+   "hook": "Your designated driver for 3 vineyards might be a retired airline pilot.",
+   "story": [
+    "Doug Whiteside flew airliners before he drove a wine van. Another driver taught school. A third is rarely free when Clemson, App State or the Dallas Cowboys play. Whoever pulls up at your door, you pick the music and they do the mountain roads. The van is licensed for hire, so in North Carolina you may open a bottle between vineyards, and at the next one there is often a table already set aside. If the second stop is the good one, stay there and skip the third.",
+    "Ryan and Terri Watts, both certified in wine, run it as what Ryan calls a mom and pop shop. In 2025 that shop beat tour companies from Napa and Sonoma in USA TODAY's readers' vote. The vineyards they visit lie south of Asheville, in 2 regions that nearly touch. The Hendersonville slopes sit about 1,000 feet higher than the ones around Tryon, so the same grape turns into a different wine a few miles down the road."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "The limo van",
+     "why": "12 seats on couches and captain's chairs, with tables, a fridge and a television. $150 an hour."
+    },
+    {
+     "name": "A barrel room tasting",
+     "why": "Ask when you book. They can set up the winemaker and a taste straight from the barrel."
+    },
+    {
+     "name": "Mountain Brook Vineyards, Tryon",
+     "why": "The stop to request for a crowd: a huge open fire pit and an outdoor area that handles large groups."
+    }
+   ],
+   "tip": "Do not take a rideshare out to the vineyards. It drops you off, and then none comes to bring you home. The founder has lost count of the stranded people who call him. Be sure of your date before you book. The deposit is never refunded.",
+   "best_for": [
+    "Whole house",
+    "Celebration",
+    "Full day"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "One van seats 14. For 15 to 19, add a 6-seat SUV at $90 an hour. 19 people pay about $75 each for 6 hours, automatic 18% tip included."
+   },
+   "facts": {
+    "price": "14-seat van $110 an hour, 4 hours minimum. 14 women for 6 hours pay about $47 each, plus tastings at $20 to $30 per stop and a tip. Paying by card adds 3%.",
+    "hours": "Every day. You choose the start. A day with 3 vineyards usually takes 6 to 7 hours.",
+    "booking": "Pick a van and a date online, or call (800) 903-2503. Most people book months ahead. The deposit is the first 4 hours. No refunds, no new dates.",
+    "limits": "Some vineyards are 21 and up. Many want a reservation for 6 or more, and the company makes those for you. The driver can end the day, no refund, if somebody gets too drunk.",
+    "food": "Pack a picnic, or ask for a stop with a kitchen. Food trucks come mostly on weekends.",
+    "wear": "Anything without glitter. The terms say glitter almost certainly brings a cleaning fee, and that is $100."
+   },
+   "address": "No storefront, the van comes to your door. Mail: PO Box 533, Bostic, NC 28018",
+   "phone": "(800) 903-2503",
+   "url": "https://www.ashevillewinetours.com/",
+   "book": {
+    "label": "Pick a van and date",
+    "url": "https://www.vaninblack.com/booking/"
+   },
+   "parking": {
+    "name": "None needed, you are picked up",
+    "text": "Leave your cars at the house. Swannanoa and Black Mountain are inside the company's Asheville pickup zone, so the clock starts at your door and not on the way to you. Describe a steep or narrow driveway when they call to confirm. Where a van cannot climb, it meets you at the bottom.",
+    "address": null,
+    "near": null
+   },
+   "proof": [
+    {
+     "text": "1st among U.S. wine tours, USA TODAY 10Best readers' vote, 2025",
+     "url": "https://www.exploreasheville.com/article/ashevilles-top-wine-experiences-tours-tastings-wine-bars"
+    },
+    {
+     "text": "7th, 5th and 3rd in that vote in 2022, 2023 and 2024, says the company",
+     "url": "https://www.vaninblack.com/asheville-wine-tours-the-best-in-the-nation/"
+    }
+   ],
+   "open": {
+    "what": "The live booking calendar shows 14-seat vans free for December 28 to 31, 2026.",
+    "date": "2026-12-27",
+    "url": "https://www.vaninblack.com/booking/van-2-tour-deposit/"
+   },
+   "sources": [
+    "https://www.ashevillewinetours.com/",
+    "https://www.ashevillewinetours.com/book-a-tour/",
+    "https://www.ashevillewinetours.com/winery-tours/",
+    "https://www.vaninblack.com/asheville-wine-tours/",
+    "https://www.vaninblack.com/winery-tours/",
+    "https://www.vaninblack.com/booking/",
+    "https://www.vaninblack.com/booking/van-2-tour-deposit/",
+    "https://www.vaninblack.com/booking/book-a-tour-12-passenger-limo-van/",
+    "https://www.vaninblack.com/bachelorette-parties/",
+    "https://www.vaninblack.com/general-terms-and-conditions/",
+    "https://www.vaninblack.com/about/",
+    "https://www.vaninblack.com/ultimate-guide-asheville-wineries/",
+    "https://www.vaninblack.com/food-options-on-tours/",
+    "https://www.vaninblack.com/asheville-wine-tours-the-best-in-the-nation/",
+    "https://www.vaninblack.com/privacy-policy/",
+    "https://www.exploreasheville.com/article/ashevilles-top-wine-experiences-tours-tastings-wine-bars"
+   ],
+   "unsure": [
+    "There is no public office, so this entry should not get a map pin. The PO box is from the company's privacy page.",
+    "The deposit is not refundable and dates cannot be moved, by the company's own terms. If the company cancels for weather, it offers a new date or a refund.",
+    "USA TODAY's own award page does not allow automated visits. The 2025 first place is confirmed by Explore Asheville. A 2026 nomination was found only in a search note, so it is left out.",
+    "Winter hours of the single vineyards were not checked. The company says it confirms the stops with each group 2 to 3 weeks ahead."
+   ]
+  },
+  {
+   "id": "sassy-rose-tea-parlor",
+   "name": "The Sassy Rose Tea Parlor",
+   "kind": "Appalachian afternoon tea",
+   "area": "Haywood Street, downtown Asheville",
+   "hook": "High tea, Appalachian style: the tray is 3 stories high and tipping is against the rules.",
+   "story": [
+    "Start at the bottom and eat your way up. On the winter tray the first plate has pimento cheese on brioche and curried chicken on croissants. The second brings cornbread bites with sorghum butter, carrot and goat cheese tarts, and bread made with pawpaw. By the top plate somebody is loosening a belt: spiced apple tiramisu, pear crème brûlée, macarons. You have 90 minutes and your own pot of tea to get through it. The one called Smoky Mountains Cowboy Chai really is smoky.",
+    "Jade, the owner, grew up in Durham and came here on summer trips with her grandmother: the S&W Cafeteria, the High Tea Café, then Biltmore. This parlor grew out of those days. It is named for her 2 black pugs, Sassafras and Rosie, and the mocktails are called Pug-tails. There is no tip to split 14 ways, either. Staff are paid a certified living wage, and a happy table is asked to give to the charity of the month."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "High Tea",
+     "why": "$55 for the full tower: 4 finger sandwiches, 4 warm savories, 3 desserts and a pot of tea."
+    },
+    {
+     "name": "Mini High Tea",
+     "why": "$30 for a smaller tray with warm scones, jam and clotted cream, over in 60 minutes."
+    },
+    {
+     "name": "The Chocolate Pug",
+     "why": "A winter tea of French Broad Chocolate cacao husks, peppermint and marshmallow root."
+    }
+   ],
+   "tip": "High Tea may be shared: add a second pot for $5 and 2 people pay $30 each. The form for groups quotes $55 a head, so ask before you count on it. You are seated only when the whole party is there, and the clock starts on time.",
+   "best_for": [
+    "Celebration",
+    "Rainy day",
+    "Winter"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Online booking stops at 5 people. For 6 or more, send the Larger Gatherings form or call (828) 575-4253, and ask how many can sit together."
+   },
+   "facts": {
+    "price": "High Tea $55, Mini High Tea $30, tea with 2 scones $15, soup or lunch special $20. Tips are already in the price.",
+    "hours": "Thursday to Saturday 11 am to 7 pm, Sunday 12 to 5 pm. Check by phone for Friday and Saturday evenings. One page says 9 pm.",
+    "booking": "High Tea is by reservation only, no walk-ins. Up to 5 people book online through Yelp.",
+    "kids": "7 and up at regular tea. Younger children only at Family Tea Hour, with dates on the reservations page.",
+    "limits": "Not safe for peanut, tree nut or seed allergies. The parlor says it cannot accommodate them.",
+    "food": "Vegan and gluten-free trays if you ask while booking. The drinks list is tea and mocktails."
+   },
+   "address": "62 Haywood Street, Asheville, NC 28801",
+   "phone": "(828) 575-4253",
+   "url": "https://www.sassyroseavl.com/",
+   "book": {
+    "label": "Reserve a table",
+    "url": "https://www.sassyroseavl.com/reservations"
+   },
+   "parking": {
+    "name": "Rankin Avenue Garage",
+    "text": "The city's Rankin Avenue Garage is about 3 minutes away on foot. A 90-minute tea costs about $4 to park: $2 an hour, and the first hour is free only if you leave before it ends. If it is full, the Wall Street Garage at 45 Wall Street is about 5 minutes away. Both clear 7 feet 4 inches.",
+    "address": "12 Rankin Avenue, Asheville, NC 28801",
+    "near": "Rankin Avenue Garage"
+   },
+   "proof": [
+    {
+     "text": "On Explore Asheville's 2027 list of 36 new things to do",
+     "url": "https://www.exploreasheville.com/article/annual-asheville-bucket-list"
+    },
+    {
+     "text": "In the tourism board's release on new restaurants, November 30, 2026",
+     "url": "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection"
+    }
+   ],
+   "open": {
+    "what": "Serving afternoon tea, according to Explore Asheville's bucket list updated December 21, 2026. Its December to February menu is online.",
+    "date": "2026-12-21",
+    "url": "https://www.exploreasheville.com/article/annual-asheville-bucket-list"
+   },
+   "sources": [
+    "https://www.sassyroseavl.com/",
+    "https://www.sassyroseavl.com/tea-services",
+    "https://www.sassyroseavl.com/menu",
+    "https://www.sassyroseavl.com/reservations",
+    "https://www.sassyroseavl.com/larger-gatherings",
+    "https://www.sassyroseavl.com/about",
+    "https://www.sassyroseavl.com/contact",
+    "https://www.exploreasheville.com/asheville/listing/food-drink/sassy-rose-tea-parlor",
+    "https://www.exploreasheville.com/article/annual-asheville-bucket-list",
+    "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection",
+    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/"
+   ],
+   "unsure": [
+    "Friday and Saturday closing time: the home page says 7 pm, the contact page 9 pm. Ask at (828) 575-4253.",
+    "How many people can sit together, and if a group may share trays. The group form quotes $55 a person, and sharing is off on special event days.",
+    "The place opened in fall 2026, so there are no awards and few reviews yet. A note gives November 5, 2026 as the soft opening, which no page opened for this entry confirms.",
+    "The printed menu runs December to February. The dishes change after that.",
+    "No alcohol is on the printed menu. The site does not say if you may bring your own."
+   ]
+  },
+  {
+   "id": "asheville-drag-brunch",
+   "name": "Asheville Drag Brunch",
+   "kind": "Drag show with brunch",
+   "area": "South Slope and downtown Asheville",
+   "hook": "Bring a stack of ones: brunch is at 11 and the queens wear sky-high heels.",
+   "story": [
+    "The quietest woman in your group is on her feet, belting out a song she last sang in high school, while a queen twirls past in heels you could not stand up in. You get brunch, a full bar and an hour of lip-sync, and the hosts love a bride, a birthday or a fresh divorce. It does not run every weekend, so plan around it. The 2027 dates so far are February 13 with a Valentine's theme, March 14 for St. Patrick's Day, and April 17.",
+    "Your ones do some good. A nonprofit runs the show, all the profit goes to charity, and by its own count that has come to more than $100,000 since 2019. Divine the Bearded Lady, who hosts many of the shows, came first for drag in the Mountain Xpress readers' poll of 2025, and the brunch itself came second. If your weekend has no brunch, the same people run a bingo night, a Friday show at an alcohol-free bar, and a dinner where queens appear as Madonna, Whitney Houston and Tina Turner."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "VIP brunch ticket",
+     "why": "$44.99 for brunch, the show, a glass of champagne, a reserved seat and a photo with the cast."
+    },
+    {
+     "name": "Drag Bingo",
+     "why": "February 6 and April 3, 6:30 pm, at Hilltop Event Center. A private table for 6 costs $30 a person."
+    },
+    {
+     "name": "Dine With Divas",
+     "why": "January 29, 7 pm, at Highland Brewing's event center. A catered dinner with celebrity impersonators for $40."
+    }
+   ],
+   "tip": "Tables are shared, so buy every seat in one order. The dinner show spells the rule out: 5 or more sit together only if they bought together. Do not count on the door, where tickets are rarely left. Out of ones? The bartender makes change.",
+   "best_for": [
+    "Celebration",
+    "Whole house",
+    "Rainy day"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Buy all 19 brunch seats in one order for the same seating. If the page caps it, call (828) 333-7247. At bingo, 3 private tables hold 18."
+   },
+   "facts": {
+    "price": "Brunch and show $34.99, or $29.99 early bird. VIP $44.99. With your own bottle of champagne, $54.99, or $64.99 as VIP.",
+    "hours": "Brunch seatings at 11 am and 1 pm. February 13 and April 17 at Banks Ave. Bar, March 14 at Ella, 49 Broadway Street. Check the ticket page for later dates.",
+    "booking": "Online only, on the group's own Ticket Tailor page. They do not allow resellers.",
+    "limits": "21 and up at the brunch, bingo and dinner shows. Ask a queen before you touch her or take her picture.",
+    "time_needed": "The show lasts an hour. Bingo runs 3 hours.",
+    "food": "Brunch is in the ticket. Drinks from the full bar are extra."
+   },
+   "address": "Banks Ave. Bar, 32 Banks Avenue, #101, Asheville, NC 28801",
+   "phone": "(828) 333-7247",
+   "url": "https://www.ashevilledragbrunch.com/",
+   "book": {
+    "label": "Get tickets",
+    "url": "https://www.tickettailor.com/events/beardedladyproductions"
+   },
+   "parking": {
+    "name": "Sears Alley deck, South Slope",
+    "text": "For Banks Ave. Bar, use the county's Sears Alley deck, next to the Health and Human Services building on Coxe Avenue, about 7 minutes away on foot. It has 664 spaces and never closes. The first hour is $2, each one after that $1. For the March show at Ella, take the city's Rankin Avenue Garage instead.",
+    "address": "11 Sears Alley, Asheville, NC 28801",
+    "near": "Sears Alley Parking Deck"
+   },
+   "proof": [
+    {
+     "text": "1st for drag, Mountain Xpress Best of WNC readers' poll, 2025: its host Divine",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "text": "2nd in the same 2025 poll: the brunch itself",
+     "url": "https://issuu.com/mountainx/docs/mountain_xpress_08.20.25"
+    },
+    {
+     "text": "Over $100,000 given to local nonprofits since 2019, by its own count",
+     "url": "https://www.ashevilledragbrunch.com/about"
+    }
+   ],
+   "open": {
+    "what": "Tickets are on sale for 3 brunches, 2 bingo nights, a dinner and 4 Friday shows between January and April 2027.",
+    "date": "2026-12-27",
+    "url": "https://www.tickettailor.com/events/beardedladyproductions"
+   },
+   "sources": [
+    "https://www.ashevilledragbrunch.com/",
+    "https://www.ashevilledragbrunch.com/about",
+    "https://www.ashevilledragbrunch.com/tickets",
+    "https://www.tickettailor.com/events/beardedladyproductions",
+    "https://www.tickettailor.com/events/beardedladyproductions/2559589",
+    "https://www.tickettailor.com/events/beardedladyproductions/2598311",
+    "https://www.tickettailor.com/events/beardedladyproductions/2598314",
+    "https://www.tickettailor.com/events/beardedladyproductions/2600914",
+    "https://www.tickettailor.com/events/beardedladyproductions/2567488",
+    "https://www.tickettailor.com/events/beardedladyproductions/2598320",
+    "https://www.tickettailor.com/events/beardedladyproductions/2582082",
+    "https://www.banksavebar.com/",
+    "https://www.exploreasheville.com/meetings/asheville/listing/unique-venues/ella",
+    "https://www.exploreasheville.com/meetings/asheville/listing/meeting-facilities/hilltop-event-center",
+    "https://www.exploreasheville.com/plan-your-trip/parking-information",
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
+    "https://issuu.com/mountainx/docs/mountain_xpress_08.20.25"
+   ],
+   "unsure": [
+    "This entry carries fixed dates. After April 17, 2027 it needs new ones from the ticket page.",
+    "Who hosts each brunch is not printed. Divine is named as host of the January 29 dinner only.",
+    "The rule that 5 or more must buy together is printed for the dinner show, not for the brunch.",
+    "The Friday shows are at Plant Bar, 32 Banks Avenue, #105, at 7 pm on January 22, February 26, March 26 and April 23, 2027, all ages. The page advertises $5 tickets for locals and does not say what visitors pay.",
+    "The brunch menu is not printed. Mountain Xpress describes it as locally catered.",
+    "If one order can hold 19 tickets is not stated. The ticket page shows no limit.",
+    "The March 14 brunch at Ella listed only general admission at $34.99 when checked."
+   ]
+  },
+  {
+   "id": "goat-yoga-asheville-wellness-tours",
+   "name": "Goat Yoga with Asheville Wellness Tours",
+   "kind": "Goat yoga and house calls",
+   "area": "A farm in Candler, or your own living room",
+   "hook": "The goats come to your mat, and the tarot reader comes to your house.",
+   "story": [
+    "Halfway through downward dog, a Nigerian Dwarf goat decides your back is a hill. Another one is chewing your hair. The teacher carries on and you fall over laughing. That is allowed. You may even skip the yoga and spend the whole hour sitting with the goats. Class meets on a small family farm in Candler, 20 minutes from downtown. Yes, one may poop on your mat. The pellets are small, and you shake them off.",
+    "The goats work from March to November. The rest of the menu runs all year, and it drives to you. A tarot reader takes over the kitchen table, 10 to 15 minutes a person, with what the company calls lots of laughs and a few tears. A musician fills the living room with gongs, crystal bowls and a didgeridoo while you lie on the floor. Therapists bring massage tables, sheets, oil and music, and they send several at once so nobody waits until midnight."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Private goat yoga",
+     "why": "$550 for up to 10 people, then $55 for each one more. Mats included. Sunday to Friday, March to November."
+    },
+    {
+     "name": "Tarot at the house",
+     "why": "$160 covers the first 4 people, then $40 each. Above 10 people they send a second reader."
+    },
+    {
+     "name": "Living room sound bath",
+     "why": "$395 for up to 10 people and $35 for each extra. Falling asleep is fine, they say."
+    }
+   ],
+   "tip": "Put tarot on arrival night, when the last cars are still on the road and nobody wants to drive again. Swannanoa and Black Mountain are 11 to 20 miles from downtown, which adds $25. For 4 massages or more, ask at least 2 weeks ahead.",
+   "best_for": [
+    "Whole house",
+    "Celebration",
+    "Spring",
+    "First night"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "A private goat class for all 19 costs $1,045. At the house they add readers or therapists as the group grows, so call (828) 407-0711 with your number."
+   },
+   "facts": {
+    "price": "Goat yoga $55 a person. At the house: tarot about $40 each, a sound bath $275 to $395 for 10 people, massage $95 for 30 minutes or $150 for an hour.",
+    "hours": "Public goat classes on select Saturdays from March to November. House visits any day, all year. Check the online calendar for class dates.",
+    "booking": "Online, or call or text (828) 407-0711 between 9 am and 4 pm. A private goat class is refundable, minus $25 a person, until 14 days before.",
+    "kids": "With children 10 and younger, book a private class. Under 18, a parent signs the waiver.",
+    "wear": "Long pants, sleeves and clothes you can ruin. No tank tops. Hooves scratch. Bring sunscreen and water.",
+    "weather": "Goat yoga goes ahead in light rain. If they cancel, you get a new date or your money back minus $5.",
+    "time_needed": "1 hour for goats. Come early. 5 minutes late can mean no class and no refund.",
+    "dogs": "Leave them at home. No pets on the farm."
+   },
+   "address": "Wilde Dairy Goats, 984 Monte Vista Road, Candler, NC 28715",
+   "phone": "(828) 407-0711",
+   "url": "https://ashevillewellnesstours.com/",
+   "book": {
+    "label": "Book goat yoga",
+    "url": "https://ashevillewellnesstours.com/tour/baby-goat-yoga-in-asheville/"
+   },
+   "parking": {
+    "name": "At the farm, or none for a house call",
+    "text": "For tarot, massage or a sound bath they park at your house. For the goats, wait for the confirmation email. It has the driving directions and names your farm. The farm takes booked guests only, so do not drop by. Allow 10 minutes more than your phone says, and screenshot the route in case the signal goes.",
+    "address": null,
+    "near": "Wilde Dairy Goats"
+   },
+   "proof": [
+    {
+     "text": "In Explore Asheville's girls' getaway itinerary, updated July 2026",
+     "url": "https://www.exploreasheville.com/article/itinerary-ultimate-girls-getaway-asheville"
+    },
+    {
+     "text": "In the tourism board's spa guide, updated December 22, 2026",
+     "url": "https://www.exploreasheville.com/article/spa-wellness-experiences-asheville-twist"
+    },
+    {
+     "text": "Listed twice in the Mountain Xpress Field Guide, 2026-27",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    }
+   ],
+   "open": {
+    "what": "Taking bookings for house visits and deposits for its May 2027 tours, and in a tourism guide updated December 22, 2026.",
+    "date": "2026-12-22",
+    "url": "https://www.exploreasheville.com/article/spa-wellness-experiences-asheville-twist"
+   },
+   "sources": [
+    "https://ashevillewellnesstours.com/",
+    "https://ashevillewellnesstours.com/tour/baby-goat-yoga-in-asheville/",
+    "https://ashevillewellnesstours.com/tour/group-tarot-reading/",
+    "https://ashevillewellnesstours.com/tour/sound-bath-meditation/",
+    "https://ashevillewellnesstours.com/tour/mobile-massage/",
+    "https://ashevillewellnesstours.com/tour/private-group-yoga-class/",
+    "https://ashevillewellnesstours.com/tour/recharge-renew-mini-retreat/",
+    "https://ashevillewellnesstours.com/contact-us/",
+    "https://www.wildedairygoats.com/goat-yoga",
+    "https://www.exploreasheville.com/candler/events/goat-yoga-farm-13",
+    "https://www.exploreasheville.com/article/itinerary-ultimate-girls-getaway-asheville",
+    "https://www.exploreasheville.com/article/spa-wellness-experiences-asheville-twist",
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+   ],
+   "unsure": [
+    "The 2026 classes met at Wilde Dairy Goats in Candler. The company also uses Round Mountain Creamery in Black Mountain, which is closer to the house. The 2027 farm shows when you pick a date.",
+    "The goat page says March to November. Two other pages on the same site say all year. The goat page was followed.",
+    "No page says where to park at the farm. The confirmation email has the directions.",
+    "The $25 travel fee for 11 to 20 miles is printed on the tarot page. Massage and yoga pages say a travel fee applies without giving the amount.",
+    "Health claims on the company's pages were left out."
+   ]
+  },
+  {
+   "id": "blue-ghost-firefly-night-tour",
+   "name": "Blue Ghost Firefly Night Tour",
+   "kind": "Guided firefly walk, May only",
+   "area": "A private forest near Mills River",
+   "hook": "For about 2 weeks in May, blue lights float over a dark forest floor without blinking.",
+   "story": [
+    "By 9 pm you can barely see the friend in front of you. Then a pale blue light comes on low over the leaves, drifts, and stays on. Then another one. Ordinary fireflies flash. A blue ghost can glow for up to a full minute while he looks for a female, who cannot fly and shines faintly from the leaves. No photos are allowed. A single flash can send them dark. You will have to tell people about it instead.",
+    "This species lives mostly in the southern Appalachians and shows itself for about 2 weeks a year. Asheville Wellness Tours walks you in at dusk, slowly and mostly without lamps, on 900 private acres that one family looks after in a conservation trust. It does this on only 9 evenings, and calls the place its best viewing site in 10 years. Part of your ticket goes to the forest. If you can choose any weekend of 2027 for this trip, choose one in the middle of May."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "A private night",
+     "why": "From $2,200 for up to 20 people. From 14 people up, that is less each than a public ticket."
+    },
+    {
+     "name": "The public walk",
+     "why": "$165 to $185 a person for 3 hours and about 1 easy mile, with at most 20 people."
+    },
+    {
+     "name": "The overnight retreat",
+     "why": "Dinner, the walk, a bed in an old lakeside cabin, yoga and breakfast for about $375. Only 8 to 10 beds a night."
+    }
+   ],
+   "tip": "The window is May 7 to 16. Pick its second weekend. The company's own season guide and the tourism board both put the usual start in mid-May. Ask about a private night before 14 of you pay $25 deposits. You do not get those back.",
+   "best_for": [
+    "Spring",
+    "Celebration",
+    "Splurge"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Ask for a private night, any day but Sunday. 19 people at $2,200 is about $116 each. Everybody must be steady on a dark trail with roots."
+   },
+   "facts": {
+    "price": "Public walk $165 to $185, private night from $2,200. The $25 early access deposit comes off your ticket, but it does not hold a date.",
+    "season": "Planned for May 7 to 16, 2027. The final schedule is due in February 2027.",
+    "hours": "Starts at dusk and ends around 10:30 pm. Check the company's calendar from February for the exact evenings.",
+    "booking": "Early access online now, general sale later. Private nights by request at (828) 407-0711. Tickets are not refunded.",
+    "kids": "12 and up, and they have to stay close to the group in the dark.",
+    "wear": "Long pants, closed shoes for mud, warm layers and a rain jacket. Bring a red-light headlamp if you own one.",
+    "weather": "Fireflies are never guaranteed, and cold or rain can keep them dark. Light rain does not stop the walk. If they cancel, you get a fixed backup night, so keep it free.",
+    "limits": "Gentle, but dark and uneven. The company says no to anyone with an injury or trouble walking.",
+    "dogs": "No pets."
+   },
+   "address": "Private forest near Mills River, NC. The exact place is sent to ticket holders.",
+   "phone": "(828) 407-0711",
+   "url": "https://ashevillewellnesstours.com/blue-ghost-firefly-tours/",
+   "book": {
+    "label": "Get early access",
+    "url": "https://ashevillewellnesstours.com/blue-ghost-firefly-tours/"
+   },
+   "parking": {
+    "name": "Sent to you a few days before",
+    "text": "The address is kept secret on purpose, to protect the fireflies. Ticket holders get it a few days ahead. Plan on about 45 minutes from downtown Asheville, more from Swannanoa. Take your own cars. Uber and Lyft are unreliable out there, and you leave around 10:30 pm.",
+    "address": null,
+    "near": null
+   },
+   "proof": [
+    {
+     "text": "In Explore Asheville's guide to blue ghost fireflies, with 2027 dates",
+     "url": "https://www.exploreasheville.com/article/ashevilles-blue-ghost-fireflies-where-and-when-to-see-them"
+    },
+    {
+     "text": "\"A fleeting, only-here spectacle,\" says the tourism board's spa guide, December 2026",
+     "url": "https://www.exploreasheville.com/article/spa-wellness-experiences-asheville-twist"
+    },
+    {
+     "text": "Its best viewing site in 10 years, by the company's own account, 2026",
+     "url": "https://ashevillewellnesstours.com/blue-ghost-firefly-tours/"
+    }
+   ],
+   "open": {
+    "what": "Early access deposits for the May 2027 walks are on sale. The schedule is expected in February 2027.",
+    "date": "2026-12-27",
+    "url": "https://ashevillewellnesstours.com/blue-ghost-firefly-tours/"
+   },
+   "sources": [
+    "https://ashevillewellnesstours.com/tour/forest-bathing-firefly-tour/",
+    "https://ashevillewellnesstours.com/blue-ghost-firefly-tours/",
+    "https://ashevillewellnesstours.com/tour/blue-ghost-firefly-retreat/",
+    "https://ashevillewellnesstours.com/blue-ghost-firefly-season-asheville/",
+    "https://www.exploreasheville.com/article/ashevilles-blue-ghost-fireflies-where-and-when-to-see-them",
+    "https://www.exploreasheville.com/article/spa-wellness-experiences-asheville-twist",
+    "https://www.ashevilledowntown.org/events/guided-blue-ghost-firefly-night-tour"
+   ],
+   "unsure": [
+    "The 2027 dates are estimates until February 2027. Update this entry then.",
+    "The tourism board puts the peak from mid-May to early June, and the company's own article says mid to late May. The planned window of May 7 to 16 sits at the early end. Sightings are never guaranteed.",
+    "The overnight price is printed as $350 on one page and $375 a person in a shared room on another. The higher one is used.",
+    "Start time is not printed for 2027. The walk lasts 3 hours and ends around 10:30 pm. In 2025 it started at 8 pm.",
+    "The company does not say if a private night needs the $25 deposit too. Ask at (828) 407-0711."
+   ]
+  },
+  {
+   "id": "ignite-jewelry-studios",
+   "name": "Ignite Jewelry Studios",
+   "kind": "Make your own silver ring",
+   "area": "West Walnut Street, downtown Asheville",
+   "hook": "Walk in with bare hands, walk out wearing a silver ring you soldered yourself.",
+   "story": [
+    "Measuring your finger is the calm part. Then you shape the sterling silver to fit, pick up a torch and solder it into a ring. After that you get to hit it: you hammer the wide band all the way around, finish it and put it on. The class takes 2 hours and 15 minutes, costs $120 with the silver included, and asks for no experience at all. Couples make each other's rings here. So can 2 friends who have known each other since third grade.",
+    "Jessica Blissett opened Ignite in the River Arts District in April 2019. Hurricane Helene flooded it. She worked for 8 months and reopened downtown in June 2025, and local jewelers rent benches there again, so some of the people at work around you do this for a living. One number decides your booking: a ring class has 6 seats. The charm class has 20. It costs $25, takes about an hour, and you pick from more than 150 metal stamps."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Hammered wide band ring",
+     "why": "$120 with all the silver. 6 seats, listed every Saturday in January 2027 from 1:30 to 3:45 pm."
+    },
+    {
+     "name": "Simply Charmed",
+     "why": "$25 for a brass charm you stamp yourself, with a gemstone. The one class that takes 20 people."
+    },
+    {
+     "name": "Multi-charm necklace",
+     "why": "$95 for a stamped brass charm and an enameled silver one on a silver chain. 16 seats, 2 hours and 15 minutes."
+    }
+   ],
+   "tip": "Book the ring class before you book dinner. A seat is yours only once it is paid in full, but you can cancel up to 48 hours ahead and lose nothing except the processing fee. For a private class of 4 or more, that deadline is 10 days.",
+   "best_for": [
+    "Hands-on",
+    "Rainy day",
+    "Celebration",
+    "Teens"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Up to 20 fit in Simply Charmed. For rings, ask at (828) 552-4805 about a private workshop, 4 people minimum, or split into groups of 6."
+   },
+   "facts": {
+    "price": "Ring $120, set of 3 stacking rings $125, enamel charm $45, stamped charm $25. Materials are included. A chain for the $25 charm costs extra.",
+    "hours": "The gallery opens Tuesday to Saturday, 11 am to 4 pm. Classes have their own times. Check the online calendar for your dates.",
+    "booking": "Online, or by phone at (828) 552-4805. For a private group, write through the contact form.",
+    "kids": "Rings from about 12 or 13, charms from about 6 or 8. Its pages differ, so ask. Up to age 14 a parent takes the class too.",
+    "time_needed": "2 hours and 15 minutes for the ring, 1 hour for a charm. Come 15 minutes early for the safety waiver.",
+    "limits": "Torches and hammers are in play, so you need steady hands and a signed waiver.",
+    "food": "The jewelry brunch class, $95 with 8 seats, comes with fresh pastry, fruit and coffee."
+   },
+   "address": "84 West Walnut Street, Unit A, Asheville, NC 28801",
+   "phone": "(828) 552-4805",
+   "url": "https://www.ignitejewelrystudios.com/",
+   "book": {
+    "label": "Book a workshop",
+    "url": "https://ignitejewelrystudios.as.me/WorkshopsClassesAppointments"
+   },
+   "parking": {
+    "name": "Rankin Avenue Garage",
+    "text": "The Rankin Avenue Garage is 2 minutes from the door on foot and charges $2 an hour, never more than $15 a day. The Harrah's garage at 68 Rankin Avenue is nearly as close, but it clears only 6 feet 5 inches, so keep a tall van out of it. The studio faces Zambra, the restaurant across the street.",
+    "address": "12 Rankin Avenue, Asheville, NC 28801",
+    "near": "Rankin Avenue Garage"
+   },
+   "proof": [
+    {
+     "text": "In Explore Asheville's make-your-own gift guide, updated November 13, 2026",
+     "url": "https://www.exploreasheville.com/article/where-to-make-your-own-holiday-gifts-asheville"
+    },
+    {
+     "text": "The largest jewelry studio in Asheville, according to that same 2026 guide",
+     "url": "https://www.exploreasheville.com/article/where-to-make-your-own-holiday-gifts-asheville"
+    },
+    {
+     "text": "Also in the tourism board's hands-on guide, updated November 13, 2026",
+     "url": "https://www.exploreasheville.com/article/hands-experiences-asheville-pottery-glassblowing-cooking-classes-more"
+    }
+   ],
+   "open": {
+    "what": "Ring classes are on the tourism board's calendar for January 2, 9, 16, 23 and 30, 2027.",
+    "date": "2026-12-27",
+    "url": "https://www.exploreasheville.com/asheville/events/hammered-wide-band-ring-10"
+   },
+   "sources": [
+    "https://www.ignitejewelrystudios.com/",
+    "https://www.ignitejewelrystudios.com/location",
+    "https://www.ignitejewelrystudios.com/contact",
+    "https://www.ignitejewelrystudios.com/about-us",
+    "https://www.ignitejewelrystudios.com/metals-for-meditation",
+    "https://www.ignitejewelrystudios.com/pricing-services",
+    "https://www.ignitejewelrystudios.com/policies",
+    "https://ignitejewelrystudios.as.me/WorkshopsClassesAppointments",
+    "https://www.exploreasheville.com/asheville/events/hammered-wide-band-ring-10",
+    "https://www.exploreasheville.com/asheville/listing/shopping/ignite-jewelry-studios",
+    "https://www.exploreasheville.com/article/where-to-make-your-own-holiday-gifts-asheville",
+    "https://www.exploreasheville.com/article/hands-experiences-asheville-pottery-glassblowing-cooking-classes-more",
+    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/"
+   ],
+   "unsure": [
+    "The footer of the studio's website still prints its old address, 191 Lyman Street, which flooded. Its location, contact, about and gallery pages, its booking calendar and the tourism board all give 84 West Walnut Street. Those were followed.",
+    "Youngest age: the policy page says 13, or 8 for Simply Charmed. The class pages say 12 and 6.",
+    "How big a private workshop can be is not printed, only the minimum of 4. Ask at (828) 552-4805.",
+    "The footer lists other gallery hours: Tuesday 10 am to 2 pm, Thursday 2 to 6 pm, Friday and Saturday 11 am to 4 pm. The newer pages say Tuesday to Saturday, 11 am to 4 pm.",
+    "The class listing says the first hour in the garage is free. The city says that is only true if you leave within that hour.",
+    "Class days after January 2027 were not posted yet on the tourism board's calendar."
+   ]
+  }
+ ],
+ "bench": [
+  {
+   "name": "Recline & Unwind Social Spa",
+   "area": "Pack Square, downtown Asheville",
+   "why": "15-minute massages with your clothes on and a drink in hand. A private 2-hour party is $300 plus $65 each, up to 20 people.",
+   "url": "https://www.rusocialspa.com/private-spa-parties"
+  },
+  {
+   "name": "Asheville Salt Cave & Spa",
+   "area": "North Liberty Street, Asheville",
+   "why": "Public sessions are silent. Rent the whole pink salt cave and talk: 45 minutes, up to 17 people, $285, or $435 Friday to Sunday.",
+   "url": "https://www.exploreasheville.com/asheville/listing/things-to-do/asheville-salt-cave-and-spa"
+  },
+  {
+   "name": "Round Mountain Creamery",
+   "area": "Old Fort Road, outside Black Mountain",
+   "why": "Stroll a working farm with more than 60 goats, then taste their cheese. $20 each, by appointment. More than 6 of you should call.",
+   "url": "https://www.roundmountaincreamery.com/visit-us.html"
+  }
+ ],
+ "qa": [
+  {
+   "q": "What can a group of 12 to 19 women do together in Asheville?",
+   "a": "Asheville Rooftop Bar Tours runs private walks for up to 20 people, and LaZoom rents out a whole comedy bus for up to 40. Drip Sauna rents its entire hillside of wood-fired saunas for 2 hours at $1,250 on a weekend, about $66 each for 19. A 14-seat van with Asheville Wine Tours costs about $47 each for a 6-hour day, before tastings and tip."
+  },
+  {
+   "q": "What can come to a rental house in Swannanoa or Black Mountain for a girls weekend?",
+   "a": "Asheville Wellness Tours sends tarot readers, massage therapists and sound bath musicians to rental houses all year. Tarot is $160 for the first 4 people and $40 for each one more, plus $25 for the drive out to Swannanoa or Black Mountain. Asheville Wine Tours picks you up at the door. LaZoom sends its private bus for an extra fee."
+  },
+  {
+   "q": "Are bachelorette parties allowed on the LaZoom bus in Asheville?",
+   "a": "Not on LaZoom's public comedy tours. A bachelorette party can book Fender Bender, a 3-hour ride with a live band and 3 brewery stops, from $57 a seat and only for ages 21 and up. Or it can rent a private bus for up to 40 people and choose the show. Call LaZoom at (828) 225-6932."
+  },
+  {
+   "q": "What can you do on a girls weekend in Asheville in winter, and how far ahead should you book?",
+   "a": "Asheville Rooftop Bar Tours runs at 4 and 5 pm with covered seats, and sells leftover seats the same day. Shoji Spa rents private open-air hot tubs from $90 a person, booked 2 to 4 weeks ahead. The Sassy Rose Tea Parlor serves winter high tea for $55, by reservation only. Ignite Jewelry Studios teaches a $120 silver ring class with 6 seats every Saturday in January 2027."
+  }
+ ]
+}

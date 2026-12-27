@@ -1,0 +1,1042 @@
+{
+ "slug": "coffee-breakfast",
+ "intro": "Pick by mood, then check the day. One place has a biscuit line down the sidewalk, one fries your doughnut after you order it, one has its own garden, and one lets you sleep until 10 am. 4 of the 10 are within about 10 minutes of Swannanoa. Some close on Monday or Tuesday, and the best things can be gone by noon.",
+ "places": [
+  {
+   "id": "butterpunk",
+   "name": "ButterPunk",
+   "kind": "Pink punk biscuit bakery",
+   "area": "River Arts District, Asheville",
+   "hook": "Pink room, octopus chandelier, and a biscuit sandwich with a line down the sidewalk.",
+   "story": [
+    "Get the candied bacon. It adds $3 to The OG, a souffle egg with cheddar and charred scallion mayo on a biscuit that is crisp outside and fluffy inside. You order at the counter, then squeeze in at the one big community table or climb onto a retro bar stool. The decor nods to China and to Britain, because baker Beth Kellerhals loves both. The line looks long on a busy morning, but this is counter service and it moves.",
+    "In September 2024 Helene put 5 feet of water into this room before a single biscuit had been sold in it. Kellerhals and co-owner Dana Amromin dug it out and opened anyway in May 2025. The two had baked together in Los Angeles for chef Roy Choi. Then Kellerhals sold her butter bomb biscuits at tailgate markets for 4 years, long enough for the local paper to call her the Queen of Biscuits."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "The OG with candied bacon",
+     "why": "Souffle egg, cheddar and scallion mayo, plus bacon the menu calls sweet, smoky, salty and spiced. $14."
+    },
+    {
+     "name": "Biscuits n' gravy",
+     "why": "Sausage gravy for $11 or mushroom gravy for $9. Add a fried egg for $2 more."
+    },
+    {
+     "name": "Potato chip cookie",
+     "why": "A chocolate chip cookie crusted in potato chips, crunchy and chewy. Buy extra for the ride home."
+    }
+   ],
+   "tip": "Be in line at 8 am on a weekend. Local guides say the best things sell down early, sometimes by noon. If the strawberry cheesecake scone is there, grab it first. Never plan this for a Tuesday, the one day it is closed.",
+   "best_for": [
+    "Whole house",
+    "Teens",
+    "Cheap eats",
+    "Quick stop"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "Seats are limited. Bring breakfast home instead. A baker's dozen box ($55) plus a half dozen ($30) is exactly 19 biscuits, with butter and jam or honey."
+   },
+   "facts": {
+    "price": "The OG is $11, or $14 with bacon or sausage. Drip coffee is $4, lattes $6 to $7.",
+    "hours": "Wednesday to Monday, 8 am to 2 pm. Closed Tuesday.",
+    "booking": "Walk in and order at the counter, or order online through Toast from the link on its website.",
+    "time_needed": "About 25 minutes on an ordinary day. Add the line on a weekend."
+   },
+   "address": "372 Depot St, Suite 50, Asheville, NC 28801",
+   "phone": null,
+   "url": "https://www.butterpunkavl.com",
+   "book": {
+    "label": "Order online",
+    "url": "https://order.toasttab.com/online/butter-punk-372-depot-street-50"
+   },
+   "parking": {
+    "name": "Free street parking on Depot Street",
+    "text": "Take a curb spot on Depot Street if you see one. The artists' association says parking in the River Arts District is free, on the street and in lots outside the studios. If the curb is taken, go one building down to Local Cloth, 408 Depot Street, which lists a large free lot right across from it.",
+    "address": "408 Depot St, Asheville, NC 28801",
+    "near": "Local Cloth, 408 Depot Street"
+   },
+   "proof": [
+    {
+     "text": "4.8 out of 5 from 314 Google reviews, shown on Wanderlog in December 2026",
+     "url": "https://wanderlog.com/place/details/14510431/butterpunk"
+    },
+    {
+     "text": "On Explore Asheville's best breakfast list, updated August 2026",
+     "url": "https://www.exploreasheville.com/article/best-breakfast-brunch-spots-asheville"
+    },
+    {
+     "text": "Picked for the New & Notable page of WNC Magazine, fall 2025",
+     "url": "https://wncmagazine.com/feature/new_notable_whats_fresh_wncs_food_bev_scene"
+    }
+   ],
+   "open": {
+    "what": "In Explore Asheville's brunch guide of November 11, 2026, and its own menu file was saved on November 3.",
+    "date": "2026-11-11",
+    "url": "https://www.exploreasheville.com/article/where-eat-brunch-asheville"
+   },
+   "sources": [
+    "https://www.butterpunkavl.com/about",
+    "https://www.butterpunkavl.com/menu",
+    "https://www.butterpunkavl.com/s/BP-Menu-2026-10-01-1.pdf",
+    "https://www.butterpunkavl.com/s/BP-Menu-2026-10-01-Bevvies.pdf",
+    "https://wanderlog.com/place/details/14510431/butterpunk",
+    "https://www.exploreasheville.com/article/best-breakfast-brunch-spots-asheville",
+    "https://www.exploreasheville.com/article/where-eat-brunch-asheville",
+    "https://mountainx.com/food/food-news/butterpunk-rocks-the-rad-with-coffee-biscuits-and-baked-goods/",
+    "https://ontheblueridgepod.com/2025/08/01/11-beth-kellerhals-and-dana-amromin-on-baking-up-a-dream-at-butterpunk/",
+    "https://www.aol.com/ashevilles-queen-biscuits-whips-plan-091041984.html",
+    "https://www.riverrowasheville.com/asheville-river-arts-district-local-guide/",
+    "https://diglocal.com/asheville-nc/explore-places-to-go/4129-butterpunk",
+    "https://wncmagazine.com/feature/new_notable_whats_fresh_wncs_food_bev_scene",
+    "https://www.riverartsdistrict.com/faqs/",
+    "https://www.riverartsdistrict.com/buildings/local-cloth/",
+    "https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Helene_2025/ImageServer",
+    "https://gis.ashevillenc.gov/server/rest/services/Address/BuncombeCountyAddress/MapServer/0"
+   ],
+   "unsure": [
+    "No phone number on its website or in the listings we read. The contact it gives is hello@butterpunkavl.com.",
+    "Whether a baker's dozen box needs notice is not stated. Email or order ahead for a full house.",
+    "Explore Asheville mentions fried chicken and kimchi biscuits. The shop's own menu of October 2026 does not list them, so they are left out.",
+    "Older pages say Thursday to Monday. The shop's own site says Wednesday to Monday, which we followed.",
+    "The strawberry cheesecake scone is praised by 2 outside pages but pastries are not on the printed menu, so it may come and go."
+   ]
+  },
+  {
+   "id": "sunny-point-cafe",
+   "name": "Sunny Point Café",
+   "kind": "Garden brunch institution",
+   "area": "West Asheville",
+   "hook": "The wait can top an hour, and people spend it in the garden with mimosas.",
+   "story": [
+    "Good Morning America went looking for the best breakfast in the country, and the huevos rancheros here made the finals. The plate is still a heap: black bean cakes, chorizo, feta, roasted tomatillo salsa, 2 eggs, cilantro crema and crisp tortilla strips. The herbs come from a working garden a few steps from the kitchen. You can walk through it before or after you eat.",
+    "The plan was a quiet bakery. That was 2003, when Belinda Raab and her daughter April Moon Harper took on a neglected building on Haywood Road. So much for quiet. Today the MICHELIN Guide recommends the place, and Mountain Xpress readers put it first for breakfast and first for brunch. Some of the very first customers still come in, Harper told Explore Asheville, and the family knows what they order. The patio is covered and heated. January counts too."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Huevos rancheros",
+     "why": "The plate that made it famous: black bean cakes, chorizo, feta and green salsa under 2 eggs. $19 on its online menu."
+    },
+    {
+     "name": "Shrimp and grits",
+     "why": "3 Google reviewers named it in 2026, and 2 of them called it the best they have had."
+    },
+    {
+     "name": "Chicken and waffle",
+     "why": "On MICHELIN's short list of what to order. It comes with pimento cheese and jalapeño jam."
+    }
+   ],
+   "tip": "Send one person ahead to check in at 8:30 am, when the doors open. The rest wait at Rabbit Hole, the cafe's bakery across the parking lot, open from 8 am with coffee, pastries and a heated deck. Be back early, because only complete parties get seated.",
+   "best_for": [
+    "Celebration",
+    "Couples",
+    "Outdoor seating",
+    "Winter"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "The cafe says it cannot take large groups. Phone its bakery Rabbit Hole, (828) 785-5760: the covered, heated deck hosts private groups of up to 30, with catering."
+   },
+   "facts": {
+    "price": "Big plates run about $17 to $19 on the menu on its website.",
+    "hours": "Daily, 8:30 am to 2 pm. Rabbit Hole bakery, daily, 8 am to 2 pm.",
+    "booking": "No reservations. Check in at the host stand. The cafe seats a party only when everybody is there. Order to-go online or by phone.",
+    "time_needed": "Reviews from 2026 report waits of 10 to 90 minutes, and one family hoping for breakfast at 9 left at noon. Weekend mornings are the busiest."
+   },
+   "address": "626 Haywood Rd, Asheville, NC 28806",
+   "phone": "(828) 252-0055",
+   "url": "https://www.sunnypointcafe.com/",
+   "book": null,
+   "parking": {
+    "name": "Paid lot across Haywood Road",
+    "text": "The lot beside the cafe is tiny and fills first. The cafe sends you to a paid lot on the other side of Haywood Road, by the traffic light, where a reviewer got a spot in October 2026. The side streets are partly posted no parking.",
+    "address": null,
+    "near": "Sunny Point Café, 626 Haywood Road"
+   },
+   "proof": [
+    {
+     "text": "Recommended in the MICHELIN Guide American South, 2026 selection",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "text": "Mountain Xpress readers' first place for breakfast and for brunch, 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "text": "4.7 out of 5 from 5,237 Google reviews, shown on Wanderlog in December 2026",
+     "url": "https://wanderlog.com/place/details/37694/sunny-point-cafe"
+    }
+   ],
+   "open": {
+    "what": "On Explore Asheville's list of places open New Year's Eve and New Year's Day, updated December 22, 2026.",
+    "date": "2026-12-22",
+    "url": "https://www.exploreasheville.com/article/asheville-restaurants-open-christmas-and-new-years"
+   },
+   "sources": [
+    "https://www.exploreasheville.com/asheville/listing/food-drink/sunny-point-cafe",
+    "https://www.exploreasheville.com/asheville/listing/food-drink/rabbit-hole-sunny-point-cafe",
+    "https://www.exploreasheville.com/april-moon-harper-belinda-raab-sunny-point-cafe",
+    "https://www.exploreasheville.com/article/best-breakfast-brunch-spots-asheville",
+    "https://www.exploreasheville.com/article/where-eat-brunch-asheville",
+    "https://guide.michelin.com/us/en/north-carolina/asheville_2147494/restaurant/sunny-point-cafe",
+    "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/",
+    "https://www.theinfatuation.com/asheville/reviews/sunny-point-cafe",
+    "https://wanderlog.com/place/details/37694/sunny-point-cafe",
+    "https://appalachiangrown.org/listing/show/933-sunnypointcafe",
+    "https://www.sunnypointcafe.com/",
+    "https://www.sunnypointcafe.com/about",
+    "https://www.sunnypointcafe.com/menu",
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
+    "https://www.exploreasheville.com/article/ashevilles-undiscovered-season-winter-vacation-itinerary",
+    "https://www.exploreasheville.com/article/asheville-restaurants-open-christmas-and-new-years",
+    "https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Helene_2025/ImageServer",
+    "https://gis.ashevillenc.gov/server/rest/services/Address/BuncombeCountyAddress/MapServer/0"
+   ],
+   "unsure": [
+    "The cafe's website refuses automated visits. Its rules on large groups, incomplete parties and the paid lot, and its menu prices, were read in search results of its pages, which carry no date.",
+    "The price and operator of the paid lot across Haywood Road could not be confirmed.",
+    "Whether the host stand texts you when the table is ready is not confirmed. A reviewer says you can leave your contact and come back.",
+    "Some old pages still list dinner hours. MICHELIN, Explore Asheville and the local food guide all give 8:30 am to 2 pm daily.",
+    "Rabbit Hole deck for up to 30: the owner should phone (828) 785-5760 to confirm price, notice and winter mornings."
+   ]
+  },
+  {
+   "id": "short-sleeves-coffee",
+   "name": "Short Sleeves Coffee",
+   "kind": "Coffee roaster in a gas station",
+   "area": "Beacon Village, Swannanoa",
+   "hook": "It opened weeks after the flood with a camp stove, a generator and a plywood counter.",
+   "story": [
+    "Look behind the barn door and you may catch the next batch of beans in the roaster. The building was a 1920s gas station, the movie Masterminds was filmed on this spot, and the front windows look out on the ground where the world's largest blanket maker once stood. Take the comfortable seats and let the kids loose. There is a small play space in the front room, another in the back, and a cornhole set and a bucket of chalk for the patio.",
+    "A note taped to the door got things started. Daniel Lancaster had roasted coffee at his house since 2021, wanted the old station, and asked for it on a piece of paper. Then Helene hit, about 6 weeks before opening day. He roasted on a generator, brewed on a camp stove and let neighbors pay what they could. The finished shop opened in May 2025. His coffee, he says, is \"for short sleeves people,\" not suits."
+   ],
+   "picks_label": "Drink this",
+   "picks": [
+    {
+     "name": "The mocktail of the moment",
+     "why": "The shop always keeps 1 or 2 coffee or tea mocktails on the menu. Ask what is in this one."
+    },
+    {
+     "name": "Matcha in season",
+     "why": "The flavor follows the calendar. The Crema app singles out the winter citrus one, and a reviewer called the apple one excellent."
+    },
+    {
+     "name": "Monkey bread",
+     "why": "Explore Asheville says not to leave town without it. Pull it apart at the table, one piece per kid."
+    }
+   ],
+   "tip": "Order beans on its website by midnight Thursday and they come to your door on Friday, free. The shop delivers in Swannanoa, Black Mountain, Montreat and nearby East Asheville, so the big kitchen can have fresh coffee all weekend. In winter, ask for the Blanket Town blend.",
+   "best_for": [
+    "Close to the house",
+    "Kids",
+    "Rainy day",
+    "Quick stop"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Walk in and spread out over the front room, the back room and the patio. The Crema coffee app calls it a slow-sit spot. Nobody has to gulp."
+   },
+   "facts": {
+    "hours": "Monday to Saturday, 6:30 am to 5 pm. Closed Sunday. Check its website before a Monday or a January visit, because it has taken a winter break before.",
+    "booking": "Walk in, no booking. Order beans online for the free Friday delivery.",
+    "kids": "Welcome, with a little space of their own in the front room and another in the back room.",
+    "food": "Pastries, bagels and made-to-order sandwiches. One reviewer raved about the egg and cheese. Do not expect a big cooked breakfast."
+   },
+   "address": "222 Whitson Ave, Swannanoa, NC 28778",
+   "phone": null,
+   "url": "https://shortsleevescoffee.com/",
+   "book": {
+    "label": "Order beans online",
+    "url": "https://shortsleevescoffee.com/collections/all"
+   },
+   "parking": {
+    "name": "Shop lot, Whitson Avenue at Alexander Place",
+    "text": "Turn off US 70 onto Whitson Avenue and follow it a quarter mile to the corner of Alexander Place. Apple Maps lists a lot and street parking here. Tuck in beside the building, leave the car and walk: Blunt Pretzels, Town Hardware and Daymakers Slider Bar are all within a few blocks.",
+    "address": "222 Whitson Ave, Swannanoa, NC 28778",
+    "near": "Beacon Village, Whitson Avenue"
+   },
+   "proof": [
+    {
+     "text": "5.0 out of 5 from 541 Google reviews, shown on the Crema app in December 2026",
+     "url": "https://cremaapp.com/shop/d7e10040-968f-42c8-a9b7-f5c1a694caed"
+    },
+    {
+     "text": "On Explore Asheville's list of the best coffee shops, updated November 2026",
+     "url": "https://www.exploreasheville.com/article/best-coffee-shops-asheville"
+    },
+    {
+     "text": "First stop in Discover Swannanoa's guide to a day in town, October 2026",
+     "url": "https://swannanoanc.org/a-day-in-swannanoa/"
+    }
+   ],
+   "open": {
+    "what": "On Explore Asheville's best coffee shops list, updated November 3, 2026.",
+    "date": "2026-11-03",
+    "url": "https://www.exploreasheville.com/article/best-coffee-shops-asheville"
+   },
+   "sources": [
+    "https://shortsleevescoffee.com/pages/visit-our-cafe",
+    "https://shortsleevescoffee.com/",
+    "https://shortsleevescoffee.com/pages/about",
+    "https://shortsleevescoffee.com/pages/faq",
+    "https://shortsleevescoffee.com/collections",
+    "https://www.thevalleyecho.com/all-news/short-sleeves-coffee-blends-serious-flavor-in-casual-atmosphere",
+    "https://www.thevalleyecho.com/all-news/short-sleeves-coffee-honors-swannanoas-past-with-new-brew-and-exhibit",
+    "https://www.bpr.org/bpr-news/2024-11-14/a-new-coffee-shop-fills-a-critical-need-in-hard-hit-swannanoa",
+    "https://wlos.com/news/local/swannanoa-blanket-town-mini-museum-short-sleeves-coffee-daniel-lancaster-beacon-manufacturing-helene-masterminds-movie",
+    "https://www.exploreasheville.com/article/best-coffee-shops-asheville",
+    "https://swannanoanc.org/a-day-in-swannanoa/",
+    "https://cremaapp.com/shop/d7e10040-968f-42c8-a9b7-f5c1a694caed",
+    "https://joe.coffee/locations/nc/swannanoa/short-sleeves-coffee-swannanoa/",
+    "https://maps.apple.com/place?place-id=IDD3E0DF356EAFFEE",
+    "https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Helene_2025/ImageServer",
+    "https://gis.ashevillenc.gov/server/rest/services/Infrastructure/BuncombeCountyStreets/MapServer/7",
+    "https://gis.ashevillenc.gov/server/rest/services/Address/BuncombeCountyAddress/MapServer/0",
+    "https://swannanoanc.org/directory/coffee-sweets/short-sleeves-coffee/"
+   ],
+   "unsure": [
+    "The shop's website refuses automated visits, so its pages were read in search results, which carry no date.",
+    "Monday: the shop's visit page says Monday to Saturday, but Crema, joe coffee and a second page of its own say Tuesday to Saturday.",
+    "No phone number found.",
+    "Prices could not be confirmed.",
+    "Size of the parking lot could not be confirmed. Apple Maps and MapQuest list parking, seen in search results. A state aerial photo from spring 2025, before the shop opened, shows cars beside the building and along Alexander Place.",
+    "Two undated banners on its site disagree about the holidays. One says the cafe is closed until January 20 for a winter break, probably from January 2026. The other says it is open every day of New Year's week. The owner should ask what January 2027 looks like."
+   ]
+  },
+  {
+   "id": "biscuit-head",
+   "name": "Biscuit Head",
+   "kind": "Cathead biscuits and a jam bar",
+   "area": "Biltmore Avenue, Asheville",
+   "hook": "A 5-ounce biscuit, a bar of homemade jams, and a line that is faster than it looks.",
+   "story": [
+    "Order the Filthy Animal once and you know why the line is there. It is a biscuit the size of your fist with half a Southern kitchen stacked on top and gravy over the whole pile. The other reason is the jam bar, where you help yourself to house jams, flavored butters and local honey. A guest at the sister shop on Haywood Road worked through nearly all the jams before he crowned Berry Bomb.",
+    "The whole idea was to kill the long brunch wait. You order at the counter, and a trade magazine wrote in 2019 that a shop can feed about 900 people in 7 hours, with a seat free by the time you are through the line. It still works. A couple about 12th in line in August 2026 sat down within 10 minutes. Co-owner Jason Roy does not waste food either. He pickles the watermelon rinds. Of the 3 shops, pick Biltmore Avenue, 17 minutes from Swannanoa without traffic, with picnic tables out front."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "The Filthy Animal",
+     "why": "Fried chicken, pimento cheese, bacon and eggs under gravy, on a buttermilk biscuit. Use a fork, and share it if lunch is planned."
+    },
+    {
+     "name": "Gravy flight",
+     "why": "$7 for 3 in a traveler tip for the Haywood Road shop. Reviewers praise the red eye and the sweet potato coconut."
+    },
+    {
+     "name": "Full Breakfast",
+     "why": "Eggs, 2 sides and a huge biscuit. Make one side the chicken: an October 2026 review praises the crispy, flavorful skin."
+    }
+   ],
+   "tip": "The shop hides in an office park called Doctors Park, so look for Suite 4F, not for a storefront. Come on a weekday if you can. One Thursday around noon in April 2026, the Haywood Road shop had no wait at all.",
+   "best_for": [
+    "Whole house",
+    "Kids",
+    "Teens",
+    "Outdoor seating"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Order at the counter in small groups and take tables as they open up. For breakfast at the house, ask about its catering packages at (828) 505-3449."
+   },
+   "facts": {
+    "price": "Rated affordable on Wanderlog. An undated traveler tip puts 3 gravies at $7. The menu board has the rest.",
+    "hours": "Daily, 8 am to 2 pm, on Biltmore Avenue and at 733 Haywood Road in West Asheville.",
+    "booking": "No table booking. Order at the counter, or use the Toast page for the Biltmore Avenue shop.",
+    "kids": "The jam bar keeps small hands busy. In August 2026 a child declared the Haywood Road shop the best breakfast place.",
+    "time_needed": "Around 25 minutes. Longer when the weekend line is out the door.",
+    "food": "A vegan biscuit, plus vegan and gluten-free options among the gravies. Mimosas and sake Bloody Marys are poured every day."
+   },
+   "address": "417 Biltmore Ave, Suite 4F, Asheville, NC 28801",
+   "phone": "(828) 505-3449",
+   "url": "https://biscuitheads.com/",
+   "book": {
+    "label": "Order online",
+    "url": "https://order.toasttab.com/online/biscuit-head-biltmore-ave-417-biltmore-ave-4f"
+   },
+   "parking": {
+    "name": "Doctors Park lot, 417 Biltmore Avenue",
+    "text": "Turn off Biltmore Avenue into Doctors Park, a cluster of low office buildings that share one big lot. A reviewer in October 2026 found plenty of free parking but said the shop, in a plain building, was a bit hard to find. The picnic tables out front are your landmark.",
+    "address": "417 Biltmore Ave, Asheville, NC 28801",
+    "near": "Biscuit Head, 417 Biltmore Avenue"
+   },
+   "proof": [
+    {
+     "text": "4.7 out of 5 from 3,501 Google reviews for Biltmore Avenue, shown on Wanderlog in December 2026",
+     "url": "https://wanderlog.com/place/details/110935/biscuit-head"
+    },
+    {
+     "text": "Mountain Xpress readers' third place for breakfast, 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "text": "In Explore Asheville's guide to brunch, updated November 11, 2026",
+     "url": "https://www.exploreasheville.com/article/where-eat-brunch-asheville"
+    }
+   ],
+   "open": {
+    "what": "On Explore Asheville's list of places open on New Year's Eve, updated December 22, 2026.",
+    "date": "2026-12-22",
+    "url": "https://www.exploreasheville.com/article/asheville-restaurants-open-christmas-and-new-years"
+   },
+   "sources": [
+    "https://wanderlog.com/place/details/110935/biscuit-head",
+    "https://wanderlog.com/place/details/732170/biscuit-head",
+    "https://www.exploreasheville.com/asheville/listing/food-drink/biscuit-head-biltmore",
+    "https://www.exploreasheville.com/article/where-eat-brunch-asheville",
+    "https://www.exploreasheville.com/article/best-breakfast-brunch-spots-asheville",
+    "https://www.qsrmagazine.com/menu-innovations/biscuit-head",
+    "https://maps.roadtrippers.com/us/asheville-nc/food-drink/biscuit-head",
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
+    "https://www.exploreasheville.com/article/asheville-restaurants-open-christmas-and-new-years",
+    "https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Helene_2025/ImageServer",
+    "https://gis.ashevillenc.gov/server/rest/services/Infrastructure/BuncombeCountyStreets/MapServer/7",
+    "https://www.openstreetmap.org/node/5987516307",
+    "https://wncmagazine.com/feature/don%E2%80%99t_scrap"
+   ],
+   "unsure": [
+    "Its own website refuses automated visits, so menu prices and the catering menu could not be read there.",
+    "The only price found is an undated traveler tip: a gravy flight of 3 for $7.",
+    "Hours of the third shop, 1994 Hendersonville Road, (828) 585-2055, were not confirmed.",
+    "The 900 guests a day and the seat after the line come from a QSR Magazine article of August 2019.",
+    "Free parking on Biltmore Avenue rests on 1 review from October 2026.",
+    "The name Doctors Park comes from the county street map. The shared lot was seen on a state aerial photo from spring 2025.",
+    "The Toast order page for Biltmore Avenue came up in search results but refuses automated visits, so whether it takes orders today could not be seen. Wanderlog says the shop takes reservations, which does not fit counter service.",
+    "The 17 minutes from Swannanoa come from OpenStreetMap routing, without traffic. The other 2 shops came out at 22 minutes each.",
+    "The $7 gravy flight, the April 2026 visit without a wait, the Berry Bomb jam and the child's verdict come from the Haywood Road shop's review page, not from Biltmore Avenue.",
+    "One reviewer in November 2026 got a dry biscuit and a sandwich without its slaw at Biltmore Avenue, so not every visit is perfect."
+   ]
+  },
+  {
+   "id": "hole-doughnuts",
+   "name": "Hole Doughnuts",
+   "kind": "Doughnuts fried to order",
+   "area": "West Asheville",
+   "hook": "Your doughnut does not exist until you order it, then it lands hot and crooked.",
+   "story": [
+    "Watch the baker's hands. The kitchen is wide open, so you see the ring shaped, floated in the oil, glazed and passed over while it is hot. It comes out misshapen, crunchy outside and airy inside, and that is the point. The whole menu is 4 doughnuts: vanilla glaze, cinnamon sugar, toasted sesame almond, and 1 that changes every week.",
+    "Bon Appétit praised a molasses-bourbon one among its best desserts of 2016. That same year an acting couple, Hallee Hirsch and Ryan Martin, bought the shop, a New Orleans style shotgun house with a little blue truck parked beside it. A guest from Charleston wrote that people drive these doughnuts all the way to her city. You only have to get yours back to Swannanoa, so buy more than you need."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Cinnamon sugar",
+     "why": "The favorite of 2 reviewers in fall 2026. One says it tastes like the fluffiest part of a state fair elephant ear."
+    },
+    {
+     "name": "Toasted sesame almond",
+     "why": "The quiet one, with a subtle crunch. A food blogger liked every flavor and still picked this one."
+    },
+    {
+     "name": "The weekly flavor",
+     "why": "Ask before you order. Guests in 2026 caught maple espresso, French toast, and strawberry with sprinkles."
+    }
+   ],
+   "tip": "Order the box online to skip the line, but eat 1 doughnut right there. The shop says the finest moment is seconds out of the fryer. Come early, because it sometimes sells out before the 1 pm close.",
+   "best_for": [
+    "Kids",
+    "Teens",
+    "Cheap eats",
+    "Quick stop"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "Send 2 people for the box. 2 dozen gives 19 people 1 each, with 5 left for whoever did the driving. For 4 dozen or more, email the shop 2 days ahead."
+   },
+   "facts": {
+    "price": "$2.75 for 1 and $30 for a dozen in a 2024 write-up. Today's price is on the order page.",
+    "hours": "Wednesday to Monday, 8 am to 1 pm. Closed Tuesday.",
+    "booking": "Walk in, order online, or phone (828) 774-5667 during opening hours for pickup.",
+    "time_needed": "About 20 minutes. A guest in May 2026 waited 10 to 15 minutes in a packed shop.",
+    "food": "Doughnuts, PennyCup coffee, tea, milk and chocolate milk. No eggs, no bacon."
+   },
+   "address": "168 Haywood Rd, Asheville, NC 28806",
+   "phone": "(828) 774-5667",
+   "url": "https://www.hole-doughnuts.com",
+   "book": {
+    "label": "Order online",
+    "url": "https://hole-doughnuts.square.site/"
+   },
+   "parking": {
+    "name": "Small lot beside the shop",
+    "text": "The shop stands on the corner of Haywood Road and Wamboldt Avenue, with a small lot right beside it. Look for the little blue truck and pull in from Haywood Road. It fills fast: one Sunday in August the crowd arrived minutes after opening. Lot full? Cars line the curb on Wamboldt Avenue.",
+    "address": "168 Haywood Rd, Asheville, NC 28806",
+    "near": "Hole Doughnuts, 168 Haywood Road"
+   },
+   "proof": [
+    {
+     "text": "4.9 out of 5 from 2,661 Google reviews, shown on Wanderlog in December 2026",
+     "url": "https://wanderlog.com/place/details/443183/hole-doughnuts"
+    },
+    {
+     "text": "The Infatuation, May 2026: it \"puts most other donut shops to shame\"",
+     "url": "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "text": "On Bon Appétit's list of best desserts of 2016, quoted on the shop's own site",
+     "url": "https://www.hole-doughnuts.com"
+    }
+   ],
+   "open": {
+    "what": "Featured in Explore Asheville's bread and bakery article, updated December 7, 2026.",
+    "date": "2026-12-07",
+    "url": "https://www.exploreasheville.com/article/ashevilles-rising-bread-scene-where-tradition-meets-innovation"
+   },
+   "sources": [
+    "https://www.hole-doughnuts.com",
+    "https://wanderlog.com/place/details/443183/hole-doughnuts",
+    "https://maps.roadtrippers.com/us/asheville-nc/food-drink/hole-hot-doughnuts-and-fresh-coffee",
+    "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina",
+    "https://www.exploreasheville.com/article/ashevilles-rising-bread-scene-where-tradition-meets-innovation",
+    "https://www.exploreasheville.com/asheville/listing/food-drink/hole-doughnuts",
+    "https://cathzine.substack.com/p/hole-doughnuts",
+    "https://www.romanticasheville.com/listing/food-and-drink/hole-doughnuts.htm",
+    "https://www.exploreasheville.com/article/ashevilles-undiscovered-season-winter-vacation-itinerary",
+    "https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Helene_2025/ImageServer",
+    "https://gis.ashevillenc.gov/server/rest/services/Infrastructure/BuncombeCountyStreets/MapServer/7",
+    "https://gis.ashevillenc.gov/server/rest/services/Address/BuncombeCountyAddress/MapServer/0"
+   ],
+   "unsure": [
+    "Closed days: its own site, Google and Yelp all say Tuesday only. A 2024 write-up says Monday and Tuesday. We followed the shop.",
+    "No 2026 price was found. The online order page refuses automated visits.",
+    "The size of the lot could not be confirmed. Reviewers call it very small. A state aerial photo from spring 2025 shows it beside the shop, and cars along Wamboldt Avenue. Read the signs before you park on that street.",
+    "The shop's site names Hallee Hirsch and Ryan Martin as co-owners. Nothing newer than that was found on who owns it today."
+   ]
+  },
+  {
+   "id": "owl-bakery",
+   "name": "OWL Bakery",
+   "kind": "European bakery with Appalachian flour",
+   "area": "Charlotte Street, Asheville",
+   "hook": "The $3.50 morning bun goes fast, so somebody has to get up early.",
+   "story": [
+    "Croissant dough gets twisted, then rolled in sugar with orange zest and a spice mix of the bakery's own. That is the morning bun, the cheapest pastry on the menu. Guests at the older shop in West Asheville warn how fast it goes, and here signs tell you what is gone for the day. Behind it in the case sit cardamom buns, croissants filled with chocolate from French Broad, and danishes that follow the season, some of them savory, with ramps, collards or beets.",
+    "Every loaf holds some flour that was stone-milled nearby, and the bread changes with the day. Friday brings deli rye, Wednesday a loaf named Wheatless Squirrel. Mountain Xpress readers voted the bread first in the region. Owner Susannah Gebhart has been a James Beard semifinalist, and her partner Maia Surdam is a food historian as well as a baker. The Infatuation says you will overspend on a croissant here and feel fine about it."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Cardamom bun",
+     "why": "Brioche under a cardamom glaze, finished with pearl sugar and sea salt, $6.25. Reviewers single it out at both shops."
+    },
+    {
+     "name": "Quiche",
+     "why": "Aged cheddar, confit garlic and herbs for $6.20. The menu says it is ready at 9 am, not before."
+    },
+    {
+     "name": "A loaf for tonight",
+     "why": "Country sourdough is baked every open day. Take 2 for dinner at the big table, and a baguette for the car."
+    }
+   ],
+   "tip": "Doors open at 8 am. Get your morning bun, then sit with a coffee until the quiche comes out at 9. Do not leave it for lunch: a guest who came around 1 pm found little left to choose from.",
+   "best_for": [
+    "Couples",
+    "Quick stop",
+    "Whole house"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Order ahead and eat at the house. 19 morning buns come to $66.50. Large pastry orders need 48 hours, and a 2026 wedding crowd got more than 100 pieces without trouble."
+   },
+   "facts": {
+    "price": "Morning bun $3.50, croissants $6.50 to $8.50, danishes $8.75, drip coffee from $4.45, latte $6.20.",
+    "hours": "Tuesday to Sunday, 8 am to 2 pm, at both shops. Closed Monday and January 1.",
+    "booking": "Walk in. For a big order use the form on its website or phone, at least 48 hours ahead.",
+    "food": "Pastries, quiche, bread, coffee and tea. Whole cakes are sold next door at 195 Charlotte Street, Wednesday to Saturday, 10 am to 5 pm."
+   },
+   "address": "197 Charlotte St, Asheville, NC 28801",
+   "phone": "(828) 283-0813",
+   "url": "https://owlbakery.com/",
+   "book": {
+    "label": "Ask for a big order",
+    "url": "https://owlbakery.com/special-orders-weddings/"
+   },
+   "parking": {
+    "name": "Bakery lot at 197 Charlotte Street",
+    "text": "The Charlotte Street shop has its own lot, in front of the building and along its side, but a reviewer warns that there are very few spaces. Send 1 car with the order, not the whole convoy. The older shop, at 295 Haywood Road in West Asheville, is a longer drive from Swannanoa and has more tables out back.",
+    "address": "197 Charlotte St, Asheville, NC 28801",
+    "near": "OWL Bakery, 197 Charlotte Street"
+   },
+   "proof": [
+    {
+     "text": "Mountain Xpress readers: first place for bread, second for sweets, 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "text": "4.6 out of 5 from 247 Google reviews for Charlotte Street, December 2026",
+     "url": "https://wanderlog.com/place/details/5401016/owl-bakery-north-asheville"
+    },
+    {
+     "text": "In The Infatuation's guide to the best restaurants in Asheville, May 2026",
+     "url": "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    }
+   ],
+   "open": {
+    "what": "Its website posts this winter's closings: December 25 and 26, and January 1.",
+    "date": "2026-12-27",
+    "url": "https://owlbakery.com/"
+   },
+   "sources": [
+    "https://owlbakery.com/",
+    "https://owlbakery.com/about/",
+    "https://owlbakery.com/special-orders-weddings/",
+    "https://owlbakery.com/wp-content/uploads/north-menu.pdf",
+    "https://owlbakery.com/wp-content/uploads/west-menu.pdf",
+    "https://owlbakery.com/wp-content/uploads/bread-schedule.pdf",
+    "https://wanderlog.com/place/details/5401016/owl-bakery-north-asheville",
+    "https://wanderlog.com/place/details/994575/owl-bakery-west-asheville",
+    "https://www.exploreasheville.com/article/ashevilles-rising-bread-scene-where-tradition-meets-innovation",
+    "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina",
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
+    "https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Helene_2025/ImageServer",
+    "https://gis.ashevillenc.gov/server/rest/services/Address/BuncombeCountyAddress/MapServer/0",
+    "https://www.happycow.net/reviews/owl-bakery-north-asheville-asheville-488450"
+   ],
+   "unsure": [
+    "Its About page says open daily. Its home page and order page say Tuesday to Sunday, and Google agrees, so we followed those.",
+    "Explore Asheville prints a different phone number, (828) 785-1770. The bakery's own site and Mountain Xpress print (828) 283-0813.",
+    "The menus carry no date. They were linked from the bakery's home page on December 27, 2026.",
+    "Number of parking spaces on Charlotte Street could not be confirmed.",
+    "The bread schedule on the menu and the separate 2026 schedule differ on some days. The entry names only loaves that both of them list for the same day.",
+    "The warning that morning buns sell fast comes from a 2025 review and a traveler tip for the Haywood Road shop. The sold-out signs and the few parking spaces come from a November 2025 HappyCow review of Charlotte Street."
+   ]
+  },
+  {
+   "id": "open-oven",
+   "name": "Open Oven",
+   "kind": "Scratch bakery and brunch",
+   "area": "Church Street, Black Mountain",
+   "hook": "The biscuit gets grilled in bacon drippings, and the plate is called Hog Heaven.",
+   "story": [
+    "Bacon goes on the Hog Heaven biscuit, then 2 poached eggs, then a rosemary white wine hollandaise. One regular says you will feel like a hog eating it, and that you should embrace it. The plate to fight over is the waffle, spiced with cinnamon and nutmeg, with fried chicken, pecan pralines and chipotle maple syrup on top. Even the English muffins below the Benedicts are homemade sourdough.",
+    "The place is small, but it can handle you. A group of 17 walked away impressed in 2024, and a table of 9 got all its plates at the same time. You pay at the counter, take a number and pour your own coffee while the kitchen works. Steve and Stephanie Paulson opened it in 2019, after years of living in Black Mountain. When they are not with their 2 daughters, they are in here baking bread and serving coffee."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Hog Heaven",
+     "why": "The full stack for $13.75. On the side you choose pimento cheese grits or home fries with herbs."
+    },
+    {
+     "name": "Chicken & Waffle",
+     "why": "Fried chicken, pecan pralines and chipotle maple syrup for $16. Warn the cousin with the nut allergy."
+    },
+    {
+     "name": "Shrimp & Grits",
+     "why": "Wild-caught shrimp in Creole sauce with Gorgonzola and arugula, over pimento cheese grits, $18."
+    }
+   ],
+   "tip": "Order first, sit second: you pay at the counter and get your table there. Ask for the patio. It is mostly covered, and a reviewer says it beats the indoor room once 2 big groups start talking over each other.",
+   "best_for": [
+    "Whole house",
+    "Kids",
+    "Close to the house",
+    "Outdoor seating"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Phone (828) 357-8553 before you bring 10 or more. The cafe also takes private parties, booked at the same number."
+   },
+   "facts": {
+    "price": "Most plates are $12 to $18. Bottomless coffee is $3.75, a small mimosa $7.",
+    "hours": "Wednesday to Monday, 8 am to 2 pm. Closed Tuesday.",
+    "booking": "Walk in, order and pay at the counter. For a party, phone (828) 357-8553.",
+    "kids": "3 plates at $6 for ages 12 and under: half a waffle, an egg breakfast, or grilled cheese with fries.",
+    "food": "Vegan and gluten-free plates are marked on the menu, among them a vegan hash with a plant-based egg."
+   },
+   "address": "102 Church St, Black Mountain, NC 28711",
+   "phone": "(828) 357-8553",
+   "url": "https://openovenblkmtn.com/",
+   "book": null,
+   "parking": {
+    "name": "Town Square lot, East State Street",
+    "text": "Church Street has marked spaces along the curb, a few of them close to the door. With more than 1 car, go straight to the free public Town Square lot on East State Street, about 3 minutes away on foot. Leave the Methodist church lot across the street alone during worship hours.",
+    "address": null,
+    "near": "Black Mountain Town Square",
+    "lat": 35.61863,
+    "lng": -82.32018,
+    "coords_from": "https://www.openstreetmap.org/way/996730815"
+   },
+   "proof": [
+    {
+     "text": "About 4.7 out of 5 on Tripadvisor, seen in December 2026",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g48962-d20960674-Reviews-Open_Oven_Brunch_and_Bakery-Black_Mountain_North_Carolina.html"
+    },
+    {
+     "text": "In Explore Asheville's guide to brunch, updated November 11, 2026",
+     "url": "https://www.exploreasheville.com/article/where-eat-brunch-asheville"
+    },
+    {
+     "text": "On Explore Asheville's best breakfast list, updated August 2026",
+     "url": "https://www.exploreasheville.com/article/best-breakfast-brunch-spots-asheville"
+    }
+   ],
+   "open": {
+    "what": "On the list for Black Mountain's Restaurant Week, January 10 to 17, 2027.",
+    "date": "2026-12-27",
+    "url": "https://tasteofthetowns.com/restaurant-list/open-oven/"
+   },
+   "sources": [
+    "https://openovenblkmtn.com/",
+    "https://openovenblkmtn.com/food-menu",
+    "https://openovenblkmtn.com/drink-menu",
+    "https://openovenblkmtn.com/about",
+    "https://openovenblkmtn.com/events",
+    "https://tasteofthetowns.com/restaurant-list/open-oven/",
+    "https://www.exploreasheville.com/black-mountain/listing/food-drink/open-oven-brunch-and-bakery",
+    "https://www.exploreasheville.com/article/where-eat-brunch-asheville",
+    "https://www.exploreasheville.com/article/best-breakfast-brunch-spots-asheville",
+    "https://www.tripadvisor.com/Restaurant_Review-g48962-d20960674-Reviews-Open_Oven_Brunch_and_Bakery-Black_Mountain_North_Carolina.html",
+    "https://visitblackmountainnc.org/directions-and-parking/",
+    "https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Helene_2025/ImageServer",
+    "https://www.openstreetmap.org/way/996730815"
+   ],
+   "unsure": [
+    "Whether it holds a table for 10 or more on a normal morning is not stated. The website only says to phone for private parties.",
+    "The counter routine, the covered patio and the groups of 9 and 17 come from Tripadvisor reviews of about 2024 and 2025, read in a search result.",
+    "One 2024 reviewer got cold food, so not every visit is perfect.",
+    "Closing day: OpenStreetMap says Monday, while the cafe's own site and the Restaurant Week list say Tuesday. We followed the cafe.",
+    "Whether the patio is heated in winter is not stated.",
+    "The curb spaces on Church Street were seen on a state aerial photo from spring 2025. The free lot is from the town's visitor site."
+   ]
+  },
+  {
+   "id": "mother",
+   "name": "Mother",
+   "kind": "Sourdough bakery, cafe and wine",
+   "area": "South Slope, Asheville",
+   "hook": "Sleep in. This one starts at 10 am, with thick sourdough toast in a former garage.",
+   "story": [
+    "Bread runs the menu here. It comes in thick slabs, one under mushrooms, one with salmon, and as toast, crisp outside and soft inside, next to a custardy French omelette. The room is a former garage of white painted brick, with a wide door that opens to the tables outside. The Infatuation sends people here who cannot stop talking about the food in France. Get fries for the table too. A diner in July 2026 rated them above McDonald's.",
+    "Heidi Bass fell for sourdough during the pandemic, baked at home and sold focaccia at sidewalk sales. In 2022 she opened a small shop in the River Arts District, then this cafe, and the 2026 MICHELIN Guide gives it a Bib Gourmand, the label for good cooking at a fair price. Her partner Brett Watson runs the wine. One guest had a cortado and a glass of sparkling with the omelette, which sounds like a plan. Loaves are sold to go. Take tomorrow's toast back to the house."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Mushroom toast",
+     "why": "Sourdough under mushrooms. One reviewer in 2026 called it out of this world, another went with exquisite."
+    },
+    {
+     "name": "French omelette",
+     "why": "Soft and custardy, with that toast on the side. Critics and diners both bring it up."
+    },
+    {
+     "name": "Jambon-beurre",
+     "why": "Thinly sliced ham, butter, house bread. 3 things, and a critic calls it a crowd favorite."
+    }
+   ],
+   "tip": "Slept through breakfast? Most kitchens on this list are closed by 2 pm. This one stays open until 6 pm, Monday to Saturday. For the popular toasts come closer to 10 am, because they can sell out. Sit outside if you want to hear each other.",
+   "best_for": [
+    "Couples",
+    "Celebration",
+    "Outdoor seating"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Dial (828) 505-1003 if you are more than 6. Some of the seating is communal, and the website takes requests for private events."
+   },
+   "facts": {
+    "price": "Mid-range. The MICHELIN Guide marks it $$.",
+    "hours": "Monday to Saturday, 10 am to 6 pm. Sunday, 10 am to 3 pm.",
+    "booking": "By phone, (828) 505-1003. The cafe handles its own bookings.",
+    "time_needed": "Plan about 45 minutes.",
+    "food": "Toasts, omelettes, a daily quiche, salads, sandwiches, loaves to take home, coffee and wine."
+   },
+   "address": "244 Short Coxe Ave, #110, Asheville, NC 28801",
+   "phone": "(828) 505-1003",
+   "url": "https://www.motheravl.com/",
+   "book": null,
+   "parking": {
+    "name": "Short Coxe Avenue, or the Ironwood garage",
+    "text": "Cars park along both curbs of Short Coxe Avenue, and the city's metered zones end a few blocks north of here. Read the signs anyway. Curb full? The Ironwood Parking Garage, 45 Federal Alley, is about 6 minutes away on foot, behind Swannanoa Cleaners on Coxe Avenue. It charges $2 an hour.",
+    "address": "45 Federal Alley, Asheville, NC 28801",
+    "near": "Ironwood Parking Garage",
+    "lat": 35.5887,
+    "lng": -82.55568,
+    "coords_from": "https://www.openstreetmap.org/way/1258399745"
+   },
+   "proof": [
+    {
+     "text": "Bib Gourmand in the MICHELIN Guide American South, 2026 selection",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "text": "4.6 out of 5 from 316 Google reviews, shown on Wanderlog in December 2026",
+     "url": "https://wanderlog.com/place/details/7373565/mother-bakery--cafe--south-slope"
+    },
+    {
+     "text": "In The Infatuation's guide to the best restaurants in Asheville, May 2026",
+     "url": "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "text": "Mountain Xpress readers' third place for bread, 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    }
+   ],
+   "open": {
+    "what": "Featured in Explore Asheville's bread and bakery article, updated December 7, 2026.",
+    "date": "2026-12-07",
+    "url": "https://www.exploreasheville.com/article/ashevilles-rising-bread-scene-where-tradition-meets-innovation"
+   },
+   "sources": [
+    "https://guide.michelin.com/us/en/north-carolina/asheville_2147494/restaurant/mother-1241183",
+    "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/",
+    "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south",
+    "https://www.exploreasheville.com/article/ashevilles-rising-bread-scene-where-tradition-meets-innovation",
+    "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina",
+    "https://wanderlog.com/place/details/7373565/mother-bakery--cafe--south-slope",
+    "https://www.riverrowasheville.com/5-asheville-breakfast-spots-worth-waking-up-for/",
+    "https://www.motheravl.com/",
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
+    "https://www.milb.com/asheville/ballpark/az-guide",
+    "https://www.ashevillenc.gov/service/park-on-the-street/",
+    "https://gis.ashevillenc.gov/server/rest/services/Transportation/TransportationParkingZones/MapServer/2",
+    "https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Helene_2025/ImageServer",
+    "https://www.openstreetmap.org/way/1258399745"
+   ],
+   "unsure": [
+    "Its own website refuses automated visits, so the current menu and its prices could not be read. The private event form was seen in a search result of the site.",
+    "It opens at 10 am, so this is a late breakfast. The hours come from the MICHELIN Guide and Google, which agree.",
+    "Whether the curb on Short Coxe Avenue is free or time-limited is not confirmed. The city's own map shows no metered zone there, and a state aerial photo from spring 2025 shows cars along both sides.",
+    "How many people it can seat together, and whether it reserves tables for 8 or more, needs a phone call.",
+    "The $2 an hour at the Ironwood garage comes from the Asheville Tourists' 2026 ballpark guide, not from the garage itself."
+   ]
+  },
+  {
+   "id": "beradu",
+   "name": "Beradu",
+   "kind": "Weekend brunch and specialty market",
+   "area": "Cheshire Village, Black Mountain",
+   "hook": "Somebody brings the tiny Dutch pancakes to your table, and the prosecco is on tap.",
+   "story": [
+    "Say bear-uh-doo, sit down and stay down. There is no counter line here and no number to hold. The owners say no other breakfast spot in town has both waiters and a full bar. Start the table with hash brown casserole, $6 and a Beradu classic according to the menu. Then the big decision: poffertjes, a plate of mini Dutch pancakes with fruit and whipped cream, or a corned beef hash made with brisket, caramelized onion and 2 eggs. Coffee arrives in a French press.",
+    "Brunch shares the place with a market that sells game meat, fresh pasta, local beer and vinyl records. One of you can shop for tonight's dinner while the rest finish the coffee. Chef Patrick Beraduce cooked on the line in Boston and ran the front of house at a Seattle distillery before he and his wife Maggie opened here. After Helene they gave up nightly dinners to have more time for a growing family. Brunch stayed."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Poffertjes",
+     "why": "Mini Dutch pancakes with fresh fruit and whipped cream, $13. Put this one down in front of the kids."
+    },
+    {
+     "name": "Corned beef hash",
+     "why": "Brisket, caramelized onion, home fries and 2 eggs for $19. Explore Asheville calls it a showstopper."
+    },
+    {
+     "name": "Hash brown casserole",
+     "why": "The $6 side that helped bring a honeymoon couple back for a second brunch in the same week."
+    }
+   ],
+   "tip": "Look at the calendar before you promise anybody pancakes. Brunch is Saturday and Sunday only, and the place takes breaks: until December 28 this Christmas, and from February 16 to March 8 last winter. The events page on its website lists them.",
+   "best_for": [
+    "Celebration",
+    "Kids",
+    "Dogs",
+    "Outdoor seating"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Phone (828) 357-5500 and ask for 1 long table. Beradu also caters breakfast buffets. Ask what it would take to feed 19 at the house."
+   },
+   "facts": {
+    "price": "Plates and sandwiches $10 to $19, French press for 2 cups $5 or 4 cups $10, mimosa $12, prosecco $10.",
+    "hours": "Brunch Saturday and Sunday, 9 am to 2 pm. Market and deli Tuesday to Sunday, 9 am to 6 pm. Check its events page for winter breaks.",
+    "booking": "Sit-down service. Phone (828) 357-5500. No online booking was found.",
+    "dogs": "Welcome on the patio, which the owners call pet-friendly.",
+    "food": "Deli sandwiches from the market are made to go, good for a hike afterwards."
+   },
+   "address": "2 E Market St, Suite A-B, Black Mountain, NC 28711",
+   "phone": "(828) 357-5500",
+   "url": "https://www.beradublkmtn.com/",
+   "book": {
+    "label": "Ask about catering",
+    "url": "https://www.beradublkmtn.com/services-4"
+   },
+   "parking": {
+    "name": "Paved lot behind 2 East Market Street",
+    "text": "From downtown Black Mountain follow NC 9 south for about a mile, to the Village of Cheshire on your left. Marked spaces line East Market Street in front of the building. The bigger paved lot is behind it, and you drive in from Keats Road, the turn just before East Market Street.",
+    "address": "2 E Market St, Black Mountain, NC 28711",
+    "near": "Beradu, Village of Cheshire"
+   },
+   "proof": [
+    {
+     "text": "4.7 out of 5 from 309 Google reviews, shown on Wanderlog in December 2026",
+     "url": "https://wanderlog.com/place/details/3481960/beradu-specialty-market--restaurant"
+    },
+    {
+     "text": "On Explore Asheville's best breakfast list, updated August 2026",
+     "url": "https://www.exploreasheville.com/article/best-breakfast-brunch-spots-asheville"
+    },
+    {
+     "text": "In Explore Asheville's guide to brunch, updated November 11, 2026",
+     "url": "https://www.exploreasheville.com/article/where-eat-brunch-asheville"
+    }
+   ],
+   "open": {
+    "what": "Its own site announces a break until December 28 and normal hours again from December 29, 2026.",
+    "date": "2026-12-27",
+    "url": "https://www.beradublkmtn.com/event-details-registration/christmas-break"
+   },
+   "sources": [
+    "https://www.beradublkmtn.com/",
+    "https://www.beradublkmtn.com/menus",
+    "https://www.beradublkmtn.com/about-6",
+    "https://www.beradublkmtn.com/what-is-beradu",
+    "https://www.beradublkmtn.com/services-4",
+    "https://www.beradublkmtn.com/events",
+    "https://www.beradublkmtn.com/event-details-registration/christmas-break",
+    "https://www.beradublkmtn.com/event-details-registration/restaurant-winter-break",
+    "https://tasteofthetowns.com/restaurant-list/beradu/",
+    "https://visitblackmountainnc.org/directory/restaurant/beradu/",
+    "https://www.exploreasheville.com/black-mountain/listing/food-drink/beradu",
+    "https://www.exploreasheville.com/article/best-breakfast-brunch-spots-asheville",
+    "https://www.exploreasheville.com/article/where-eat-brunch-asheville",
+    "https://wanderlog.com/place/details/3481960/beradu-specialty-market--restaurant",
+    "https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Helene_2025/ImageServer",
+    "https://gis.ashevillenc.gov/server/rest/services/Infrastructure/BuncombeCountyStreets/MapServer/7"
+   ],
+   "unsure": [
+    "Brunch days: Explore Asheville says Wednesday to Saturday, the town's visitor site says Thursday to Sunday, and an older page of its own says Wednesday to Sunday. Its home page, its menu of December 11 and the Restaurant Week list all say Saturday and Sunday, so we followed those.",
+    "Whether the restaurant takes another long break in February 2027 is not announced. The owner should ask.",
+    "The claim about table service and a full bar is the company's own, from an older page of its site.",
+    "How large a table it can set for brunch, and whether it reserves, needs a phone call.",
+    "The lot behind the building was seen on a state aerial photo from spring 2025. No page mentions a fee or a time limit.",
+    "Explore Asheville praises a duck hash and a mushroom toast that are not on the December 11 menu, so they are left out."
+   ]
+  },
+  {
+   "id": "dripolator",
+   "name": "Dripolator Coffeehouse",
+   "kind": "Coffeehouse and roaster since 1999",
+   "area": "West State Street, Black Mountain",
+   "hook": "For the one who is up at 6: coffee that readers voted best in the region.",
+   "story": [
+    "Somebody in every big house wakes up before the alarm. Send them here. The Dripolator opens at 6:30 am, 7 days a week, in the middle of downtown Black Mountain, with couches to sink into and a bar along the window. Mountain Xpress readers voted it first for coffee and second for coffeehouse vibe in 2025-26. The specials are where it gets playful. One Yelp reviewer thought a banana pudding latte sounded weird, then saw it on the menu here and gave in.",
+    "The company has poured coffee since 1999 and roasts its own beans, organic and fair trade, on a Diedrich roaster built in America. The sister shops are in and around Asheville. This one gives you a mountain town with your cup. The Cherry Street shops start around the corner, and Lake Tomahawk, a few blocks from downtown, has a half-mile loop where you look across at the Seven Sisters peaks. Bring something homemade from the pastry case for the walk."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "A special latte",
+     "why": "Read the specials before you order your usual. Pumpkin spice and banana pudding have both turned up there."
+    },
+    {
+     "name": "Banana bread or a muffin",
+     "why": "The banana bread and the pumpkin blueberry muffins get named in reviews. Some pastries are gluten-free."
+    },
+    {
+     "name": "Fruit smoothie or coffee frappe",
+     "why": "Fresh fruit smoothies for the kids, a coffee frappe for the teenager who claims to like coffee."
+    }
+   ],
+   "tip": "Save this one for Sunday. Short Sleeves in Swannanoa is closed then, and every other door on this list opens at 8 am or later. The Dripolator is pouring at 6:30. Go early, because one Sunday visitor was surprised by the crowd.",
+   "best_for": [
+    "Quick stop",
+    "Close to the house",
+    "Outdoor seating",
+    "Rainy day"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "Seats get scarce, reviewers say, so do not bring 19 at once. Send 2 people with everybody's order on 1 phone, then drink it on Town Square, a few minutes away."
+   },
+   "facts": {
+    "hours": "Daily, 6:30 am to 6 pm. Check its Facebook page around holidays.",
+    "booking": "Walk in. There is nothing to book.",
+    "food": "Pastries, some of them gluten-free, fruit smoothies and coffee frappes. For eggs, walk over to Open Oven.",
+    "kids": "Fruit smoothies, free Wi-Fi for the teens, and Town Square park a few minutes away on foot."
+   },
+   "address": "221 W State St, Black Mountain, NC 28711",
+   "phone": "(828) 669-0999",
+   "url": "https://www.dripolator.com/",
+   "book": null,
+   "parking": {
+    "name": "Lot beside 221 West State Street",
+    "text": "Pull into the paved lot right next to the building, off West State Street. The shop lists it, and one Yelp reviewer was thankful for it on a packed day. Plan B is free: curb spaces downtown, or the public Town Square lot on East State Street, about 4 minutes on foot.",
+    "address": "221 W State St, Black Mountain, NC 28711",
+    "near": "Dripolator Coffeehouse"
+   },
+   "proof": [
+    {
+     "text": "Mountain Xpress readers: first place for coffee, second for coffeehouse vibe, 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "text": "4.6 out of 5 from 291 reviews on Tripadvisor, seen in December 2026",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g48962-d4027052-Reviews-The_Dripolator_Coffeehouse-Black_Mountain_North_Carolina.html"
+    },
+    {
+     "text": "On Explore Asheville's list of the best coffee shops, updated November 2026",
+     "url": "https://www.exploreasheville.com/article/best-coffee-shops-asheville"
+    }
+   ],
+   "open": {
+    "what": "Recommended for a cup in Explore Asheville's winter itinerary, updated December 3, 2026.",
+    "date": "2026-12-03",
+    "url": "https://www.exploreasheville.com/article/ashevilles-undiscovered-season-winter-vacation-itinerary"
+   },
+   "sources": [
+    "https://www.exploreasheville.com/black-mountain/listing/food-drink/dripolator-coffeehouse",
+    "https://www.exploreasheville.com/article/best-coffee-shops-asheville",
+    "https://www.exploreasheville.com/article/ashevilles-undiscovered-season-winter-vacation-itinerary",
+    "https://maps.roadtrippers.com/us/black-mountain-nc/food-drink/the-dripolator-coffeehouse-black-mountain",
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
+    "https://visitblackmountainnc.org/directory/coffee-sweets/dripolator/",
+    "https://visitblackmountainnc.org/directions-and-parking/",
+    "https://www.romanticasheville.com/black_mountain.htm",
+    "https://services.nconemap.gov/secure/rest/services/Imagery/Orthoimagery_Helene_2025/ImageServer",
+    "https://www.tripadvisor.com/Restaurant_Review-g48962-d4027052-Reviews-The_Dripolator_Coffeehouse-Black_Mountain_North_Carolina.html",
+    "https://www.restaurantji.com/nc/black-mountain/the-dripolator-coffeehouse-/"
+   ],
+   "unsure": [
+    "Its own website only loads as a script, so the drinks menu and prices could not be read.",
+    "Hours come from its Yelp listing, shown on Roadtrippers, and from OpenStreetMap, which agree. Winter or holiday hours were not found.",
+    "The Mountain Xpress award is for the company, which lists shops in Black Mountain, Asheville and Candler.",
+    "The banana pudding and pumpkin spice lattes come from reviews. They may not be on the menu when you come.",
+    "Reviews are not all praise: one 2023 reviewer was disappointed by the pastries.",
+    "Dogs: the title of a 2023 Tripadvisor review says there should be a sign about no dogs. The rule itself is not confirmed.",
+    "The lot beside the building was seen on a state aerial photo from spring 2025, and a 2023 reviewer mentions a lot next door. Whether it is shared with the neighbors is not known."
+   ]
+  }
+ ],
+ "bench": [
+  {
+   "name": "All Day Darling",
+   "area": "Montford, Asheville",
+   "why": "MICHELIN-recommended egg sandwiches, shakshuka and fried chicken biscuits from 7 am until 8 pm daily, for the half of the house that sleeps late.",
+   "url": "https://www.alldaydarlingavl.com"
+  },
+  {
+   "name": "Dynamite Roasting Co.",
+   "area": "US 70, Black Mountain",
+   "why": "Mountain Xpress readers' number 1 coffee roaster pours by a fireplace or on the deck, daily 7 am to 6 pm, minutes from Swannanoa.",
+   "url": "https://dynamiteroasting.com"
+  },
+  {
+   "name": "Louise's Kitchen",
+   "area": "Black Mountain",
+   "why": "Pancakes with vanilla bean syrup on a front porch, breakfast until 2 pm. Phone first in January, because it closed for weeks last winter.",
+   "url": "https://louisesblackmtn.com/"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Where can a group of 15 eat breakfast together near Swannanoa or Black Mountain, NC?",
+   "a": "Phone Open Oven in Black Mountain, (828) 357-8553. A group of 17 left happy in a 2024 review, and it serves Wednesday to Monday, 8 am to 2 pm. In Asheville, Biscuit Head at 417 Biltmore Avenue is quick counter service with picnic tables outside. Or stay home: ButterPunk sells 19 biscuits in 2 boxes for $85, with butter and jam or honey."
+  },
+  {
+   "q": "What is the closest good coffee shop to Swannanoa, and is it open on Sunday?",
+   "a": "Short Sleeves Coffee is in Swannanoa itself, at 222 Whitson Avenue. It roasts its own beans in a former gas station and opens Monday to Saturday, 6:30 am to 5 pm. On Sunday, drive about 10 minutes to the Dripolator Coffeehouse, 221 West State Street in Black Mountain, open every day from 6:30 am to 6 pm."
+  },
+  {
+   "q": "Which Asheville breakfast spots have the longest lines, and how do you skip them?",
+   "a": "Sunny Point Café in West Asheville takes no reservations, and reviewers report waits of up to 90 minutes. Check in when the doors open at 8:30 am. ButterPunk and Hole Doughnuts have lines too, but both take online orders. At Biscuit Head the line is faster than it looks, because you order at the counter."
+  },
+  {
+   "q": "Which breakfast places in Asheville and Black Mountain are closed on Monday or Tuesday?",
+   "a": "Closed on Tuesday: ButterPunk, Hole Doughnuts and Open Oven. Closed on Monday: OWL Bakery. Short Sleeves Coffee closes on Sunday, and Beradu serves brunch only on Saturday and Sunday. Open every day: Sunny Point Café from 8:30 am, Biscuit Head from 8 am, Mother from 10 am and the Dripolator Coffeehouse from 6:30 am."
+  }
+ ]
+}

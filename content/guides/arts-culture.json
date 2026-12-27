@@ -1,0 +1,1007 @@
+{
+ "slug": "arts-culture",
+ "intro": "Things made by hand and music played by ear. You shape hot glass at a furnace, sit beside fiddlers with a pint, and play an instrument without touching it. You hear concerts in an old Chevrolet garage for whatever you can pay, and you walk the lakeside campus the FBI once watched. Several of these cost nothing to walk into.",
+ "places": [
+  {
+   "id": "river-arts-district",
+   "name": "River Arts District",
+   "kind": "Working artists' studio district",
+   "area": "River Arts District, Asheville",
+   "hook": "The flood took most of the studios. The painters came back, and their doors are open.",
+   "story": [
+    "Walk past one of Stephen St. Claire's paintings and it changes. Metal leaf shines through layers of oil paint and resin, so the light moves when you do. He works in the big pink-dog building on Depot Street, an old textile warehouse with about 30 artists in it, where the person quoting you a price is often the person who made the thing. Farther along, Local Cloth sells hand-dyed clothes and yarn from more than 60 makers and farmers. Potters at Odyssey and glassblowers at the Glass Center are a few streets on.",
+    "The flood of September 2024 wrecked about 80 percent of the workspaces here. 17 months later, USA TODAY readers voted this the No. 1 arts district in the country. Guajiro lost its Cuban food truck to the flood and now cooks lechón asado inside the 1887 Cotton Mill, where the galleries are open again too. RAD Rendezvous put about 40 artists under 1 roof on Roberts Street. It is not finished. The district still lists Riverview Station and Curve Studios as closed, so stick to the pink dog, the Rendezvous and the Cotton Mill."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "Pink Dog Creative",
+     "why": "342 to 348 Depot Street. About 30 artists, with a coffeehouse, a pizza place and a restaurant in the same row."
+    },
+    {
+     "name": "RAD Rendezvous",
+     "why": "87 Roberts Street. About 40 artists and a welcome center behind 1 door, beside The Radical hotel."
+    },
+    {
+     "name": "Cotton Mill Studios",
+     "why": "122 Riverside Drive. Galleries in the old mill, Guajiro's Cuban kitchen next door, and trains passing behind the back deck."
+    }
+   ],
+   "tip": "Go Thursday to Saturday between 11 am and 5 pm. Many artists take days off from Monday to Wednesday, and fewer studios open from January to March. Second Saturdays have had demonstrations and live music. If your stay includes one, look at the district's events page.",
+   "best_for": [
+    "Free",
+    "Half day",
+    "Rainy day",
+    "Couples"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "Many studios are 1 small room. Break into groups of 4 or 5, give each group a building, and meet back at the pink dog for coffee."
+   },
+   "facts": {
+    "price": "Free to look. You pay only for what you buy.",
+    "hours": "Most studios 11 am to 5 pm, some 10 am to 6 pm. Every artist sets their own. Check the district's buildings page.",
+    "booking": "None. Walk in.",
+    "time_needed": "Half a day for 2 or 3 buildings. Explore Asheville's advice is to choose 1 cluster of studios.",
+    "food": "Cuban sandwiches and lechón asado at Guajiro in the Cotton Mill, Monday to Saturday 10 am to 8 pm, Sunday 10 am to 7 pm.",
+    "wear": "Comfortable shoes. Many streets here have no sidewalks.",
+    "limits": "Ask before you photograph the art. Most artists will ship what does not fit in the car."
+   },
+   "address": "342 Depot Street, Asheville, NC 28801",
+   "phone": null,
+   "url": "https://www.riverartsdistrict.com/",
+   "book": {
+    "label": "See which buildings are open",
+    "url": "https://www.riverartsdistrict.com/buildings/"
+   },
+   "parking": {
+    "name": "Pink Dog Creative lot, 344 Depot Street",
+    "text": "Free, large, and right at the studios. On Saturday and Sunday there is a second free lot at 130 Roberts Street, near the Glass Center. Street spaces are free too, but they fill on weekends. Old directions may send you to Riverview Station on Lyman Street. That building is still closed.",
+    "address": "344 Depot Street, Asheville, NC 28801",
+    "near": "Pink Dog Creative"
+   },
+   "proof": [
+    {
+     "text": "Voted No. 1 arts district in the country, USA TODAY 10BEST readers, February 2026",
+     "url": "https://wnctimes.com/article/river-arts-district-claims-top-spot-in-usa-today-ranking"
+    },
+    {
+     "text": "More than 500 artists back at work in 2026, by the district's own count",
+     "url": "https://www.riverartsdistrict.com/overview/"
+    },
+    {
+     "text": "Cotton Mill Studios restored and open again, WLOS, September 2026",
+     "url": "https://wlos.com/news/local/helene-asheville-businesses-river-arts-district-mayor-esther-manheimer-fema-north-carolina-western-nc-wnc-cotton-mills-studios-recovery-community"
+    }
+   ],
+   "open": {
+    "what": "The district lists 20 buildings as open and an exhibit at Cotton Mill Studios from December 28, 2026.",
+    "date": "2026-12-27",
+    "url": "https://www.riverartsdistrict.com/buildings/"
+   },
+   "sources": [
+    "https://www.riverartsdistrict.com/",
+    "https://www.riverartsdistrict.com/buildings/",
+    "https://www.riverartsdistrict.com/faqs/",
+    "https://www.riverartsdistrict.com/overview/",
+    "https://www.romanticasheville.com/river_arts.htm",
+    "https://www.blueridgeheritage.com/destinations/pink-dog-creative",
+    "https://www.stclaireart.com/",
+    "https://localcloth.org/visit/",
+    "https://www.guajiroasheville.com/",
+    "https://www.exploreasheville.com/asheville/listing/arts/rad-rendezvous",
+    "https://www.exploreasheville.com/article/how-to-spend-day-ashevilles-river-arts-district",
+    "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+    "https://wnctimes.com/article/river-arts-district-claims-top-spot-in-usa-today-ranking",
+    "https://wnctimes.com/article/the-river-arts-district-rises-a-dual-comeback-asheville",
+    "https://wlos.com/news/local/helene-asheville-businesses-river-arts-district-mayor-esther-manheimer-fema-north-carolina-western-nc-wnc-cotton-mills-studios-recovery-community"
+   ],
+   "unsure": [
+    "Second Saturday dates for 2027 are not on the pages that could be opened. The last listing seen was August 8, 2026, 10 am to 5 pm, with an outdoor market on Roberts Street.",
+    "RAD Rendezvous hours: a search excerpt from AVLtoday says daily 9 am to 5 pm, not confirmed on its own page.",
+    "RAD Rendezvous artist count: the district says 40 plus 2 shops, Explore Asheville says 37. The entry says about 40.",
+    "Pink Dog Creative: the district page says 30 artists, Explore Asheville says more than 30 studios. The entry says about 30.",
+    "Guajiro: the district page still says it will join the Cotton Mill soon, its own site says it is open there now. The entry follows its own site.",
+    "A free trolley is mentioned on some older pages. The ArtsAVL page for it is gone, so the entry does not promise one."
+   ]
+  },
+  {
+   "id": "north-carolina-glass-center",
+   "name": "North Carolina Glass Center",
+   "kind": "Make your own glass, 30 minutes",
+   "area": "River Arts District, Asheville",
+   "hook": "Molten glass, a 2,000 degree furnace, and 30 minutes to make your own cup.",
+   "story": [
+    "You stand beside a furnace that runs above 2,000 degrees, pick 2 colors, and get 30 minutes with a glass artist. Reviewers say the artist does the harder part while you handle the tools and help shape the glass. You decide what it becomes: a paperweight, an ornament, a pumpkin or a cup. 2 people from your group can watch free from the viewing area. Then comes the wait. The glass has to cool slowly, so nobody takes anything home until tomorrow.",
+    "The nonprofit behind it has taught in the River Arts District since 2015. In March 2025 it lit a second hot shop in downtown Black Mountain, at 112 East State Street, in a 1936 building with river rock walls that housed the Rug & Jug Shop for 50 years. The 2 furnaces there hold 400 pounds of melted glass each, and the silica in it comes from Spruce Pine, NC. From Swannanoa, Black Mountain is the shorter drive. Phone that studio first."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Hot Shop, 30 minutes",
+     "why": "$112. A paperweight, ornament, pumpkin or cup from the big furnace. Ages 13 and up, with an adult until 16."
+    },
+    {
+     "name": "Flame Shop, 30 minutes",
+     "why": "$70. Melt a marble, mushroom, pendant or icicle over a torch. Ages 11 and up."
+    },
+    {
+     "name": "Monday group demo",
+     "why": "$150 for up to 12 people. The artist blows glass and you watch. Email the center to book it."
+    }
+   ],
+   "tip": "Book it for your first or second day. Hot Shop pieces are ready the next day after 3 pm, and fused glass takes 2 to 3 days. If you leave town first, you pay for shipping.",
+   "best_for": [
+    "Hands-on",
+    "Teens",
+    "Rainy day",
+    "Celebration"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "The Hot Shop takes 1 person per slot, or 2 at once on weekends. Book slots in a row and watch each other. Up to 12 can share the Monday demo."
+   },
+   "facts": {
+    "price": "Hot Shop $112 and Flame Shop $70 per person. Monday group demo $150 in total. Shipping costs extra.",
+    "hours": "Wednesday to Monday, 10 am to 5 pm. Closed Tuesday. Hot Shop days change. Check the class page.",
+    "booking": "Reserve on the class page, by phone or in person. The Black Mountain studio is at (828) 357-8048.",
+    "limits": "Hot Shop from age 13, Flame Shop from 11, glass fusing from 8. Ages 13 to 15 bring an adult.",
+    "time_needed": "30 minutes per person, and a second trip the next day to collect it."
+   },
+   "address": "140 Roberts Street, Asheville, NC 28801",
+   "phone": "(828) 505-3552",
+   "url": "https://www.ncglasscenter.org/",
+   "book": {
+    "label": "Book a glass class",
+    "url": "https://www.ncglasscenter.org/classes"
+   },
+   "parking": {
+    "name": "130 Roberts Street lot, Saturday and Sunday only",
+    "text": "On weekends use the free Pine Gate Renewables lot at Haywood and Roberts, a few steps from the door. From Monday to Friday that lot is off limits to visitors. Park free on Roberts Street instead. Street spaces fill fast on weekends. There are ramps into the building, but no marked accessible spaces.",
+    "address": "130 Roberts Street, Asheville, NC 28801",
+    "near": "North Carolina Glass Center"
+   },
+   "proof": [
+    {
+     "text": "4.9 out of 5 from 309 reviews on Tripadvisor, seen December 2026",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g60742-d3954787-Reviews-North_Carolina_Glass_Center-Asheville_North_Carolina.html"
+    },
+    {
+     "text": "Opened a second hot shop in Black Mountain, The Valley Echo, March 2025",
+     "url": "https://www.thevalleyecho.com/all-news/nc-glass-center-fires-up-new-black-mountain-location"
+    },
+    {
+     "text": "In Explore Asheville's holiday guide, updated December 2026",
+     "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+    }
+   ],
+   "open": {
+    "what": "Flame Shop sessions are posted for January 20, 2027, and a guide updated December 4, 2026 sends people here.",
+    "date": "2026-12-04",
+    "url": "https://www.riverartsdistrict.com/event/flame-shop-30-minute-make-your-own/2027-01-20"
+   },
+   "sources": [
+    "https://www.ncglasscenter.org/",
+    "https://www.ncglasscenter.org/faqs",
+    "https://www.ncglasscenter.org/classes",
+    "https://www.riverartsdistrict.com/event/hot-shop-30-minute-make-your-own/2027-11-19/",
+    "https://www.riverartsdistrict.com/event/flame-shop-30-minute-make-your-own/2027-01-20",
+    "https://www.thevalleyecho.com/all-news/nc-glass-center-fires-up-new-black-mountain-location",
+    "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+    "https://www.tripadvisor.com/Attraction_Review-g60742-d3954787-Reviews-North_Carolina_Glass_Center-Asheville_North_Carolina.html"
+   ],
+   "unsure": [
+    "Hours conflict. The center's own pages say Wednesday to Monday 10 am to 5 pm and closed Tuesday, and its contact page adds 10 am to 6 pm on Friday and Saturday. The district building page says daily 10 am to 6 pm and Explore Asheville says 7 days a week. The entry follows the center.",
+    "The class list loads by script and could not be read. Phone (828) 505-3552 for Hot Shop days in Asheville and (828) 357-8048 for Black Mountain.",
+    "Whether more than 2 people can be scheduled at once for a group of 8 to 19 is a phone question."
+   ]
+  },
+  {
+   "id": "jack-of-the-wood",
+   "name": "Jack of the Wood",
+   "kind": "Pub with traditional music jams",
+   "area": "Downtown Asheville",
+   "hook": "Fiddles and banjos in a circle, pints in hand, and no ticket to buy.",
+   "story": [
+    "Hardly anybody takes a solo on a Wednesday. Old-time music works that way: from 5 to 10 pm the players sit in the round, fiddles and banjos on the same tune at the same time, while you work on a pint next to them. Rolling Stone's word for the night is \"participatory.\" On Thursday the solos arrive. Drew Matulich hosts bluegrass from 7 pm, and after 9:30 it turns into an open jam. On Saturday from 4 to 6 pm the room belongs to Nobody's Darling, a string band of 5 women.",
+    "Joe Eckert met Joan in the Philadelphia pub where she worked. In 1997 they opened one of their own, underneath Laughing Seed, their vegetarian restaurant, and their daughter Annabel now runs both. That explains the cheesesteak, which comes on an Amoroso roll. The lamb in the shepherd's pie cooks for 8 hours. A little brewery started in the back, where the dart boards hang now, then moved out and made its name as Green Man. Sunday opens with a bluegrass brunch at noon and turns Irish at 3."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Old-Time Jam, Wednesday",
+     "why": "5 to 10 pm. The early start makes it the one for families, and there is a kids menu."
+    },
+    {
+     "name": "Bluegrass Jam, Thursday",
+     "why": "7 to 9:30 pm with Drew Matulich, then an open jam. If somebody in the house packed a mandolin, this is the night."
+    },
+    {
+     "name": "Irish session, Sunday",
+     "why": "3 to 9 pm, straight after the bluegrass brunch. Order the shepherd's pie and let the afternoon go."
+    }
+   ],
+   "tip": "Arrive when the doors open, 4 pm on Wednesday and Thursday or noon on Sunday, and sit by the players. On a Tuesday, when this pub is closed, Pisgah Brewing in Black Mountain has a free bluegrass jam at 6 pm.",
+   "best_for": [
+    "Live music",
+    "Late night",
+    "Cheap eats",
+    "Winter"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Listings disagree about reservations. Call, ask for tables near the music, and come at opening time if you want to sit together."
+   },
+   "facts": {
+    "price": "No cover listed for the jams. Weekend headliners $10. Cheesesteak $17, fish and chips $22, shepherd's pie $23.",
+    "hours": "Wednesday 4 to 10 pm, Thursday 4 pm to midnight, Friday 3 pm to midnight, Saturday noon to midnight, Sunday noon to 9 pm. Closed Monday and Tuesday.",
+    "booking": "Walk in. Phone ahead for a big table.",
+    "kids": "Kids menu. Phone about late shows. 1 listing says 21 and up.",
+    "food": "Pub plates and burgers. Parties of 6 or more pay an automatic 20 percent service charge. A 3 percent kitchen fee comes off if you ask."
+   },
+   "address": "95 Patton Avenue, Asheville, NC 28801",
+   "phone": "(828) 252-5445",
+   "url": "https://jackofthewood.com/",
+   "book": {
+    "label": "See the jam calendar",
+    "url": "https://jackofthewood.com/events/"
+   },
+   "parking": {
+    "name": "Wall Street Garage, 45 Wall Street",
+    "text": "A city garage about 1 block away, open day and night. $2 an hour, $15 at most for the day, and free only if you leave within the first hour. Clearance is 7 feet 4 inches. On nights with a big event at the Harrah's arena you pay a flat $12 on the way in.",
+    "address": "45 Wall Street, Asheville, NC 28801",
+    "near": "Wall Street Garage"
+   },
+   "proof": [
+    {
+     "text": "Named in Rolling Stone's guide to Asheville music venues, 2019",
+     "url": "https://www.rollingstone.com/music/music-country/asheville-nc-music-venues-811152/"
+    },
+    {
+     "text": "In Explore Asheville's guide to weekly bluegrass jams, updated June 2026",
+     "url": "https://www.exploreasheville.com/article/pickin-and-grinnin-where-to-find-bluegrass-jams-asheville-nc"
+    },
+    {
+     "text": "4.3 out of 5 from 531 reviews on Tripadvisor, seen December 2026",
+     "url": "https://www.tripadvisor.com/Restaurant_Review-g60742-d2518422-Reviews-Jack_of_the_Wood-Asheville_North_Carolina.html"
+    }
+   ],
+   "open": {
+    "what": "Its own calendar lists the old-time jam on December 30, 2026 and dates through January 2027.",
+    "date": "2026-12-27",
+    "url": "https://jackofthewood.com/events/"
+   },
+   "sources": [
+    "https://jackofthewood.com/",
+    "https://jackofthewood.com/about/",
+    "https://jackofthewood.com/events/",
+    "https://jackofthewood.com/events/old-time-jam-4-2026-12-30/",
+    "https://jackofthewood.com/events/nobodys-darling-string-band-4-2027-01-02/",
+    "https://en.wikipedia.org/wiki/Old-time_music",
+    "https://pisgahbrewing.com/",
+    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
+    "https://www.exploreasheville.com/article/pickin-and-grinnin-where-to-find-bluegrass-jams-asheville-nc",
+    "https://www.rollingstone.com/music/music-country/asheville-nc-music-venues-811152/",
+    "https://www.tripadvisor.com/Restaurant_Review-g60742-d2518422-Reviews-Jack_of_the_Wood-Asheville_North_Carolina.html"
+   ],
+   "unsure": [
+    "Reservations: some listings say yes, others say first come. Phone (828) 252-5445.",
+    "Late-night age limit: 1 listing says 21 and up for shows, others call it good for kids.",
+    "The city is still repairing its downtown garages in stages, which can limit spaces. Its garage page, reviewed July 2, 2026, lists all 4 as open day and night.",
+    "The Irish session starts at 3 pm on the calendar and at 3:30 pm on another page of the same site. Headliners start at 8:30 pm on the calendar and 9 pm on the home page. The entry follows the calendar."
+   ]
+  },
+  {
+   "id": "white-horse-black-mountain",
+   "name": "White Horse Black Mountain",
+   "kind": "Nonprofit live music listening room",
+   "area": "Downtown Black Mountain",
+   "hook": "An old Chevrolet garage where you decide what the ticket costs.",
+   "story": [
+    "Each show has a suggested price, and then the policy says pay what you can. They mean it. Zach Hinkle, who runs the place, calls it free \"for those that need it.\" Children under 12 never pay. You sit at a small table under a high curved wood ceiling, in a room that seats 180 and is meant for listening. On January 21, 2027 it hears a cello play against a guitjo, an instrument that is half guitar and half banjo.",
+    "The name came before the building. Kim Hughes heard the words White Horse, Black Mountain while meditating. Then she and Bob Hinkle were shown an old Chevrolet shop, grease pits and all, and a crumpled poster of white horses was hanging inside the garage door. It is on the wall today. They opened in November 2008. In January 2026 the old ticket booth section collapsed during a renovation. Nobody was hurt, and the music was back in under 4 months. A patio, a deck and an outdoor stage are planned next."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Sit in on open mic",
+     "why": "Free, Wednesdays at 7 pm on January 13, January 27 and February 10, 2027. Names come out of a hat."
+    },
+    {
+     "name": "Carry in your dinner",
+     "why": "The bar pours beer and wine but serves only snacks. The venue tells you to bring takeout from nearby."
+    },
+    {
+     "name": "Catch Mo Grass",
+     "why": "Motown and Stax songs played on banjo, January 29, 2027, 7:30 pm. Buy early. Shows here do sell out."
+    }
+   ],
+   "tip": "Seats have no numbers. Doors open 1 hour before the music, and that is when your group should walk in. If a show sells out online, standing room goes on sale at the door about 15 minutes before the start.",
+   "best_for": [
+    "Live music",
+    "Whole house",
+    "Kids",
+    "Close to the house"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Put every ticket on 1 online order, get there when the doors open, and take tables side by side. A room of 180 absorbs 19 people."
+   },
+   "facts": {
+    "price": "Pay what you can, with a suggested price on each show. Children under 12 are free.",
+    "hours": "Show nights only. Most music starts at 7 or 7:30 pm. Check the events page for your dates.",
+    "booking": "Online, or at the door if seats are left. No refunds unless the show is canceled.",
+    "kids": "All ages are welcome at the shows.",
+    "food": "Snacks, beer and wine. Outside food is fine."
+   },
+   "address": "105 Montreat Road, Black Mountain, NC 28711",
+   "phone": "(828) 669-8305",
+   "url": "https://whitehorseblackmountain.org/",
+   "book": {
+    "label": "Get tickets",
+    "url": "https://whitehorseblackmountain.org/events/"
+   },
+   "parking": {
+    "name": "Spaces beside White Horse, 105 Montreat Road",
+    "text": "Try the spaces beside the building first. When they are gone, use the free town lots or the street, a short walk away. The Presbyterian church next door also lets concert guests use its lot, except during services.",
+    "address": "105 Montreat Road, Black Mountain, NC 28711",
+    "near": "White Horse Black Mountain"
+   },
+   "proof": [
+    {
+     "text": "Best of WNC award for its open mic, per its own 2026 listing",
+     "url": "https://www.exploreasheville.com/black-mountain/events/open-mic-best-wnc-award-winner"
+    },
+    {
+     "text": "In Explore Asheville's guide to summer music venues, July 2026",
+     "url": "https://www.exploreasheville.com/article/hellbender-highlights-new-asheville-music-venues-to-know-summer"
+    },
+    {
+     "text": "Reopened in spring 2026, under 4 months after part of it collapsed",
+     "url": "https://1059themountain.com/news/228822-white-horse-rebuilt-music-venue-gallops-back-to-black-mountain/"
+    }
+   ],
+   "open": {
+    "what": "Its own ticket page lists free open mics on January 13 and 27 and February 10, 2027.",
+    "date": "2026-12-27",
+    "url": "https://whitehorseblackmountain.org/product/"
+   },
+   "sources": [
+    "https://whitehorseblackmountain.org/",
+    "https://whitehorseblackmountain.org/our-history/",
+    "https://whitehorseblackmountain.org/product/",
+    "https://whitehorseblackmountain.org/product/open-mic-1-13/",
+    "https://www.exploreasheville.com/black-mountain/music/music-venues/white-horse-black-mountain",
+    "https://www.exploreasheville.com/black-mountain/events/mo-grass",
+    "https://www.exploreasheville.com/black-mountain/events/acoustic-eidolon",
+    "https://www.exploreasheville.com/article/hellbender-highlights-new-asheville-music-venues-to-know-summer",
+    "https://1059themountain.com/news/228822-white-horse-rebuilt-music-venue-gallops-back-to-black-mountain/"
+   ],
+   "unsure": [
+    "Phone: Explore Asheville's venue page and its 2027 event pages give (828) 669-8305, some older listings give (828) 669-0816. The venue's own pages show no number. The entry follows the current event pages.",
+    "Whether the patio, deck and outdoor stage are finished could not be confirmed.",
+    "Whether the box office will hold a block of seats for 19 is a phone question."
+   ]
+  },
+  {
+   "id": "the-orange-peel",
+   "name": "The Orange Peel",
+   "kind": "Standing-room rock club",
+   "area": "South Slope, Asheville",
+   "hook": "Dave Grohl got snowed in and played a surprise covers set here.",
+   "story": [
+    "Snow kept Dave Grohl in Asheville after the Christmas Jam one year, so this room got Led Zeppelin, Lynyrd Skynyrd and Nirvana songs from the man himself. It holds 1,050 people, most of them standing, and that is small for the names on the poster. Bob Dylan, Jack White, Lauryn Hill and the Beastie Boys have all played it. The Smashing Pumpkins stayed for 9 shows in 2007.",
+    "In 1950 this was a roller rink called Skateland. Then it was a string of soul clubs named after colors, and The Orange Peel was the famous one, with The Commodores on a carpeted stage. The rock club took the old name back. When your feet give out, go downstairs to PULP, a bourbon bar that shows the concert live on a screen. In July 2026 the same team opened Hellbender, an outdoor stage on a bend of the Swannanoa River."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "The main floor",
+     "why": "Standing room for most shows. The 30 to 50 stools around the edge go to whoever gets there first."
+    },
+    {
+     "name": "PULP, the bar downstairs",
+     "why": "Bourbon, lounge chairs and the show on a live feed. Ages 21 and up."
+    },
+    {
+     "name": "Hellbender, the riverside stage",
+     "why": "155 Thompson Street. The 2027 shows run from April 15 into October, all ages, and finish by 10 pm."
+    }
+   ],
+   "tip": "Want to sit? Buy your ticket, then call the box office and add a reserved side seat for $15. Bring a driver's license or passport too. The bar cannot serve you on an out-of-state ID card.",
+   "best_for": [
+    "Live music",
+    "Late night",
+    "Whole house"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Buy all the tickets in 1 order and stand together. Read the age line on the listing. Most shows are 18 and up."
+   },
+   "facts": {
+    "price": "Set by each show. Reserved side seats add $15 at most standing shows.",
+    "hours": "Show nights only, usually doors at 7 pm and music at 8 pm. Check the calendar.",
+    "booking": "Buy at theorangepeel.net or Etix, or by phone at 1-800-514-3849. No holds, and no refunds unless a show is canceled.",
+    "limits": "18 and up unless the listing says all ages. Under 18 with a parent is often fine, but email the club first. No children under 2.",
+    "kids": "Kid Hop Hooray, a morning DJ party for children, is listed for January 16 and February 6, 2027, 10 am to 1 pm."
+   },
+   "address": "101 Biltmore Avenue, Asheville, NC 28801",
+   "phone": "(828) 398-1837",
+   "url": "https://theorangepeel.net/",
+   "book": {
+    "label": "Get tickets",
+    "url": "https://theorangepeel.net/events/"
+   },
+   "parking": {
+    "name": "Biltmore Avenue Garage, 61 South Lexington Avenue",
+    "text": "The club has no lot, and the neighbors tow. Use this city garage 1 block north: 351 spaces, 7 feet of clearance, $2 an hour and $15 at most, or a flat $10 on some event nights. Street meters are free after 6 pm. For Hellbender, park free at Asheville Mall by the old JCPenney and ride the shuttle.",
+    "address": "61 South Lexington Avenue, Asheville, NC 28801",
+    "near": "Biltmore Avenue Garage"
+   },
+   "proof": [
+    {
+     "text": "Rolling Stone named it a top 5 rock club in the country, 2008",
+     "url": "https://www.exploreasheville.com/article/ashevilles-most-iconic-music-venues"
+    },
+    {
+     "text": "Rolling Stone tells the Dave Grohl story in its Asheville guide, 2019",
+     "url": "https://www.rollingstone.com/music/music-country/asheville-nc-music-venues-811152/"
+    },
+    {
+     "text": "Opened its second stage, Hellbender, in July 2026",
+     "url": "https://www.exploreasheville.com/article/hellbender-highlights-new-asheville-music-venues-to-know-summer"
+    }
+   ],
+   "open": {
+    "what": "Its calendar lists Mountain Grass Unit on December 30, 2026 and 14 events in January 2027.",
+    "date": "2026-12-27",
+    "url": "https://theorangepeel.net/events/"
+   },
+   "sources": [
+    "https://theorangepeel.net/",
+    "https://theorangepeel.net/events/",
+    "https://theorangepeel.net/info/",
+    "https://theorangepeel.net/info/faqs/",
+    "https://theorangepeel.net/what-is-pulp/",
+    "https://hellbenderavl.com/",
+    "https://hellbenderavl.com/faq/",
+    "https://hellbenderavl.com/parking/",
+    "https://www.exploreasheville.com/article/ashevilles-most-iconic-music-venues",
+    "https://www.exploreasheville.com/article/hellbender-highlights-new-asheville-music-venues-to-know-summer",
+    "https://www.rollingstone.com/music/music-country/asheville-nc-music-venues-811152/",
+    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/"
+   ],
+   "unsure": [
+    "Capacity: the club's FAQ says 1,050, its history page says 1,100. The entry follows the FAQ.",
+    "Paid parking close to Hellbender will be announced in early spring 2027.",
+    "Which nights the city charges the flat $10 event rate at the Biltmore Avenue Garage is not posted in advance on the page that was read."
+   ]
+  },
+  {
+   "id": "black-mountain-college-museum",
+   "name": "Black Mountain College Museum + Arts Center",
+   "kind": "Museum of a rebel art school",
+   "area": "Downtown Asheville, with tours at Lake Eden",
+   "hook": "The FBI sent men in trench coats. The students put out cigarettes with bare feet.",
+   "story": [
+    "The FBI agents always wore trench coats, painter Dorothea Rockburne remembers, so the students put on a show for them: no shoes in midwinter, cigarette butts crunched out underfoot. Their 1956 file calls Black Mountain College \"a very unusual type of school,\" where a student might do nothing all day, then decide to paint in the middle of the night and go find a teacher. The first art teacher, Josef Albers, had arrived from Hitler's Germany without a word of English. Robert Rauschenberg, John Cage, Ruth Asawa and Buckminster Fuller followed him.",
+    "The college closed in 1957. Its museum on College Street runs changing shows, and you pay what you like at the door. The campus still stands at Lake Eden, 20 minutes east of Asheville, but it is private ground and a boys' summer camp now. Only a ticket gets you in. You see the dining hall, the lodges, frescoes from 1944 and the Studies Building, which students and teachers helped build. Go in spring 2027 for that one. Its restoration is due to start in the fall and run into 2029."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "Campus walk at Lake Eden",
+     "why": "$20, 10 am to noon on February 19, March 26, April 9 and May 21, 2027. Only 20 places each."
+    },
+    {
+     "name": "The museum downtown",
+     "why": "The next show, on photography and the American conscience, opens on January 29, 2027 with a free party from 5:30 to 8 pm."
+    },
+    {
+     "name": "ReHAPPENING",
+     "why": "May 8, 2027, 3 to 10 pm. Music, performance and installations spread over the old campus for a day, open to everyone."
+    }
+   ],
+   "tip": "Look at the exhibitions page on the day. The museum shuts between shows, and January 10 to 28, 2027 is one of those gaps. Campus tickets are not refunded and no private dates are added. Settle your trip, then buy.",
+   "best_for": [
+    "Couples",
+    "Rainy day",
+    "Spring"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "A campus walk holds 20 people, and 19 of you nearly fill it. Buy every ticket at once, early. Phone before you bring a big group to the museum."
+   },
+   "facts": {
+    "price": "Museum by donation. Campus walk $20, free for kids under 16.",
+    "hours": "Tuesday to Saturday, 11 am to 5 pm. Closed on federal holidays and between shows. Check the exhibitions page.",
+    "booking": "Campus walks are sold online and paid in advance. Directions come after you book.",
+    "season": "Campus walks run in spring and fall, never in summer while the camp is in session. Fall dates come out in summer.",
+    "time_needed": "2 hours for the campus walk.",
+    "wear": "Walking shoes. The campus paths are gravel, the ground is uneven, and the walk goes ahead in the rain."
+   },
+   "address": "120 College Street, Asheville, NC 28801",
+   "phone": "(828) 350-8484",
+   "url": "https://www.blackmountaincollege.org/",
+   "book": {
+    "label": "Buy campus walk tickets",
+    "url": "https://www.tickettailor.com/events/blackmountaincollegemuseumartscenter/963115"
+   },
+   "parking": {
+    "name": "College Street Parking Deck, 164 College Street",
+    "text": "A county deck on the museum's own street: 650 spaces, open 24 hours, $2 for the first hour, $1 an hour after that and $12 at most. On a Saturday, try the free city lot at 17 Marjorie Street before you pay. Directions to the campus arrive with your ticket.",
+    "address": "164 College Street, Asheville, NC 28801",
+    "near": "College Street Parking Deck"
+   },
+   "proof": [
+    {
+     "text": "World Monuments Fund put its Studies Building on a list of 10 irreplaceable American places, WUNC, July 2026",
+     "url": "https://www.wunc.org/2026-07-01/black-mountain-college-studies-building-receives-historic-designation-ahead-of-americas-250th"
+    },
+    {
+     "text": "The Windgate Foundation gave the museum a $5 million endowment, its own news, December 2026",
+     "url": "https://www.blackmountaincollege.org/news/the-experiment-continues/"
+    },
+    {
+     "text": "Subject of a New York Times magazine story in 2022, WUNC reports",
+     "url": "https://www.wunc.org/2026-07-01/black-mountain-college-studies-building-receives-historic-designation-ahead-of-americas-250th"
+    }
+   ],
+   "open": {
+    "what": "Its exhibitions page lists a show until January 9, 2027 and the next one from January 29.",
+    "date": "2026-12-27",
+    "url": "https://www.blackmountaincollege.org/exhibitions/"
+   },
+   "sources": [
+    "https://www.blackmountaincollege.org/",
+    "https://www.blackmountaincollege.org/exhibitions/",
+    "https://www.blackmountaincollege.org/imaginary-landscapes/",
+    "https://www.blackmountaincollege.org/events/",
+    "https://www.blackmountaincollege.org/events/black-mountain-collage-opening-photography-transgression/",
+    "https://www.blackmountaincollege.org/lake-eden-tours/",
+    "https://www.tickettailor.com/events/blackmountaincollegemuseumartscenter/963115",
+    "https://www.blackmountaincollege.org/rehappening/",
+    "https://www.blackmountaincollege.org/history/",
+    "https://www.blackmountaincollege.org/fbi-investigations-bmc/",
+    "https://www.blackmountaincollege.org/news/the-experiment-continues/",
+    "https://www.wunc.org/2026-07-01/black-mountain-college-studies-building-receives-historic-designation-ahead-of-americas-250th",
+    "https://www.exploreasheville.com/plan-your-trip/parking-information",
+    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/"
+   ],
+   "unsure": [
+    "The museum's visit page sits behind a bot check and was not read. Phone (828) 350-8484 about a group of 8 to 19 at the museum.",
+    "Free campus tickets: the tour page says 16 and under, the ticket page says under 16. The entry uses the stricter one.",
+    "Ticket prices for ReHAPPENING 2027 were not on the page.",
+    "The restoration dates for the Studies Building are the plan of the foundation behind it, reported in July 2026, and may move."
+   ]
+  },
+  {
+   "id": "asheville-art-museum",
+   "name": "Asheville Art Museum",
+   "kind": "American art with a rooftop café",
+   "area": "Pack Square, downtown Asheville",
+   "hook": "A 2-ton glass ball at the door, and lunch on the roof with the mountains in view.",
+   "story": [
+    "Start at the top. The rooftop café makes a ham and Swiss panini with apple butter, and you can eat it outside on the Sculpture Terrace, facing the skyline and the mountains. Then work your way down. Until June 6, 2027 the big show is about Black Mountain College, with Ruth Asawa, Robert Rauschenberg, both de Koonings and Jacob Lawrence. Lawrence taught there in the summer of 1946. Jim Crow was law in North Carolina, and he and his wife, the painter Gwendolyn Knight, never once left the campus.",
+    "Artists started this museum in 1948. The building you walk into opened in November 2019, and on the third Thursday of each month it stays up late, with music, tours, something to make yourself and cocktails on the roof. Save 10 minutes for the woodturning show, on until March 21, 2027. Its pioneers went after timber that others ignored, such as spalted wood, which gets its patterns from a fungus."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "Value Studies",
+     "why": "The Black Mountain College show, with Anni and Josef Albers and a world map by Buckminster Fuller. On until June 6, 2027."
+    },
+    {
+     "name": "On the Lathe",
+     "why": "Wood turned into sculpture, including a vessel pieced together from white pine. On until March 21, 2027."
+    },
+    {
+     "name": "The Sculpture Terrace",
+     "why": "The roof, with city and mountain views. It takes a museum ticket to get up there. Plan art and lunch together."
+    }
+   ],
+   "tip": "10 or more adults pay $13 each instead of $20 if you book at least 2 weeks ahead. From Wednesday to Friday that price can include a guide. Request one on the form. Backpacks stay at the house. They are not allowed in.",
+   "best_for": [
+    "Rainy day",
+    "Couples",
+    "Big view"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "The café seats walk-in parties of up to 6, so eat in shifts. For 7 to 16 at one table, order boxed lunches, 4 weeks ahead to be safe."
+   },
+   "facts": {
+    "price": "Adults $20, age 65 and up $15, ages 6 to 17 and college students $10, under 6 free. Tax is extra.",
+    "hours": "Wednesday to Sunday, 11 am to 6 pm. Closed Monday and Tuesday. Check the site around holidays.",
+    "booking": "Buy online or walk in. Tickets are not refunded. Group visits start with a request form.",
+    "food": "Rooftop café during museum hours, for ticket holders only. Salads and paninis run $13 to $15.",
+    "kids": "Art PLAYce, a room for making things at any age, is open during museum hours.",
+    "season": "Live music comes with your ticket from noon to 2 pm on January 3 and 24, February 7, March 7, April 4 and May 2, 2027.",
+    "limits": "No backpacks and no bag over 11 by 15 inches. Pencils only in the galleries. No flash."
+   },
+   "address": "2 South Pack Square, Asheville, NC 28801",
+   "phone": "(828) 253-3227",
+   "url": "https://www.ashevilleart.org/",
+   "book": {
+    "label": "Get tickets",
+    "url": "https://www.ashevilleart.org/visit/ticket-options/"
+   },
+   "parking": {
+    "name": "Biltmore Avenue Garage, 61 South Lexington Avenue",
+    "text": "The museum has no parking of its own. This city garage is a few minutes south on foot: $2 an hour, $15 at most, 7 feet of clearance. On Saturday and Sunday the city lot at 17 Marjorie Street is closer, and free all day.",
+    "address": "61 South Lexington Avenue, Asheville, NC 28801",
+    "near": "Biltmore Avenue Garage"
+   },
+   "proof": [
+    {
+     "text": "Best of Asheville awards: gold for museum in 2025, silver for art gallery in 2026",
+     "url": "https://bestofavl.com/listings/things-to-do/?cat=428"
+    },
+    {
+     "text": "Its 2027 Black Mountain College show has National Endowment for the Arts support, the museum says",
+     "url": "https://www.ashevilleart.org/exhibitions/value-studies/"
+    },
+    {
+     "text": "Accredited by the American Alliance of Museums, per Explore Asheville, seen December 2026",
+     "url": "https://www.exploreasheville.com/asheville/listing/attractions/asheville-art-museum"
+    }
+   ],
+   "open": {
+    "what": "A new exhibition opened on December 18, 2026, and live music is listed for January 3 and 21, 2027.",
+    "date": "2026-12-27",
+    "url": "https://www.ashevilleart.org/live-music/"
+   },
+   "sources": [
+    "https://www.ashevilleart.org/",
+    "https://www.ashevilleart.org/visit/",
+    "https://www.ashevilleart.org/visit/ticket-options/",
+    "https://www.ashevilleart.org/cafe/",
+    "https://www.ashevilleart.org/exhibitions/",
+    "https://www.ashevilleart.org/exhibitions/value-studies/",
+    "https://www.ashevilleart.org/exhibitions/on-the-lathe/",
+    "https://www.ashevilleart.org/live-music/",
+    "https://www.ashevilleart.org/learn/adult-programs/adult-group-tours/",
+    "https://www.ashevilleart.org/learn/adult-programs/adults-self-guided/",
+    "https://www.blackmountaincollege.org/myths-and-legends-of-black-mountain-college-part-1/",
+    "https://www.romanticasheville.com/art_museum.htm",
+    "https://www.exploreasheville.com/asheville/listing/attractions/asheville-art-museum",
+    "https://bestofavl.com/listings/things-to-do/?cat=428",
+    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/"
+   ],
+   "unsure": [
+    "The museum's own pages disagree on group lunches. The café page says boxed lunches for 7 or more are due 2 weeks ahead, the visit and group pages say 4 weeks. The entry says 4.",
+    "The page for groups without a guide still asks parties over 10 to split into smaller groups, a rule from the pandemic. Ask at (828) 253-3227 if it still applies.",
+    "In 2026 Bank of America cardholders got in free on the first weekend of each month. The page does not say yet if that goes on in 2027."
+   ]
+  },
+  {
+   "id": "museum-of-the-cherokee-people",
+   "name": "Museum of the Cherokee People",
+   "kind": "Tribal museum on Cherokee land",
+   "area": "Cherokee, about 1 hour west of Asheville",
+   "hook": "One sign asks why the other signs say \"they\" when they mean \"we.\"",
+   "story": [
+    "The new signs in here argue with the old ones. Why do these labels talk about Cherokee people in the past tense? Why \"they\" and not \"we\"? The museum asks this about itself, out loud, while it plans a new building. Until that comes, you walk the 1998 exhibit, which is dark as a cave and opens with Cherokee oral history. The mannequins you pass were modeled on people from the community.",
+    "Cherokee territory once covered what is now 8 states. After the forced removal of the 1830s, the Eastern Band worked for years to buy some of it back, including the mother town where they say they began. The museum, open since 1948, stands on that land and receives you as a guest in its home. Afterward, cross the street to Qualla Arts and Crafts Mutual, a co-op of about 300 Cherokee artists. The baskets are the thing to see, woven from river cane, white oak or honeysuckle vine."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "The main galleries",
+     "why": "About an hour on your own. Read the old labels, then look for the new signs that question them."
+    },
+    {
+     "name": "Mud Dauber pottery",
+     "why": "Pots by students of Eastern Band artist Tara McCoy, whose class exists to keep Cherokee clay work going."
+    },
+    {
+     "name": "Qualla Arts and Crafts Mutual",
+     "why": "645 Tsali Boulevard, across the street. A Cherokee co-op since 1946, with more than 3,000 handmade pieces on sale."
+    }
+   ],
+   "tip": "Come Monday to Saturday from January 16, 2027, when the museum and the co-op are both back from inventory. The last museum ticket sells at 4 pm. Winter weather closed it for a day in December 2026. On a snowy morning, read its events page before you drive.",
+   "best_for": [
+    "Half day",
+    "Teens",
+    "Rainy day"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Book through the group tour page 2 to 3 weeks ahead. 10 or more can have an enrolled member of the tribe as guide. 15 or more pay $13 each without one."
+   },
+   "facts": {
+    "price": "Adults $15, ages 6 to 12 $8, age 5 and under free.",
+    "hours": "Daily 9 am to 5 pm, last ticket 4 pm. Closed December 31, 2026 to January 8, 2027 and on major holidays. Check its events page for weather delays.",
+    "booking": "Tickets at the box office or online. Groups of 15 or more must book ahead.",
+    "time_needed": "About 1 hour inside, plus about 1 hour each way from Asheville.",
+    "kids": "Anyone under 16 stays with an adult.",
+    "food": "No food or drink inside. There are tables outside the entrance for your own sandwiches."
+   },
+   "address": "589 Tsali Boulevard, Cherokee, NC 28719",
+   "phone": "(828) 497-3481",
+   "url": "https://motcp.org/",
+   "book": {
+    "label": "Buy tickets",
+    "url": "https://motcp.org/visit/tickets/"
+   },
+   "parking": {
+    "name": "Museum lot, 589 Tsali Boulevard",
+    "text": "Use the museum's own lot by the entrance. When it is full, there is another across the street, behind Qualla Arts and Crafts Mutual and the post office. From Asheville it is about 50 miles: I-40 west to exit 27, then US 19 and US 441. Skip the Blue Ridge Parkway in winter, when long parts of it close.",
+    "address": "589 Tsali Boulevard, Cherokee, NC 28719",
+    "near": "Museum of the Cherokee People"
+   },
+   "proof": [
+    {
+     "text": "Guardians of Culture and Lifeways International Award, from the tribal museums association, 2022",
+     "url": "https://motcp.org/about/press-room/"
+    },
+    {
+     "text": "Smoky Mountain News on its 2026 show: \"reckons brilliantly with America 250\"",
+     "url": "https://motcp.org/exhibitions-events/changing-exhibitions/"
+    },
+    {
+     "text": "A USA TODAY top 10 Native American experience, its press page says, seen December 2026",
+     "url": "https://motcp.org/about/press-room/"
+    }
+   ],
+   "open": {
+    "what": "A museum notice from November 2026 gives daily hours of 9 am to 5 pm and the January inventory dates.",
+    "date": "2026-11-19",
+    "url": "https://motcp.org/2026/11/19/the-holidays-are-coming-to-cherokee-north-carolina/"
+   },
+   "sources": [
+    "https://motcp.org/visit/",
+    "https://motcp.org/visit/location-hours/",
+    "https://motcp.org/visit/tickets/",
+    "https://motcp.org/visit/visitor-guidelines/",
+    "https://motcp.org/exhibitions-events/main-gallery/",
+    "https://motcp.org/exhibitions-events/changing-exhibitions/",
+    "https://motcp.org/events/",
+    "https://motcp.org/about/about-the-museum/",
+    "https://motcp.org/about/faq/",
+    "https://motcp.org/about/press-room/",
+    "https://motcp.org/learn/adult-group-tours/",
+    "https://motcp.org/2026/11/19/the-holidays-are-coming-to-cherokee-north-carolina/",
+    "https://quallaartsandcrafts.org/",
+    "https://quallaartsandcrafts.org/contact/",
+    "https://www.smliv.com/blog/cherokee-museum-announces-key-2026-exhibit-events/",
+    "https://www.romanticasheville.com/cherokee.htm"
+   ],
+   "unsure": [
+    "The regular hours page leaves out the January 2 to 8, 2027 inventory closure that the museum's November 2026 notice announces. The entry follows the notice.",
+    "The price of a guided group tour is not posted. Phone (828) 497-3481.",
+    "No page read today says if parking costs anything.",
+    "The show Unrelenting ends on December 30, 2026. What follows it was not posted yet.",
+    "Qualla Arts and Crafts Mutual, (828) 497-3103, is closed on Sundays from January to March and every day from December 30 to January 15."
+   ]
+  },
+  {
+   "id": "folk-art-center",
+   "name": "Folk Art Center",
+   "kind": "Mountain craft shop and galleries",
+   "area": "Blue Ridge Parkway, east Asheville",
+   "hook": "America's oldest craft shop, plus a world championship for a toy called the whimmy diddle.",
+   "story": [
+    "A whimmy diddle is 2 sticks of rhododendron. Rub 1 along the notches of the other and a propeller on the end spins, right for gee, left for haw. The world title is decided here at Heritage Weekend, which fell in September in 2026. Contestants race the clock, switch hands and sometimes have to do it behind their backs. Winners go home with a trophy, a T-shirt and a Moon Pie. You can sign up on the day, and children get their own division.",
+    "The rest of the year belongs to the shop. Allanstand has sold mountain crafts since 1895, and the makers behind it are a guild of more than 800 people in 9 states, picked by jury. Expect dulcimers, quilts, handmade brooms and wood carvings. Upstairs, about 250 pieces from the guild's own collection go back as far as the 1850s. From March to December somebody is at work in the lobby every day, and you can walk up and ask how it is done."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Shop at Allanstand",
+     "why": "A dulcimer, a quilt, a broom or a piece of pottery, all made by guild members. That is your souvenir shopping done."
+    },
+    {
+     "name": "Climb to the galleries",
+     "why": "The guild's collection, plus 2 more galleries with new artists through the year. No ticket for any of it."
+    },
+    {
+     "name": "Find the 2 bears",
+     "why": "50 Years of Making, January 30 to May 12, 2027. One bear is hooked from wool, the other hides behind a tree."
+    }
+   ],
+   "tip": "To catch somebody at a loom or a workbench, come between March and December, 10 am to 4 pm. In January and February the shop and galleries are open, but daily demonstrations are not promised. The second Saturday in April brings blacksmiths, knife makers and glass blowers.",
+   "best_for": [
+    "Free",
+    "Whole house",
+    "Close to the house",
+    "Quick stop"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "No tickets and no booking. The shop is downstairs, the galleries are upstairs, and 19 people can scatter without anybody waiting."
+   },
+   "facts": {
+    "price": "Free to enter and free to park. The Blue Ridge Parkway has no entrance fee.",
+    "hours": "Daily 10 am to 5 pm. Closed Thanksgiving, Christmas and New Year's Day. Check the guild's website before a winter visit.",
+    "season": "Open all year. Daily craft demonstrations run from March to December.",
+    "winter": "The Parkway north of the center shuts for ice and snow. The short stretch up from US 70 has no gate.",
+    "food": "None inside. There is grass outside for a picnic."
+   },
+   "address": "Blue Ridge Parkway, Milepost 382, Asheville, NC 28805",
+   "phone": "(828) 298-7928",
+   "url": "https://southernhighlandguild.org/",
+   "book": null,
+   "parking": {
+    "name": "Folk Art Center lot, Blue Ridge Parkway milepost 382",
+    "text": "Free, at the center, and shared with hikers on the Mountains-to-Sea Trail. Get onto the Parkway from US 70 (Tunnel Road) and drive less than a mile north. In winter the side toward Craggy Gardens and Mount Mitchell closes for ice and snow. Do not try to come down that way.",
+    "address": null,
+    "near": "Folk Art Center"
+   },
+   "proof": [
+    {
+     "text": "National Park Service gave the guild a new 10-year contract to run it, February 2026",
+     "url": "https://www.nps.gov/blri/learn/news/national-park-service-selects-the-southern-highland-craft-guild-to-operate-visitor-services-at-the-folk-art-center.htm"
+    },
+    {
+     "text": "The Park Service calls Allanstand the oldest craft shop in America, 2026",
+     "url": "https://www.nps.gov/blri/learn/news/national-park-service-selects-the-southern-highland-craft-guild-to-operate-visitor-services-at-the-folk-art-center.htm"
+    },
+    {
+     "text": "The Parkway's most popular stop, 250,000 visitors a year, says Romantic Asheville, seen December 2026",
+     "url": "https://www.romanticasheville.com/folk_art.htm"
+    }
+   ],
+   "open": {
+    "what": "A WLOS feature from December 25, 2026 sends people to its shop, galleries and demonstrations.",
+    "date": "2026-12-25",
+    "url": "https://wlos.com/features/open-road/the-ingles-open-road-discover-handcrafted-holiday-treasures-in-asheville"
+   },
+   "sources": [
+    "https://www.nps.gov/blri/planyourvisit/folk-art-center.htm",
+    "https://www.nps.gov/blri/learn/news/national-park-service-selects-the-southern-highland-craft-guild-to-operate-visitor-services-at-the-folk-art-center.htm",
+    "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+    "https://www.nps.gov/blri/planyourvisit/fees.htm",
+    "https://www.blueridgeheritage.com/destinations/folk-art-center/",
+    "https://www.romanticasheville.com/folk_art.htm",
+    "https://www.romanticasheville.com/folk_art_heritage_weekend.htm",
+    "https://www.romanticasheville.com/listing/events/heritage-weekend-folk-art-center.htm",
+    "https://www.romanticasheville.com/listing/events/50-years-making-fiber-exhibit-folk-art-center.htm",
+    "https://www.romanticasheville.com/listing/events/glass-metal-day-folk-art-center.htm",
+    "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+    "https://wlos.com/features/open-road/the-ingles-open-road-discover-handcrafted-holiday-treasures-in-asheville"
+   ],
+   "unsure": [
+    "The guild's own website refuses automated visits and was not read, so hours come from the Blue Ridge National Heritage Area and Romantic Asheville. Phone (828) 298-7928 to confirm January and February hours and any winter demonstrations.",
+    "2027 dates for Heritage Weekend and the whimmy diddle contest are not announced. In 2026 the weekend ended on September 20.",
+    "How early the lot fills on fall weekends is not on any page read today."
+   ]
+  },
+  {
+   "id": "moogseum",
+   "name": "Moogseum",
+   "kind": "Hands-on synthesizer museum",
+   "area": "Downtown Asheville",
+   "hook": "Wave your hands in the air and an instrument sings. You never touch it.",
+   "story": [
+    "Move 1 hand toward an antenna and the note slides. Move the other and the sound swells or fades. The thing is called a theremin, nobody lays a finger on it, and here you get a turn. Next come the synthesizers. The Beatles used a Moog on several songs of Abbey Road, and nearly all of Donna Summer's \"I Feel Love\" came out of one. Here they are set out for all skill levels, so the uncle who swears he is not musical has no excuse.",
+    "Bob Moog was 14 when he built his first theremin, in the basement workshop he shared with his father. In 1964, with the musician Herb Deutsch, he came up with the synthesizer that carries his name. He spent his last 25 years in Asheville. His daughter Michelle runs the foundation that opened this place in 2019, and hers is the voice on the audio tour. You see his workbench rebuilt, then stand inside a dome made like a circuit board while electricity turns into sound around you."
+   ],
+   "picks_label": "Play this",
+   "picks": [
+    {
+     "name": "The theremins",
+     "why": "1 hand for the note, 1 for the volume. The exhibit teaches you how, with oscilloscopes to show the sound wave."
+    },
+    {
+     "name": "The synthesizers",
+     "why": "Several to play, Moogs among them. Send in the teenager who makes beats on a laptop first."
+    },
+    {
+     "name": "Patching Sound",
+     "why": "Connect 1 module to the next and build a noise from nothing. A real modular with 1960s prototype parts is on show too."
+    }
+   ],
+   "tip": "Buy timed tickets online if there are more than a few of you. Walk-ins wait when the rooms are full. Your slot is held for 15 minutes. No photos inside the exhibits. Take the group shot on the Minimoog sofa in the store.",
+   "best_for": [
+    "Teens",
+    "Kids",
+    "Hands-on",
+    "Rainy day"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Fill in the private group form on its website or call (828) 258-1262. Groups get a discount. The date is held with a deposit of at least 20 percent."
+   },
+   "facts": {
+    "price": "$11.75 each. Ages 7 and under are free but still need a ticket. The audio tour is an add-on.",
+    "hours": "Daily 11 am to 5 pm, except major holidays. Check the site in a holiday week.",
+    "booking": "Timed tickets online, or walk in if there is room. No refunds. 1 free change up to 72 hours ahead.",
+    "time_needed": "About 45 minutes.",
+    "kids": "Ages 15 and under come with an adult.",
+    "food": "No food or drink inside.",
+    "limits": "No photos or video in the exhibits, and no place to store a stroller."
+   },
+   "address": "56 Broadway Street, Asheville, NC 28801",
+   "phone": "(828) 258-1262",
+   "url": "https://moogseum.org/",
+   "book": {
+    "label": "Buy timed tickets",
+    "url": "https://ci.ovationtix.com/35409/production/1081649"
+   },
+   "parking": {
+    "name": "Harrah's Cherokee Center Garage, 68 Rankin Avenue",
+    "text": "The museum calls this the closest parking, under its old name, the Civic Center. $2 an hour, $15 at most, or a flat $12 when the arena has an event. The ceiling is only 6 feet 5 inches. With a taller van, use the Rankin Avenue Garage at 12 Rankin Avenue, which clears 7 feet 4 inches.",
+    "address": "68 Rankin Avenue, Asheville, NC 28801",
+    "near": "Harrah's Cherokee Center"
+   },
+   "proof": [
+    {
+     "text": "Showed 5 decades of Minimoogs side by side in a special exhibit, November 2026",
+     "url": "https://www.exploreasheville.com/asheville/events/minimoog-through-ages"
+    },
+    {
+     "text": "Written up by Billboard, The Verge and Fast Company, its press page shows, seen December 2026",
+     "url": "https://moogseum.org/news-press"
+    },
+    {
+     "text": "Took part in Google Arts and Culture's electronic music exhibition, its own news, 2021",
+     "url": "https://moogseum.org/latest-news/moogseum-announces-exhibits-as-part-of-google-arts-and-culture-exhibition"
+    }
+   ],
+   "open": {
+    "what": "Its visit page lists daily hours of 11 am to 5 pm, and it held a special exhibit in November 2026.",
+    "date": "2026-12-27",
+    "url": "https://moogseum.org/visit"
+   },
+   "sources": [
+    "https://moogseum.org/visit",
+    "https://moogseum.org/about",
+    "https://moogseum.org/moogseum-in-asheville-faq",
+    "https://moogseum.org/visit/field-trips-private-groups",
+    "https://moogseum.org/news-press",
+    "https://www.exploreasheville.com/asheville/listing/attractions/moogseum",
+    "https://www.exploreasheville.com/asheville/events/minimoog-through-ages",
+    "https://moogfoundation.org/thereminist-extraordinaire-randy-george-performs-on-bob-moogs-birthday-as-part-of-moogmentum-in-place/",
+    "https://en.wikipedia.org/wiki/Theremin",
+    "https://en.wikipedia.org/wiki/Moog_synthesizer",
+    "https://en.wikipedia.org/wiki/Harrah%27s_Cherokee_Center",
+    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/"
+   ],
+   "unsure": [
+    "Group prices are not posted. Phone (828) 258-1262.",
+    "The museum calls the closest garage the Civic Center lot. That is the arena's old name, so the entry names the Harrah's Cherokee Center Garage from the city's list.",
+    "Which holidays it closes on is not listed.",
+    "The city is still repairing its downtown garages in stages, which can limit spaces. Its garage page, reviewed July 2, 2026, lists all 4 as open."
+   ]
+  }
+ ],
+ "bench": [
+  {
+   "name": "The Grey Eagle",
+   "area": "River Arts District, Asheville",
+   "why": "Music hall with its own taqueria inside. Nearly every show is all ages, and most are standing room, so wear good shoes.",
+   "url": "https://www.thegreyeagle.com/"
+  },
+  {
+   "name": "Basilica of Saint Lawrence",
+   "area": "Downtown Asheville",
+   "why": "A vast tile dome by Rafael Guastavino, whose crypt is inside. Reopened in October 2026 under new copper. Visiting hours run Monday to Thursday.",
+   "url": "https://www.romanticasheville.com/basilica.htm"
+  },
+  {
+   "name": "Grovewood Gallery",
+   "area": "North Asheville, beside the Omni Grove Park Inn",
+   "why": "2 floors of furniture, ceramics and jewelry by more than 350 American makers, in the old Biltmore Industries weaving shop. Free parking.",
+   "url": "https://www.grovewood.com/"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Where can you hear live bluegrass and old-time music near Asheville without buying a ticket?",
+   "a": "Jack of the Wood, a pub at 95 Patton Avenue in downtown Asheville, lists no cover for its weekly jams: old-time on Wednesdays from 5 to 10 pm, bluegrass on Thursdays from 7 pm, and a bluegrass brunch on Sundays at noon. On Tuesdays, when it is closed, Pisgah Brewing in Black Mountain has a free bluegrass jam at 6 pm. Big groups should call the pub at (828) 252-5445."
+  },
+  {
+   "q": "Can you blow your own glass near Black Mountain, and how old do kids have to be?",
+   "a": "Yes. The North Carolina Glass Center has studios in Asheville's River Arts District and at 112 East State Street in Black Mountain. A 30-minute Hot Shop session costs $112 per person from age 13, and a Flame Shop session costs $70 from age 11. Hot Shop pieces are ready the next day, so book early in your stay. Call (828) 357-8048 for the Black Mountain schedule."
+  },
+  {
+   "q": "Can you visit the old Black Mountain College campus at Lake Eden?",
+   "a": "Only with a ticket, because the land is a private boys' camp now. Black Mountain College Museum + Arts Center sells 2-hour campus walks for $20 on February 19, March 26, April 9 and May 21, 2027, with 20 places each. Another way in is ReHAPPENING, a day of art and music on the campus, on May 8, 2027 from 3 to 10 pm."
+  },
+  {
+   "q": "What can a group of 15 do indoors around Asheville on a rainy winter day?",
+   "a": "The Folk Art Center in east Asheville is free, opens daily from 10 am to 5 pm and needs no booking. Asheville Art Museum charges $13 each for 10 or more adults who book 2 weeks ahead, and it closes on Mondays and Tuesdays. At the Moogseum, $11.75 lets you play theremins and synthesizers. On show nights, White Horse Black Mountain lets you pay what you can."
+  }
+ ]
+}

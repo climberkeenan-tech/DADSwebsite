@@ -1,0 +1,994 @@
+{
+ "slug": "casual-family-dining",
+ "intro": "Everybody in the kitchen is hungry and nobody agrees. Pick from 10 places with no dress code: okra fries from a James Beard winner, curry in a loaf of bread, a hot dog cut into a spiral. Some seat all 19 of you. One has 7 seats and arepas worth eating on the hood of the car. Each entry tells you where to park.",
+ "places": [
+  {
+   "id": "chai-pani",
+   "name": "Chai Pani",
+   "kind": "Indian street food",
+   "area": "South Slope, Asheville",
+   "hook": "James Beard judges picked 1 restaurant in the whole country in 2022. It has a kids menu.",
+   "story": [
+    "Put the okra fries in front of whoever says they hate okra. They come cut as thin as matchsticks, with a lime to squeeze over the pile. Behind them come crispy kale pakoras under yogurt and tamarind, and grilled paneer that arrives sizzling like fajitas. Look up while you chew. Tigers dance on turquoise walls, and strings of marigolds hang over the booths. Send a scout upstairs, to the Bollywood bar.",
+    "Chai pani means tea and water, which is Indian slang for a quick snack. Meherwan and Molly Irani took it as a name in 2009. The James Beard award for Outstanding Restaurant came in 2022, and the line ran down the street from a tiny room with 1 bathroom. Since 2024 there have been 120 seats, in a 1920s brick building that was once the skating rink for Asheville's Black community, and the kitchen is 3 times the old size. Weekends still mean a wait."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Matchstick okra fries",
+     "why": "Julienned okra, salt and a lime wedge, $11.99. Reviewers call them addictive. Start with 2 orders."
+    },
+    {
+     "name": "Kale pakora chaat",
+     "why": "Fritters under sweet yogurt, tamarind and green chutney, with pomegranate and melon seeds on top, $13.99."
+    },
+    {
+     "name": "A thali",
+     "why": "1 steel platter, 8 small things: daal, chana masala, raita, slaw, rice, papadum, chapati and a gulab jamun."
+    }
+   ],
+   "tip": "Put your name on the list at 11 am or 5 pm, when lunch and dinner start. The Infatuation warns of waits up to an hour at peak times. If you hit one, the faster sister restaurant Botiwalla downtown sells chicken tikka rolls and lamb burgers.",
+   "best_for": [
+    "Kids",
+    "Teens",
+    "Rainy day",
+    "First night"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "The waitlist takes groups of up to 12. Bigger ones may sit at tables nearby. Or rent the mezzanine, up to 34 people, for a weekday lunch or Monday to Thursday dinner."
+   },
+   "facts": {
+    "price": "Okra fries $11.99, kale pakora chaat $13.99. The full menu with prices is on its website.",
+    "hours": "Every day. Lunch 11 am to 3 pm, dinner 5 to 9 pm, until 9:30 pm on Friday and Saturday. It closes in between.",
+    "booking": "No reservations. A host puts you on the waitlist at the door. Count the children when you give your number.",
+    "kids": "There is a kids menu. Cheese paratha and rice with daal have been on it, for children who skip the spice."
+   },
+   "address": "32 Banks Ave, Asheville, NC 28801",
+   "phone": "(828) 254-4003",
+   "url": "https://www.chaipani.com/asheville",
+   "book": {
+    "label": "Ask about the mezzanine",
+    "url": "https://chaipani.com/asheville-catering"
+   },
+   "parking": {
+    "name": "County lot at 52 Coxe Avenue",
+    "text": "Use the county lot at 52 Coxe Avenue, 87 spaces, $3 a visit at the solar pay machine, about 7 minutes on foot. Backup is the county deck at 11 Sears Alley, 664 spaces, $2 for the first hour, $12 a day at most. The restaurant says street parking is free but gets busy on nights and weekends.",
+    "address": "52 Coxe Ave, Asheville, NC 28801",
+    "near": "52 Coxe Avenue, Asheville"
+   },
+   "proof": [
+    {
+     "text": "James Beard Award for Outstanding Restaurant in the country, 2022",
+     "url": "https://wlos.com/news/local/chai-pani-asheville-james-beard-awards-2026-meherwan-molly-irani-finalists-outstanding-restaurateur"
+    },
+    {
+     "text": "Owners were James Beard finalists for Outstanding Restaurateur, 2026",
+     "url": "https://wlos.com/news/local/chai-pani-asheville-james-beard-awards-2026-meherwan-molly-irani-finalists-outstanding-restaurateur"
+    },
+    {
+     "text": "Leads The Infatuation's guide to Asheville's best restaurants, May 2026",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "text": "On Time Out's list of Asheville's best restaurants, September 2025",
+     "url": "https://www.timeout.com/usa/restaurants/best-restaurants-in-asheville"
+    }
+   ],
+   "open": {
+    "what": "Asheville's independent restaurant association lists its hours for December 24, 2026 through January 1, 2027.",
+    "date": "2026-12",
+    "url": "https://airasheville.org/2026-holiday-hours-at-air-member-restaurants/"
+   },
+   "sources": [
+    "https://www.chaipani.com/asheville",
+    "https://chaipani.com/faq",
+    "https://chaipani.com/asheville-menu",
+    "https://chaipani.com/asheville-catering",
+    "https://www.exploreasheville.com/meetings/article/restaurants-asheville-private-semi-private-dining",
+    "https://wlos.com/features/wnc-food-scene/chai-panis-new-location-asheville-sw-market-flour-native-nummies-indian-fry-bread-buxton-hall-barbecue",
+    "https://wlos.com/news/local/chai-pani-asheville-james-beard-awards-2026-meherwan-molly-irani-finalists-outstanding-restaurateur",
+    "https://www.islands.com/2087624/asheville-chai-pani-north-carolina-best-indian-food-authentic-affordable-restaurant-funky-neighborhood",
+    "https://theinfatuation.com/asheville/reviews/chai-pani-asheville",
+    "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina",
+    "https://www.timeout.com/usa/restaurants/best-restaurants-in-asheville",
+    "https://www.romanticasheville.com/south_slope.htm",
+    "https://www.exploreasheville.com/plan-your-trip/parking-information",
+    "https://airasheville.org/2026-holiday-hours-at-air-member-restaurants/",
+    "https://www.buncombenc.gov/673/Public-Parking",
+    "https://www.buncombenc.gov/DocumentCenter/View/7470/FY2027-Fee-Schedule"
+   ],
+   "unsure": [
+    "The restaurant's own site refuses automated visits, so menu, hours, FAQ and mezzanine facts come from search results of its pages, not from the pages themselves.",
+    "The mezzanine days are worded unclearly on the site (weekday lunches, Monday to Thursday dinners, Sunday unclear). Phone (828) 254-4003 for the days, the minimum spend and a weekend party.",
+    "The winter thali buffet ran until March 6, 2026. Nothing says it returns in January 2027.",
+    "The Infatuation still prints the old address, 22 Battery Park Ave. The restaurant itself, WLOS and Explore Asheville all say 32 Banks Ave.",
+    "The thali price could not be confirmed.",
+    "The kale pakora chaat is $13.99 on the menu page and $10.99 on a takeout page. The entry follows the menu page.",
+    "The Sears Alley deck: 2 county pages disagree on the price of the hours after the first, so the entry gives only the first hour and the daily maximum."
+   ]
+  },
+  {
+   "id": "good-hot-fish",
+   "name": "Good Hot Fish",
+   "kind": "Counter-service Southern fish fry",
+   "area": "South Slope, Asheville",
+   "hook": "A great-aunt used to yell this restaurant's name from a tent full of fried fish.",
+   "story": [
+    "A chalkboard on the sidewalk at Buxton and Collier is your clue. Climb 1 flight and a neon fish shows you the door. Inside hangs another fish, this one a disco ball, and 17 stools line 2 counters with old Jet magazine covers under the plexiglass. Then the catfish lands: half a pound of it in cornmeal crust, on squishy white bread with buttermilk tartar sauce. You eat it with both elbows on somebody's cover story.",
+    "Hattie Mae, chef Ashleigh Shanti's great-aunt, used to pitch a tent on a church lawn, fry whole fish, drop one in a brown paper bag, hold it up and yell, \"Come get your good hot fish.\" Shanti's own fish fries at Burial Beer often sold out before she opened this room in January 2024. The New York Times put it among the country's 50 best that year. Under glass at the register sits a 10-year-old regular's fan letter. It says the writer's cats \"would be like Gimie that fish.\""
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Good Hot Fish Sandwich",
+     "why": "8 ounces of fried North Carolina catfish with buttermilk tartar, $18. Add salt and vinegar pork rinds for $5."
+    },
+    {
+     "name": "Trout Bologna and Cheese",
+     "why": "Shanti's answer to the bologna sandwich at Asheville's Hot Dog King: smoked trout bologna, griddled, with American cheese, onion, Duke's and mustard, $19."
+    },
+    {
+     "name": "Sweet Potato Cabbage Pancake",
+     "why": "Her mother's breakfast pancake crossed with Japanese okonomiyaki, finished with honey hot sauce and furikake, $15."
+    }
+   ],
+   "tip": "Stools open up between 2 and 4 pm, says the Atlanta Journal-Constitution. The line out the door moves fast. The kitchen stops at 7 pm, 4 pm on Sunday. Think late lunch or early supper.",
+   "best_for": [
+    "Couples",
+    "Teens",
+    "Quick stop"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "17 stools and no reservations. Order ahead online and send 1 car to pick up for the house, or send 4 people at a time between breweries."
+   },
+   "facts": {
+    "price": "Sandwiches $18 to $19, fish nuggets $16, sides like baked mac, hushpuppies and twister fries $5.",
+    "hours": "Wednesday to Saturday 11 am to 7 pm, Sunday 11 am to 4 pm. Closed Monday and Tuesday.",
+    "booking": "No reservations and no phone. Order at the counter, or send a pickup order through its website. Questions go to goodhotfish@gmail.com.",
+    "food": "It fries in refined peanut oil. The gluten-free dredge shares the fryer, the blackened fish is gluten-free.",
+    "limits": "The room is 1 flight up. Guests who need help with access can ask the staff to bring them in through the Eulogy entrance on Buxton Avenue."
+   },
+   "address": "10 Buxton Ave, Asheville, NC 28801",
+   "phone": null,
+   "url": "https://www.goodhotfish.com/",
+   "book": {
+    "label": "Order online",
+    "url": "https://www.goodhotfish.com/online-ordering/"
+   },
+   "parking": {
+    "name": "County lot at 94 Coxe Ave, or 52 Coxe Ave on weekdays",
+    "text": "On Saturday and Sunday use the county lot at 94 Coxe Avenue, 22 spaces, $4 a visit, 5 minutes on foot. On weekdays it is closed to the public until 5 pm. Go a little farther up Coxe to number 52, 87 spaces, $3 a visit, 7 minutes on foot. Pay at the solar machine. Both allow 12 hours.",
+    "address": "94 Coxe Ave, Asheville, NC 28801",
+    "near": "94 Coxe Avenue, Asheville"
+   },
+   "proof": [
+    {
+     "text": "MICHELIN Guide American South, Recommended, 2025 and 2026",
+     "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
+    },
+    {
+     "text": "New York Times list of the 50 best restaurants in America, 2024",
+     "url": "https://en.wikipedia.org/wiki/Good_Hot_Fish"
+    },
+    {
+     "text": "In The Infatuation's guide to Asheville's best restaurants, May 2026",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    }
+   ],
+   "open": {
+    "what": "Named in the 2026 MICHELIN Guide American South selection, published October 22, 2026.",
+    "date": "2026-10-22",
+    "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+   },
+   "sources": [
+    "https://www.goodhotfish.com/",
+    "https://www.goodhotfish.com/location/good-hot-fish/",
+    "https://www.goodhotfish.com/menus/",
+    "https://www.goodhotfish.com/our-story/",
+    "https://www.goodhotfish.com/online-ordering/",
+    "https://www.ajc.com/food-and-dining/acclaimed-asheville-chef-ashleigh-shanti-delivers-on-her-promise-of-good-hot-fish/O3NDO3R63FHGXCBVVSHYUKK4KQ/",
+    "https://thelocalpalate.com/restaurants/good-hot-fish/",
+    "https://en.wikipedia.org/wiki/Good_Hot_Fish",
+    "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/",
+    "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south",
+    "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina",
+    "https://www.buncombenc.gov/673/Public-Parking",
+    "https://www.buncombenc.gov/DocumentCenter/View/7470/FY2027-Fee-Schedule"
+   ],
+   "unsure": [
+    "The hours come from its own hours page. The description of its ordering page still says Tuesday to Sunday, 11:30 am to 7 pm.",
+    "The ordering page loads, but a script draws the menu, so an order for 10 or more was not tested.",
+    "The New York Times list was confirmed through Wikipedia only, the Times page itself was not opened.",
+    "Explore Asheville's listing shows 40 Collier Ave. The restaurant itself says 10 Buxton Ave.",
+    "The seat count of 17 is from April 2024. The MICHELIN page also mentions counters outside."
+   ]
+  },
+  {
+   "id": "little-chango",
+   "name": "Little Chango",
+   "kind": "Arepas and Latin comfort food",
+   "area": "South Slope, Asheville",
+   "hook": "MICHELIN keeps honoring a 7-seat yellow box named after a loud, hungry bird.",
+   "story": [
+    "An arepa here is about the size of an English muffin, warm and soft, and it has to carry shredded flank steak, black bean mash, sweet plantains and queso fresco all at once. Lean over the plate. You order at the counter, take a card with a number, and claim a spot on the shaded patio with the dogs. The yellow brick building is hard to miss and very easy to fill.",
+    "Iris Rodriguez grew up in Puerto Rico and worked in a bank before she went to cooking school and spent 5 years at Cúrate, downtown Asheville's tapas house. In 2021 she and her husband Jose Busto took over this 600-square-foot building. The bird is the grackle, chango in Puerto Rico, and the house motto is \"Gregarious by nature, gluttonous by choice.\" MICHELIN gave them a Bib Gourmand, its mark for good cooking at a fair price, in 2025 and again in 2026."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Ropa vieja arepa",
+     "why": "Shredded flank steak with black beans, plantains and queso fresco, the arepa Food Network came to film."
+    },
+    {
+     "name": "Pernil",
+     "why": "Slow-cooked pork shoulder with pickled cabbage and onion, chile de arbol salsa and a drizzle of \"fancy pink sauce.\""
+    },
+    {
+     "name": "Coconut cardamom flan",
+     "why": "Rodriguez skips the custard step and blends in coconut milk and cardamom. WNC Magazine printed the recipe in spring 2026."
+    }
+   ],
+   "tip": "Loncheras, lunch boxes with rice and beans, pickles and your choice of meat, stop at 3:30 pm. Come at 11:30 am, when the doors open, if you want 1 of those stools.",
+   "best_for": [
+    "Cheap eats",
+    "Dogs",
+    "Outdoor seating",
+    "Quick stop"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "A full house does not fit inside. Order pickup online for everybody, or spread out on the patio at 11:30 am on a warm day."
+   },
+   "facts": {
+    "price": "MICHELIN gives it 1 dollar sign, its lowest price level.",
+    "hours": "Tuesday to Thursday 11:30 am to 8 pm, Friday and Saturday 11:30 am to 9 pm. Closed Sunday and Monday.",
+    "booking": "Order at the counter, or order pickup through its website. No reservations.",
+    "dogs": "Welcome on the patio, not inside."
+   },
+   "address": "134 Coxe Ave, Asheville, NC 28801",
+   "phone": null,
+   "url": "https://www.littlechango.com/",
+   "book": {
+    "label": "Order pickup online",
+    "url": "https://www.toasttab.com/little-chango-134-coxe-ave"
+   },
+   "parking": {
+    "name": "County lot at 52 Coxe Avenue",
+    "text": "Same street, about 4 minutes on foot. The county lot at 52 Coxe Avenue has 87 spaces, day and night, $3 a visit for up to 12 hours at the solar pay machine. After 5 pm on weekdays and all weekend, 22 more spaces open even closer, at 94 Coxe Avenue, for $4.",
+    "address": "52 Coxe Ave, Asheville, NC 28801",
+    "near": "52 Coxe Avenue, Asheville"
+   },
+   "proof": [
+    {
+     "text": "MICHELIN Guide American South, Bib Gourmand, 2025 and 2026",
+     "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
+    },
+    {
+     "text": "Ropa vieja arepa on Food Network's Diners, Drive-Ins and Dives, March 2026",
+     "url": "https://www.yahoo.com/lifestyle/articles/triple-d-episodes-air-black-100528104.html"
+    },
+    {
+     "text": "4.9 out of 5 from 692 Google reviews, read December 2026",
+     "url": "https://wanderlog.com/place/details/2075028"
+    }
+   ],
+   "open": {
+    "what": "Its own site posts hours for Christmas Eve 2026 and closing days on December 25, December 26 and January 1.",
+    "date": "2026-12",
+    "url": "https://www.littlechango.com/"
+   },
+   "sources": [
+    "https://www.littlechango.com/",
+    "https://www.littlechango.com/aboutus",
+    "https://wncmagazine.com/feature/cultural_twist_little_chango",
+    "https://www.islands.com/2133876/asheville-north-carolina-little-chango-latin-arepas-lunchbox-styles-meals-casual",
+    "https://wanderlog.com/place/details/2075028",
+    "https://fathomaway.com/little-chango",
+    "https://www.yahoo.com/lifestyle/articles/triple-d-episodes-air-black-100528104.html",
+    "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south",
+    "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/",
+    "https://www.buncombenc.gov/673/Public-Parking",
+    "https://www.buncombenc.gov/DocumentCenter/View/7470/FY2027-Fee-Schedule",
+    "https://startpage.mapquest.com/us/north-carolina/little-chango-431812792"
+   ],
+   "unsure": [
+    "MapQuest shows the phone number (828) 505-2758. The restaurant's own site gives only info@littlechango.com, so the entry has no phone. Test the number before adding it.",
+    "Seats inside: WNC Magazine says 7, another travel article says 6 stools. The patio seat count is unknown.",
+    "How much notice a pickup order for 15 or more needs. Ask the restaurant."
+   ]
+  },
+  {
+   "id": "bears-smokehouse-bbq",
+   "name": "Bear's Smokehouse BBQ",
+   "kind": "Kansas City barbecue with a courtyard",
+   "area": "South Slope, Asheville",
+   "hook": "The patio for 24 costs nothing to reserve, so put the money into burnt ends.",
+   "story": [
+    "The Super Spud needs its own chair. Picture a baked potato under mac and cheese, bacon, more cheese, red onion, sour cream and, if you ask for them, brisket burnt ends. You eat it in a courtyard with a bar beside it, fire pits and yard games. You will still be on your second rib when the kids are off and running. Dogs can come. On weekends there is live music.",
+    "When Helene hit in 2024, this smokehouse became a relief kitchen for World Central Kitchen. Co-owner Jamie McDonald knew the drill, because he had already helped feed refugees from Ukraine and earthquake survivors in Turkey and Morocco. The crew cooked over wood and ran on generators, and on the Tuesday after the storm 2,000 to 2,500 people came for a free meal. USA TODAY put the place on its list of 39 Restaurants of the Year for 2026."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Super Spud with burnt ends",
+     "why": "$20 for the potato with a premium meat, $17 with pulled pork or chicken. Ask for 2 forks."
+    },
+    {
+     "name": "Moink Balls",
+     "why": "6 smoked meatballs wrapped in bacon, $12. Say the name to a 7-year-old, then pick plain, Buffalo, sweet chili or garlic parm."
+    },
+    {
+     "name": "Bear Balls",
+     "why": "Pulled pork, mac and cornbread, battered, fried and covered in cheese sauce and bacon. $12 for the table."
+    }
+   ],
+   "tip": "The Family Deal feeds 4 for $85, with 2 pounds of meat and 3 pints of sides. For a full house, 4 or 5 of them from the line beat 19 separate orders. Children eat for $10 with the Cub Meal.",
+   "best_for": [
+    "Whole house",
+    "Kids",
+    "Dogs",
+    "Outdoor seating"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Reserve the side patio for up to 24 seated, no rental fee, cancel by 1 pm the day before. In cold weather ask for the front dining room with 32 seats."
+   },
+   "facts": {
+    "price": "Half a pound of pulled pork $12, brisket $18. Plates with 2 sides $18 to $28. Cub Meal for kids $10.",
+    "hours": "Sunday to Thursday 11 am to 9 pm, Friday and Saturday 11 am to 10 pm.",
+    "booking": "Everybody orders at the line. For the side patio or the front dining room, email asheville@bearsbbq.com or phone. The dining room has a minimum spend.",
+    "dogs": "Welcome outside, according to Explore Asheville.",
+    "kids": "Cub Meal: a slider, a side, a drink and a cookie. Yard games outside."
+   },
+   "address": "135 Coxe Ave, Asheville, NC 28801",
+   "phone": "(828) 505-7088",
+   "url": "https://bearsbbq.com/asheville",
+   "book": {
+    "label": "Reserve the patio",
+    "url": "https://bearsbbq.com/in-house-reservations-avl"
+   },
+   "parking": {
+    "name": "County lots at 94 and 52 Coxe Avenue",
+    "text": "Reviewers warn that the restaurant's own parking is limited. Evenings after 5 pm and all weekend, take the county lot at 94 Coxe Avenue, 22 spaces, $4 a visit, about 2 minutes on foot. If it is full or it is a weekday lunch, use 52 Coxe Avenue, 87 spaces, $3 a visit.",
+    "address": "94 Coxe Ave, Asheville, NC 28801",
+    "near": "94 Coxe Avenue, Asheville"
+   },
+   "proof": [
+    {
+     "text": "USA TODAY Restaurants of the Year 2026, 1 of 39 nationwide",
+     "url": "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/"
+    },
+    {
+     "text": "Best of Asheville 2026 reader vote, Silver for barbecue",
+     "url": "https://bestofavl.com/listings/eat-drink/?cat=1465&listings_campaign=7nbHg8"
+    },
+    {
+     "text": "4.4 out of 5 from 1,432 Google reviews, read December 2026",
+     "url": "https://wanderlog.com/place/details/749468"
+    }
+   ],
+   "open": {
+    "what": "Hosted the Light Up the South Slope holiday event on December 5, 2026.",
+    "date": "2026-12-05",
+    "url": "https://www.exploreasheville.com/asheville/events/light-south-slope"
+   },
+   "sources": [
+    "https://bearsbbq.com/asheville",
+    "https://bearsbbq.com/in-house-reservations-avl",
+    "https://bearsbbq.com/s/2026-FWNHA-Print-Menus.pdf",
+    "https://bearsbbq.com/avlevents",
+    "https://exploreasheville.com/asheville/bears-smokehouse",
+    "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/",
+    "https://www.kpbs.org/news/national/2024/10/02/after-helping-in-war-and-quake-zones-this-restaurateur-feeds-residents-hit-by-helene",
+    "https://wck.org/news/chef-corps-asheville-helene/",
+    "https://bestofavl.com/listings/eat-drink/?cat=1465&listings_campaign=7nbHg8",
+    "https://wanderlog.com/place/details/749468",
+    "https://www.exploreasheville.com/asheville/events/light-south-slope",
+    "https://www.buncombenc.gov/673/Public-Parking",
+    "https://www.buncombenc.gov/DocumentCenter/View/7470/FY2027-Fee-Schedule"
+   ],
+   "unsure": [
+    "The page does not say if the side patio is covered or heated in winter. Ask at (828) 505-7088.",
+    "The size of the minimum spend for the front dining room is not published.",
+    "The printed menu covers all Bear's restaurants and is dated January 2026, so a price may have moved.",
+    "Wanderlog shows different hours. The entry follows the restaurant's own page."
+   ]
+  },
+  {
+   "id": "the-bush-farmhouse",
+   "name": "The Bush Farmhouse",
+   "kind": "South African farmhouse restaurant",
+   "area": "Downtown Black Mountain",
+   "hook": "A rooster runs the yard, and dinner is lamb curry in a loaf of bread.",
+   "story": [
+    "Somebody at your table has to order the bunny chow. No rabbit is involved. It is a bread bowl full of lamb curry, the way they do it in Durban, South Africa, where people eat it with their fingers and let the gravy soak into the walls. The kids will be gone by then, out in the yard near a flock of chickens and a strutting rooster who announces himself loudly and often. After dark come string lights, the fire pit and, most nights, live music.",
+    "Mark Henegan left South Africa in 1987 and opened Madiba, a Brooklyn restaurant named for Nelson Mandela. He moved his boys to these mountains and commuted until 2018, when he closed it and took a break. The break ended when this 1912 farmhouse came up for lease, because it reminded him of his grandmother's house, chickens and pigs included. Now his sons Skyler and Troy run it with him. Helene flooded them in 2024. They rebuilt, and in May 2026 the lamb curry was on Food Network."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Bunny chow",
+     "why": "Curry in a bread bowl from City Bakery. $25 with lamb, $23 with chicken, $19 with vegetables."
+    },
+    {
+     "name": "The Braai Platter",
+     "why": "Chicken wings, the cut of the day, farmer's sausage and 2 sides off the grill, for 2 to 4 people at market price."
+    },
+    {
+     "name": "Malva pudding",
+     "why": "Apricot sponge under warm custard and whipped cream, $10. The grown-up answer to the free ice cream on the kids menu."
+    }
+   ],
+   "tip": "Come on a Monday, when the Bush Boys play funk and hip-hop from 7 to 9 pm, and phone for a table first. Tuesday and Wednesday have live music too. On Sunday it closes at 3 pm. Make that the day for the $17 Bushman Breakfast.",
+   "best_for": [
+    "Kids",
+    "Live music",
+    "Dogs",
+    "Close to the house"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Reservations are recommended from 6 people up, and reviewers describe tables of 9 and 10 that went well. For 15 to 19, phone (828) 357-5367 and ask about a private dinner."
+   },
+   "facts": {
+    "price": "Burger $18, curries in bread $19 to $25, kids plates $5 to $12.",
+    "hours": "Monday to Saturday 11 am to 9 pm, Sunday 11 am to 3 pm.",
+    "booking": "By phone. Walk-ins are fine for a few people, reservations are recommended for 6 or more.",
+    "kids": "Play areas in the yard, a fenced pen with chickens and a rooster, and free ice cream with chocolate sauce on the kids menu.",
+    "dogs": "Welcome on the covered outdoor patio. Visit Black Mountain says the owners are dog lovers.",
+    "weather": "The yard is open air. The Local Palate describes a covered, all-weather porch with a long bar in back."
+   },
+   "address": "151 S. Ridgeway Ave, Black Mountain, NC 28711",
+   "phone": "(828) 357-5367",
+   "url": "https://bushfarmhouse.com/",
+   "book": {
+    "label": "Ask about a private dinner",
+    "url": "https://bushfarmhouse.com/catering"
+   },
+   "parking": {
+    "name": "Public spaces along Sutton Avenue",
+    "text": "Sutton Avenue follows the railroad tracks, and the town keeps public parking along it. The farmhouse is 1 turn up South Ridgeway Avenue. If Sutton is full, use the gravel public lot at 152 NC 9, just south of the tracks, about 5 minutes on foot. Street parking downtown is free.",
+    "address": null,
+    "near": "Sutton Avenue at South Ridgeway Avenue, Black Mountain"
+   },
+   "proof": [
+    {
+     "text": "Lamb curry on Food Network's Diners, Drive-Ins and Dives, May 2026",
+     "url": "https://www.thetvdb.com/series/diners-drive-ins-and-dives/episodes/11719703"
+    },
+    {
+     "text": "In Uncorked Asheville's guide to Black Mountain's best restaurants, March 2026",
+     "url": "https://www.uncorkedasheville.com/black-mountain-restaurants/"
+    }
+   ],
+   "open": {
+    "what": "Visit Black Mountain's guide of November 9, 2026 sends visitors with dogs to its covered patio.",
+    "date": "2026-11-09",
+    "url": "https://visitblackmountainnc.org/dog-friendly-black-mountain-nc-where-to-eat-drink-walk-and-stay-with-your-pup/"
+   },
+   "sources": [
+    "https://bushfarmhouse.com/",
+    "https://bushfarmhouse.com/events",
+    "https://bushfarmhouse.com/catering",
+    "https://thelocalpalate.com/restaurants/the-bush-farmhouse/",
+    "https://thelaurelofasheville.com/?p=52522",
+    "https://www.uncorkedasheville.com/black-mountain-restaurants/",
+    "https://visitblackmountainnc.org/dog-friendly-black-mountain-nc-where-to-eat-drink-walk-and-stay-with-your-pup/",
+    "https://visitblackmountainnc.org/directions-and-parking/",
+    "https://www.thevalleyecho.com/all-news/town-approves-additional-parking-along-sutton-avenue",
+    "https://www.thetvdb.com/series/diners-drive-ins-and-dives/episodes/11719703",
+    "https://www.bringfido.co.uk/restaurant/87318",
+    "https://en.wikipedia.org/wiki/Bunny_chow",
+    "https://www.tripadvisor.com/Restaurant_Review-g48962-d23603728-Reviews-The_Bush_Farmhouse-Black_Mountain_North_Carolina.html"
+   ],
+   "unsure": [
+    "If the restaurant has a lot of its own. No page mentions one. Ask at (828) 357-5367.",
+    "The largest table it can set, and how much of the yard and stage is used in cold weather.",
+    "Some reviewers on Tripadvisor describe long waits on busy nights and music loud enough to make talking hard. Those reviews were read as a search summary, not on the site itself.",
+    "The town leased extra ground at the east end of Sutton Avenue in February 2026 to add gravel parking. No page confirms that work is finished.",
+    "Uncorked Asheville and older reviews mention more farm animals. The Local Palate found chickens and a rooster only, so the entry promises nothing more."
+   ]
+  },
+  {
+   "id": "okie-dokies-smokehouse",
+   "name": "Okie Dokies Smokehouse",
+   "kind": "Wood-smoked barbecue",
+   "area": "Swannanoa",
+   "hook": "The sign says \"Swannanoa Swine Dining,\" with up to 18 hours of wood smoke behind it.",
+   "story": [
+    "The menu swears its fried pickles \"put Swannanoa on the map,\" so start there: battered dill chips with house barbecue ranch. Move on to pulled pork off a wood fire, ribs by the rack, and a pile called the Beacon, which is homemade potato chips under melted cheese and pork. Taste the meat plain first. The Dunnings say their fans insist it needs no sauce, and then they put out about a dozen sauces anyway.",
+    "At midnight before Helene, Steve Dunning stopped here to pick up a shop vacuum for his house. That the Swannanoa River could get over a 5-lane highway never crossed his mind. The next afternoon the lot was under thick mud, the basement had flooded and 2 company vehicles were wrecked or gone. Friends, neighbors and customers pitched in. The barbecue pit went to Texas for repairs. After 14 months he and his wife Jody, who opened the place in 2007, lit the fire again."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Southern Fried Pickles",
+     "why": "Battered, deep fried and served with house barbecue ranch, $6.99. Get 2 orders before anybody finishes reading the menu."
+    },
+    {
+     "name": "The Beacon",
+     "why": "House potato chips, melted cheese and pulled pork for $11.99, or chopped brisket for $14.99."
+    },
+    {
+     "name": "BBQ Sundae",
+     "why": "Pulled pork, baked beans and coleslaw in layers, $10.99, for the kid who hears the word sundae and stops listening."
+    }
+   ],
+   "tip": "Too tired to go out? For 20 people or more the kitchen packs pulled pork, slaw, baked beans, mac and cheese and sweet tea in disposable pans, $14.99 a head. Call the catering line, (828) 778-4748, and name a pickup time.",
+   "best_for": [
+    "Close to the house",
+    "Whole house",
+    "Kids",
+    "Cheap eats"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Phone (828) 686-0050 before you send 3 cars. An enclosed porch added indoor seats, but no maximum party size is published. The $14.99 pickup feast starts at 20 people."
+   },
+   "facts": {
+    "price": "Platters with 2 sides and hushpuppies $14.99 to $22.99, 12 ribs $32.99, sandwiches from $7.99, kids meals $8.99. The Red Wagon lunch plate, until 4 pm, is $12.99.",
+    "hours": "Wednesday to Saturday 11 am to 7 pm. Closed Sunday, Monday and Tuesday.",
+    "booking": "Walk in for indoor or outdoor tables, or take out. Big orders go through the catering line, (828) 778-4748.",
+    "kids": "Kids meals are a pulled pork sandwich or battered chicken bites with 1 side."
+   },
+   "address": "2375 US Hwy 70, Swannanoa, NC 28778",
+   "phone": "(828) 686-0050",
+   "url": "https://okiedokiesbbq.com/",
+   "book": {
+    "label": "See the pickup feast",
+    "url": "https://okiedokiesbbq.com/catering/"
+   },
+   "parking": {
+    "name": "The restaurant's own lot on US 70",
+    "text": "Pull into the restaurant's own lot, straight off US 70, the main road through Swannanoa. That highway is 5 lanes wide. Do not park on the far side and walk over with kids. For a catering pickup, 1 car is enough.",
+    "address": "2375 US Hwy 70, Swannanoa, NC 28778",
+    "near": "Okie Dokies Smokehouse, Swannanoa"
+   },
+   "proof": [
+    {
+     "text": "On Explore Asheville's list of the area's 10 best barbecue restaurants, December 2025",
+     "url": "https://www.exploreasheville.com/article/best-bbq-restaurants-asheville-area"
+    },
+    {
+     "text": "Governor Josh Stein announced nearly $38 million in recovery grants here, November 2026",
+     "url": "https://www.bpr.org/helene-recovery/2026-11-23/six-wnc-communities-share-37-8-million-in-helene-grants-to-restore-commercial-districts"
+    }
+   ],
+   "open": {
+    "what": "Governor Josh Stein, Senator Ted Budd and Senator-elect Roy Cooper held a news conference here on November 23, 2026.",
+    "date": "2026-11-23",
+    "url": "https://www.bpr.org/helene-recovery/2026-11-23/six-wnc-communities-share-37-8-million-in-helene-grants-to-restore-commercial-districts"
+   },
+   "sources": [
+    "https://okiedokiesbbq.com/",
+    "https://okiedokiesbbq.com/menu/",
+    "https://okiedokiesbbq.com/catering/",
+    "https://okiedokiesbbq.com/about/",
+    "https://www.thevalleyecho.com/all-news/okie-dokies-gets-ready-to-fire-up-the-smoker-for-some-swannanoa-swine-dining",
+    "https://wlos.com/news/local/okie-dokies-smokehouse-reopens-swannanoa-14-months-hurricane-helene-flood-damage-floodwaters-storm-recovery-barbecue-bbq-us70-community-restaurant",
+    "https://www.bpr.org/helene-recovery/2026-11-23/six-wnc-communities-share-37-8-million-in-helene-grants-to-restore-commercial-districts",
+    "https://828newsnow.com/news/228822-gov-stein-sen-budd-sen-elect-cooper-announce-nearly-38m-coming-to-wnc/",
+    "https://www.exploreasheville.com/article/best-bbq-restaurants-asheville-area",
+    "https://swannanoanc.org/directory/restaurant/okie-dokies-smokehouse/"
+   ],
+   "unsure": [
+    "How large a party it can seat together, and if it takes reservations. Ask at (828) 686-0050.",
+    "WLOS called Wednesday to Saturday, 11 am to 7 pm, winter hours in December 2025. The website still shows the same hours.",
+    "The size of the lot, and if dogs may sit at the outdoor tables."
+   ]
+  },
+  {
+   "id": "baby-bull",
+   "name": "Baby Bull",
+   "kind": "Walk-up burger joint",
+   "area": "River Arts District, Asheville",
+   "hook": "They count the cheeseburgers here. The number passed 238,902, and yours is next.",
+   "story": [
+    "Have the no-onions talk in the car. The substitution rule at the counter is \"all or nothing.\" Order, grab a picnic table with a view of the Asheville silo, and clear some space. Here come 2 smashed patties, American cheese, caramelized onions and a tangy sauce on a potato bun. Fries come with garlic aioli. The menu holds 6 entrees and a few rotating specials. Nobody gets to study it for long.",
+    "The building used to be a hatchery, and that is how you find it. Look for \"The Hatchery\" painted on the wall. Baby Bull's own sign is small. It is the kid brother of The Bull and Beggar, the dinner restaurant, and the grown-up kitchen shows up in the specials: a lobster roll, a French dip, and vada pav, the fried potato sandwich from the streets of Mumbai. A typical visit takes 20 minutes and fits between 2 art studios."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "The cheeseburger",
+     "why": "The Infatuation says to order this above everything else. Go for the double, 2 smashed patties of 4 ounces each."
+    },
+    {
+     "name": "Fries with garlic aioli",
+     "why": "Critics and Google reviewers both single out the dip. The fries come with it, no extra order needed."
+    },
+    {
+     "name": "Hush puppies",
+     "why": "Reviewers describe them as sweet and dusted with powdered sugar, somewhere between a side dish and a doughnut."
+    }
+   ],
+   "tip": "The owners give no phone number and ask you not to order by email. Use the takeout link on the website. Monday is burger day, when burger and fries come as a cheaper combo, according to Uncorked Asheville. Tuesday it is closed.",
+   "best_for": [
+    "Teens",
+    "Kids",
+    "Cheap eats",
+    "Outdoor seating"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "No bookings here. On a warm day take over 2 or 3 picnic tables outside the lunch rush, or order takeout online and eat at the house."
+   },
+   "facts": {
+    "price": "Filed under cheap eats by The Infatuation. One Google reviewer spent a little over $40 for 2.",
+    "hours": "Every day except Tuesday, 11 am to 8 pm.",
+    "booking": "Counter service, no phone and no reservations. Takeout orders go through its website.",
+    "weather": "Picnic tables with umbrellas outside, plus a dining room indoors.",
+    "time_needed": "Wanderlog puts a typical visit at 20 minutes."
+   },
+   "address": "1 Roberts St, Asheville, NC 28801",
+   "phone": null,
+   "url": "https://www.babybullavl.com/",
+   "book": {
+    "label": "Order takeout",
+    "url": "https://toasttab.com/wallace-dawes-llc-baby-bull-1-roberts-street-101"
+   },
+   "parking": {
+    "name": "The Hatchery building lot, 1 Roberts Street",
+    "text": "Turn in at the corner of Roberts and Haywood streets and use the lot beside the Hatchery building. It has 1 accessible space and a ramp up to the door. Parking across the River Arts District is free, on the street and in the lots outside the studios, but sometimes hard to find.",
+    "address": "1 Roberts St, Asheville, NC 28801",
+    "near": "The Hatchery Studios"
+   },
+   "proof": [
+    {
+     "text": "In The Infatuation's guide to Asheville's best restaurants, May 2026",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "text": "On Uncorked Asheville's list of the best burgers in Asheville, June 2026",
+     "url": "https://www.uncorkedasheville.com/best-burgers-in-asheville-nc/"
+    },
+    {
+     "text": "4.4 out of 5 from 673 Google reviews, read December 2026",
+     "url": "https://wanderlog.com/place/details/1362661"
+    }
+   ],
+   "open": {
+    "what": "A Google review dated November 20, 2026 praises the burger, the French dip and the service.",
+    "date": "2026-11-20",
+    "url": "https://wanderlog.com/place/details/1362661"
+   },
+   "sources": [
+    "https://www.babybullavl.com/",
+    "https://www.theinfatuation.com/asheville/reviews/baby-bull",
+    "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina",
+    "https://www.uncorkedasheville.com/best-burgers-in-asheville-nc/",
+    "https://wanderlog.com/place/details/1362661",
+    "https://www.riverartsdistrict.com/buildings/the-hatchery-studios",
+    "https://www.riverartsdistrict.com/accessibility-guide/",
+    "https://www.riverartsdistrict.com/faqs/",
+    "https://www.romanticasheville.com/river_arts.htm",
+    "https://www.thebullandbeggar.com/",
+    "https://en.wikipedia.org/wiki/Vada_pav"
+   ],
+   "unsure": [
+    "Current menu prices. The ordering page blocks automated visits.",
+    "How many cars the Hatchery lot holds.",
+    "The burger counter on the website was read on December 27, 2026 and keeps rising.",
+    "Dogs at the picnic tables. No page says. Ask by email at babybullavl@gmail.com."
+   ]
+  },
+  {
+   "id": "all-souls-pizza",
+   "name": "All Souls Pizza",
+   "kind": "Wood-fired sourdough pizza",
+   "area": "River Arts District, Asheville",
+   "hook": "Bet the crust-hater in your group a soft serve that tonight they eat the crust.",
+   "story": [
+    "Watch the edge of the plate. One critic swears that people who always leave their crusts finish them here, and another calls it the best wood-fired crust they have had. Heirloom wheat gets milled into flour on site, and the sourdough comes out springy and tangy. The honey pie starts the arguments: pepperoni, peperoncini, mozzarella and local honey, sweet and hot in the same bite. Then a kid spots the soft serve, and you have your bribe for the ride home.",
+    "No host will seat you. Walk in and pick a table, inside the old Silver Dollar restaurant or out on the big patio, part of it covered, with a flower garden along the edge. The Infatuation calls it \"the perfect place to come with a group.\" The reviewer from 828newsNOW felt reminded of a vintage passenger train, gave it 4 of 5 forks and finished at the sundae station, with honeycomb and fennel on vanilla soft serve."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Honey pizza",
+     "why": "Pepperoni, peperoncini, tomato, mozzarella and local honey on 12 inches of sourdough, $23."
+    },
+    {
+     "name": "Greek pizza",
+     "why": "Artichoke, olives, onion, fromage blanc and mozzarella for $21, the white pie for anyone tired of red sauce."
+    },
+    {
+     "name": "Dark chocolate soft serve",
+     "why": "Also in vanilla or swirled together. The sundae station with toppings was new in 2025, and kids will find it first."
+    }
+   ],
+   "tip": "Send 2 people in to hold tables while the rest of you park. An egg on top of the pie is not on the menu, but The Infatuation says to ask. Bring a card other than American Express, which Appalachian Grown's listing rules out.",
+   "best_for": [
+    "Kids",
+    "Outdoor seating",
+    "Rainy day"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Ask at (828) 254-0169 how to do 12 or more. Without a plan, arrive at 4:30 pm and claim 2 or 3 tables side by side."
+   },
+   "facts": {
+    "price": "12-inch pizzas $17 to $23, bibb salad $15. A 4% kitchen charge is added, and it comes off if you ask.",
+    "hours": "Tuesday to Saturday 4:30 to 9 pm. Closed Sunday and Monday.",
+    "booking": "Tables go to whoever walks in first. Takeout orders go through its website.",
+    "kids": "Explore Asheville lists it as open to all ages. Plain cheese pizza is $17."
+   },
+   "address": "175 Clingman Ave, Asheville, NC 28801",
+   "phone": "(828) 254-0169",
+   "url": "https://www.allsoulspizza.com/",
+   "book": {
+    "label": "Order takeout",
+    "url": "https://app.upserve.com/s/all-souls-pizza-asheville"
+   },
+   "parking": {
+    "name": "The restaurant's own lot, 175 Clingman Avenue",
+    "text": "Use the lot at the restaurant. A local critic found plenty of room in August 2025, while traveler reviews warn that it fills at dinner. The backup is free street parking around the River Arts District. Many streets there have no sidewalk. Drop the kids at the door first.",
+    "address": "175 Clingman Ave, Asheville, NC 28801",
+    "near": "All Souls Pizza"
+   },
+   "proof": [
+    {
+     "text": "In The Infatuation's guide to Asheville's best restaurants, May 2026",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "text": "4 of 5 forks from 828newsNOW's anonymous food critic, August 2025",
+     "url": "https://828newsnow.com/news/228822-fork-dagger-all-souls-pizza-delivers-on-flavor-charm-in-the-rad/"
+    },
+    {
+     "text": "4.4 out of 5 from 798 Google reviews, read December 2026",
+     "url": "https://wanderlog.com/place/details/110925/all-souls-pizza"
+    }
+   ],
+   "open": {
+    "what": "The menu page on its website was changed on December 23, 2026.",
+    "date": "2026-12-23",
+    "url": "https://www.allsoulspizza.com/menu"
+   },
+   "sources": [
+    "https://www.allsoulspizza.com/",
+    "https://www.allsoulspizza.com/menu",
+    "https://www.allsoulspizza.com/sitemap.xml",
+    "https://theinfatuation.com/asheville/reviews/all-souls-pizza",
+    "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina",
+    "https://828newsnow.com/news/228822-fork-dagger-all-souls-pizza-delivers-on-flavor-charm-in-the-rad/",
+    "https://wanderlog.com/place/details/110925/all-souls-pizza",
+    "https://www.exploreasheville.com/asheville/listing/food-drink/all-souls-pizza",
+    "https://appalachiangrown.org/listing/show/1678-all-souls-pizza",
+    "https://www.riverartsdistrict.com/faqs/",
+    "https://www.romanticasheville.com/river_arts.htm"
+   ],
+   "unsure": [
+    "If it reserves tables at all, and for how many. Its own site says nothing. Ask at (828) 254-0169.",
+    "The kitchen charge is 4% on the restaurant's own menu and 2% on the Appalachian Grown listing. The entry follows the restaurant.",
+    "How much of the patio is open and heated in winter. The Infatuation describes picnic seating in spring and summer.",
+    "American Express: only the Appalachian Grown listing says it is not accepted. The restaurant's own site does not mention cards.",
+    "The egg on top comes from The Infatuation's review and is not on the menu read on December 27, 2026. The kitchen may say no."
+   ]
+  },
+  {
+   "id": "foothills-grange",
+   "name": "Foothills Grange",
+   "kind": "Butcher-shop burgers with a play yard",
+   "area": "Downtown Black Mountain",
+   "hook": "The kids get the sandbox. You get the lawn chair, the beer and the burger.",
+   "story": [
+    "On the menu it is called the Spiral Dog: a house-made hot dog, cut by hand into a spiral, fried in a beef tallow blend, and dressed any of 6 ways, from Carolina to Coney. The beef, the bologna and the dogs come from the family's own butcher shop in town. Picky kids can have it plain, with \"no funny stuff,\" in the kitchen's own words. Eat outside. The lawn chairs stand around the sandbox, close enough to referee without putting your burger down, and there are mountains behind the pavilion.",
+    "Casey and Amanda McKissick began with a farm in 2002 and opened this yard 20 years later. Food Network planned to film in the fall of 2024, then Helene hit, and Guy Fieri rolled in at last in December 2025. What went on air 2 months later was chicken parm stuffed into a sausage. McKissick calls his burger \"a little symphony.\" Bring the grandparents too. The Granny Special, for anybody 70 and up, is a hot dog, fries and a drink for $10."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Foothills Burger",
+     "why": "2 smashed patties, American cheese, Duke's mayo, pickles and sweet onion on a sesame bun, $16 with tallow fries."
+    },
+    {
+     "name": "Spiral Dog",
+     "why": "Classic, Carolina, Coney, Kansas City, Chili Cheese or Nacho, $9.50 to $11.50. 14 people can try all 6 and vote."
+    },
+    {
+     "name": "Chicken Parm Sausage",
+     "why": "Smoked chicken parmesan sausage with marinara and provolone on a roll, the one Food Network aired, $15 with fries."
+    }
+   ],
+   "tip": "Book the party table even if you are only 8. A server takes everybody's order, brings the food and checks on you for 2 hours. You get to sit down too. When the slot ends you can stay and open a new tab at the bar.",
+   "best_for": [
+    "Whole house",
+    "Kids",
+    "Dogs",
+    "Outdoor seating"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Request it with the form on its website. A picnic table takes 6 to 8, which makes 2 tables for 14. The pavilion takes 24 to 32. Staff contact you to confirm."
+   },
+   "facts": {
+    "price": "Burgers $9 to $14, or $2 more with fries. Kids plates are $10 with fries and a juice box.",
+    "hours": "Every day from 11 am. Until 8 pm Sunday to Thursday, until 9 pm Friday and Saturday.",
+    "booking": "Walk in, or order online through Toast. For a party, request a 2-hour slot with the form on its website. The price depends on group size, and they take a deposit.",
+    "kids": "Sandbox, play area and a Junior Grangers menu for 12 and under: hot dog, cheeseburger or grilled cheese.",
+    "dogs": "Visit Black Mountain lists the outdoor seating as open to well-behaved dogs.",
+    "weather": "Most seats are outside, some under a pavilion. There is also an indoor bar with seating."
+   },
+   "address": "120 Broadway Ave, Black Mountain, NC 28711",
+   "phone": "(828) 415-5977",
+   "url": "https://foothillslocalmeats.com/foothills-grange",
+   "book": {
+    "label": "Request a party table",
+    "url": "https://foothillslocalmeats.com/grange-book-tables"
+   },
+   "parking": {
+    "name": "Gravel public lot at 152 NC 9",
+    "text": "Coming off I-40, take NC 9 toward downtown and turn into the gravel public lot at number 152, just before the railroad tracks. Walk north across the tracks and you are there in about 3 minutes. The backup is the free Town Square lot on East State Street, about 5 minutes on foot.",
+    "address": "152 NC 9, Black Mountain, NC 28711",
+    "near": "NC 9 at the railroad tracks, Black Mountain"
+   },
+   "proof": [
+    {
+     "text": "Chicken parm sausage on Food Network's Diners, Drive-Ins and Dives, February 2026",
+     "url": "https://www.yahoo.com/lifestyle/articles/triple-d-episodes-air-black-100528104.html"
+    },
+    {
+     "text": "In Uncorked Asheville's guide to Black Mountain's best restaurants, March 2026",
+     "url": "https://www.uncorkedasheville.com/black-mountain-restaurants/"
+    }
+   ],
+   "open": {
+    "what": "Its page on the Foothills website was changed on December 23, 2026.",
+    "date": "2026-12-23",
+    "url": "https://foothillslocalmeats.com/foothills-grange"
+   },
+   "sources": [
+    "https://foothillslocalmeats.com/foothills-grange",
+    "https://foothillslocalmeats.com/grange-book-tables",
+    "https://foothillslocalmeats.com/sitemap.xml",
+    "https://foothillslocalmeats.com/press-media",
+    "https://www.yahoo.com/lifestyle/articles/triple-d-episodes-air-black-100528104.html",
+    "https://www.uncorkedasheville.com/black-mountain-restaurants/",
+    "https://visitblackmountainnc.org/dog-friendly-black-mountain-nc-where-to-eat-drink-walk-and-stay-with-your-pup/",
+    "https://visitblackmountainnc.org/directions-and-parking/",
+    "https://visitblackmountainnc.org/directory/drinks/foothills-grange-2/"
+   ],
+   "unsure": [
+    "Closing time on Friday and Saturday. The restaurant's own page says both 9 pm and, in the footer, 8 pm every day. The entry follows the detailed list.",
+    "Heat in the pavilion and how many people fit indoors in winter. Ask at (828) 415-5977 before booking a cold evening.",
+    "The deposit and the price of a party slot are not published.",
+    "Explore Asheville lists a different phone number, (828) 357-8499. The entry follows the restaurant's own page.",
+    "The menu is dated July 22, 2026, so a price may have moved."
+   ]
+  },
+  {
+   "id": "vinnies-neighborhood-italian",
+   "name": "Vinnie's Neighborhood Italian",
+   "kind": "Red-sauce Italian for a crowd",
+   "area": "Merrimon Avenue, North Asheville",
+   "hook": "\"Youse others, fuggedaboutit,\" says the kids menu to anybody over 10.",
+   "story": [
+    "Everything worth having here lands in the middle of the table. Chicken parm over spaghetti for 3, lasagna baked twice for 3, a plate of fried mozzarella that never makes it to the far end. Half the menu belongs to a relative: Aunt Stella's Sunday gravy, Sonny's eggplant, meatballs that are Uncle Sal's favorite. You pass, you spill, you argue about the last cannoli.",
+    "There was a real Vinnie. Vinnie Cappola was a close friend of the owner's father, and his pizza kitchens gave Eric Scheffer his summer jobs. Scheffer grew up in Brooklyn and on Long Island, then ran the Savoy in Asheville, one of the city's fancy rooms. He closed it in the downturn and opened this instead in 2010. The company says local readers have voted it best Italian every year since. Of the 2 Vinnie's in town, the original on Merrimon Avenue is yours. It has a separate menu for large parties."
+   ],
+   "picks_label": "Order this",
+   "picks": [
+    {
+     "name": "Chicken Parmigiana, family style",
+     "why": "Over spaghetti, $59 for 3 people. 5 platters feed a table of 15."
+    },
+    {
+     "name": "Spaghetti with Sunday Gravy",
+     "why": "Aunt Stella's recipe with sweet Italian sausage and meatballs, $23 for 1 or $50 for 3."
+    },
+    {
+     "name": "Dessert platter",
+     "why": "Tiramisu, ricotta cheesecake and mini cannoli for 8 to 12 people, $55. Printed right above it: \"Leave the gun, take the cannoli.\""
+    }
+   ],
+   "tip": "Staying in? Party trays feed 16 to 20 from 1 pan, $178 for chicken parm, $126 for baked ziti. Give them 48 hours and pick up between 1 and 4 pm. The garlic knots are sold only at Vinnie's South on Hendersonville Road.",
+   "best_for": [
+    "Whole house",
+    "Kids",
+    "Celebration",
+    "Last night"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Phone (828) 253-1077 and ask for the private dining room, listed for up to 36, and the large party menu. Regular tables cannot be reserved."
+   },
+   "facts": {
+    "price": "Pasta $16 to $26, platters for 3 from $39 to $72, kids plates $6 to $10. A 3% kitchen fee is added.",
+    "hours": "Every evening from 4:30 pm. January to May until 9 pm, 9:30 pm Friday and Saturday. June to December 30 minutes later.",
+    "booking": "Show up and wait for a regular table. A travel guide says parties of 5 or more can phone before 5 pm to join a call-ahead list.",
+    "kids": "Kids menu for 10 and under: spaghetti and meatballs $9, chicken tenders $10, butter noodles $6."
+   },
+   "address": "641 Merrimon Ave, Asheville, NC 28804",
+   "phone": "(828) 253-1077",
+   "url": "https://vinniesitalian.com/",
+   "book": {
+    "label": "See the large party menu",
+    "url": "https://vinniesitalian.com/s/81126-Vinnies-North-Large-Party-Menu.pdf"
+   },
+   "parking": {
+    "name": "On-site lot, 641 Merrimon Avenue",
+    "text": "AAA lists parking on site, and that is where to go first. Nobody publishes how many cars it takes. Come in as few as possible, right at 4:30 pm when the doors open. Ask about overflow parking when you phone for the private room.",
+    "address": "641 Merrimon Ave, Asheville, NC 28804",
+    "near": "The Original Vinnie's, Merrimon Avenue"
+   },
+   "proof": [
+    {
+     "text": "Best of WNC 2026 readers' vote: first for Italian and pasta, per its marketing firm",
+     "url": "https://www.oneforthebooks.com/news/wnc-best-of-awards"
+    },
+    {
+     "text": "4.6 out of 5 from 2,733 Google reviews, read December 2026",
+     "url": "https://wanderlog.com/place/details/548142"
+    }
+   ],
+   "open": {
+    "what": "Explore Asheville's holiday list, updated December 22, 2026, shows it open on New Year's Eve and New Year's Day.",
+    "date": "2026-12-22",
+    "url": "https://www.exploreasheville.com/article/asheville-restaurants-open-christmas-and-new-years"
+   },
+   "sources": [
+    "https://vinniesitalian.com/",
+    "https://vinniesitalian.com/the-original-vinnies-menu",
+    "https://vinniesitalian.com/s/81126-Vinnies-North-Large-Party-Menu.pdf",
+    "https://vinniesitalian.com/s/72326-VNIS-Dinner-Menu.pdf",
+    "https://vinniesitalian.com/party-trays",
+    "https://vinniesitalian.squarespace.com/our-story",
+    "https://www.thescheffergroup.com/current-brands",
+    "https://www.exploreasheville.com/asheville/vinnies-neighborhood-italian-1",
+    "https://www.exploreasheville.com/article/asheville-restaurants-open-christmas-and-new-years",
+    "https://airasheville.org/2026-holiday-hours-at-air-member-restaurants/",
+    "https://smokymountains.com/asheville/restaurants/vinnies-neighborhood-italian",
+    "https://ww1.aaa.com/tripcanvas/restaurant/vinnie's-neighborhood-italian-AA92244",
+    "https://wanderlog.com/place/details/548142",
+    "https://www.oneforthebooks.com/news/wnc-best-of-awards"
+   ],
+   "unsure": [
+    "The private room for 36 and the buyout for 90 come from an undated Explore Asheville listing. The restaurant's own site shows only the large party menu of August 11, 2026. Confirm at (828) 253-1077.",
+    "The size of the parking lot and the overflow plan.",
+    "The call-ahead rule for 5 or more comes from an undated travel guide.",
+    "A 20% service fee may be added for large parties, says the large party menu."
+   ]
+  }
+ ],
+ "bench": [
+  {
+   "name": "12 Bones Smokehouse",
+   "area": "Arden, south of Asheville",
+   "why": "Brown-sugar and blueberry-chipotle ribs next to a brewery with 16 taps. Open every day from 11 am to 8 pm.",
+   "url": "https://www.12bones.com/"
+  },
+  {
+   "name": "Daymakers Slider Bar",
+   "area": "Beacon Village, Swannanoa",
+   "why": "New in July 2026: 9 sliders to mix and match, wings, 13 taps and a small game room. Closed Tuesday.",
+   "url": "https://daymakersliderbar.com/"
+  },
+  {
+   "name": "Addissae Ethiopian Restaurant",
+   "area": "Downtown Asheville",
+   "why": "Lamb, beef and vegetables on shared platters, scooped up with torn injera. MICHELIN Recommended in 2026. Closed Tuesday and Wednesday.",
+   "url": "https://www.addissae.com/"
+  }
+ ],
+ "qa": [
+  {
+   "q": "Where can a group of 15 to 20 people eat together near Asheville without dressing up?",
+   "a": "Bear's Smokehouse BBQ in South Slope reserves a side patio for up to 24 seated with no rental fee. Foothills Grange in Black Mountain books picnic tables for 6 to 8 each and a pavilion for 24 to 32, with table service. Chai Pani rents out a mezzanine for up to 34, and Vinnie's on Merrimon Avenue lists a private dining room for 36. Contact all of them first."
+  },
+  {
+   "q": "Which restaurants near Swannanoa and Black Mountain are best with young kids?",
+   "a": "Foothills Grange on Broadway Avenue in Black Mountain has a sandbox, a play area and $10 kids plates, and it opens every day at 11 am. The Bush Farmhouse on South Ridgeway Avenue has yard space, chickens and free ice cream on the kids menu. In Swannanoa, Okie Dokies Smokehouse serves barbecue from Wednesday to Saturday until 7 pm."
+  },
+  {
+   "q": "Where do you park for restaurants in Asheville's South Slope?",
+   "a": "Use the county lots on Coxe Avenue. Number 52 has 87 spaces for $3 a visit, day and night. Number 94 opens to the public after 5 pm on weekdays and all weekend for $4. The Sears Alley deck beside 40 Coxe Avenue has 664 spaces and costs $12 a day at most. Chai Pani, Good Hot Fish, Little Chango and Bear's are within a 10-minute walk."
+  },
+  {
+   "q": "Which casual restaurants around Asheville are open on Sunday and Monday?",
+   "a": "Chai Pani, Bear's Smokehouse BBQ, Baby Bull and Vinnie's in Asheville open on both days, and so do Foothills Grange and The Bush Farmhouse in Black Mountain, though The Bush closes at 3 pm on Sunday. Good Hot Fish opens Sunday until 4 pm but not Monday. Little Chango, All Souls Pizza and Okie Dokies are closed on both."
+  }
+ ]
+}

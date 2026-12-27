@@ -1,0 +1,1346 @@
+{
+ "slug": "hikes-hard",
+ "level": "hard",
+ "intro": "This one is for the people who packed boots. You get ladders up a cliff, fixed ropes, a 3,700 foot climb that starts at a river, and the rim of Linville Gorge without a railing. Every entry tells you what goes wrong, who should stay home and how many can walk together, because 4 of these 10 trails stop a group at 10 people.",
+ "places": [
+  {
+   "id": "mount-mitchell-trail",
+   "name": "Mount Mitchell Trail",
+   "kind": "River to summit climb",
+   "area": "South Toe River, Burnsville",
+   "hook": "Start at a river bridge. Stop when nothing east of the Mississippi is higher.",
+   "story": [
+    "A bridge, a left turn, and then 5 and a half miles of up. Oaks give way to birch, birch gives way to spruce and fir, and near the top the woods smell like Christmas trees, even in midsummer. Then the forest spits you out onto a paved path at 6,684 feet. Everybody around you drove here. You came up from the river.",
+    "Dr. Elisha Mitchell died for this mountain. A state senator doubted his measurements, so in 1857 he came back to check them and fell to his death at a waterfall. His tomb is on the summit. Most hikers need 7 to 11 hours for the round trip, over roots, rocks and mud. If the longest walk you took this year was through an airport, take the car and meet the climbers on top."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "The one-way climb",
+     "why": "Have a car waiting at the summit lot and skip 5.6 miles of downhill on tired knees."
+    },
+    {
+     "name": "Lunch at Camp Alice",
+     "why": "A grassy clearing near mile 4 where loggers and tourists camped in the early 1900s. The rest is still uphill."
+    },
+    {
+     "name": "The stone observation deck",
+     "why": "Peaks more than 85 miles off on a clear day. The top sits in fog or cloud about 8 days in 10."
+    }
+   ],
+   "tip": "Carry all your food and water. The restaurant, snack bar and gift shop on the summit are closed until May 2027, the state park says, and hikers report no water along the trail.",
+   "best_for": [
+    "Full day",
+    "Big view",
+    "Summer",
+    "Free"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "Drop the climbers at the river. The others drive around to the summit lot with lunch, walk the short paved path to the deck, and take the climbers home."
+   },
+   "facts": {
+    "time_needed": "7 to 11 hours there and back, going by hikers' own reports. The Forest Service allows about 6 hours for the climb alone.",
+    "fee": "No trail fee turned up, and the state park on top is free for day use.",
+    "best_time": "April to December, while the road in is open. Start early, because afternoon thunderstorms are common up high.",
+    "winter": "South Toe River Road is the only way in. The Forest Service shuts it on January 1 and opens it again the first weekend in April, weather allowing.",
+    "dogs": "Allowed on a leash of 6 feet or less.",
+    "wear": "Boots, a rain jacket and layers. The summit runs 10 to 30 degrees colder than Asheville.",
+    "safety": "Black bears live here, so pack food away. Stay off the open summit in a thunderstorm.",
+    "toilets": "Hikers report bathrooms at the bottom and at the summit. The campground is closed for the winter.",
+    "signal": "Unreliable to none on most of the route. Save the map before you leave home."
+   },
+   "address": "South Toe River Road (Forest Road 472), Burnsville, NC 28714",
+   "phone": "(828) 689-9694",
+   "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/trails/mount-mitchell-trail",
+   "book": null,
+   "parking": {
+    "name": "South Toe Trailhead Parking, across the river from Black Mountain Campground",
+    "text": "From Micaville take NC 80 south about 11.6 miles. Just past the Mt. Mitchell Golf Course, South Toe River Road goes off to the right and turns to gravel. Follow it and turn right toward Black Mountain Campground. Park across the river from the campground entrance, not inside it. Walk over the vehicle bridge and turn left for the trail.",
+    "address": null,
+    "near": "Black Mountain Campground, Burnsville",
+    "lat": 35.75103,
+    "lng": -82.22008,
+    "coords_from": "https://www.openstreetmap.org/way/267820803"
+   },
+   "proof": [
+    {
+     "text": "AllTrails: 4.7 stars from 3,169 reviews, read December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/mount-mitchell-trail--3"
+    },
+    {
+     "text": "Highest peak east of the Mississippi, says Explore Asheville's trail guide, updated July 2026",
+     "url": "https://www.exploreasheville.com/article/mount-mitchell-trail"
+    },
+    {
+     "text": "Volunteers cleared the storm debris off this trail, Forest Service, 2026",
+     "url": "https://www.fs.usda.gov/about-agency/features/two-years-after-helene-south-toe-river-tells-story-recovery"
+    }
+   ],
+   "open": {
+    "what": "The Forest Service page listed the trail open on August 24, 2026, and the campground at the trailhead reopened September 25, 2026.",
+    "date": "2026-09-25",
+    "url": "https://www.fs.usda.gov/about-agency/features/two-years-after-helene-south-toe-river-tells-story-recovery"
+   },
+   "sources": [
+    "https://www.exploreasheville.com/article/mount-mitchell-trail",
+    "https://www.alltrails.com/trail/us/north-carolina/mount-mitchell-trail--3",
+    "https://www.fs.usda.gov/r08/northcarolina/recreation/trails/mount-mitchell-trail",
+    "https://www.fs.usda.gov/about-agency/features/two-years-after-helene-south-toe-river-tells-story-recovery",
+    "https://www.fs.usda.gov/r08/northcarolina/about-area/faqs/seasonal-closures",
+    "https://homesbyalli.com/blog/burnsvilles-shortest-road-to-mount-mitchell-is-still-closed-heres-how-you-can-still-get-up-this-winter",
+    "https://gofindoutdoors.org/sites/black-mountain-briar-bottom/",
+    "https://www.ncparks.gov/state-parks/mount-mitchell-state-park",
+    "https://www.ncparks.gov/state-parks/mount-mitchell-state-park/trails",
+    "https://www.romanticasheville.com/mtmitchell.htm",
+    "https://en.wikipedia.org/wiki/Elisha_Mitchell",
+    "https://www.openstreetmap.org/way/267820803"
+   ],
+   "unsure": [
+    "Phone first in winter: the gate on South Toe River Road (Forest Road 472) shuts January 1 to the first weekend in April. It is not clear if it also blocks the short stretch to the trail parking. Appalachian Ranger District, (828) 689-9694.",
+    "An undated Forest Service page still says Temporarily Closed. Explore Asheville (July 28, 2026) and a Burnsville blog quoting the Forest Service page of August 24, 2026 both say open. The newer pages were followed.",
+    "How many cars the trail lot holds, and if there is any parking charge, was not found. The lot's coordinates come from OpenStreetMap.",
+    "The shorter drive from Marion over NC 80 was not confirmed open after Helene, so the directions start in Micaville, as the Forest Service gives them.",
+    "Length: AllTrails 11.8 miles round trip, the Forest Service 5.7 and the state park 5.6 miles one way. One hiker's GPS showed about 13 miles."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/mount-mitchell-trail--3",
+    "alltrails_label": "Hard",
+    "miles": 11.8,
+    "gain_ft": 3694,
+    "time": "7.5 to 8.5 hr",
+    "route": "Out and back",
+    "rating": 4.7,
+    "reviews": 3169
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Cross the vehicle bridge and turn left. The trail leaves the road on the right."
+    },
+    {
+     "mile": 1.5,
+     "what": "Side trail to Higgins Bald goes left. Stay on the blue blazes."
+    },
+    {
+     "mile": 4,
+     "what": "Camp Alice clearing. Several trails meet here, so look for blue again."
+    },
+    {
+     "mile": 5.2,
+     "what": "Join the Balsam Nature Trail just below the summit."
+    },
+    {
+     "mile": 5.3,
+     "what": "Paved path to the stone deck, 6,684 feet. Summit parking is 0.3 mile on."
+    }
+   ]
+  },
+  {
+   "id": "grandfather-trail",
+   "name": "Grandfather Trail",
+   "kind": "Ladders and cables to Calloway Peak",
+   "area": "Grandfather Mountain, Linville",
+   "hook": "The trail runs out of ground, so they put in ladders.",
+   "story": [
+    "The first ladder is jammed into a crack in the rock, and it is far from the last. One hiker counted 7 on this side of MacRae Peak alone, with cables to haul on in between. Then comes the Chute, a steep slot you climb with hands and feet to get up Attic Window Peak. After that the ridge is wind-bent spruce, bare rock and sky for another mile.",
+    "Naturalist John Muir called the view up here \"the face of all Heaven come to earth.\" Calloway Peak, 5,946 feet, is only 2.4 miles from the car, yet the park tells you to allow 5 hours or more, because even strong hikers average about 1 mile an hour. Anybody nervous about heights should stay off, and the park says so itself. Miss closing time without a phone call and staff send out a search party."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "MacRae Peak by ladder",
+     "why": "5,845 feet, less than a mile from the car, with views in every direction. A good place to turn around."
+    },
+    {
+     "name": "The Chute",
+     "why": "The slot at mile 1.2 between MacRae and Attic Window. Put the poles away before you start up."
+    },
+    {
+     "name": "The Underwood Trail",
+     "why": "The park's own idea for a short day: ladders up MacRae, then back on this yellow-blazed bypass around them."
+    }
+   ],
+   "tip": "Calloway Peak is free from the other side. Get to the state park's Profile Trail lot, 4198 NC 105 North in Banner Elk, before 10 am, fill in the free permit, and climb 3.6 miles to the same ridge.",
+   "best_for": [
+    "Thrills",
+    "Big view",
+    "Summer",
+    "Fall"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "Climbers take the ladders while the rest walk the Swinging Bridge and see the animals on the same ticket. 15 or more get a group rate with 2 weeks' notice."
+   },
+   "facts": {
+    "price": "Adults $25 to $35 depending on the day, ages 60 and up $23 to $33, ages 3 to 12 $13, before tax.",
+    "hours": "November 1 to March 13: 9 am to 5 pm, last entry 3:30 pm, trails shut at 4 pm. Longer days from spring. Check grandfather.com.",
+    "booking": "Buy a ticket for a date and entry time at grandfather.com. When ice or wind shuts the top half, tickets are sold only at the gate.",
+    "time_needed": "Allow at least 5 hours to Calloway Peak and back.",
+    "best_time": "Spring to fall on a dry, calm day, first entry of the morning. On busy days hikers report lines at the ladders.",
+    "winter": "Snow and ice close trails and sometimes the whole mountain, as on December 27, 2026. Call the gate first. If it is open, start by 10:30 am.",
+    "kids": "AllTrails advises against this trail for children. The bridge and the animals are the better half of the ticket for them.",
+    "dogs": "Leave them home. The park calls the ladders and cables dangerous for dogs.",
+    "safety": "Wind, ice and lightning. Stay off open rock in thunder, and phone the Top Shop, (828) 733-2800, if you are running late.",
+    "wear": "Hiking boots, layers and a rain jacket. Closed-toe shoes are the park's minimum.",
+    "food": "Water and snacks are sold at the Top Shop and at Mildred's Grill."
+   },
+   "address": "2050 Blowing Rock Highway, Linville, NC 28646",
+   "phone": "(828) 733-4337",
+   "url": "https://grandfather.com/grandfather-trail/",
+   "book": {
+    "label": "Get tickets",
+    "url": "https://visit.grandfather.com/webstore/shop/viewitems.aspx?CG=1&C=2"
+   },
+   "parking": {
+    "name": "Top Shop Parking Area, at the top by the Swinging Bridge",
+    "text": "Drive in through the ticket gate and up to the last lot, by the Swinging Bridge. The trail starts right there on blue diamonds. On busy days staff may send you to the Black Rock lot, 3 curves below. From that one take the red-blazed Extension Trail, which adds 0.3 mile. The ticket page lists no parking fee.",
+    "address": "2050 Blowing Rock Highway, Linville, NC 28646",
+    "near": "Grandfather Mountain Top Shop",
+    "lat": 36.09595,
+    "lng": -81.83159,
+    "coords_from": "https://www.openstreetmap.org/way/131356824"
+   },
+   "proof": [
+    {
+     "text": "AllTrails: 4.9 stars from 2,633 reviews, read December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/grandfather-trail-to-watauga-viewpoint"
+    },
+    {
+     "text": "The only trail on this mountain NC State Parks rates Advanced, 2026",
+     "url": "https://www.ncparks.gov/state-parks/grandfather-mountain-state-park/trails"
+    },
+    {
+     "text": "The park calls it one of the East's most technical hikes, its own claim, 2026",
+     "url": "https://grandfather.com/grandfather-trail/"
+    }
+   ],
+   "open": {
+    "what": "Shut for ice and snow on December 27, 2026, reopening December 28 if the weather allows, says the park's home page.",
+    "date": "2026-12-27",
+    "url": "https://grandfather.com/"
+   },
+   "sources": [
+    "https://grandfather.com/",
+    "https://grandfather.com/grandfather-trail/",
+    "https://grandfather.com/hiking-tips/",
+    "https://grandfather.com/winter-hiking/",
+    "https://grandfather.com/hours/",
+    "https://grandfather.com/tickets/",
+    "https://grandfather.com/groups/plan-a-group-visit/",
+    "https://www.ncparks.gov/state-parks/grandfather-mountain-state-park",
+    "https://www.ncparks.gov/state-parks/grandfather-mountain-state-park/trails",
+    "https://www.exploreboone.com/outdoors/hiking/grandfather-mountain/",
+    "https://www.hikingtheappalachians.com/trail-reports/grandfather-mountain",
+    "https://www.alltrails.com/trail/us/north-carolina/grandfather-trail-to-watauga-viewpoint",
+    "https://www.alltrails.com/trail/us/north-carolina/calloway-peak-via-profile-trail",
+    "https://www.openstreetmap.org/way/131356824"
+   ],
+   "unsure": [
+    "Phone the gate the same morning, (828) 733-4337: ice, snow or wind can close the ridge trail, the top half or the whole mountain.",
+    "Length: AllTrails 4.4 miles and 1,574 feet, the park 4.8 miles and almost 1,800 feet. The numbers here are from AllTrails, the 5 hours from the park.",
+    "The ladder count is one hiker's report from 2017. A reviewer on AllTrails counted about 14 for the whole trail.",
+    "The Profile Trail is only partly reopened after Helene. The upper trail, the campsite and the lot are open, the lower streamside part is closed."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/grandfather-trail-to-watauga-viewpoint",
+    "alltrails_label": "Hard",
+    "miles": 4.4,
+    "gain_ft": 1574,
+    "time": "5 hr or more",
+    "route": "Out and back",
+    "rating": 4.9,
+    "reviews": 2633
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Start at the Top Shop lot and follow the blue diamonds."
+    },
+    {
+     "mile": 0.5,
+     "what": "Underwood Trail splits off. Stay on blue for the ladders, take yellow to skip them."
+    },
+    {
+     "mile": 0.9,
+     "what": "MacRae Peak, 5,845 feet, open in every direction."
+    },
+    {
+     "mile": 1.2,
+     "what": "Up the Chute on hands and feet to Attic Window Peak."
+    },
+    {
+     "mile": 2.4,
+     "what": "Calloway Peak, 5,946 feet, 0.4 mile past the Profile Trail junction."
+    }
+   ]
+  },
+  {
+   "id": "mount-craig-big-tom",
+   "name": "Mount Craig and Big Tom",
+   "kind": "Ridge walk with ropes",
+   "area": "Mount Mitchell State Park, Burnsville",
+   "hook": "Walk from the highest peak in the East to the second highest, before lunch.",
+   "story": [
+    "Fixed ropes hang on the north face of Big Tom, and Explore Asheville does not sugarcoat it: \"fixed ropes are there because they are needed.\" To reach them you drop off Mount Mitchell on stone steps, scramble across bare rock and climb to Mount Craig, 6,647 feet. That is 37 feet lower than the summit you left behind. On a lucky day the clouds are below you.",
+    "Read the names as you go. In 1857 Dr. Elisha Mitchell went missing up here, and Tom Wilson, a bear hunter, found his body. The doctor got the highest peak. The hunter got Big Tom, and a plaque. Mount Craig honors Governor Locke Craig, who helped make the mountain North Carolina's first state park in 1915. Wet rock and roots are the real danger, and fog has sent hikers home at Mount Craig. Keep to the path, too. A single boot print sets these plants back by decades."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "Mount Craig, 6,647 feet",
+     "why": "The wide view of the day, 0.85 mile in, with Mount Mitchell standing to the south."
+    },
+    {
+     "name": "The ropes on Big Tom",
+     "why": "Just past the summit the trail drops down the north face, the steepest ground on the route. Both hands, please."
+    },
+    {
+     "name": "Tom Wilson's plaque",
+     "why": "On the wooded top of Big Tom, for the bear hunter who found Dr. Mitchell."
+    }
+   ],
+   "tip": "Come Tuesday to Thursday, or be there soon after the gate opens at 7 am. There is no gas on the way up. Fill the tank in Asheville.",
+   "best_for": [
+    "Half day",
+    "Big view",
+    "Thrills",
+    "Free"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Everybody parks in the same big lot. The rope crew goes on to Big Tom, others turn around at Mount Craig, and the rest walk the paved path to the summit deck."
+   },
+   "facts": {
+    "fee": "Free, like the whole state park.",
+    "hours": "Gate opens at 7 am. It closes at 6 pm November to February, 8 pm in March, April and October, 9 pm in September, 10 pm May to August. Check ncparks.gov for storm closures.",
+    "time_needed": "2.5 to 3 hours to Big Tom Gap and back. Mount Craig alone takes 1 to 1.5 hours.",
+    "best_time": "Late April through May and the first 2 weeks of November are quiet and clear. In summer, get off the ridge before early afternoon.",
+    "winter": "Often out of reach. The Parkway and the park gate close for snow and ice, as on December 27, 2026. Call (828) 867-4000.",
+    "dogs": "The state park allows them on a 6 foot leash. AllTrails lists this route as no dogs, so stop before the ropes.",
+    "wear": "Layers and a rain shell, even in July. The ridge is 15 to 20 degrees cooler than Asheville.",
+    "safety": "Slick rock, steep drops beside the trail, and fog that hides the way. In bad weather make Mount Craig the end.",
+    "toilets": "Restrooms and a water fountain at the summit lot. Nothing on the ridge.",
+    "signal": "None on the ridge, per Explore Asheville."
+   },
+   "address": "2388 NC 128, Burnsville, NC 28714",
+   "phone": "(828) 867-4000",
+   "url": "https://www.ncparks.gov/state-parks/mount-mitchell-state-park",
+   "book": null,
+   "parking": {
+    "name": "Mount Mitchell summit parking lot",
+    "text": "Leave the Blue Ridge Parkway at milepost 355.3 and follow NC 128 about 4.8 miles to its end. The lot is large, paved and free, with restrooms and water. Walk to the picnic area at the north end and look for the Deep Gap Trail sign. On warm weekends the lot fills by mid-morning.",
+    "address": "2388 NC 128, Burnsville, NC 28714",
+    "near": "Mount Mitchell Summit Parking",
+    "lat": 35.76735,
+    "lng": -82.264683,
+    "coords_from": "https://ashevilletrails.com/mount-mitchell-state-park/mount-mitchell-deep-gap-trail-mount-craig/"
+   },
+   "proof": [
+    {
+     "text": "AllTrails: 4.8 stars from 1,273 reviews, read December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/big-tom-gap-spur-trail-via-black-mountain-crest-trail"
+    },
+    {
+     "text": "One of Explore Asheville's 10 best Parkway hikes, updated July 2026",
+     "url": "https://www.exploreasheville.com/article/10-best-blue-ridge-parkway-hikes-near-asheville-nc"
+    }
+   ],
+   "open": {
+    "what": "The state park lists its hiking trails as open. The gate was shut for a winter storm on December 27, 2026.",
+    "date": "2026-12-27",
+    "url": "https://www.ncparks.gov/state-parks/mount-mitchell-state-park"
+   },
+   "sources": [
+    "https://www.ncparks.gov/state-parks/mount-mitchell-state-park",
+    "https://www.ncparks.gov/state-parks/mount-mitchell-state-park/trails",
+    "https://www.exploreasheville.com/article/black-mountain-crest-trail-hike-to-mount-mitchell",
+    "https://www.exploreasheville.com/article/deep-gap-trail-mount-mitchell-state-park",
+    "https://www.exploreasheville.com/article/10-best-blue-ridge-parkway-hikes-near-asheville-nc",
+    "https://ashevilletrails.com/mount-mitchell-state-park/mount-mitchell-deep-gap-trail-mount-craig/",
+    "https://tehcc.org/wiki/Black_Mountain_Crest_Trail",
+    "https://en.wikipedia.org/wiki/Mount_Craig_(North_Carolina)",
+    "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+    "https://www.alltrails.com/trail/us/north-carolina/big-tom-gap-spur-trail-via-black-mountain-crest-trail"
+   ],
+   "unsure": [
+    "Phone first in winter: the gate, NC 128 and the Parkway close for days at a time. Mount Mitchell State Park, (828) 867-4000.",
+    "AllTrails gives 3.7 miles. To Big Tom Gap and back is about 2.8 miles, so its track seems to run on down the Big Tom Gap side trail (TR 191A), whose status was not confirmed. The steps stop at the gap.",
+    "Dogs: the state park and Explore Asheville allow them on a leash, AllTrails says no dogs on this route.",
+    "Mount Craig is 0.85 mile in per Asheville Trails, about 1 mile per Explore Asheville."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/big-tom-gap-spur-trail-via-black-mountain-crest-trail",
+    "alltrails_label": "Hard",
+    "miles": 3.7,
+    "gain_ft": 1430,
+    "time": "2.5 to 3 hr",
+    "route": "Out and back",
+    "rating": 4.8,
+    "reviews": 1273
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "North end of the summit lot, past the picnic area, signed Deep Gap Trail."
+    },
+    {
+     "mile": 0.85,
+     "what": "Mount Craig, 6,647 feet. Orange triangles mark the way."
+    },
+    {
+     "mile": 1,
+     "what": "Big Tom, a wooded summit with the bear hunter's plaque."
+    },
+    {
+     "mile": null,
+     "what": "Down the north face of Big Tom on fixed ropes."
+    },
+    {
+     "mile": 1.4,
+     "what": "Big Tom Gap, where a side trail leaves on the right. Turn around here."
+    }
+   ]
+  },
+  {
+   "id": "shortoff-mountain",
+   "name": "Shortoff Mountain",
+   "kind": "Cliff walk above Lake James",
+   "area": "Linville Gorge south rim, Nebo",
+   "hook": "One mean mile buys you the rim of Linville Gorge.",
+   "story": [
+    "Everything hurts for a mile. The path is rocky and wide open to the sun, and Lake James gets bigger behind you at every turn. After that the ground goes flat, and a few steps later it simply stops. The Linville River is about 1,300 feet down. Table Rock, the Chimneys and Hawksbill line up along the rim to the north, and you can follow that edge for another mile without working hard.",
+    "Fire made this view. It burned here in 2002, 2007 and 2017 and cleared the slope, which is why you see so far on the way up and why the trail bakes in July. Peregrine falcons nest on the cliffs. A marshy little pond sits on top, a rare thing on a summit in these mountains. There is no railing anywhere. One hiking blogger puts it in 4 words, \"Mistakes would be fatal,\" and he would wait with kids until they are about 8."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "The overlook past the spring",
+     "why": "A mile and a half in, just after a little piped spring, a short side path runs out to the cliff."
+    },
+    {
+     "name": "Lake James over your shoulder",
+     "why": "It appears half a mile up and grows with each switchback. A fine excuse to stop."
+    },
+    {
+     "name": "The summit pond",
+     "why": "Tall grass and still water, 30 feet across, 2.3 miles from the car. Most day hikers turn around here."
+    }
+   ],
+   "tip": "Stop at Lake James State Park on the way in. It has the last restrooms and drinking water before the trail, plus a beach for the ones who would rather not climb.",
+   "best_for": [
+    "Half day",
+    "Big view",
+    "Winter",
+    "Free"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "Linville Gorge allows 10 people to a group, and the lot holds about a dozen cars. Walk as 2 groups with separate start times, and share rides."
+   },
+   "facts": {
+    "time_needed": "2.5 to 3 hours for most hikers. Explore Asheville tells you to set aside 4.",
+    "fee": "Free. No permit needed for a day hike.",
+    "best_time": "Spring, fall or a sunny winter day. In summer be walking early. There is almost no shade.",
+    "winter": "Open all year and sunny, and the drive never touches the Parkway. Look out for ice on the rocks near the top.",
+    "dogs": "Allowed on a leash. Keep it short at the cliffs and carry water, because the spring is seasonal.",
+    "limits": "10 people per group in the Linville Gorge Wilderness.",
+    "safety": "Sheer edges with plenty to trip on, right where people stop to look at the view. Keep children within reach. Rescue can take hours.",
+    "season": "January 15 to August 15 the falcon cliffs are closed to climbers each year. The hiking trail stays open.",
+    "toilets": "None at the trailhead, and no water or trash can. Use Lake James State Park.",
+    "signal": "Unreliable at best and gone for most of the gorge. Tell somebody your plan."
+   },
+   "address": "End of Wolf Pit Road, off NC 126, Nebo, NC 28761",
+   "phone": "(828) 652-2144",
+   "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/linville-gorge-wilderness-area",
+   "book": null,
+   "parking": {
+    "name": "Wolf Pit Trailhead, end of Wolf Pit Road",
+    "text": "From I-40 exit 94 work your way around Lake James to NC 126 East, then turn left on unpaved Wolf Pit Road. Drive about 2.5 slow miles to the very end. Park only on the last 200 yards, which are National Forest. Cars left on the private part get towed. Free, 10 to 12 spaces, full early on weekends.",
+    "address": null,
+    "near": "Wolf Pit Trailhead",
+    "lat": 35.8242,
+    "lng": -81.889717,
+    "coords_from": "https://ashevilletrails.com/linville-gorge/shortoff-mountain-trail/"
+   },
+   "proof": [
+    {
+     "text": "AllTrails: 4.8 stars from 5,039 reviews, the most on this list, December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/shortoff-mountain"
+    },
+    {
+     "text": "Named in Explore Asheville's Great Hikes in Linville Gorge, June 2025",
+     "url": "https://www.exploreasheville.com/article/great-hikes-linville-gorge-wilderness"
+    }
+   ],
+   "open": {
+    "what": "The Forest Service says the rim trails between Table Rock, the Chimneys and Shortoff stay open during the 2026 and 2027 road work.",
+    "date": "2026-11-03",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/alerts/table-rock-road-construction-starts-nov-2-2026"
+   },
+   "sources": [
+    "https://www.exploreasheville.com/article/shortoff-mountain-trail",
+    "https://www.exploreasheville.com/article/great-hikes-linville-gorge-wilderness",
+    "https://ashevilletrails.com/linville-gorge/shortoff-mountain-trail/",
+    "https://internetbrothers.org/2011/10/09/shortoff-mountain-trail-linville-gorge-wilderness/",
+    "https://internetbrothers.org/2017/05/07/life-returns-slowly-to-shortoff-mountain-after-fire/",
+    "https://www.hdcarolina.com/episodes/shortoff-mountain/",
+    "https://www.romanticasheville.com/shortoff_mountain.htm",
+    "https://www.romanticasheville.com/linville_gorge.htm",
+    "https://caldwelljournal.com/temporary-rock-cliff-closures-to-protect-peregrine-falcons-in-effect-starting-january-15/",
+    "https://www.fs.usda.gov/r08/northcarolina/alerts/table-rock-road-construction-starts-nov-2-2026",
+    "https://www.alltrails.com/trail/us/north-carolina/shortoff-mountain"
+   ],
+   "unsure": [
+    "The size of the lot, 10 to 12 cars, comes from hikers' reports, not from the Forest Service.",
+    "HD Carolina says cars may park along the road when the lot is full and gives 6.5 miles for the drive. Explore Asheville (July 2026) says only the last 200 yards are legal and gives 2.5 miles. Explore Asheville was followed, because of the towing.",
+    "The falcon closure dates come from a 2021 notice that says each year. The 2027 notice was not out yet.",
+    "Grandfather Ranger District, (828) 652-2144, is the number for road and trail closures after a storm."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/shortoff-mountain",
+    "alltrails_label": "Hard",
+    "miles": 4.6,
+    "gain_ft": 1200,
+    "time": "2.5 to 3 hr",
+    "route": "Out and back",
+    "rating": 4.8,
+    "reviews": 5039
+   },
+   "steps": [
+    {
+     "mile": 0.15,
+     "what": "Bear right at the hand-painted sign."
+    },
+    {
+     "mile": 0.5,
+     "what": "Lake James comes into view as the switchbacks start."
+    },
+    {
+     "mile": 1,
+     "what": "Signed four-way junction with the white-blazed Mountains-to-Sea Trail. Go straight."
+    },
+    {
+     "mile": 1.3,
+     "what": "Up stone stairs to the rim, where the cliff overlooks begin."
+    },
+    {
+     "mile": 2.3,
+     "what": "The small summit pond, the usual turnaround."
+    }
+   ]
+  },
+  {
+   "id": "graybeard-trail",
+   "name": "Graybeard Trail",
+   "kind": "Long climb on an old railroad",
+   "area": "Montreat, next to Black Mountain",
+   "hook": "You climb a ghost railroad to a rock above the whole valley.",
+   "story": [
+    "Halfway up, the climb suddenly turns gentle, and you have a train to thank. These long switchbacks carried a logging railroad from Black Mountain toward Mount Mitchell in the early 1900s, and passengers liked to stop at Graybeard Falls, a few steps off your trail. Keep going to the shelter, turn left on the orange blazes, and minutes later you stand on a big rock ledge with Montreat right below and the Swannanoa Mountains lined up behind the town of Black Mountain.",
+    "That rock is Walker's Knob, and AllTrails hikers like it better than the 5,408 foot summit, so nobody needs to feel bad about stopping there. Past it the trail gets steep and rough, and in summer it is overgrown, buggy and busy with yellowjackets. The first stretch hops across Flat Creek several times on stones. Helene tore this place up in 2024. Montreat has since replaced a bridge, widened the switchbacks and rebuilt a washed-out stretch. Volunteers gave more than 400 hours in a single year, so thank anybody you meet with a shovel."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Walker's Knob",
+     "why": "The big view of the hike, 0.2 mile off the main trail on orange blazes. Eat lunch here."
+    },
+    {
+     "name": "Graybeard Falls",
+     "why": "A 21 foot slide, 200 feet off the trail. Go after good rain. The rest of the time it is a thin one."
+    },
+    {
+     "name": "The summit overlook",
+     "why": "Look north from the top and you see the Black Mountains end to end, with Mount Mitchell among them."
+    }
+   ],
+   "tip": "Make Walker's Knob your summit. It cuts the day from 9.5 miles to about 8, skips the last steep 700 feet, and leaves you time for dinner in Black Mountain on the way home.",
+   "best_for": [
+    "Close to the house",
+    "Full day",
+    "Big view",
+    "Winter"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Montreat wants to approve any group over 10. Call (828) 669-2911 or write to wilderness@montreat.org, and fill as few cars as you can."
+   },
+   "facts": {
+    "time_needed": "5.5 to 6 hours to the summit and back.",
+    "fee": "Montreat suggests a donation of at least $5 a day for trailhead parking. The trails get no public money.",
+    "best_time": "Fall through spring, when the top is not overgrown. Weekends fill the lot, so come early.",
+    "winter": "It works when the high roads are shut. One March hiker met knee-high snow near the top and deep mud below it.",
+    "dogs": "Allowed, always on a leash.",
+    "limits": "10 people per group unless Montreat approves more.",
+    "safety": "Slick stones at the creek crossings, bears, yellowjackets in summer. In fall you may hear hunters on the land next door.",
+    "toilets": "Restrooms at the Moore Center by Lake Susan, open most days."
+   },
+   "address": "End of Graybeard Trail (the road), Montreat, NC 28757",
+   "phone": "(828) 669-2911",
+   "url": "https://montreat.org/hiking-in-montreat",
+   "book": null,
+   "parking": {
+    "name": "Graybeard Trailhead gravel lot, end of the road called Graybeard Trail",
+    "text": "From I-40 exit 64 follow NC 9 through Black Mountain and the stone gate into Montreat. Bear left on Graybeard Trail, which is a paved road first, and drive 0.8 mile to the small gravel lot at the end. If it is full, park free at Anderson Auditorium. Cars left along the road may be towed.",
+    "address": null,
+    "near": "Graybeard Trailhead, Montreat",
+    "lat": 35.65954,
+    "lng": -82.29599,
+    "coords_from": "https://adventurenerds.com/article/montreat-hiking-trails/"
+   },
+   "proof": [
+    {
+     "text": "AllTrails: 4.6 stars from 2,957 reviews, read December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/graybeard-trail"
+    },
+    {
+     "text": "Over 400 volunteer hours went into these trails, by Montreat's own count, 2026",
+     "url": "https://montreat.org/montreat-wilderness-year-in-review"
+    }
+   ],
+   "open": {
+    "what": "Montreat's year in review reports widened Graybeard switchbacks and a new Harry Bryan Bridge.",
+    "date": "2026-12-18",
+    "url": "https://montreat.org/montreat-wilderness-year-in-review"
+   },
+   "sources": [
+    "https://montreat.org/hiking-in-montreat",
+    "https://montreat.org/montreat-wilderness-year-in-review",
+    "https://montreat.org/wilderness-news-sept-2025",
+    "https://montreat.org/beginners-guide-to-hiking",
+    "https://greatruns.com/wp-content/uploads/2018/04/TrailDescriptionsLegal1109.pdf",
+    "https://www.hikingtheappalachians.com/trail-reports/greybeard-mountain-seven-sisters-ridge-loop-trail-montreat-north-carolina",
+    "https://ncwaterfalls.com/waterfalls/graybeard-falls",
+    "https://adventurenerds.com/article/montreat-hiking-trails/",
+    "https://blueridgecountry.com/blogging/kurts-hikes/climbing-graybeard-mountain/",
+    "https://www.alltrails.com/trail/us/north-carolina/graybeard-trail"
+   ],
+   "unsure": [
+    "Phone Montreat, (828) 669-2911, for any party over 10 and to ask about the trail after a storm.",
+    "Explore Asheville's pages from 2025 still call the trail closed. Montreat itself reopened it in September 2025 and reported new work in December 2026, so Montreat was followed.",
+    "Miles along the way differ by guide: Graybeard Falls 2 or 2.8 miles in, the shelter about 3 or 3.8. The larger numbers fit the mapped trail and the 9.5 mile total.",
+    "Walker's Knob and back, about 8 miles, is worked out from those numbers. No guide prints it.",
+    "Climb: AllTrails shows 2,457 feet on one page and 2,460 or so on others."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/graybeard-trail",
+    "alltrails_label": "Hard",
+    "miles": 9.5,
+    "gain_ft": 2457,
+    "time": "5.5 to 6 hr",
+    "route": "Out and back",
+    "rating": 4.6,
+    "reviews": 2957
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "From the kiosk cross the footbridge and follow blue blazes up the creek."
+    },
+    {
+     "mile": 1.4,
+     "what": "Junction with Old Trestle Road. Go left, up the railroad switchbacks."
+    },
+    {
+     "mile": 2.8,
+     "what": "Right for 200 feet to Graybeard Falls, left to keep climbing."
+    },
+    {
+     "mile": 3.8,
+     "what": "Shelter. Left on orange blazes, 0.2 mile to Walker's Knob."
+    },
+    {
+     "mile": 4.4,
+     "what": "Big Slaty. Sharp right at the West Ridge Trail for the summit."
+    }
+   ]
+  },
+  {
+   "id": "cold-mountain",
+   "name": "Cold Mountain via the Art Loeb Trail",
+   "kind": "Unmarked climb to the novel's peak",
+   "area": "Shining Rock Wilderness, Canton",
+   "hook": "Hollywood went to Romania. You can climb the real Cold Mountain, if you can find the trail.",
+   "story": [
+    "In the novel, a wounded soldier spends the whole book walking home to this mountain. You only have to do the last 5 miles, and they will still take most of your day. The trail climbs almost without a break, past mossy boulders and through rhododendron, and the wilderness gives you no blazes to follow. On the last ridge the trees finally let go, and you pull yourself up onto slabs of rock at 6,030 feet, looking out over Shining Rock, Black Balsam Knob and the distant Blue Ridge Parkway.",
+    "Charles Frazier says the real Inman was his great-granduncle and lived near here. The book won the National Book Award. The 2003 movie was shot mostly in Romania to save money, so your boots get closer than most of the cameras did. Now the hard truth: Explore Asheville allows 7 to 10 hours, there are no views until the final ridge, and a few hikers call the payoff average for the work. Send the ones who love a long walk, not the ones who want a quick photo."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Deep Gap",
+     "why": "A grassy clearing at mile 3.6 and 5,002 feet. Rest, eat something, then turn left for the summit."
+    },
+    {
+     "name": "The summit marker",
+     "why": "An old survey marker in the rock shows the true top, 6,030 feet up."
+    },
+    {
+     "name": "Stand on the summit rock",
+     "why": "One hiking club found full phone signal on top of it and next to none one step off."
+    }
+   ],
+   "tip": "The ridge is where people get turned around. Side paths tangle near the campsites at mile 4.6, so save an offline map and drop a pin at Deep Gap, where the trail home turns west.",
+   "best_for": [
+    "Full day",
+    "Big view",
+    "Fall",
+    "Dogs"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "Shining Rock Wilderness stops groups at 10. The lot takes 25 to 30 cars, so send 2 groups an hour apart and plan another day out for the rest."
+   },
+   "facts": {
+    "time_needed": "7 to 10 hours, says Explore Asheville. AllTrails puts it at 6 to 7.",
+    "fee": "Free. No permit, and no need to check in with the camp.",
+    "best_time": "Late fall to spring. Hikers in September found it overgrown and buggy above Deep Gap.",
+    "winter": "You get here on ordinary roads. The summit stands 2,750 feet above your car, so expect snow and ice up there even when the lot is clear.",
+    "dogs": "Allowed on a leash.",
+    "limits": "10 people per group in the Shining Rock Wilderness.",
+    "safety": "You may meet nobody. In 2015 an injured hiker was found after 2 days of searching. Bring a paper map, a compass and 2 liters of water each.",
+    "signal": "Little to none. In an emergency text 911, which can get through when a call does not."
+   },
+   "address": "3647 Little East Fork Rd, Canton, NC 28716",
+   "phone": "(828) 877-3265",
+   "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/trails/art-loeb-trail-national-recreation-trail-section-3",
+   "book": null,
+   "parking": {
+    "name": "Art Loeb Trailhead lot, just past Camp Daniel Boone",
+    "text": "From Canton take NC 110 and NC 215 south, then turn left on Little East Fork Road just past the Lake Logan fire station. After 3.8 miles roll slowly through Camp Daniel Boone, past its last building. The gravel lot is on the left: free, 25 to 30 cars. Do not park at the camp or block the road.",
+    "address": "3647 Little East Fork Rd, Canton, NC 28716",
+    "near": "Art Loeb Trailhead, Camp Daniel Boone",
+    "lat": 35.387025,
+    "lng": -82.895856,
+    "coords_from": "https://ashevilletrails.com/shining-rock-wilderness/cold-mountain-hiking-art-loeb-trail/"
+   },
+   "proof": [
+    {
+     "text": "AllTrails: 4.5 stars from 738 reviews, read December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/cold-mountain-via-art-loeb-trail"
+    },
+    {
+     "text": "Setting of the 1997 novel that won the National Book Award for Fiction",
+     "url": "https://en.wikipedia.org/wiki/Cold_Mountain_(novel)"
+    },
+    {
+     "text": "Explore Asheville keeps a full guide to it, updated November 2025",
+     "url": "https://www.exploreasheville.com/article/cold-mountain-trails"
+    }
+   ],
+   "open": {
+    "what": "The Art Loeb Trail Project's planning page describes the lot and trail as in use, with a trip guide dated August 2026.",
+    "date": "2026-08-17",
+    "url": "https://artloebtrail.com/planning/"
+   },
+   "sources": [
+    "https://www.exploreasheville.com/article/cold-mountain-trails",
+    "https://artloebtrail.com/planning/",
+    "https://artloebtrail.com/wp-content/uploads/2026/03/ALT-Guide-3-24-26.pdf",
+    "https://tehcc.org/wiki/Cold_Mountain",
+    "https://ashevilletrails.com/shining-rock-wilderness/cold-mountain-hiking-art-loeb-trail/",
+    "https://en.wikipedia.org/wiki/Cold_Mountain_(novel)",
+    "https://en.wikipedia.org/wiki/Cold_Mountain_(film)",
+    "https://www.fs.usda.gov/r08/northcarolina/recreation/trails/art-loeb-trail-national-recreation-trail-section-3",
+    "https://www.alltrails.com/trail/us/north-carolina/cold-mountain-via-art-loeb-trail"
+   ],
+   "unsure": [
+    "Parking: the Art Loeb Trail Project describes a gravel lot for 25 to 30 cars, Explore Asheville and a Tennessee hiking club say to park on the road shoulder. The trail project's newer page was followed.",
+    "Length: AllTrails 10.4 miles, Explore Asheville 10.6, the Tennessee club 9.9. Some hikers' watches showed more.",
+    "Winter state of Little East Fork Road was not confirmed. It was not on the Forest Service list of weather closures of December 23, 2026. Pisgah Ranger Station, (828) 877-3265.",
+    "No toilet at the trailhead was mentioned anywhere."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/cold-mountain-via-art-loeb-trail",
+    "alltrails_label": "Hard",
+    "miles": 10.4,
+    "gain_ft": 2834,
+    "time": "6 to 7 hr",
+    "route": "Out and back",
+    "rating": 4.5,
+    "reviews": 738
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Start at the information kiosk by the lot entrance."
+    },
+    {
+     "mile": 1.5,
+     "what": "Up a rustic wooden stairway, then along an old roadbed."
+    },
+    {
+     "mile": 3.6,
+     "what": "Deep Gap, a grassy clearing. Turn left on the Cold Mountain Trail."
+    },
+    {
+     "mile": 4.6,
+     "what": "Campsites on the ridge. Several side paths, they all join up again."
+    },
+    {
+     "mile": 4.9,
+     "what": "Rock slabs and survey marker on the summit, 6,030 feet."
+    }
+   ]
+  },
+  {
+   "id": "the-pinnacle",
+   "name": "The Pinnacle Trail",
+   "kind": "Steep climb to a bare knob",
+   "area": "Pinnacle Park, Sylva",
+   "hook": "Push through a wall of rhododendron, and a whole town appears under your boots.",
+   "story": [
+    "For 3 miles this is plain work: a rocky old logging road and your own breathing. At a campsite the ground levels out, and it looks as if you came all this way for nothing. Search the left side for a gap in the rhododendron. The path behind it is narrow, tight and easy to miss, and it lets you out on a knob of naked rock at 5,008 feet, with Sylva far below and the Smokies along the horizon.",
+    "The town of Sylva owns the whole park, about 1,500 acres that used to supply its water. A little dam from those days still stands just past the gate. How much climbing is it? Guides print anything from 1,800 to 3,000 feet, which tells you how people feel when they get there. Students from Western Carolina University come up anyway. Move slowly on the rock. The edges drop off without warning."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "Split Rock",
+     "why": "Half a mile up, a tall outcrop with a huge crack through it. A good place to shed a layer."
+    },
+    {
+     "name": "Fisher Creek cascades",
+     "why": "The trail crosses right beside them at mile 0.6. The steepest 1.3 miles of the day start here."
+    },
+    {
+     "name": "The Pinnacle",
+     "why": "Look past the town and you get the Plott Balsam range up close and the Smokies behind it."
+    }
+   ],
+   "tip": "Do the paperwork in the kitchen. The free permit is online at sylvapolice.org/form, and it wants a license plate, an emergency contact and your group size. Save your appetite too. Downtown Sylva is 10 minutes from the trailhead, with 3 breweries and plenty of dinner.",
+   "best_for": [
+    "Whole house",
+    "Half day",
+    "Big view",
+    "Free"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "The town's rules name no group limit, and the permit form even asks how many you are. Squeeze into as few cars as you can, because the lot fits only about 20."
+   },
+   "facts": {
+    "time_needed": "4 to 5 hours for about 7 miles, up and back on the West Fork. AllTrails maps a 7.8 mile version.",
+    "fee": "Free, donations welcome. Hiking takes a free permit, on paper at the lot or online. Keep it on you.",
+    "best_time": "March to November, says the county's tourism office. In summer start early, before the heat and the afternoon storms.",
+    "winter": "Open all year, with an ordinary road to the lot. Ice forms on the rocky stretches higher up, so bring traction for your shoes.",
+    "dogs": "Allowed on a leash.",
+    "safety": "Steep, sudden edges on the summit rock. Anybody uneasy with heights can wait at the campsite just before it.",
+    "limits": "No alcohol anywhere in the park.",
+    "season": "Trail and parking lot work is planned from October 30, 2026 to October 30, 2027. Read the closure signs at the kiosk.",
+    "toilets": "None. A vault toilet is part of the work now planned.",
+    "signal": "Can be limited. Most of the trail has no blazes, so carry a map."
+   },
+   "address": "2174 Fisher Creek Road, Sylva, NC 28779",
+   "phone": "(828) 586-2719",
+   "url": "https://townofsylva.org/parks-recreation/",
+   "book": {
+    "label": "Get the free permit",
+    "url": "https://sylvapolice.org/pinnacle-park/"
+   },
+   "parking": {
+    "name": "Pinnacle Park gravel lot, end of Fisher Creek Road",
+    "text": "From US 74 turn right on Steeple Road at the edge of Sylva, left on Skyland Drive for half a mile, then right on Fisher Creek Road. It ends after a little over 2 miles at the free gravel lot. It holds about 20 cars, by a visitor's count, and fills up on weekends.",
+    "address": "2174 Fisher Creek Road, Sylva, NC 28779",
+    "near": "Pinnacle Park, Sylva",
+    "lat": 35.422617,
+    "lng": -83.191217,
+    "coords_from": "https://ashevilletrails.com/nantahala-national-forest/pinnacle-park-sylva-nc-the-pinnacle/"
+   },
+   "proof": [
+    {
+     "text": "AllTrails: 4.6 stars from 2,496 reviews, read December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/the-pinnacle-trail"
+    },
+    {
+     "text": "On Explore Asheville's off the beaten path hikes list, September 2025",
+     "url": "https://www.exploreasheville.com/article/best-beaten-path-hikes-near-asheville"
+    }
+   ],
+   "open": {
+    "what": "Jackson County's tourism office published a planning guide to the hike and calls the trail open all year.",
+    "date": "2026-03-26",
+    "url": "https://www.discoverjacksonnc.com/blog/post/hiking-the-pinnacle-park-trail-planning-tips/"
+   },
+   "sources": [
+    "https://townofsylva.org/parks-recreation/",
+    "https://sylvapolice.org/pinnacle-park/",
+    "https://townofsylva.org/wp-content/uploads/PARTF-RFQ_Pinnacle-Park-Sylva_due-8-30-26.pdf",
+    "https://www.discoverjacksonnc.com/trail/pinnacle-park-trail/67e7154faf65b9b30598d3be/",
+    "https://www.discoverjacksonnc.com/blog/post/hiking-the-pinnacle-park-trail-planning-tips/",
+    "https://www.exploreasheville.com/article/pinnacle-park-hike",
+    "https://www.exploreasheville.com/article/best-beaten-path-hikes-near-asheville",
+    "https://ashevilletrails.com/nantahala-national-forest/pinnacle-park-sylva-nc-the-pinnacle/",
+    "https://www.romanticasheville.com/pinnacle-park",
+    "https://www.alltrails.com/trail/us/north-carolina/the-pinnacle-trail"
+   ],
+   "unsure": [
+    "Trail and parking lot work: a town document sets it between October 30, 2026 and October 30, 2027, with signs for short trail closures. Ask Sylva Town Hall, (828) 586-2719, before you bring a big group.",
+    "AllTrails lists a 7.8 mile loop that comes down the East Fork, and hikers call that side overgrown. The guides describe the West Fork both ways, 6.5 to 7.6 miles, and the steps here follow them.",
+    "Climb: 1,800 feet at Asheville Trails, 2,100 at Explore Asheville, 2,463 at AllTrails, 3,000 at the county tourism office.",
+    "Street number: the town's document prints 2174 Fisher Creek Road, the tourism office 2110. Both mean the end of the road.",
+    "The lot size of about 20 cars comes from one AllTrails review.",
+    "The town does not say if each hiker needs a permit or if one covers a group. Its online form asks for the number of people."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/the-pinnacle-trail",
+    "alltrails_label": "Hard",
+    "miles": 7.8,
+    "gain_ft": 2463,
+    "time": "4 to 5 hr",
+    "route": "Out and back",
+    "rating": 4.6,
+    "reviews": 2496
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Permit box at the kiosk, then around the metal gate and uphill along Fisher Creek."
+    },
+    {
+     "mile": 0.3,
+     "what": "Fork. Bear left on the West Fork Trail."
+    },
+    {
+     "mile": 0.6,
+     "what": "Just past Split Rock, cross Fisher Creek beside the cascades."
+    },
+    {
+     "mile": 1.9,
+     "what": "Signed junction. Left for the Pinnacle, right for Blackrock Mountain."
+    },
+    {
+     "mile": 3.2,
+     "what": "Campsite. Go left through the gap in the rhododendron, out to the rock."
+    }
+   ]
+  },
+  {
+   "id": "table-rock-chimneys",
+   "name": "Table Rock and The Chimneys",
+   "kind": "Scramble along a gorge rim",
+   "area": "Linville Gorge east rim, near Linville Falls",
+   "hook": "One guide calls this ridge a roller coaster. Its author got off early, with vertigo.",
+   "story": [
+    "The trail turns into the top of a wall. On the Chimneys you climb over one quartzite tower, squeeze down through a notch and come back up onto open stone, with a drop of about 2,000 feet into the gorge on one side and the flat Piedmont on the other. The author of Virginia Trail Guide lasted 0.8 mile, then picked a shady spot and waited for the others. Table Rock comes first, a 3,931 foot summit with the footings of an old fire tower and nothing in the way of the view.",
+    "You have to earn both now. Helene broke the last stretch of road in 2024, repairs started on November 2, 2026, and the old picnic lot, which made the Chimneys a 1.7 mile outing, stays out of reach until about fall 2027. So you start lower, at Spence Ridge, and walk about 6 miles. Climbers have worn side paths that look better than the real trail. Follow only the white circles, and skip it when there is wind, rain or thunder around."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "Table Rock's south ledge",
+     "why": "Walk a few hundred feet past the fire tower footings. The Chimneys, Shortoff Mountain and Lake James line up below."
+    },
+    {
+     "name": "The first Chimneys",
+     "why": "Jagged towers right beside the trail. Look back from here, and Table Rock is standing up behind you."
+    },
+    {
+     "name": "Mountain golden heather",
+     "why": "It looks like moss, grows in sandy pockets here and nowhere else on earth. Keep your boots on bare rock."
+    }
+   ],
+   "tip": "At the Spence Ridge lot, ignore the Spence Ridge Trail, which drops to the river. Take the old road just left of it instead, the one that runs beside the gravel road, and turn right when you meet the white circles.",
+   "best_for": [
+    "Thrills",
+    "Big view",
+    "Half day",
+    "Free"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "10 is the most for one party in this wilderness. Bring only the people who enjoy heights, and send the others to Linville Falls for an easy mile."
+   },
+   "facts": {
+    "time_needed": "3.5 to 4 hours for both, by AllTrails.",
+    "fee": "Free. No permit for a day hike.",
+    "best_time": "Early on a dry, clear day. The ridge has almost no shelter from sun, wind or lightning.",
+    "winter": "Colder and windier than Asheville, and ice can close the gravel road. Phone the ranger district at (828) 652-2144 first.",
+    "dogs": "Allowed on a leash. The notch on the Chimneys is a steep scramble, so many dogs are better off stopping at Table Rock.",
+    "safety": "Not for unsupervised children or anybody afraid of heights, says Virginia Trail Guide.",
+    "limits": "10 people per group.",
+    "wear": "Shoes that grip bare rock, sun protection and a wind layer.",
+    "toilets": "None at the lot, and no water.",
+    "signal": "Unreliable to nonexistent for the last miles of road and on the ridge. Download your map before the pavement ends."
+   },
+   "address": "Forest Road 210, off Gingercake Road and NC 181, near Linville Falls, NC",
+   "phone": "(828) 652-2144",
+   "url": "https://www.fs.usda.gov/r08/northcarolina/alerts/table-rock-road-construction-starts-nov-2-2026",
+   "book": null,
+   "parking": {
+    "name": "Spence Ridge Trailhead, Forest Road 210",
+    "text": "From Linville Falls take NC 183 to NC 181, drive south about 3 miles and turn right at the second Gingercake Road. Keep left at the first fork. The road turns to bumpy gravel and passes the Devil's Hole and Hawksbill lots. Spence Ridge is 1 mile after Hawksbill. Free. A car with some clearance helps.",
+    "address": null,
+    "near": "Spence Ridge Trailhead",
+    "lat": 35.90358,
+    "lng": -81.87889,
+    "coords_from": "https://www.openstreetmap.org/way/808814308"
+   },
+   "proof": [
+    {
+     "text": "AllTrails: 4.8 stars from 731 reviews, read December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/table-rock-and-the-chimneys-from-spence-ridge"
+    },
+    {
+     "text": "Explore Asheville gives the Chimneys their own guide, updated August 2026",
+     "url": "https://www.exploreasheville.com/article/chimneys-hike-linville-gorge"
+    }
+   ],
+   "open": {
+    "what": "The Forest Service keeps all trails here open during the road work and sends hikers to Spence Ridge.",
+    "date": "2026-11-03",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/alerts/table-rock-road-construction-starts-nov-2-2026"
+   },
+   "sources": [
+    "https://www.fs.usda.gov/r08/northcarolina/alerts/table-rock-road-construction-starts-nov-2-2026",
+    "https://www.exploreasheville.com/article/chimneys-hike-linville-gorge",
+    "https://tehcc.org/wiki/Table_Rock_Summit_Trail",
+    "https://www.hikingtheappalachians.com/trail-reports/table-rock-the-chimneys-and-nc-wall",
+    "https://virginiatrailguide.com/2022/06/01/table-rock-and-the-chimneys-nc/",
+    "https://www.destinationmcdowell.com/attractions/linville-gorge-wilderness-area/",
+    "https://www.mountainproject.com/area/113878900/spence-ridge-access",
+    "https://ashevilletrails.com/linville-gorge/table-rock-mountain-trail/",
+    "https://www.romanticasheville.com/linville_gorge.htm",
+    "https://www.discoverburkecounty.com/all-attractions/table-rock-mountain/",
+    "https://www.openstreetmap.org/way/808814308",
+    "https://www.alltrails.com/trail/us/north-carolina/table-rock-and-the-chimneys-from-spence-ridge"
+   ],
+   "unsure": [
+    "Whether Forest Road 210 gets plowed or gated in winter. Grandfather Ranger District, (828) 652-2144.",
+    "Burke County's tourism page says closed for 2026. That is the picnic area at the end of the paved road. The Forest Service says the trails are open, and it was followed.",
+    "Length is 5.8 miles on one AllTrails page and 6 on another.",
+    "The turn onto the white circles is a quarter mile in by a Tennessee hiking club and 0.4 mile on OpenStreetMap. The Chimneys at mile 3.2 is worked out from the map, with the Table Rock summit included.",
+    "No source gives the number of parking spaces."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/table-rock-and-the-chimneys-from-spence-ridge",
+    "alltrails_label": "Hard",
+    "miles": 6,
+    "gain_ft": 1551,
+    "time": "3.5 to 4 hr",
+    "route": "Out and back",
+    "rating": 4.8,
+    "reviews": 731
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Take the old road left of the Spence Ridge Trail sign."
+    },
+    {
+     "mile": 0.4,
+     "what": "Right on the Mountains-to-Sea Trail. White circles, steep from here."
+    },
+    {
+     "mile": 1.4,
+     "what": "Very sharp switchback. Leave the white circles for the unmarked summit trail."
+    },
+    {
+     "mile": 1.7,
+     "what": "Table Rock summit. Go back down to the white circles and turn south."
+    },
+    {
+     "mile": 3.2,
+     "what": "Past the closed picnic area and up onto the Chimneys. Turn around when it feels wrong."
+    }
+   ]
+  },
+  {
+   "id": "babel-tower",
+   "name": "Babel Tower Trail",
+   "kind": "Drop into the gorge, climb out",
+   "area": "Linville Gorge west rim, Linville Falls",
+   "hook": "The only hike on this list that saves the whole climb for the way home.",
+   "story": [
+    "Down is the easy part, and that is the trap. The trail falls off the west rim of Linville Gorge, past young hemlocks, moss and ferns, until a granite tower stands in the way, with cliffs on 3 sides and the river more than 200 feet under them. Scramble up. On top you get rapids one way and Hawksbill and Table Rock the other. It is a mile and a quarter from the car, and so far nobody has complained.",
+    "That changes at the river. The last drop is boulders and roots, steep enough that one hiking blogger did part of it on the seat of his pants. At the bottom, broad shelves of water-carved rock sit beside shallow pools and fast chutes. Eat lunch there and look up, because you now owe the gorge about 1,100 feet. Nothing is marked. The same blogger lost the trail on the climb out, and an arrow carved into a hemlock put him right."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Climb the tower",
+     "why": "60 to 70 feet of granite with flat spots on top and cliffs on 3 sides. Watch every step."
+    },
+    {
+     "name": "The outcrop at mile 1.1",
+     "why": "Your first clear look at the tower, across open rock. Tired already? Call this the summit and turn around."
+    },
+    {
+     "name": "Lunch on the river shelves",
+     "why": "Flat rock, shallow pools and the gorge walls straight up on both sides. Stay out of the chutes."
+    }
+   ],
+   "tip": "Turn around at every bend on the way down and look at the trail the way you will see it later. The sharp corner about 200 yards above the river is where one group lost the way home.",
+   "best_for": [
+    "Thrills",
+    "Half day",
+    "Free"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "By one count only 3 or 4 cars fit, and the wilderness limit is 10 people. Send your strongest 8 in 2 cars and give the others the day off."
+   },
+   "facts": {
+    "time_needed": "1.5 to 2 hours, says Explore Asheville. A hiker who stopped at the tower and the river took 3.5.",
+    "fee": "Free. No permit for a day hike.",
+    "best_time": "A dry day. Wet rock is what puts people on the ground here.",
+    "winter": "Often no. Ice closed Old NC 105 in January 2026, and the county expected it might stay shut until March. Phone (828) 652-2144 first.",
+    "dogs": "Allowed on a leash, if yours can handle boulders.",
+    "limits": "10 people per group.",
+    "safety": "No blazes, few signs, no quick way out. Do not climb on, swim near or jump from the waterfalls.",
+    "signal": "Do not count on a phone. Bring a paper map and a compass, and tell somebody when you will be back."
+   },
+   "address": "Old NC 105 (Kistler Memorial Highway), near Linville Falls, NC",
+   "phone": "(828) 652-2144",
+   "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/trails/babel-tower-trail",
+   "book": null,
+   "parking": {
+    "name": "Babel Tower Trailhead, Old NC 105",
+    "text": "From US 221 at Linville Falls take NC 183 for just under a mile and turn right on Old NC 105, also called Kistler Memorial Highway. It is rough gravel, so take your highest car. The small free lot is on the left, 2 to 3 miles along. A handful of cars fills it, so come early.",
+    "address": null,
+    "near": "Babel Tower Trailhead",
+    "lat": 35.918567,
+    "lng": -81.919583,
+    "coords_from": "https://ashevilletrails.com/linville-gorge/babel-tower-trail/"
+   },
+   "proof": [
+    {
+     "text": "AllTrails: 4.7 stars from 1,306 reviews, read December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/babel-tower-trail"
+    },
+    {
+     "text": "Islands put it among North Carolina's most magical trails, July 2025",
+     "url": "https://www.islands.com/1908704/babel-tower-trail-north-carolina-magical-gorge-hike-cliff-vistas-waterfall-unique-geology/"
+    },
+    {
+     "text": "In Explore Asheville's Great Hikes in Linville Gorge, June 2025",
+     "url": "https://www.exploreasheville.com/article/great-hikes-linville-gorge-wilderness"
+    }
+   ],
+   "open": {
+    "what": "The Forest Service trail page was updated on December 3, 2026 and carries no closure notice.",
+    "date": "2026-12-03",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/trails/babel-tower-trail"
+   },
+   "sources": [
+    "https://www.fs.usda.gov/r08/northcarolina/recreation/trails/babel-tower-trail",
+    "https://ashevilletrails.com/linville-gorge/babel-tower-trail/",
+    "https://internetbrothers.org/2011/05/01/babel-tower-trail-linville-gorge-wilderness/",
+    "https://www.islands.com/1908704/babel-tower-trail-north-carolina-magical-gorge-hike-cliff-vistas-waterfall-unique-geology/",
+    "https://www.exploreasheville.com/article/great-hikes-linville-gorge-wilderness",
+    "https://www.yahoo.com/news/articles/icy-conditions-keep-nc-105-211725392.html",
+    "https://www.discoverburkecounty.com/all-attractions/wisemans-view/",
+    "https://www.romanticasheville.com/linville_gorge.htm",
+    "https://hikewithryan.com/linville-gorge-backpacking/",
+    "https://www.alltrails.com/trail/us/north-carolina/babel-tower-trail"
+   ],
+   "unsure": [
+    "Whether Old NC 105 is open today. Grandfather Ranger District, (828) 652-2144.",
+    "Other parts of the river trail were still closed after Helene in October 2026: Cabin to Bynum Bluff, Spence Ridge to Conley Cove, Daffodil Flats to Pinch In. The stretch below Babel Tower is not on that list. Do not extend the hike along the river.",
+    "Climb: 872 feet at AllTrails, about 1,100 at Asheville Trails, 1,300 by the blogger. Length: 2.5 to 3 miles.",
+    "The blogger's report is from 2011, so his carved arrow may be gone.",
+    "The lot is 2.1 miles from NC 183 by the blogger and 2.7 on OpenStreetMap. The space count comes from one AllTrails review of 2025."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/babel-tower-trail",
+    "alltrails_label": "Hard",
+    "miles": 2.5,
+    "gain_ft": 872,
+    "time": "1.5 to 2 hr",
+    "route": "Out and back",
+    "rating": 4.7,
+    "reviews": 1306
+   },
+   "steps": [
+    {
+     "mile": 0.35,
+     "what": "Tight, rocky switchback, then a clearing with the first gorge view."
+    },
+    {
+     "mile": 1.1,
+     "what": "Big rock outcrop. The tower stands just to the north."
+    },
+    {
+     "mile": 1.2,
+     "what": "Open rock below the tower. Scramble up, then come back to this junction."
+    },
+    {
+     "mile": null,
+     "what": "For the river go right on the Linville Gorge Trail. Steep boulders, no blazes."
+    },
+    {
+     "mile": 1.4,
+     "what": "Unmarked side path on the right, down to the river shelves."
+    }
+   ]
+  },
+  {
+   "id": "lane-pinnacle",
+   "name": "Lane Pinnacle on the Mountains-to-Sea Trail",
+   "kind": "All-day ridge walk past ruins",
+   "area": "Craven Gap to Lane Pinnacle, Asheville",
+   "hook": "The doctor covered his ceiling in rattlesnake skins. You walk through what is left of the house.",
+   "story": [
+    "Chase Ambler, an Asheville doctor, built Rattlesnake Lodge around 1903 so his wife and children could stay up here from the end of school until fall. He came on weekends. They had a swimming pool and a tennis court on the side of a mountain. The family left in 1920 and fire took the house later that decade. Now the Mountains-to-Sea Trail runs right across the yard, about 4 miles from your car, past stone walls, the old pool, the spring house and one lonely chimney.",
+    "The hard part starts behind the chimney. The climb to Rich Knob is the steepest of the day, and then a narrow ridge above 4,800 feet carries you over 2 more knobs to Lane Pinnacle. Step out on the rock and look south, past Beetree Reservoir, to the Swannanoa Mountains. The valley in between is Swannanoa. Wave to whoever stayed home to cook. It is 14 miles in all, the longest walk on this list, and the trail only fully reopened after Helene on December 14, 2026."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "Rattlesnake Lodge",
+     "why": "Find the board with the old photos and the map, then go looking for the pool and the tennis court."
+    },
+    {
+     "name": "Lane Pinnacle",
+     "why": "A small summit at 5,230 feet. The rock with the view is a few steps off the trail to the right."
+    },
+    {
+     "name": "Raven's Call",
+     "why": "0.3 mile farther on the same trail, and the MyHikes guide likes this view even better."
+    }
+   ],
+   "tip": "Cut it down without losing the lodge. From the Bull Gap lot on Ox Creek Road it is 9.5 miles round trip. When the Parkway is open, AllTrails has a 4.1 mile version that starts higher up and goes straight to the view.",
+   "best_for": [
+    "Full day",
+    "Close to the house",
+    "Big view",
+    "Free"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "No group limit turned up. The strong ones do all 14 miles. The rest take 1 or 2 cars to Ox Creek Road for a 3 mile walk to the same ruins."
+   },
+   "facts": {
+    "time_needed": "7.5 to 8.5 hours for all 14 miles. In winter leave at first light.",
+    "fee": "Free. There is no charge to use the Parkway.",
+    "best_time": "Fall to spring. Hikers in July met mosquitoes and overgrown stretches.",
+    "winter": "Snow shuts the Parkway, but Town Mountain Road still brings you up to Craven Gap. That way in was open on December 20, 2026.",
+    "dogs": "Allowed on a leash.",
+    "safety": "Rattlesnakes, copperheads and poison ivy all live along this trail. The Park Service still warns of hidden storm damage.",
+    "toilets": "None at Craven Gap."
+   },
+   "address": "Blue Ridge Parkway milepost 377.4 at Town Mountain Road (NC 694), Asheville, NC",
+   "phone": "(828) 348-3400",
+   "url": "https://www.nps.gov/blri/planyourvisit/nc-trails.htm",
+   "book": null,
+   "parking": {
+    "name": "Craven Gap parking area, Blue Ridge Parkway milepost 377.4",
+    "text": "From downtown Asheville take College Street and turn left on Town Mountain Road just before the tunnel. Follow it up to the Parkway, turn left, and the big free lot is right there, about 15 minutes from town. There is no trail sign. Look for the flight of steps. If a gate is shut, never park in front of it.",
+    "address": null,
+    "near": "Craven Gap, Blue Ridge Parkway",
+    "lat": 35.64801,
+    "lng": -82.49174,
+    "coords_from": "https://www.openstreetmap.org/way/692060071"
+   },
+   "proof": [
+    {
+     "text": "AllTrails: 4.5 stars from 958 reviews, read December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/mountains-to-sea-trail-craven-gap-to-lane-pinnacle"
+    },
+    {
+     "text": "The Obamas hiked from this trailhead in 2010, says Explore Asheville",
+     "url": "https://www.exploreasheville.com/article/mountains-sea-trail-craven-gap"
+    }
+   ],
+   "open": {
+    "what": "The group behind the Mountains-to-Sea Trail announced that every section closed by Helene is open again.",
+    "date": "2026-12-14",
+    "url": "https://wlos.com/news/local/story/mountains-to-sea-trail-fully-reopens-north-carolina-2-years-hurricane-storm-helene-debris-removal-wnc-outer-banks-coast-hiking-friends-of-nonprofit"
+   },
+   "sources": [
+    "https://myhikes.org/trails/lane-pinnacle-hike",
+    "https://www.exploreasheville.com/article/mountains-sea-trail-craven-gap",
+    "https://www.exploreasheville.com/article/rattlesnake-lodge-trail",
+    "https://ashevilletrails.com/blue-ridge-parkway/rattlesnake-lodge/",
+    "https://wlos.com/news/local/story/mountains-to-sea-trail-fully-reopens-north-carolina-2-years-hurricane-storm-helene-debris-removal-wnc-outer-banks-coast-hiking-friends-of-nonprofit",
+    "https://www.hendersonvillelightning.com/news/16511-mountains-to-sea-trail-fully-open-after-helene-damage-is-repaired.html",
+    "https://www.nps.gov/blri/planyourvisit/nc-trails.htm",
+    "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+    "https://www.nps.gov/blri/planyourvisit/winter-recreation.htm",
+    "https://www.nps.gov/blri/planyourvisit/fees.htm",
+    "https://www.openstreetmap.org/way/692060071",
+    "https://www.alltrails.com/trail/us/north-carolina/lane-pinnacle-via-mountains-to-sea-trail",
+    "https://www.alltrails.com/trail/us/north-carolina/mountains-to-sea-trail-craven-gap-to-lane-pinnacle"
+   ],
+   "unsure": [
+    "Explore Asheville's Craven Gap page (May 2025) still says the trail is closed after Helene. The trail's own organization announced the full reopening on December 14, 2026, and it was followed.",
+    "Length: AllTrails 14 miles, another AllTrails listing 12.7. MyHikes counts 10.2 from a pull-off farther along the trail.",
+    "The mile marks between the car and the summit were measured on OpenStreetMap and rounded.",
+    "Bull Gap lot: MyHikes says 10 or more cars, OpenStreetMap says 3. Explore Asheville and Asheville Trails call parking for the lodge very limited.",
+    "Lodge dates: 1903 and a fire in the late 1920s at Explore Asheville, 1904 at Asheville Trails.",
+    "When the Parkway is closed, whether the lot itself sits behind the gate. The Park Service listed the access road as open. Blue Ridge Parkway, (828) 348-3400."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/mountains-to-sea-trail-craven-gap-to-lane-pinnacle",
+    "alltrails_label": "Hard",
+    "miles": 14,
+    "gain_ft": 3185,
+    "time": "7.5 to 8.5 hr",
+    "route": "Out and back",
+    "rating": 4.5,
+    "reviews": 958
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Up the steps from the lot. Follow the white circles toward Ox Creek Road."
+    },
+    {
+     "mile": 2.5,
+     "what": "Bull Gap. Cross Ox Creek Road and start up the switchbacks."
+    },
+    {
+     "mile": 4,
+     "what": "Rattlesnake Lodge ruins. Stay on white, ignore the blue side trails."
+    },
+    {
+     "mile": 5.5,
+     "what": "Shoulder of Rich Knob, the top of the steepest climb."
+    },
+    {
+     "mile": 7,
+     "what": "Lane Pinnacle. The view rock is on your right."
+    }
+   ]
+  }
+ ],
+ "bench": [
+  {
+   "name": "Calloway Peak via the Profile Trail",
+   "area": "Grandfather Mountain State Park, Banner Elk",
+   "why": "The free way up Grandfather Mountain, a 3.6 mile climb. The lower streamside part is still closed. Arrive before 10 am to park.",
+   "url": "https://www.ncparks.gov/state-parks/grandfather-mountain-state-park"
+  },
+  {
+   "name": "Black Mountain Crest Trail",
+   "area": "Mount Mitchell to Bowlens Creek, Burnsville",
+   "why": "11.2 miles one way along 6,500 foot summits, with fixed ropes in steep spots. Allow 9 to 11 hours and a second car.",
+   "url": "https://www.exploreasheville.com/article/black-mountain-crest-trail-hike-to-mount-mitchell"
+  },
+  {
+   "name": "Blackrock Mountain",
+   "area": "Pinnacle Park, Sylva",
+   "why": "Same lot as the Pinnacle, but you turn right. 2,700 feet up to a rocky top just under 6,000 feet, with views all around.",
+   "url": "https://ashevilletrails.com/nantahala-national-forest/blackrock-mountain/"
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is the hardest day hike near Asheville?",
+   "a": "By climb it is the Mount Mitchell Trail near Burnsville: 11.8 miles and about 3,700 feet, from a river bridge to the highest point east of the Mississippi. By nerve it is the Grandfather Trail in Linville, where ladders and cables take you over the cliffs. The park tells you to allow at least 5 hours for that one and to leave dogs and anybody afraid of heights behind."
+  },
+  {
+   "q": "Is there a hard hike close to Swannanoa and Black Mountain?",
+   "a": "Yes, the Graybeard Trail in Montreat, right next to Black Mountain. It is 9.5 miles to the 5,408 foot summit and back, or about 8 miles if you turn around at Walker's Knob, the overlook that hikers like better. Montreat suggests a $5 donation for parking. For more than 10 people call (828) 669-2911 first, because larger groups need approval."
+  },
+  {
+   "q": "Can 15 people hike together in the mountains around Asheville?",
+   "a": "Not everywhere. Linville Gorge and the Shining Rock Wilderness stop a group at 10, which covers Shortoff Mountain, Table Rock, Babel Tower and Cold Mountain. Montreat wants a call for more than 10. No limit turned up for Mount Craig at Mount Mitchell, Pinnacle Park in Sylva or the Mountains-to-Sea Trail at Craven Gap. Fill your cars anyway, because Pinnacle Park has only about 20 spaces."
+  },
+  {
+   "q": "Which hard hikes near Asheville work in winter when the Blue Ridge Parkway is closed?",
+   "a": "Shortoff Mountain above Lake James is the sunny choice. Graybeard in Montreat, the Pinnacle in Sylva and Cold Mountain near Canton also start from ordinary roads, so a closed Parkway does not matter. Expect ice near the top of all of them. The road to the Mount Mitchell Trail is gated from January 1 to early April, and Grandfather Mountain closes its high trails when they ice up."
+  }
+ ]
+}

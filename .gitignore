@@ -22,3 +22,6 @@ dist/
 
 # Left behind by a local test of the host (wrangler pages dev dist)
 .wrangler/
+
+# Working files for the guide maps (map extracts, terrain tiles)
+.mapwork

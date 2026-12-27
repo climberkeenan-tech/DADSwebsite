@@ -1,0 +1,1018 @@
+{
+  "slug": "breweries-wineries",
+  "intro": "6 breweries, 4 wineries, 10 different afternoons. One has a sandbox and 200 acres of woods. One pours beer in a 1937 barracks with axes on the walls. One hands you Petit Verdot and a 30-mile view. One turns away everybody under 21. Every entry says what to order, where kids can run, and what 19 people should book. Hire the driver first.",
+  "places": [
+    {
+      "id": "sierra-nevada-mills-river",
+      "name": "Sierra Nevada Brewing Co., Mills River",
+      "kind": "Brewery on 200 wooded acres",
+      "area": "Mills River, south of Asheville",
+      "hook": "The kids get a sandbox. You get 23 beers, a fire and 200 acres of woods.",
+      "story": [
+        "You turn in and the driveway keeps winding, past boulders and trees, until a brewery appears on 200 wooded acres. One visitor called it \"more like a resort than a brewery.\" Kids run for the big sandbox full of toys. Everybody else settles by the fire on the Back Porch with a beer. A few of the 23 taps pour small batches from the pilot brewhouse, served in this building and nowhere else.",
+        "This is the East Coast home of the California brewery known for its Pale Ale. Go upstairs first. A raised walkway looks over the copper kettles, it costs nothing, and it needs no booking. For the full show, the 60-minute tour ends with 5 beers at the Barrel Bar, and the 90-minute one, Beyond the Pale, pours 9. Children under 12 cannot join a guided tour, babies included. Leave 1 adult behind with the sandbox crew."
+      ],
+      "picks_label": "Do this",
+      "picks": [
+        {
+          "name": "Beyond the Pale tour",
+          "why": "90 minutes behind the scenes with 9 samples for about $30. Buy these tickets first and build the day around them."
+        },
+        {
+          "name": "A pilot brewhouse draft",
+          "why": "Small batches from the 20-barrel system in the building. Ask the bartender which taps are pilot beers today."
+        },
+        {
+          "name": "House Pizza and a pretzel",
+          "why": "Pepperoni, house Italian sausage and San Marzano tomato sauce, then a Bavarian pretzel with beer cheese made from Torpedo."
+        }
+      ],
+      "tip": "Join the live waitlist on your phone while the kids look for their shoes. Keep the cars together on the road. A table is held for only 15 minutes, and nobody sits down until the whole party is there.",
+      "best_for": [
+        "Kids",
+        "Half day",
+        "Outdoor seating",
+        "Summer"
+      ],
+      "whole_house": {
+        "answer": "Call first",
+        "how": "Online tables stop at 8 people. For 9 to 19, request a private dining room through the event form, or phone the host stand about the waitlist."
+      },
+      "facts": {
+        "price": "Looking around is free. Hoppy Hour Tour about $18, Beyond the Pale about $30, 3-hour Beer Geek Tour about $100.",
+        "hours": "Taproom Sunday to Thursday 11 am to 9 pm, Friday and Saturday 11 am to 10 pm. Tours daily 10 am to 5 pm. Check the website around holidays.",
+        "booking": "Tours online. Tables online for up to 8, but most are kept for walk-ins on the live waitlist.",
+        "kids": "Sandbox with toys, garden, nature trail and a fire pit. Guided tours are 12 and over, with no exception for babies.",
+        "dogs": "Back patio and outdoor areas only.",
+        "time_needed": "Half a day with a tour and a meal.",
+        "season": "Free amphitheater shows on Saturdays and Sundays, 2 to 5 pm, in the warm months. More than 4,500 vintage Santas on show through January 3, 2027.",
+        "wear": "Long pants and closed-toe shoes for the Beer Geek Tour, which is 21 and over."
+      },
+      "address": "100 Sierra Nevada Way, Mills River, NC 28732",
+      "phone": "(828) 708-6242",
+      "url": "https://www.sierranevada.com/visit/mills-river/taproom",
+      "book": {
+        "label": "Book a tour",
+        "url": "https://www.sierranevada.com/visit/mills-river/tours"
+      },
+      "parking": {
+        "name": "Main visitor lot in front of the brewery",
+        "text": "Follow the driveway to its end and park in the big front lot, the one with 9 solar panels shaped like trees. It is free, it has EV chargers, and there is room for RVs and vans. On weekends come early in the day.",
+        "address": "100 Sierra Nevada Way, Mills River, NC 28732",
+        "near": "Sierra Nevada Brewing Co., Mills River"
+      },
+      "proof": [
+        {
+          "text": "No. 7 Best Brewery Tour, USA TODAY 10Best 2025, shared with the Chico brewery",
+          "url": "https://www.yahoo.com/lifestyle/beer-honors-western-nc-city-204127462.html"
+        },
+        {
+          "text": "Tours rated 4.8 of 5 from about 1,485 Tripadvisor reviews, December 2026",
+          "url": "https://www.tripadvisor.com/Attraction_Review-g1552723-d7181312-Reviews-Sierra_Nevada_Brewing_Co_Tours_Tastings-Mills_River_North_Carolina.html"
+        },
+        {
+          "text": "LEED Platinum for environmental design, 2016",
+          "url": "https://www.hendersonvillelightning.com/business/5223-sierra-nevada-wins-platinum-for-environmental-design.html"
+        }
+      ],
+      "open": {
+        "what": "Fox Carolina covers the 4,500 vintage Santas on show in the brewery through January 3",
+        "date": "2026-12-06",
+        "url": "https://www.foxcarolina.com/2026/12/06/sierra-nevada-brewing-displays-more-than-4500-vintage-santas-mills-river/"
+      },
+      "sources": [
+        "https://www.sierranevada.com/visit/mills-river/taproom",
+        "https://www.sierranevada.com/visit/mills-river/tours",
+        "https://sierranevada.com/contact-us/private-events",
+        "https://www.foxcarolina.com/2026/12/06/sierra-nevada-brewing-displays-more-than-4500-vintage-santas-mills-river/",
+        "https://www.romanticasheville.com/sierra_nevada_brewery.htm",
+        "https://www.romanticasheville.com/listing/food-and-drink/sierra-nevada-brewery-taproom.htm",
+        "https://visithendersonvillenc.org/businesses/sierra-nevada-brewing",
+        "https://blueridgemountainstravelguide.com/sierra-nevada-brewery-asheville-nc/",
+        "https://www.islands.com/1864909/sierra-nevada-brewing-co-tour-taproom-play-games-grab-bite-popular-brewery-near-asheville-north-carolina/",
+        "https://www.drugstoredivas.net/sierra-nevada-brewing-co-mills-river-nc/",
+        "https://www.tripster.com/travelguide/sierra-nevada-brewery-asheville/",
+        "https://ashevillealetrail.com/sierra-nevada-brewing-co/",
+        "https://untappd.com/v/sierra-nevada-brewing-company-mills-river/1412782",
+        "https://www.yelp.com/biz/sierra-nevada-taproom-mills-river",
+        "https://www.tripadvisor.com/Restaurant_Review-g1552723-d7855702-Reviews-Sierra_Nevada_Brewery-Mills_River_North_Carolina.html",
+        "https://www.tripadvisor.com/Attraction_Review-g1552723-d7181312-Reviews-Sierra_Nevada_Brewing_Co_Tours_Tastings-Mills_River_North_Carolina.html",
+        "https://www.hendersonvillelightning.com/business/5223-sierra-nevada-wins-platinum-for-environmental-design.html",
+        "https://www.yahoo.com/lifestyle/beer-honors-western-nc-city-204127462.html",
+        "https://sierranevada.com/visit/mills-river/taproom/taproom-menu"
+      ],
+      "unsure": [
+        "The brewery's own site refuses automated visits, so its facts come from search result text of its pages.",
+        "Tour prices differ by a dollar or so between its own pages ($18 or $17.08, $30 or $28.77, $100 or $96.79). The entry says about.",
+        "The first notes named closing days on January 20, 27 and 28 without a year. Not confirmed. Phone (828) 708-6242.",
+        "How a party of 9 to 19 gets ordinary taproom tables is not written anywhere. Phone the taproom host stand.",
+        "The House Pizza and pretzel come from the taproom menu on the brewery's site, seen as search text with no date. The menu may have changed."
+      ]
+    },
+    {
+      "id": "burial-forestry-camp",
+      "name": "Burial Beer Co., Forestry Camp",
+      "kind": "Brewery, kitchen and winery compound",
+      "area": "Shady Oak Drive, Asheville",
+      "hook": "Beer under the axes in a 1937 barracks, with a burger reviewers cannot agree on.",
+      "story": [
+        "The cubbies still wear the brass number plates of the young men who bunked here while they helped build the Blue Ridge Parkway. Axes hang on the walls. The old coal chute never left. Pull up to a shared table with one of 24 beers and order the smash burger, the one reviewers fight about. One calls it the best they have had. Another calls it so-so. You settle it.",
+        "Burial bought the 2-acre camp in late 2015, opened it in September 2019, and built its picnic tables from yellow pine off the same land. It makes wine here too, under the name VISUALS. On Saturdays you can go behind the scenes for 60 minutes, with beer and wine to taste, a glass to keep, and a company historian to question. Your sober driver comes along free."
+      ],
+      "picks_label": "Order this",
+      "picks": [
+        {
+          "name": "Smash burger",
+          "why": "Caramelized onion, cheddar and smoked garlic aioli on brioche. Add the fried okra. A Tripadvisor reviewer ranks it with the best."
+        },
+        {
+          "name": "Fried Chicken Biscuit",
+          "why": "A weekend brunch standard, served 11 am to 3 pm next to a Bloody Mary that wears a skull."
+        },
+        {
+          "name": "Shadowclock pilsner",
+          "why": "German style at 5.5 percent. Start here, then move on to Skillet, the donut stout made with coffee."
+        }
+      ],
+      "tip": "The events page decides how you travel. On concert and festival days there is no parking at the camp or anywhere in the neighborhood, and a hired van or a ride share is the way in. Any other day, drive.",
+      "best_for": [
+        "Whole house",
+        "Dogs",
+        "Couples",
+        "Fall"
+      ],
+      "whole_house": {
+        "answer": "Yes",
+        "how": "Walk in and take over a run of shared tables. For your own room, the upstairs taproom holds up to 60 and is booked by the private event form."
+      },
+      "facts": {
+        "price": "The Saturday tour is $35 a person, tastings included.",
+        "hours": "Closed Monday. Tuesday to Thursday 4 to 10 pm, Friday noon to 10 pm, Saturday and Sunday 11 am to 10 pm. The kitchen stops at 9 pm.",
+        "booking": "Walk in for beer and food. Tours need a ticket bought online, Saturdays at 1, 3 and 5 pm, and groups are kept small.",
+        "kids": "All ages in the beer hall and the covered garden. The tour is 21 and over.",
+        "dogs": "Welcome inside and outside. On concert days, service animals only.",
+        "food": "Weekend brunch 11 am to 3 pm, dinner 4 to 9 pm, lunch on Fridays from noon.",
+        "wear": "Closed-toe shoes with hard soles for the tour, which is partly outdoors."
+      },
+      "address": "10 Shady Oak Drive, Asheville, NC 28803",
+      "phone": null,
+      "url": "https://burialbeer.com/pages/asheville-forestry-camp",
+      "book": {
+        "label": "Get tour tickets",
+        "url": "https://burialbeer.ticketspice.com/production-facility-tour"
+      },
+      "parking": {
+        "name": "Forestry Camp lot, with overflow at Fox Dental",
+        "text": "Park free in the camp's own lot. One reviewer found it small and cramped, another found plenty of room. When it is full, the overflow lot is next door at Fox Dental, 2 Iris Street. On concert and festival days do not bring a car at all.",
+        "address": "10 Shady Oak Drive, Asheville, NC 28803",
+        "near": "Burial Beer Co. Forestry Camp"
+      },
+      "proof": [
+        {
+          "text": "No. 5 Best Brewery Tour in the country, USA TODAY 10Best readers, 2025",
+          "url": "https://www.yahoo.com/lifestyle/beer-honors-western-nc-city-204127462.html"
+        },
+        {
+          "text": "Community Contributor award, N.C. Beer Industry Awards, November 2026",
+          "url": "https://www.hendersonvillelightning.com/news/16477-breweries.html"
+        },
+        {
+          "text": "Griffin Award from the Preservation Society of Asheville, 2020",
+          "url": "https://www.edibleasheville.com/savoring-the-past/"
+        }
+      ],
+      "open": {
+        "what": "State beer industry award reported in late November, and current hours with new Friday lunch on its own page",
+        "date": "2026-11-29",
+        "url": "https://www.hendersonvillelightning.com/news/16477-breweries.html"
+      },
+      "sources": [
+        "https://burialbeer.com/pages/asheville-forestry-camp",
+        "https://burialbeer.com/pages/tour-the-brewery",
+        "https://burialbeer.com/pages/host-a-private-event",
+        "https://burialbeer.com/blogs/forestry-camp-events/weekend-brunch",
+        "https://www.exploreasheville.com/listings/forestry-camp/15316/",
+        "https://thelocalpalate.com/articles/a-forestry-camp-grows-in-asheville/",
+        "https://www.biltmorebeacon.com/news/burial-beer-s-restoration-forestry-camp-bar-restaurant-opens-sept/article_d2bfde84-de0e-11e9-ad03-1f830dbcae28.html",
+        "https://ashevillealetrail.com/burial-forestry-camp/",
+        "https://ashevilleinsidersguide.com/the-17-best-dog-friendly-breweries-near-asheville-nc/",
+        "https://www.yelp.com/biz/burial-beer-forestry-camp-asheville-5",
+        "https://www.tripadvisor.com/Restaurant_Review-g60742-d19055984-Reviews-Burial_Beer_Forestry_Camp-Asheville_North_Carolina.html",
+        "https://www.yahoo.com/lifestyle/beer-honors-western-nc-city-204127462.html",
+        "https://www.hendersonvillelightning.com/news/16477-breweries.html",
+        "https://www.edibleasheville.com/savoring-the-past/"
+      ],
+      "unsure": [
+        "No phone number on its own site. Two different numbers float around elsewhere, (828) 505-4452 and 828-475-2739, so none is printed. Email is forestrycamp@burialbeer.com.",
+        "The largest group allowed on one tour is not stated. Ask tours@burialbeer.com before buying for more than 8.",
+        "Reviewers disagree on the lot: one says small and cramped, another says plenty of room.",
+        "The menu changes, so a named dish may be off on the day."
+      ]
+    },
+    {
+      "id": "point-lookout-vineyards",
+      "name": "Point Lookout Vineyards",
+      "kind": "Mountaintop winery and meadery",
+      "area": "Hendersonville",
+      "hook": "Petit Verdot at 3,000 feet, with 30 miles of mountains on the other side of the glass.",
+      "story": [
+        "Order at the register, take your glass to one of the long tables, and look up. The winery sits on top of its own 3,000-foot mountain, and the view wraps 270 degrees and runs about 30 miles. On warm days the giant glass doors slide open. In winter there is a fireplace in the middle of the room and a fire pit outside, and from November through January the sun goes down before closing time. Come for the last 2 hours of light.",
+        "Mike Jackson ran a chain of coffee shops in Charlotte until 2015, when he came home to the family farm, where his people once grew apples, and planted vines instead. One of his wines tastes of coffee and chocolate. The serious one is the Petit Verdot, named best single red variety at the 2026 state competition. A tasting is 5 wines and 1 mead, a wine made from honey. Somebody has to steer back down that hill. Book the van first and the table second."
+      ],
+      "picks_label": "Drink this",
+      "picks": [
+        {
+          "name": "Petit Verdot 2023",
+          "why": "Best single-variety red at the 2026 state wine competition. Taste it, then move on to the sweet ones."
+        },
+        {
+          "name": "Javin",
+          "why": "Semi-sweet, with coffee and chocolate notes, from an owner who used to sell coffee for a living."
+        },
+        {
+          "name": "Carolina Belle mead",
+          "why": "Honey wine with peach and ginger. Make it the mead in your tasting."
+        }
+      ],
+      "tip": "Pick a day with no wedding and no concert on the calendar. On the busy ones reviewers describe crowds and a shuttle up from the lot. Order the $20 tray of 5 cheeses and salami with your first glass. It once took 25 minutes to arrive.",
+      "best_for": [
+        "Sunset",
+        "Big view",
+        "Celebration",
+        "Dogs"
+      ],
+      "whole_house": {
+        "answer": "Call first",
+        "how": "Take the long family tables. The winery does not publish a group price. Phone a few days ahead and tell them how many are coming."
+      },
+      "facts": {
+        "price": "A visitor's blog lists glasses at $9 to $10 and bottles at about $23 to $27. The tasting price is not on the website.",
+        "hours": "Sunday to Thursday noon to 6 pm, Friday and Saturday noon to 8 pm. Winter hours began October 28, 2026. Check the website.",
+        "booking": "Walk in and order at the register. Concerts and dinners are ticketed on the website.",
+        "kids": "Families with children are welcome.",
+        "dogs": "Dogs are welcome.",
+        "food": "Cheese trays at the counter, and food trucks on some days."
+      },
+      "address": "408 Appleola Road, Hendersonville, NC 28792",
+      "phone": "(828) 808-8923",
+      "url": "https://pointlookoutvineyards.com/",
+      "book": null,
+      "parking": {
+        "name": "Winery lot below the giant cross",
+        "text": "Turn in at the big wooden sign and drive up past the vines. The main lot wraps around the hill below a giant cross, with overflow parking beyond it. The last bit up to the tasting room is steep. Give slow walkers a head start. Expect a shuttle on event days.",
+        "address": "408 Appleola Road, Hendersonville, NC 28792",
+        "near": "Point Lookout Vineyards"
+      },
+      "proof": [
+        {
+          "text": "Best Single Red Varietal for its 2023 Petit Verdot, 2026 N.C. Wine Competition",
+          "url": "https://www.ncagr.gov/news/press-releases/2026/08/14/north-carolina-wines-ciders-and-meads-earn-top-honors-2026-state-competition"
+        },
+        {
+          "text": "3 double golds at the 2026 N.C. Wine Competition",
+          "url": "https://ncwine.org/the-nc-wine-competition/2026-nc-wine-competition-results/"
+        }
+      ],
+      "open": {
+        "what": "Its own site sells a New Year's Eve 2026 party and a February 28, 2027 Balsam Range concert",
+        "date": "2026-12",
+        "url": "https://pointlookoutvineyards.com/"
+      },
+      "sources": [
+        "https://pointlookoutvineyards.com/",
+        "https://visithendersonvillenc.org/businesses/point-lookout-vineyards",
+        "https://romanticasheville.com/hendersonville-wineries",
+        "https://www.imaginetoexpedition.com/journal/point-lookout-vineyards-hendersonville-nc",
+        "https://tarheeltapsandcorks.wordpress.com/2023/08/06/visiting-hendersonville-wineries/",
+        "https://www.ncagr.gov/news/press-releases/2026/08/14/north-carolina-wines-ciders-and-meads-earn-top-honors-2026-state-competition",
+        "https://ncwine.org/the-nc-wine-competition/2026-nc-wine-competition-results/",
+        "https://www.yelp.com/biz/point-lookout-vineyards-hendersonville",
+        "https://www.tripadvisor.com/Attraction_Review-g49206-d14821014-Reviews-Point_Lookout_Vineyards-Hendersonville_North_Carolina.html"
+      ],
+      "unsure": [
+        "Group tasting price, size limit and gratuity are not posted. Phone (828) 808-8923.",
+        "Closing time on Friday and Saturday: its home page and Yelp say 8 pm, other pages say 9 pm. The entry follows the home page.",
+        "Tasting price: reviewers say $10, with no date. Glass and bottle prices come from one undated visitor's report.",
+        "The site says it was voted best winery 4 years in a row but does not name the poll, so it is not used as proof.",
+        "The coffee wine is spelled Javin in one report and Javine in another."
+      ]
+    },
+    {
+      "id": "highland-brewing-oscars-pizza",
+      "name": "Highland Brewing Company and Oscar's Pizza",
+      "kind": "40-acre brewery campus with new pizzeria",
+      "area": "East Asheville",
+      "hook": "Every pizza box says This Side Up, because the founder once carried his first pie sideways.",
+      "story": [
+        "Oscar Wong was a Chinese-Jamaican student at Notre Dame in the 1950s when somebody sent him out for a pizza. He had never seen one. He tucked the box under his arm and carried it back sideways. He went on to found Asheville's first craft brewery since Prohibition. In November 2026 that brewery opened a pizzeria with his name on it, and his daughter admits they almost called it \"Sideways Pies.\" The crust is New Haven style: thin, crispy and charred. Every box shows his arm.",
+        "Wong was a retired engineer when he began brewing Gaelic Ale in a downtown basement in 1994. He died in 2025. Leah Wong Ashburn runs the place now, and her father's handwriting is on the door handles. Outside are 40 acres: a big meadow, a natural playground, 18 holes of disc golf and sand volleyball courts. You order food and beer at the taproom bar, sit where you like, and get a text when the pies are up. Children may bring their own snacks. Nobody else may."
+      ],
+      "picks_label": "Order this",
+      "picks": [
+        {
+          "name": "Taproom Heat pizza",
+          "why": "Pepperoni, pepperoncini and Calabrian chili ricotta on a 15-inch pie built to feed 2."
+        },
+        {
+          "name": "Jerk-seasoned meatball pizza",
+          "why": "Jamaican seasoning on a New Haven crust, for a founder who came to the States from Jamaica."
+        },
+        {
+          "name": "Gaelic Ale",
+          "why": "The amber Wong began with in 1994, and a silver medal winner at the 2026 state beer cup."
+        }
+      ],
+      "tip": "Look up which days Oscar's is cooking, then promise the kids pizza. It normally runs Friday through Sunday, and food trucks cover the days it is closed.",
+      "best_for": [
+        "Whole house",
+        "Kids",
+        "Close to the house",
+        "Live music"
+      ],
+      "whole_house": {
+        "answer": "Yes",
+        "how": "Tables are first come, first served. Send 2 people early to claim some. The Silo Cabanas in the meadow take reservations. Ask how many each one holds."
+      },
+      "facts": {
+        "price": "A meal at Oscar's usually runs under $20 a person.",
+        "hours": "Monday to Friday noon to 9 pm, Saturday 11 am to 10 pm, Sunday 11 am to 7 pm in December 2026. Oscar's keeps shorter hours. Check the website.",
+        "booking": "Only the Silo Cabanas, made from old grain silos, can be reserved. Brewery tours, 50 minutes with 5 samples, are booked ahead online.",
+        "kids": "A natural playground called Crafted for Kids and a meadow to run in. Snacks from home are allowed for children only.",
+        "dogs": "On a leash on the patio, the meadow and the disc golf course. No pets inside the taproom since November 6, 2026.",
+        "time_needed": "2 to 3 hours, by AshevilleLoop's guide.",
+        "season": "Meadow music 4 nights a week in the warm months. A free weekly series runs Wednesdays, 6 to 8 pm, indoors when it rains.",
+        "wear": "No open-toed shoes on the brewery tour."
+      },
+      "address": "12 Old Charlotte Highway, Suite 200, Asheville, NC 28803",
+      "phone": "(828) 299-3370",
+      "url": "https://highlandbrewing.com/",
+      "book": {
+        "label": "See Oscar's days",
+        "url": "https://highlandbrewing.com/oscars-pizza/"
+      },
+      "parking": {
+        "name": "Free parking on the Highland campus",
+        "text": "Turn in at 12 Old Charlotte Highway and park free on the brewery's own campus. Romantic Asheville promises plenty of room. No meter, no garage, no walk across downtown.",
+        "address": "12 Old Charlotte Highway, Asheville, NC 28803",
+        "near": "Highland Brewing Company"
+      },
+      "proof": [
+        {
+          "text": "Silver for Gaelic Ale and bronze for Citranova IPA, 2026 NC Brewers Cup",
+          "url": "https://www.americancraftbeer.com/2026-nc-brewers-cup-winners/"
+        },
+        {
+          "text": "Asheville's first craft brewery since Prohibition, brewing since 1994",
+          "url": "https://www.exploreasheville.com/asheville/listing/food-drink/highland-brewing-company"
+        }
+      ],
+      "open": {
+        "what": "Explore Asheville reports that Oscar's Pizza has opened, and the brewery posts weekly hours for it",
+        "date": "2026-11-30",
+        "url": "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection"
+      },
+      "sources": [
+        "https://highlandbrewing.com/",
+        "https://highlandbrewing.com/oscars-pizza/",
+        "https://highlandbrewing.com/private-events/",
+        "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection",
+        "https://www.exploreasheville.com/asheville/listing/food-drink/highland-brewing-company",
+        "https://www.exploreasheville.com/meetings/asheville/listing/unique-venues/highland-brewing-company",
+        "https://www.exploreasheville.com/asheville/events/matt-smiths-well-crafted-music-series-highland-brewing",
+        "https://www.yahoo.com/lifestyle/articles/asheville-food-bites-oscars-pizza-100520245.html",
+        "https://www.fsrmagazine.com/industry-news/highland-brewing-to-open-oscars-pizza-honoring-founder-and-oscar-wong/",
+        "https://www.theadventuristmagazine.com/restaurant-news/the-south/north-carolina/asheville/oscars-pizza-highland-brewing",
+        "https://elevateasheville.com/blog/cold-mountain-turns-30-on-a-ticketed-weekend-oscars-pizza-stays-on-after-it",
+        "https://diglocal.com/asheville-nc/explore-places-to-go/5780-oscar-s-pizza-at-highland-brewing",
+        "https://wlos.com/news/local/oscars-pizza-named-in-honor-of-highland-brewing-founder-wong-to-open-soon-oscar-beer-gaelic-ale-cold-mountain-anniversary-weekend-soft-opening-italy-pizzeria",
+        "https://www.romanticasheville.com/highland-brewing",
+        "https://ashevilleloop.com/highland-brewing-guide/",
+        "https://www.americancraftbeer.com/2026-nc-brewers-cup-winners/",
+        "https://ashevillealetrail.com/highland-brewing/"
+      ],
+      "unsure": [
+        "The brewery's own site refuses automated visits, so its hours and rules come from search result text of its pages.",
+        "Closing times differ between its pages. The entry follows the update of December 18, 2026. Phone (828) 299-3370.",
+        "The Silo Cabana price and size are not posted anywhere that could be opened. Phone before you count on one for 19.",
+        "Pizza names come from the October and November 2026 previews, so the menu may have changed.",
+        "Explore Asheville lists the free music as weekly with a date on Wednesday, December 30, 2026, but does not name the weekday.",
+        "No page describes the lots one by one, only that parking is free and plentiful."
+      ]
+    },
+    {
+      "id": "marked-tree-vineyard",
+      "name": "Marked Tree Vineyard",
+      "kind": "High-elevation vineyard and winery",
+      "area": "Flat Rock",
+      "hook": "The house is long gone, but folklore says you never take down the chimney.",
+      "story": [
+        "Look for the sprawling oak called Otto, and beside it a chimney with no house. It is all that remains of a homestead from the 1800s. Southern folklore says spirits move into the chimney when an old home falls, and that pulling it down brings bad luck. Nobody has pulled it down. The winery calls it the Ghost House and pours a red named after it, a blend of Chambourcin, Cabernet Franc and Vidal Blanc. Start with that one. The chimney stands just yards from the tasting room.",
+        "Tim Parks and Lance Hiatt sketched a winery on napkins in 2007, then searched 9 years for the land. They named it for the trees Native Americans bent into signposts. They finally opened in May 2020, and on the first day exactly 1 customer came. At harvest they pick in the dark while the moon comes up. Today 2 buildings stand on the hill: the Watershed, where children are welcome, and the 13,000-square-foot Skyward, for guests of 21 and over."
+      ],
+      "picks_label": "Do this",
+      "picks": [
+        {
+          "name": "Seasonal Tasting",
+          "why": "$25 for 5 wines, poured and explained at your own table. See if the Ghost House red is on the list."
+        },
+        {
+          "name": "Estate Tour and Tasting",
+          "why": "$60 for the vines, the tank room, the barrel room and 5 wines. Set up for 6 to 8 adults."
+        },
+        {
+          "name": "Smoked trout plate",
+          "why": "Hickory-smoked Sunburst trout with chive cream cheese, crackers and pickles, $26. This is lunch. Outside food is not allowed."
+        }
+      ],
+      "tip": "The last tasting starts 1 hour before closing, and closing is as early as 6 pm. Get there by mid-afternoon. Pack a jacket if you book the barrel room, which stays at 55 degrees.",
+      "best_for": [
+        "Couples",
+        "Celebration",
+        "Splurge",
+        "Half day"
+      ],
+      "whole_house": {
+        "answer": "Call first",
+        "how": "Parties of 8 or more reserve by phone or email at least 24 hours ahead of a weekend. Expect 1 check and 20 percent gratuity."
+      },
+      "facts": {
+        "price": "Tastings $25 or $40. Estate Tour and Tasting $60. Barrel Room Food and Wine Experience $100. Cheese board $28, half board $18.",
+        "hours": "Monday to Thursday 11 am to 6 pm, Friday and Saturday 11 am to 7 pm, Sunday noon to 6 pm. Check the website, where 1 page lists 7 pm daily.",
+        "booking": "Reserve on Tock, but not for the same day. Parties under 8 can also walk in.",
+        "kids": "Children sit in the Watershed building, where a snack pack is $9. The Skyward building and the tours are 21 and over.",
+        "dogs": "On a leash in the marked outdoor areas, and not on event days.",
+        "food": "Cheese boards, trout, pimento cheese and hummus. No outside food or alcohol."
+      },
+      "address": "623 Deep Gap Road, Flat Rock, NC 28731",
+      "phone": "(828) 513-3773",
+      "url": "https://www.markedtreevineyard.com/",
+      "book": {
+        "label": "Reserve on Tock",
+        "url": "https://exploretock.com/markedtreevineyard"
+      },
+      "parking": {
+        "name": "Winery's own lot, 623 Deep Gap Road",
+        "text": "Park on site at the vineyard. Type 623 Deep Gap Road, Flat Rock into your map, not the winery's name. Its second tasting room is at 14 Aston Street in downtown Asheville, a different trip. The website does not say how many cars fit. Mention a van when you call.",
+        "address": "623 Deep Gap Road, Flat Rock, NC 28731",
+        "near": "Marked Tree Vineyard"
+      },
+      "proof": [
+        {
+          "text": "Silver medals for Chardonel and Bud, 2026 N.C. Wine Competition",
+          "url": "https://ncwine.org/the-nc-wine-competition/2026-nc-wine-competition-results/"
+        },
+        {
+          "text": "On Winetraveler's list of the best wineries near Asheville, December 2026",
+          "url": "https://www.winetraveler.com/north-carolina/top-wineries-to-visit-near-asheville/"
+        },
+        {
+          "text": "No. 5 Best New Winery, USA TODAY Readers' Choice poll, 2022",
+          "url": "https://hendersonvillelightning.com/news/11835-one-local-winery-is-no-1-another-ranked-fifth-in-usa-today-readers-choice-poll.html"
+        }
+      ],
+      "open": {
+        "what": "Winetraveler guide to wineries near Asheville, updated this week, lists it with current details",
+        "date": "2026-12-26",
+        "url": "https://www.winetraveler.com/north-carolina/top-wineries-to-visit-near-asheville/"
+      },
+      "sources": [
+        "https://www.markedtreevineyard.com/",
+        "https://www.markedtreevineyard.com/frequently-asked-questions",
+        "https://www.markedtreevineyard.com/events",
+        "https://www.markedtreevineyard.com/ghost-house",
+        "https://www.flatrocktogether.com/good-news/the-marked-tree-dream",
+        "https://www.flatrocktogether.com/good-news/marked-tree-looks-skyward",
+        "https://www.winetraveler.com/north-carolina/top-wineries-to-visit-near-asheville/",
+        "https://ncwine.org/the-nc-wine-competition/2026-nc-wine-competition-results/",
+        "https://hendersonvillelightning.com/news/11835-one-local-winery-is-no-1-another-ranked-fifth-in-usa-today-readers-choice-poll.html",
+        "https://tarheeltapsandcorks.wordpress.com/2023/08/06/visiting-hendersonville-wineries/",
+        "https://www.markedtreevineyard.com/about"
+      ],
+      "unsure": [
+        "Closing time differs inside its own site: one page says 7 pm every day, the hours block says 6 pm except Friday and Saturday. Phone (828) 513-3773.",
+        "The notes claim 5 double golds at the 2026 North Carolina Fine Wines competition. That results file could not be opened, so it is not used.",
+        "Parking is on site, but no page describes the lot or how full it gets."
+      ]
+    },
+    {
+      "id": "pisgah-brewing-company",
+      "name": "Pisgah Brewing Company",
+      "kind": "Brewery and live music venue",
+      "area": "Black Mountain",
+      "hook": "Bring the banjo. Tuesday is an open bluegrass jam, and beginners can sit in too.",
+      "story": [
+        "Any age, any skill level, any Tuesday at 6 pm. The bluegrass jam in the taproom takes whoever brings an instrument, and listening costs nothing. Sunday has its own jam at 6:30 pm, with a featured artist each week and an open invitation to sit in. The January 2027 calendar holds 15 shows on the indoor stage, and all 15 are free. In summer and fall the music moves out to an 8-acre meadow with a big stage.",
+        "Founder Dave Quinn was a music major whose home-brewed pale ale won gold in a national contest with 3,148 entries. He cut his ponytail and shaved his beard to ask a bank for a loan. The banker checked his ID and said no. He bought old tanks for $15,000 instead and sold his first keg in April 2005. Then one night a band asked to play for tips, somebody sold grilled cheese in the parking lot, and he decided it was time to build a bar."
+      ],
+      "picks_label": "Do this",
+      "picks": [
+        {
+          "name": "Tuesday bluegrass jam",
+          "why": "Send your beginner into the jam and make the rest of the house the audience. Free, from 6 pm."
+        },
+        {
+          "name": "Sunday Jam",
+          "why": "The brewery calls it a Sunday tradition. Featured players open the stage to any musician who wants in, 6:30 pm, free."
+        },
+        {
+          "name": "Pisgah Pale Ale",
+          "why": "The flagship since the first keg in 2005, and still brewed on a base of organic grain."
+        }
+      ],
+      "tip": "The brewery posts only the current week's hours, at the top of its home page, and they change. Look on the day you go. On quiet weekdays the doors close at 8 pm.",
+      "best_for": [
+        "Live music",
+        "Free",
+        "Close to the house",
+        "Dogs"
+      ],
+      "whole_house": {
+        "answer": "Call first",
+        "how": "Phone if you are 10 or more, since the website has no rule for big tables. Or arrive when the doors open and be seated by showtime."
+      },
+      "facts": {
+        "price": "Nearly every taproom show is free. Big outdoor concerts need a ticket.",
+        "hours": "Closed Monday. Usually Tuesday and Wednesday 4 to 8 pm, Thursday 4 to 10 pm, Friday to Sunday 2 to 10 pm. Check the home page. It changes weekly.",
+        "booking": "Walk in for the taproom. Buy tickets for outdoor concerts on the events page.",
+        "kids": "Welcome with an adult. Under 12 free at ticketed outdoor concerts.",
+        "dogs": "Welcome in the field during regular bar hours, never at ticketed concerts.",
+        "season": "Taproom music all year. The outdoor stage runs in summer and fall, about 2 dozen events a year.",
+        "limits": "Outdoor concerts: clear bags only above 6 by 6 inches, no umbrellas, no re-entry, no outside food or drinks."
+      },
+      "address": "2948 US Highway 70, Black Mountain, NC 28711",
+      "phone": "(828) 669-0190",
+      "url": "https://pisgahbrewing.com/",
+      "book": {
+        "label": "See the show calendar",
+        "url": "https://pisgahbrewing.com/events/"
+      },
+      "parking": {
+        "name": "Free lot at the brewery on US 70",
+        "text": "Pull off US 70 straight into the brewery's own free lot. When a big outdoor show fills it, use the overflow lot at Hopey & Co, 3018 US Highway 70, on the same road. The brewery itself sends people there.",
+        "address": "2948 US Highway 70, Black Mountain, NC 28711",
+        "near": "Pisgah Brewing Company"
+      },
+      "proof": [
+        {
+          "text": "All 15 taproom shows on its January 2027 calendar are free",
+          "url": "https://pisgahbrewing.com/events/"
+        },
+        {
+          "text": "Voted favorite brewery in Western North Carolina in 2008, the brewery says",
+          "url": "https://pisgahbrewing.com/about/"
+        }
+      ],
+      "open": {
+        "what": "Home page posts hours for the week of December 21 to 27, 2026, and shows through January 31",
+        "date": "2026-12-27",
+        "url": "https://pisgahbrewing.com/"
+      },
+      "sources": [
+        "https://pisgahbrewing.com/",
+        "https://pisgahbrewing.com/events/",
+        "https://pisgahbrewing.com/faq/",
+        "https://pisgahbrewing.com/about/",
+        "https://pisgahbrewing.com/contact/",
+        "https://pisgahbrewing.com/event/bluegrass-open-jam-21/taproom-stage/black-mountain-north-carolina/",
+        "https://pisgahbrewing.com/event/sunday-jam-spiro-and-friends-10/taproom-stage/black-mountain-north-carolina/",
+        "https://www.exploreasheville.com/black-mountain/listing/food-drink/pisgah-brewing-company"
+      ],
+      "unsure": [
+        "Food on an ordinary taproom night is not described. Food trucks are confirmed only for outdoor concerts. Phone (828) 669-0190.",
+        "No rule for tables of 10 or more is posted.",
+        "No award from 2024 to 2026 was found. The entry rests on the free music and the location."
+      ]
+    },
+    {
+      "id": "wicked-weed-funkatorium",
+      "name": "Wicked Weed Funkatorium",
+      "kind": "Sour beer hall and beer garden",
+      "area": "South Slope, Asheville",
+      "hook": "Flight number 5 is called Death By, and every glass in it is fruit gone sour.",
+      "story": [
+        "Hand the first glass to whoever swears they hate beer. It is watermelon, it is sour, and the menu calls the whole flight \"absurdly fruited.\" Peach, raspberry and boysenberry follow, 4 glasses for $15. Then go darker with the Angel flight, aged in barrels and ending on Black Angel, a cherry stout out of bourbon wood at 8.7 percent. Every sour on the list also comes as a 3-ounce pour. Order small and keep going.",
+        "Wicked Weed opened this place in 2014 as the East Coast's first taproom built around sour beer, with more than 1,000 wine and bourbon barrels to age it in. After Hurricane Helene the founder could not keep 2 downtown pubs going, and this one closed. It came back on May 1, 2025 with new murals, handmade wood and metal work, and a bigger beer garden. Whoever hates sour is safe here too, with German lagers, wine, cocktails and pizza."
+      ],
+      "picks_label": "Order this",
+      "picks": [
+        {
+          "name": "Death By flight",
+          "why": "Number 5 on the menu, 4 fruit sours for $15. Put it in the middle of the table and pass the glasses."
+        },
+        {
+          "name": "Angel flight",
+          "why": "4 barrel-aged sours for $16, from white grape and lychee to Black Angel, the bourbon-barrel cherry stout."
+        },
+        {
+          "name": "Supreme pizza",
+          "why": "$20 with house fennel sausage, bacon, pepperoni and olives. Each pizza serves 1 to 2. For 14 people order at least 7."
+        }
+      ],
+      "tip": "It is closed Tuesday and Wednesday. If that is your night, Wicked Weed's other place, the Brew Pub at 91 Biltmore Avenue, opens at noon every day and takes no reservations from anybody.",
+      "best_for": [
+        "Rainy day",
+        "Late night",
+        "Couples",
+        "Winter"
+      ],
+      "whole_house": {
+        "answer": "Call first",
+        "how": "The taproom is walk-in. Phone about putting tables together for 19. For a room of your own, send the event form. The private rooms take 50 to 250."
+      },
+      "facts": {
+        "price": "Flights $13 to $18. Sour beers $7 or $8 for 8 ounces. Pizzas $14 to $20.",
+        "hours": "Closed Tuesday and Wednesday. Thursday, Sunday and Monday noon to 10 pm, Friday and Saturday noon to 11 pm.",
+        "booking": "Walk in. Private rooms by request form on the website.",
+        "kids": "The brewery pitches the beer garden at friends and families. It publishes no age rule.",
+        "dogs": "On the outdoor patio only.",
+        "food": "Neapolitan-style pizza, sandwiches with fries, big salads, and a short late menu in the last hour.",
+        "season": "Live music in the beer garden on warm-weather weekends.",
+        "limits": "Unclosed tabs get a 20 percent gratuity added.",
+        "time_needed": "A full hour for a first flight, by AshevilleLoop's guide."
+      },
+      "address": "147 Coxe Avenue, Asheville, NC 28801",
+      "phone": "(828) 552-3203",
+      "url": "https://www.wickedweedbrewing.com/location/funkatorium/",
+      "book": {
+        "label": "Ask for a private room",
+        "url": "https://www.wickedweedbrewing.com/host-an-event/"
+      },
+      "parking": {
+        "name": "Sears Alley Deck, 11 Sears Alley",
+        "text": "Use the county's Sears Alley Deck, next to the Health and Human Services building on Coxe Avenue. It never closes and costs $2 for the first hour, then $1 an hour, $12 at most. From there it is about a third of a mile down Coxe Avenue on foot. Street meters cut you off at 2 hours.",
+        "address": "11 Sears Alley, Asheville, NC 28801",
+        "near": "Sears Alley Parking Deck"
+      },
+      "proof": [
+        {
+          "text": "Silver for Lime Drop, Great American Beer Festival, October 2026",
+          "url": "https://www.yahoo.com/news/articles/charlotte-area-breweries-bring-home-205732896.html"
+        },
+        {
+          "text": "Silver medal at the World Beer Cup, 2026",
+          "url": "https://www.yahoo.com/news/articles/shakeups-triumphs-changed-ashevilles-brewery-110522892.html"
+        },
+        {
+          "text": "East Coast's first taproom dedicated to sour beer, open since 2014",
+          "url": "https://www.exploreasheville.com/asheville/listing/food-drink/funkatorium"
+        }
+      ],
+      "open": {
+        "what": "A menu file dated December 27 is linked from its page, next to current hours",
+        "date": "2026-12-27",
+        "url": "https://www.wickedweedbrewing.com/location/funkatorium/"
+      },
+      "sources": [
+        "https://www.wickedweedbrewing.com/location/funkatorium/",
+        "https://cooler-images.arryved.com/wicked-weed-brewing/FunkatoriumMenu12-27.pdf",
+        "https://www.wickedweedbrewing.com/host-an-event/",
+        "https://ashevilleloop.com/wicked-weed-funkatorium-guide/",
+        "https://wlos.com/news/local/wicked-weed-funkatorium-reopens-updated-menu-new-designs-artwork-murals-hurricane-helene-asheville-beer-cocktails-menu-food-drinks-bier-garden",
+        "https://www.exploreasheville.com/asheville/listing/food-drink/funkatorium",
+        "https://www.exploreasheville.com/plan-your-trip/parking-information",
+        "https://www.romanticasheville.com/listing/food-and-drink/funkatorium-brewery.htm",
+        "https://ashevilleinsidersguide.com/the-17-best-dog-friendly-breweries-near-asheville-nc/",
+        "https://ashevillealetrail.com/wicked-weeds-funkatorium/",
+        "https://www.yahoo.com/news/articles/charlotte-area-breweries-bring-home-205732896.html",
+        "https://www.yahoo.com/news/articles/shakeups-triumphs-changed-ashevilles-brewery-110522892.html"
+      ],
+      "unsure": [
+        "Whether the Funkatorium holds tables for 10 or more on an ordinary night is not posted. Phone (828) 552-3203.",
+        "Age rule for children indoors is not posted.",
+        "The city's own parking pages refuse automated visits, so the garage price comes from Explore Asheville's parking page."
+      ]
+    },
+    {
+      "id": "stone-ashe-vineyards",
+      "name": "Stone Ashe Vineyards",
+      "kind": "Bordeaux-style hillside vineyard, 21 and over",
+      "area": "Fruitland, Hendersonville",
+      "hook": "They left dentistry to plant a steep hill, and USA TODAY readers voted it best new winery.",
+      "story": [
+        "Nobody under 21 gets in, not even a baby in a sling, and that sets the mood. The tasting room sits on a 2,700-foot mountain with a whole wall of windows, and Bearwallow, Sugarloaf and Bald Top keep you company through 6 small pours. For cold days there are wingback chairs and a big stone fireplace. On a warm one, claim the black Adirondack chairs on the patio, or send somebody early to hold the lawn, where nobody can reserve.",
+        "Craig and Tina Little had full careers in dentistry before they went looking for ground like Bordeaux. The search took 3 years and ended on 67 acres of steep, stony land in the Fruitland community, where the rows run straight up the hill. They set French vine clones on California roots in 2015. In 2022 USA TODAY readers ranked it No. 1 among new wineries, ahead of names from California and Oregon. Both sons went to work in the vines. One promised his father a year, enjoyed it, and stayed."
+      ],
+      "picks_label": "Drink this",
+      "picks": [
+        {
+          "name": "Estate Tasting",
+          "why": "6 wines in 1-ounce pours for $25, Riesling first and Coppedge Hill last."
+        },
+        {
+          "name": "Fireside Comfort Tasting",
+          "why": "Tether Red Blend, Davenport and Coppedge Hill in 2-ounce pours for $26. Fewer wines, twice the glass."
+        },
+        {
+          "name": "Coppedge Hill",
+          "why": "Cabernet Sauvignon, Petit Verdot and Merlot, the Bordeaux idea grown on this hill. Both tastings pour it. Decide there about a bottle."
+        }
+      ],
+      "tip": "Do not count on Uber or Lyft. The winery itself warns that pickups up here are unreliable. Van in Black, (800) 903-2503, charges by the hour with a 4-hour minimum. Its largest van seats 14, and 15 or more need a second vehicle.",
+      "best_for": [
+        "Couples",
+        "Celebration",
+        "Splurge",
+        "Big view"
+      ],
+      "whole_house": {
+        "answer": "Call first",
+        "how": "Parties of 6 or more book by phone, share 1 tab and pay 20 percent gratuity. Say if you come by hired van. Tour services must call ahead too."
+      },
+      "facts": {
+        "price": "Tastings $25 and $26 a person. Boards, bottles and chocolates are extra.",
+        "hours": "Thursday, Sunday and Monday noon to 6 pm, Friday and Saturday 11 am to 6 pm. Closed January 1 to 13, 2027. Check the website.",
+        "booking": "Phone for an inside table on a weekend and for any party of 6 or more. Lawn seats are first come, first served.",
+        "limits": "21 and over only. The rule covers children and infants too.",
+        "food": "Charcuterie and cheese boards, pimento cheese, hummus and local craft chocolates. No outside food.",
+        "weather": "Pick a clear day. The wall of windows faces 3 named mountains.",
+        "dogs": "Welcome outside, never in the tasting room."
+      },
+      "address": "736 Green Mountain Road, Hendersonville, NC 28792",
+      "phone": "(828) 551-5643",
+      "url": "https://www.stoneashevineyards.com/",
+      "book": null,
+      "parking": {
+        "name": "Paved lot at the top of the driveway",
+        "text": "Watch for the entrance sign on Green Mountain Road. One visitor drove right past it. A long, curving driveway climbs to a spacious paved lot by the tasting room, with rows of vines falling away below its edge.",
+        "address": "736 Green Mountain Road, Hendersonville, NC 28792",
+        "near": "Stone Ashe Vineyards"
+      },
+      "proof": [
+        {
+          "text": "No. 1 Best New Winery, USA TODAY Readers' Choice poll, 2022",
+          "url": "https://hendersonvillelightning.com/news/11835-one-local-winery-is-no-1-another-ranked-fifth-in-usa-today-readers-choice-poll.html"
+        },
+        {
+          "text": "On Winetraveler's list of the best wineries near Asheville, December 2026",
+          "url": "https://www.winetraveler.com/north-carolina/top-wineries-to-visit-near-asheville/"
+        }
+      ],
+      "open": {
+        "what": "WLOS features it in November, and its own page posts a January 14, 2027 return from winter break",
+        "date": "2026-12-16",
+        "url": "https://www.stoneashevineyards.com/events"
+      },
+      "sources": [
+        "https://www.stoneashevineyards.com/",
+        "https://www.stoneashevineyards.com/faqs",
+        "https://www.stoneashevineyards.com/about",
+        "https://www.stoneashevineyards.com/events",
+        "https://www.stoneashevineyards.com/events/closed-for-winter-break-1",
+        "https://hendersonvillelightning.com/news/11835-one-local-winery-is-no-1-another-ranked-fifth-in-usa-today-readers-choice-poll.html",
+        "https://romanticasheville.com/hendersonville-wineries",
+        "https://tarheeltapsandcorks.wordpress.com/2023/08/06/visiting-hendersonville-wineries/",
+        "https://www.winetraveler.com/north-carolina/top-wineries-to-visit-near-asheville/",
+        "https://vacationrick.blogspot.com/2022/08/on-your-next-trip-to-western-north.html",
+        "https://wlos.com/features/open-road/the-ingles-open-road-stone-ashe-vineyard",
+        "https://smokymountains.com/asheville/things-to-do/stone-ashe-vineyards/",
+        "https://www.vaninblack.com/winery-tours/",
+        "https://www.vaninblack.com/",
+        "https://www.exploreasheville.com/article/ashevilles-top-wine-experiences-tours-tastings-wine-bars"
+      ],
+      "unsure": [
+        "The lot is described in a visitor's blog from August 2022. How many cars it holds is not written anywhere. Phone (828) 551-5643 before sending several vans.",
+        "Its pages differ on the group rule: the FAQ says 6 or more, the home page says larger than 6. The entry uses 6.",
+        "Older guides still list a $15 tasting. The entry follows the winery's own FAQ, $25 and $26.",
+        "The notes claim 2 double golds at the 2026 North Carolina Fine Wines competition. That results file could not be opened, so it is not used."
+      ]
+    },
+    {
+      "id": "riverside-rhapsody-iron-and-oak",
+      "name": "Riverside Rhapsody Beer Company and Iron & Oak Brisket Co.",
+      "kind": "Medal-winning brewery with barbecue attached",
+      "area": "Woodfin, north of Asheville",
+      "hook": "The critic came on the wrong day, missed the brisket, and still gave it 5 of 5.",
+      "story": [
+        "Learn from the critic at 828 News Now, who tried for months to get here and finally walked in on a Sunday at 2 pm. No brisket. No ribs either. Lunch was chopped pork, a messy brisket burger and chips under brisket queso, and the score came out at 5 forks out of 5. \"Holy moly, you gotta try that,\" the review says of the burger and queso together. The brisket itself is sold Thursday to Saturday, and the ribs only after 3 pm. The room is rustic, with no frills.",
+        "The barbecue counter is attached to a brewery with medals of its own. Joey Cagle and Mike Vanhoose started brewing together in the mid 2000s, then saved for 6 years to open on Riverside Drive. In 2026 their porter, Weather Re-Porter, took gold at the state cup and silver at the Great American Beer Festival, and their Baltic Porter won bronze at both. Wednesday is bluegrass, Saturday is live music, and Sunday is trivia, when your table becomes a team."
+      ],
+      "picks_label": "Order this",
+      "picks": [
+        {
+          "name": "Weather Re-Porter",
+          "why": "A porter at 6 percent, filed under coffee on Untappd. Gold at the state cup and silver at the national festival, both in 2026."
+        },
+        {
+          "name": "Queso loaded with brisket",
+          "why": "The kitchen had it even on the Sunday when brisket itself was off the menu. Order it for everybody to share."
+        },
+        {
+          "name": "Bebop Tango IPA",
+          "why": "The beer with the most ratings on this brewery's Untappd page, at 5.7 percent. The easy round for hop people."
+        }
+      ],
+      "tip": "Come Thursday to Saturday, after 3 pm, for brisket, ribs and the full bar in 1 trip. Ring the brewery at (828) 575-2370 that morning. The critic found the barbecue hours limited.",
+      "best_for": [
+        "Live music",
+        "Dogs",
+        "Outdoor seating"
+      ],
+      "whole_house": {
+        "answer": "Call first",
+        "how": "Phone and ask them to hold tables. The brewery wants reservations and hosts private parties for 20 to 75 people. Your 19 will not scare anybody."
+      },
+      "facts": {
+        "hours": "Brewery closed Monday and Tuesday. Wednesday and Thursday 3 to 9 pm, Friday 2 to 9 pm, Saturday noon to 9 pm, Sunday noon to 8 pm. The barbecue keeps shorter hours.",
+        "booking": "By phone. The Book button on the brewery's website dials (828) 575-2370.",
+        "kids": "Kid friendly, according to a Google review on the brewery's own site.",
+        "dogs": "On a leash at the outdoor picnic tables.",
+        "food": "Brisket Thursday to Saturday, ribs after 3 pm, chopped pork, a brisket burger, and sauces in Texas, Alabama and North Carolina style.",
+        "season": "Bluegrass Wednesday, live music Saturday, trivia Sunday."
+      },
+      "address": "995 Riverside Drive, Asheville, NC 28804",
+      "phone": "(828) 575-2370",
+      "url": "https://riversiderhapsody.com/",
+      "book": {
+        "label": "Plan a group party",
+        "url": "https://riversiderhapsody.com/party"
+      },
+      "parking": {
+        "name": "At the brewery, 995 Riverside Drive",
+        "text": "Park at the building, 995 Riverside Drive. Heading north you pass Zillicoah Beer Company first, and this is just past it. A customer review calls the parking ample, but no page describes the lot. If you come by van, settle the space in the same call as the tables.",
+        "address": "995 Riverside Drive, Asheville, NC 28804",
+        "near": "Riverside Rhapsody Beer Company"
+      },
+      "proof": [
+        {
+          "text": "Silver and bronze at the Great American Beer Festival, October 2026",
+          "url": "https://www.yahoo.com/news/articles/charlotte-area-breweries-bring-home-205732896.html"
+        },
+        {
+          "text": "Gold for Weather Re-Porter, 2026 NC Brewers Cup",
+          "url": "https://www.americancraftbeer.com/2026-nc-brewers-cup-winners/"
+        },
+        {
+          "text": "Iron & Oak rated 5 of 5 forks by 828 News Now, May 2026",
+          "url": "https://828newsnow.com/news/228822-fork-dagger-iron-oak-lives-up-to-the-hype-in-local-barbecue-scene/"
+        }
+      ],
+      "open": {
+        "what": "Drinkers logged its beers on Untappd on December 26, and its site posts hours for 5 days a week",
+        "date": "2026-12-26",
+        "url": "https://untappd.com/RiversideRhapsodyBeerCompany"
+      },
+      "sources": [
+        "https://riversiderhapsody.com/",
+        "https://riversiderhapsody.com/about",
+        "https://riversiderhapsody.com/party",
+        "https://riversiderhapsody.com/events",
+        "https://www.exploreasheville.com/asheville/listing/food-drink/riverside-rhapsody-beer-company",
+        "https://828newsnow.com/news/228822-fork-dagger-iron-oak-lives-up-to-the-hype-in-local-barbecue-scene/",
+        "https://www.ironandoakbrisket.com/",
+        "https://untappd.com/RiversideRhapsodyBeerCompany",
+        "https://untappd.com/RiversideRhapsodyBeerCompany/beer",
+        "https://www.americancraftbeer.com/2026-nc-brewers-cup-winners/",
+        "https://www.yahoo.com/news/articles/charlotte-area-breweries-bring-home-205732896.html"
+      ],
+      "unsure": [
+        "The barbecue's opening days are not posted on a page that could be read. The critic was served on a Sunday and told that brisket runs Thursday to Saturday (review of May 7, 2026). Phone (828) 575-2370.",
+        "No page describes the parking lot. Ample parking comes from a customer review quoted in search results.",
+        "Prices for food and beer are not posted online.",
+        "The brewery's site says it takes online reservations, but the button is a phone link."
+      ]
+    },
+    {
+      "id": "biltmore-winery",
+      "name": "Biltmore Winery",
+      "kind": "Estate winery in a Vanderbilt dairy barn",
+      "area": "Antler Hill Village, Biltmore, Asheville",
+      "hook": "This was a barn for 140 Vanderbilt cows. Now you pick 5 wines from about 20.",
+      "story": [
+        "Everybody gets a glass here. Adults pick their 5 wines with a host to guide them, and anybody under 21 gets grape juice. In the Wine Shop hundreds of pieces of blown glass hang in a chandelier by Dale Chihuly. The catch is the gate. The winery sits inside the Biltmore estate, and every visitor needs an estate ticket, from $70 with the house once the Christmas season ends on January 10. The pours are included in it. See the house first and finish here, in the old dairy barn.",
+        "The barn held 140 cows for one of the largest dairies in the Southeast, and after 1930 visitors came to watch the milking and buy ice cream. William Cecil, George Vanderbilt's grandson, planted vines in the early 1970s and bottled his first wine in the Conservatory basement. It pleased him so little that he went to France and came home with a winemaker. The barn opened as a winery in 1985. Explore Asheville calls it the most visited winery in the country."
+      ],
+      "picks_label": "Do this",
+      "picks": [
+        {
+          "name": "The included tasting",
+          "why": "5 wines of your choice with a host to talk you through them. No reservations are taken. Walk up together."
+        },
+        {
+          "name": "Red Wine and Chocolate Tasting",
+          "why": "$75 plus tax for 45 minutes in the clock tower, 21 and over. It takes 20 people. Your house could fill it."
+        },
+        {
+          "name": "A glass at the Wine Bar",
+          "why": "Charcuterie, truffles and wine by the glass, bottle or flight, with seats inside and out on Scholar's Walk."
+        }
+      ],
+      "tip": "Buy house tickets online, which saves $10 a person, or $140 for a party of 14. Leave the winery for last and drive there. It is 5 miles from the house, and the estate roads have no sidewalks.",
+      "best_for": [
+        "Whole house",
+        "Celebration",
+        "Full day",
+        "Rainy day"
+      ],
+      "whole_house": {
+        "answer": "Yes",
+        "how": "Buy all the tickets in 1 order with the same entry time for the house, or send Biltmore's group office an online request. The tasting takes walk-ups."
+      },
+      "facts": {
+        "price": "Estate ticket required. House and grounds from $110 through January 10, 2027, then from $70. Grounds only was from $85 in late December. The tasting and parking are included.",
+        "hours": "Noon to 8 pm daily at the end of December 2026. January times are not up yet. Check biltmore.com/hours.",
+        "booking": "Estate tickets online, with a reserved entry time for the house. No booking for the included tasting. Add the chocolate tasting when you buy, or phone.",
+        "kids": "Ages 9 and under get in free, and 16 and under at a discount. Grape juice at the tasting, and a playground in the village.",
+        "limits": "21 and over to be served wine and for the chocolate tasting.",
+        "time_needed": "Biltmore suggests at least 1 full day for the whole estate.",
+        "food": "Wine Bar snacks, plus Cedric's Tavern, Village Social and the Creamery in the same village."
+      },
+      "address": "1 Lodge Street, Asheville, NC 28803",
+      "phone": "(800) 411-3812",
+      "url": "https://www.biltmore.com/visit/winery/visit-our-winery/",
+      "book": {
+        "label": "Buy estate tickets",
+        "url": "https://www.biltmore.com/visit/tickets-pricing/"
+      },
+      "parking": {
+        "name": "Antler Hill Village Parking, inside the estate",
+        "text": "Set your map to the estate entrance at 1 Lodge Street. Other addresses can lead to the wrong gate. Once inside, drive on to the lot called Antler Hill Village Parking. It is included in the ticket. Lots A and B serve the house, 5 miles from the winery. Ride shares cannot drop you at the winery.",
+        "address": "1 Lodge Street, Asheville, NC 28803",
+        "near": "Antler Hill Village, Biltmore Estate",
+        "lat": 35.554343,
+        "lng": -82.582513,
+        "coords_from": "https://www.biltmore.com/estate-map/"
+      },
+      "proof": [
+        {
+          "text": "Most visited winery in the United States, says Explore Asheville, July 2026",
+          "url": "https://www.exploreasheville.com/article/ashevilles-top-wine-experiences-tours-tastings-wine-bars"
+        },
+        {
+          "text": "No. 10 on Newsweek's Readers' Choice list of Best Winery Tours, 2026",
+          "url": "https://www.newsweek.com/readerschoice/best-winery-tour-2025"
+        },
+        {
+          "text": "Best Sparkling Wine and Best Rosé Blend, 2026 N.C. Wine Competition",
+          "url": "https://www.ncagr.gov/news/press-releases/2026/08/14/north-carolina-wines-ciders-and-meads-earn-top-honors-2026-state-competition"
+        }
+      ],
+      "open": {
+        "what": "Biltmore's hours page lists the winery from noon to 8 pm through New Year's Day",
+        "date": "2026-12-27",
+        "url": "https://www.biltmore.com/hours/hours-of-operation/"
+      },
+      "sources": [
+        "https://www.biltmore.com/visit/winery/visit-our-winery/",
+        "https://www.biltmore.com/activity/complimentary-wine-tastings/",
+        "https://www.biltmore.com/faq/can-i-reserve-my-wine-tasting-in-advance/",
+        "https://www.biltmore.com/activity/red-wine-chocolate-tasting/",
+        "https://www.biltmore.com/visit/tickets-pricing/",
+        "https://www.biltmore.com/hours/hours-of-operation/",
+        "https://www.biltmore.com/help-center/directions-and-parking/",
+        "https://www.biltmore.com/estate-map/",
+        "https://www.biltmore.com/groups/group-travel/",
+        "https://www.biltmore.com/visit/biltmore-estate/antler-hill-village/",
+        "https://www.biltmore.com/blog/biltmores-winery-a-tradition-of-evolution/",
+        "https://www.biltmore.com/blog/celebrate-biltmore-winerys-40th-anniversary-with-us/",
+        "https://www.biltmore.com/blog/biltmore-winery-welcomes-chihuly-chandelier/",
+        "https://www.exploreasheville.com/article/ashevilles-top-wine-experiences-tours-tastings-wine-bars",
+        "https://www.newsweek.com/readerschoice/best-winery-tour-2025",
+        "https://www.ncagr.gov/news/press-releases/2026/08/14/north-carolina-wines-ciders-and-meads-earn-top-honors-2026-state-competition"
+      ],
+      "unsure": [
+        "Winery hours after the holidays are not posted yet. Phone (800) 411-3812.",
+        "Explore Asheville dates the winery to 1983. Biltmore says the barn conversion began in 1983 and it opened in May 1985. The entry follows Biltmore.",
+        "The Newsweek page has 2025 in its address but calls itself Best Winery Tour 2026.",
+        "The minimum size for a group rate is not posted on the pages opened. Ask the group office."
+      ]
+    }
+  ],
+  "bench": [
+    {
+      "name": "Burntshirt Vineyards",
+      "area": "Hendersonville",
+      "why": "A vineyard with a real restaurant, the Vintner's Table, and live bands on most Saturday afternoons, even in January.",
+      "url": "https://burntshirtvineyards.com/"
+    },
+    {
+      "name": "Saint Paul Mountain Vineyards and Appalachian Ridge",
+      "area": "Hendersonville",
+      "why": "Wine at one farm tasting room and hard cider at its sister place down the road. Neither one asks for a reservation.",
+      "url": "https://www.saintpaulfarms.com/"
+    },
+    {
+      "name": "New Belgium Brewing, Asheville",
+      "area": "Craven Street, Asheville",
+      "why": "A brewery campus right on the French Broad River, with bookable tours, a different food truck most days, and dogs allowed indoors.",
+      "url": "https://www.newbelgium.com/visit/asheville"
+    }
+  ],
+  "qa": [
+    {
+      "q": "Which breweries and wineries near Asheville welcome children?",
+      "a": "Sierra Nevada in Mills River has a sandbox and a nature trail, but its guided tours start at age 12. Highland Brewing in East Asheville has a meadow and a natural playground. Among the wineries, Point Lookout welcomes families, Marked Tree seats children in its Watershed building, and Biltmore pours them grape juice. Stone Ashe turns away everybody under 21, babies included."
+    },
+    {
+      "q": "How does a group of 15 to 19 people do a winery day near Asheville?",
+      "a": "Hire drivers first. Van in Black charges by the hour, with a 4-hour minimum. Its vans seat up to 14, so 19 people need 2. Then phone the vineyards. Marked Tree wants 24 hours' notice for 8 or more on weekends, and Stone Ashe wants a call from 6 up. Or fill the Red Wine and Chocolate Tasting at Biltmore, 20 seats at $75 each plus the estate ticket."
+    },
+    {
+      "q": "Where can you hear free live music at a brewery near Swannanoa or Black Mountain?",
+      "a": "Pisgah Brewing, on US 70 in Black Mountain. Tuesday is an open bluegrass jam at 6 pm, Sunday has its own jam at 6:30 pm, and all 15 taproom shows on its January 2027 calendar are free. It closes on Mondays. Highland Brewing in East Asheville has free music on Wednesdays from 6 to 8 pm."
+    },
+    {
+      "q": "Do you need a ticket for the Biltmore winery, and what does it cost?",
+      "a": "Yes. The winery is inside the Biltmore estate, and every visitor needs an estate ticket. House and grounds start at $110 through January 10, 2027, then at $70, and ages 9 and under are free. That covers parking and a tasting of 5 wines from a list of about 20. The tasting takes no reservations. Walk up as a group."
+    }
+  ]
+}

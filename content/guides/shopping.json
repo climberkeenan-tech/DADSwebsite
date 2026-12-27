@@ -1,0 +1,1019 @@
+{
+  "slug": "shopping",
+  "intro": "Nobody on vacation needs an errand, so these are hunts. A tobacco barn that came back from the flood with more than 70 dealers. A hardware store whose creaky floor was part of the deal. A chapel that will fake-marry you for $75, and a bookshop that pours champagne. You get what to look for, where to park, and a seat for whoever hates shopping.",
+  "places": [
+    {
+      "id": "antique-tobacco-barn",
+      "name": "Antique Tobacco Barn",
+      "kind": "Antiques in an old tobacco warehouse",
+      "area": "Swannanoa River Road, East Asheville",
+      "hook": "A clock stopped by the flood hangs over 77,000 square feet of other people's attics.",
+      "story": [
+        "Find the clock first. It hung on a wall that was still standing after the Swannanoa River tore through in September 2024, and it stopped at that moment, with river sediment in its face. Shoppers keep offering to buy it. The manager keeps saying no. Nearly everything around it is for sale, from more than 70 dealers: pie safes, trunks, farm tables, woven coverlets, pottery. One visitor's list of oddballs ran to a soda shop bar and a King Kong movie prop.",
+        "The building has lived harder than most of the furniture. The people who run it say the roof trusses came out of a decommissioned World War I ship, and that the place held a trick and pony show, then the biggest dance hall in the Southeast, before farmers auctioned tobacco here. Look for the gold numbers that marked the auction lots. By luck, pieces of the old tin roof had gone into storage a few weeks before the flood gutted the place. They frame the booths now, and the doors opened again in June 2025."
+      ],
+      "picks_label": "Shop for",
+      "picks": [
+        {
+          "name": "A pie safe or a farm table",
+          "why": "Garden & Gun named both in January 2026. Paid pieces can wait here up to 2 weeks while you find a truck."
+        },
+        {
+          "name": "Woven coverlets",
+          "why": "A piece of these mountains that folds into a suitcase, unlike the farm tables."
+        },
+        {
+          "name": "The clock you cannot have",
+          "why": "Not for sale, no matter how many people ask. Take the group photo in front of it."
+        }
+      ],
+      "tip": "Torn over a cupboard? The barn holds a piece for 1 day, in the store or over the phone, so you can go and measure the car. All sales are final. Staff keep names of delivery companies at the checkout.",
+      "best_for": [
+        "Rainy day",
+        "Whole house",
+        "Half day"
+      ],
+      "whole_house": {
+        "answer": "Yes",
+        "how": "No booking needed. Set a time to meet back at the clock, then let everybody scatter, because no 2 of you will stop at the same booth."
+      },
+      "facts": {
+        "price": "Free to walk around. Prices run from a few cents to thousands of dollars, according to SmokyMountains.com.",
+        "hours": "Daily 10 am to 5 pm. Check the barn's social media for weather closings.",
+        "booking": "Walk-in. You can also hold or buy a piece by phone.",
+        "time_needed": "2 to 3 hours. People who arrive right before closing often leave disappointed, Islands reports.",
+        "weather": "No air conditioning, only big fans in July. Dress warmly in winter, because the barn doors may be open."
+      },
+      "address": "75 Swannanoa River Road, Asheville, NC 28805",
+      "phone": "(828) 252-7291",
+      "url": "https://www.atbarn.com/",
+      "book": null,
+      "parking": {
+        "name": "The barn's own lot, Swannanoa River Road",
+        "text": "Pull into the barn's own lot on Swannanoa River Road. The few accessible spaces are at the front of the building and go first. A gravel lot up on a small hill takes the overflow, and a newer lot opened at the opposite end of the building in 2025. Visitors say to come early. No page mentions a fee.",
+        "address": "75 Swannanoa River Road, Asheville, NC 28805",
+        "near": "Antique Tobacco Barn"
+      },
+      "proof": [
+        {
+          "text": "On Garden & Gun's 2026 Bucket List, January 2026",
+          "url": "https://gardenandgun.com/shop-western-north-carolinas-antiques-mecca"
+        },
+        {
+          "text": "Islands, March 2026: the antique shop to pick if you have time for one",
+          "url": "https://www.islands.com/2122724/asheville-north-carolina-best-antique-shops-reviews/"
+        },
+        {
+          "text": "4.5 stars from 2,007 Google reviews, read December 2026",
+          "url": "https://wanderlog.com/place/details/160404"
+        }
+      ],
+      "open": {
+        "what": "Explore Asheville's holiday shopping guide, updated December 4, 2026, sends shoppers here",
+        "date": "2026-12-04",
+        "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+      },
+      "sources": [
+        "https://www.atbarn.com/",
+        "https://www.atbarn.com/faq",
+        "https://www.atbarn.com/directions",
+        "https://www.atbarn.com/our-story",
+        "https://gardenandgun.com/shop-western-north-carolinas-antiques-mecca",
+        "https://wlos.com/news/local/antique-tobacco-barn-reopens-9-months-after-hurricane-helene-swannanoa-river-asheville-vintage-recovery-community-vendors-renovations-wnc",
+        "https://wlos.com/news/local/antique-tobacco-barn-plans-rebuild-flood-proofing-after-helene-asheville-biltmore-village-swannanoa-river-recovery-north-carolina",
+        "https://www.islands.com/2122724/asheville-north-carolina-best-antique-shops-reviews/",
+        "https://wanderlog.com/place/details/160404",
+        "https://smokymountains.com/asheville/things-to-do/antique-tobacco-barn",
+        "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+      ],
+      "unsure": [
+        "Closing time: the header of every page on atbarn.com and its directions page say 5 pm, the text of its home page says 6 pm. The entry follows 5 pm. Phone (828) 252-7291.",
+        "Dogs: a 2023 visitor review calls the barn dog friendly. Its own site says nothing, so the entry does not either.",
+        "Sofas, an old cola machine and a coffee bar for people who do not shop appear in articles that may be older than the flood. Left out.",
+        "Parking fee: no page says the lots are free and none mentions a charge.",
+        "MapQuest and a flea market directory still list the barn as closed. Every source from 2026 shows it open."
+      ]
+    },
+    {
+      "id": "marquee-asheville",
+      "name": "Marquee Asheville",
+      "kind": "Indoor art and antiques market",
+      "area": "River Arts District, Asheville",
+      "hook": "300 artists and antique dealers under 1 roof, and a skate park crashing away next door.",
+      "story": [
+        "Have your phone out before you reach the door. The buildings on Foundy Street are covered in graffiti, and the owners want it that way. CoStar calls this the only place in North Carolina that invites artists to paint the buildings, so the walls change between visits. Then you go inside, and a former warehouse runs on for 50,000 square feet of paintings, pottery, sculpture, jewelry, lamps and old furniture.",
+        "Robert Nicholas, the owner, is a veteran antique dealer, and he lost his whole stock along with everybody else when at least 15 feet of river filled this building after Hurricane Helene. A year later, in September 2025, he reopened with 320 booths, and more than 8,000 people came. Old jewelry cases now work as locked showcases for the small, expensive things. Some days artists work right here among the booths. If you see a brush moving, go and ask."
+      ],
+      "picks_label": "Shop for",
+      "picks": [
+        {
+          "name": "Sarah Faulkner's paintings",
+          "why": "Acrylic and oil pastel by an artist who illustrated Hallmark cards for more than 10 years."
+        },
+        {
+          "name": "Lighting at Splurge",
+          "why": "Custom lamps and antiques from Robert and Rebecca Nicholas, the couple who founded Marquee."
+        },
+        {
+          "name": "Anything in the jewelry cases",
+          "why": "Small, expensive and locked away. Ask to have a case opened before you decide you cannot afford it."
+        }
+      ],
+      "tip": "Eat first. The shelves carry local snacks, but the bar and restaurant were still described as coming soon in March 2026. If a drink would keep somebody patient, call (828) 989-1069 and ask whether the bar has opened.",
+      "best_for": [
+        "Whole house",
+        "Rainy day",
+        "Teens",
+        "Couples"
+      ],
+      "whole_house": {
+        "answer": "Yes",
+        "how": "Browsing takes no booking. For a birthday or a private dinner among the art, fill in the event form on Marquee's website or call (828) 989-1069."
+      },
+      "facts": {
+        "hours": "Daily 11 am to 6 pm. Closed Thanksgiving and Christmas Day.",
+        "booking": "Walk-in. Private events go through the form on Marquee's website or by phone."
+      },
+      "address": "36 Foundy Street, Asheville, NC 28801",
+      "phone": "(828) 989-1069",
+      "url": "https://marqueeasheville.com/",
+      "book": {
+        "label": "Ask about a private event",
+        "url": "https://marqueeasheville.com/event-hosting/"
+      },
+      "parking": {
+        "name": "Foundy Street gravel lot, by the skate park",
+        "text": "Turn off Lyman Street onto Foundy Street and use the gravel lot by the skate park. It grew by about 48 spaces for the 2025 reopening. Parking in the River Arts District is free, on the street and in the lots outside the studios, according to the artists' association.",
+        "address": "36 Foundy Street, Asheville, NC 28801",
+        "near": "Marquee Asheville"
+      },
+      "proof": [
+        {
+          "text": "CoStar Impact Award 2026, redevelopment of the year for Asheville",
+          "url": "https://www.costar.com/article/764011368/after-the-flood-marquee-asheville-is-awash-in-art-and-bigger-than-ever"
+        },
+        {
+          "text": "Named in Garden & Gun's 2026 Bucket List story on Asheville antiques",
+          "url": "https://gardenandgun.com/shop-western-north-carolinas-antiques-mecca"
+        },
+        {
+          "text": "Sits in the No. 1 arts district of USA TODAY 10Best 2026",
+          "url": "https://www.riverartsdistrict.com/"
+        }
+      ],
+      "open": {
+        "what": "Marquee hosted the Light the Night lantern gathering on December 19, 2026",
+        "date": "2026-12-19",
+        "url": "https://www.exploreasheville.com/asheville/events/light-night-asheville"
+      },
+      "sources": [
+        "https://marqueeasheville.com/",
+        "https://marqueeasheville.com/contact-us/",
+        "https://marqueeasheville.com/event-hosting/",
+        "https://marqueeasheville.com/about-us/",
+        "https://www.costar.com/article/764011368/after-the-flood-marquee-asheville-is-awash-in-art-and-bigger-than-ever",
+        "https://wlos.com/features/open-road/the-ingles-open-road-amazing-art-at-marquee",
+        "https://www.yahoo.com/news/articles/marquee-reopens-renews-hope-ashevilles-090314108.html",
+        "https://828newsnow.com/news/228822-our-friends-became-family-marquee-returns-after-helene/",
+        "https://wlos.com/news/local/ashevilles-marquee-reopens-hurricane-helene-reopens-returns-art-antiques-river-district-hope-community-vintage-artists-support-decor",
+        "https://uncommonmarketasheville.com/",
+        "https://www.riverartsdistrict.com/artist/sarah-faulkner/",
+        "https://www.riverartsdistrict.com/faqs/",
+        "https://www.riverartsdistrict.com/",
+        "https://gardenandgun.com/shop-western-north-carolinas-antiques-mecca",
+        "https://www.exploreasheville.com/asheville/events/light-night-asheville"
+      ],
+      "unsure": [
+        "The bar (The Lounge at Marquee) and a restaurant were announced in 2025 and still coming soon in March 2026. No source shows them open. Phone (828) 989-1069.",
+        "Dogs: no policy found.",
+        "Price: no source mentions an entry fee, and none states that entry is free.",
+        "Flood depth is given as 15 feet (Citizen Times, 828newsNOW) and 18 feet (CoStar). The entry says at least 15.",
+        "Vendor count: 320 spaces and about 300 vendors at the reopening, more than 350 vendors in a sponsored WLOS piece of March 2026. Marquee opened in 2021 with 120 spaces, but the Citizen Times counted more than 300 artists just before the flood, so the entry does not say it grew because of it."
+      ]
+    },
+    {
+      "id": "downtown-black-mountain",
+      "name": "Downtown Black Mountain",
+      "kind": "Old-time main street shopping walk",
+      "area": "Black Mountain, NC",
+      "hook": "A 1928 hardware store where the creaky floor was a condition of the sale.",
+      "story": [
+        "The floor at Town Hardware & General Store complains when you walk on it, and it is supposed to. When the store changed hands in 1991, the seller made the buyers promise to keep the creak and the hard-to-find stock. So you still get marbles, balsa gliders, yo-yos, rubber band guns and metal lunch boxes, a wall of drawknives and spokeshaves for the woodworker, and cast iron for the cook. Customers joke that if this store does not have it, nobody needs it.",
+        "Everything else is a few blocks on foot. Seven Sisters Gallery on Broadway has sold American craft since 1981. Black Mountain Variety moved into an old furniture market on Sutton Avenue in April 2026, with about 50 makers plus vintage denim and vinyl. Sassafras on Sutton is where the people who hate shopping land: books and espresso downstairs, toys upstairs, in a building that began as the town livery stable. Kilwins on State Street has the fudge for the ride home."
+      ],
+      "picks_label": "Shop for",
+      "picks": [
+        {
+          "name": "Rubber band guns at Town Hardware",
+          "why": "Also marbles, spinning tops and Radio Flyer wagons. Negotiate a ceasefire before the drive home."
+        },
+        {
+          "name": "Cowboy boots at Black Mountain Variety",
+          "why": "Boots, overalls and records fill a 6,400-square-foot store. Its hours could not be confirmed, so pass by rather than plan around it."
+        },
+        {
+          "name": "Handmade jewelry at Seven Sisters Gallery",
+          "why": "The shop AFAR named when it called this the most charming small town in the state."
+        }
+      ],
+      "tip": "Any day but Sunday, start at 10 am. On Sundays Town Hardware, Seven Sisters and Sassafras all wait until noon and close at 5 pm. Public restrooms are in the Town Square park, 106 Montreat Road, open 9 am to 5 pm.",
+      "best_for": [
+        "Close to the house",
+        "Kids",
+        "Whole house",
+        "Half day"
+      ],
+      "whole_house": {
+        "answer": "Split up",
+        "how": "These are small shops, so go in 4s and 5s. Whoever finishes first saves the seats at Sassafras on Sutton, next to the espresso bar."
+      },
+      "facts": {
+        "hours": "Town Hardware: Monday to Saturday 9 am to 6 pm, Sunday 12 to 5 pm. Seven Sisters and Sassafras: Monday to Saturday 10 am to 6 pm, Sunday 12 to 5 pm.",
+        "booking": "Walk-in everywhere.",
+        "kids": "Old-time toys at Town Hardware, a whole toy floor at Sassafras, caramel apples and ice cream at Kilwins.",
+        "toilets": "Public restrooms in the Town Square park, open 9 am to 5 pm all year.",
+        "food": "Kilwins, 116 W State Street, opens at noon Sunday to Friday and at 11 am on Saturday."
+      },
+      "address": "103 W State Street, Black Mountain, NC 28711",
+      "phone": "(828) 669-7723",
+      "url": "https://visitblackmountainnc.org/",
+      "book": null,
+      "parking": {
+        "name": "Town Square public lot, East State Street",
+        "text": "Aim for the free public lot by the Town Square park on East State Street. If it is full, try behind the square on Honeycutt Street, or the gravel lot at 152 NC-9, just before the tracks as you come from I-40. Downtown has no meters, but some private spaces belong to 1 business, so read the signs.",
+        "address": "106 Montreat Road, Black Mountain, NC 28711",
+        "near": "Black Mountain Town Square"
+      },
+      "proof": [
+        {
+          "text": "AFAR's most charming small town in North Carolina, 2024",
+          "url": "https://99kisscountry.iheart.com/content/2024-07-01-north-carolina-town-named-most-charming-small-town-in-the-entire-state"
+        },
+        {
+          "text": "First on Explore Asheville's list of things to do in Black Mountain, November 2026",
+          "url": "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc"
+        },
+        {
+          "text": "Seven Sisters Gallery: 45 years of American craft by 2026, by its own count",
+          "url": "https://sevensistersgallery.com/"
+        }
+      ],
+      "open": {
+        "what": "Explore Asheville's Black Mountain guide, updated November 9, 2026, opens with this walk and Town Hardware",
+        "date": "2026-11-09",
+        "url": "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc"
+      },
+      "sources": [
+        "https://www.doitbest.com/town-hardware-and-gen-store/visit-our-store/",
+        "https://www.doitbest.com/town-hardware-and-gen-store/history-of-town/",
+        "https://www.doitbest.com/town-hardware-and-gen-store/about-us/",
+        "https://sevensistersgallery.com/",
+        "https://www.thevalleyecho.com/all-news/local-business-debuts-new-digs-on-sutton-avenue",
+        "https://maps.roadtrippers.com/us/black-mountain-nc/shopping/sassafras-on-sutton",
+        "https://www.exploreasheville.com/listings/sassafras-on-sutton/10298/",
+        "https://www.exploreasheville.com/article/book-lovers-guide-to-asheville",
+        "https://shelf-awareness.com/theshelf/2020-02-05/sassafras_on_sutton_expands.html",
+        "https://www.oakandgrist.com/blog/dayinblackmountain",
+        "https://www.kilwins.com/pages/location/black-mountain-kilwins-ice-cream-chocolate-fudge",
+        "https://visitblackmountainnc.org/directions-and-parking/",
+        "https://avlwatchdog.org/answer-man-apartments-brewpub-coming-to-former-duke-property-black-mountain-parking-confusion/",
+        "https://www.townofblackmountain.org/2483/Town-Square",
+        "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc",
+        "https://99kisscountry.iheart.com/content/2024-07-01-north-carolina-town-named-most-charming-small-town-in-the-entire-state"
+      ],
+      "unsure": [
+        "Black Mountain Variety: opening hours, street number and phone were not found. Only its April 2026 opening on Sutton Avenue is confirmed.",
+        "Parking: the visitor site's directions page and the Asheville Watchdog column were read through search result text, and the town's own parking page asks for a sign-in. The town answers at (828) 419-9300.",
+        "The number of spaces in the Town Square lot was given as 59 in a 2018 article, too old to print.",
+        "Kilwins hours: Sunday to Thursday 12 to 7 pm, Friday 12 to 8 pm, Saturday 11 am to 8 pm on its own page.",
+        "Dogs: no shop states a rule."
+      ]
+    },
+    {
+      "id": "battery-park-book-exchange",
+      "name": "Battery Park Book Exchange & Champagne Bar",
+      "kind": "Used books and champagne bar",
+      "area": "Grove Arcade, downtown Asheville",
+      "hook": "Champagne in a leather chair, 10,000 books, and a live band at 5:30 on Saturday.",
+      "story": [
+        "Half your group disappears between the shelves, which hold more than 10,000 books. The other half drops onto a leather sofa, orders a champagne flight and refuses to get up again. Climb to the mezzanine and you can watch both halves at once, over Persian rugs and fringed lamps. The cocktails take their names from novels, and the Great Gatsby still comes up in 2026 reviews. On Friday and Saturday a band plays from 5:30 to 7:30 pm, on Sunday from 3 to 5 pm.",
+        "Donna and Thomas Wright started this in the Grove Arcade and kept it going for 16 years. In November 2025 they gave the keys to Erin and Matt Clare, 2 book people who already run Story Parlor, a storytelling venue in West Asheville. The plan they announced was more seats, and new books by local authors among the used ones. Mind the narrow aisles, and the signs that ask you to buy a book before you settle in to read it."
+      ],
+      "picks_label": "Order this",
+      "picks": [
+        {
+          "name": "The Secret Garden",
+          "why": "Sparkling wine with elderflower and hibiscus. It joined the list in 2015, and visitors were still naming it in 2026."
+        },
+        {
+          "name": "Grand Tier champagne flight",
+          "why": "Small pours of different champagnes, side by side. Find out who at the table can really tell them apart."
+        },
+        {
+          "name": "A charcuterie board",
+          "why": "Cheese and cured meat in the middle of the table keep the readers and the talkers in the same corner."
+        }
+      ],
+      "tip": "Tuesday is the trap, because the bar stays shut all day. Aim for Saturday and be in your seats before 5:30 pm, when Dinah's Daydream starts 2 hours of jazz. Sunday has brunch from noon and a swing band at 3 pm.",
+      "best_for": [
+        "Couples",
+        "Live music",
+        "Rainy day",
+        "Celebration"
+      ],
+      "whole_house": {
+        "answer": "Call first",
+        "how": "Ring (828) 252-0020 before you bring 8 or more. For a party of your own, the Gatsby Lounge rents for up to 25 guests, the Second Story for 50."
+      },
+      "facts": {
+        "hours": "Wednesday to Saturday 12 to 8 pm, Sunday and Monday 12 to 6 pm, closed Tuesday. Check the website around holidays.",
+        "booking": "Walk-in. Private rooms go through the rental request form on the bar's website.",
+        "food": "Paninis, salads, soups, pastries and cheese boards, with many vegan and gluten-free choices. Sunday brunch starts at noon.",
+        "dogs": "Patio only. BringFido and recent reviewers say dogs are no longer allowed inside, although older guides still promise it."
+      },
+      "address": "1 Page Avenue, Suite 101, Asheville, NC 28801",
+      "phone": "(828) 252-0020",
+      "url": "https://batteryparkbookexchange.com/",
+      "book": null,
+      "parking": {
+        "name": "Wall Street Garage, 45 Wall Street",
+        "text": "The city's Wall Street Garage faces the arcade's south entrance. Leave within the first hour and it is free. After that it costs $2 an hour, $15 a day at most. When Harrah's Cherokee Center has an event, you pay $12 on the way in. Clearance is 7 feet 4 inches, so think about that roof box.",
+        "address": "45 Wall Street, Asheville, NC 28801",
+        "near": "Wall Street Garage"
+      },
+      "proof": [
+        {
+          "text": "On StyleBlueprint's list of dreamy bookstore bars in the South, October 2024",
+          "url": "https://styleblueprint.com/everyday/dreamy-bookstore-bars/"
+        },
+        {
+          "text": "4.5 stars from 1,863 Google reviews, read December 2026",
+          "url": "https://wanderlog.com/place/details/29147/battery-park-book-exchange--champagne-bar"
+        },
+        {
+          "text": "Named in Explore Asheville's holiday shopping guide, December 2026",
+          "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+        }
+      ],
+      "open": {
+        "what": "Explore Asheville's guide of December 4, 2026 names it, and its weekend bands are listed into 2027",
+        "date": "2026-12-04",
+        "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+      },
+      "sources": [
+        "https://batteryparkbookexchange.com/",
+        "https://wanderlog.com/place/details/29147/battery-park-book-exchange--champagne-bar",
+        "https://smokymountains.com/asheville/restaurants/battery-park-book-exchange",
+        "https://www.shelf-awareness.com/theshelf/2025-11-26/new_owners_for_asheville_s_battery_park_book_exchange_champagne_bar.html",
+        "https://livemusicasheville.com/venue/battery-park-book-exchange-champagne-bar/",
+        "https://styleblueprint.com/everyday/dreamy-bookstore-bars/",
+        "https://talesofthecocktail.org/champagne-cocktails-battery-park-book-exchange/",
+        "https://www.bringfido.co.uk/restaurant/17251",
+        "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+        "https://www.exploreasheville.com/article/book-lovers-guide-to-asheville",
+        "https://grovearcade.com/parking/",
+        "https://www.ashevillenc.gov/service/park-in-a-parking-garage/"
+      ],
+      "unsure": [
+        "Number of books: more than 10,000 on the bar's own website, 30,000 in an Explore Asheville guide of June 2026. The entry follows the lower number.",
+        "Price: no current menu with prices was found. The only drink prices online are from 2015.",
+        "Holding seats for 8 to 19 people: only private rentals are described. Ask at (828) 252-0020.",
+        "The arcade's directory lists another number, (703) 943-9831, and leaves out Monday. The entry follows the bar's own website, Explore Asheville and Google.",
+        "The bar's website shows automated visitors a browser check, so only its home page was read. The direct link to the rental form is not confirmed.",
+        "The change to about 25% new books and the extra seating were plans in November 2025. How far they got is not confirmed."
+      ]
+    },
+    {
+      "id": "woolworth-walk",
+      "name": "Woolworth Walk",
+      "kind": "Local art hall with soda fountain",
+      "area": "Haywood Street, downtown Asheville",
+      "hook": "Eat a banana split on a red stool, then shop 170 local artists without going outside.",
+      "story": [
+        "Pick an ice cream, pick a syrup, and the counter fizzes them into an old-fashioned soda. This was F.W. Woolworth's five and dime, and the lunch counter is back where it always was, with red stools and chrome. The menu has egg creams, phosphates and a fried bologna sandwich that it admits is actually grilled. Then carry your shake into the gallery, because they let you. About 170 artists fill 2 floors with pottery, glass, prints and jewelry, and each one has a spot of their own.",
+        "The better story is from 1960. Students at Stephens-Lee High School, Asheville's Black high school, organized and negotiated with the city's lunch counters, and on August 15 this one served its first Black customers without incident. In July 2024 the city council made the 1939 building a local landmark. The stools are copies, but the back bar behind them is the original. Give the whole visit an hour or 2. People who rush the gallery say they regret it, according to Travelmag."
+      ],
+      "picks_label": "Do this",
+      "picks": [
+        {
+          "name": "Share the banana split",
+          "why": "$11.50 at the counter. Nuts, whipped cream and cherries are on the house, and nothing on the menu costs more than $13.25."
+        },
+        {
+          "name": "Take home paper flowers",
+          "why": "Bouquets that never wilt, painted by the artists of Open Hearts, an Asheville art center for adults with disabilities."
+        },
+        {
+          "name": "Find Ray Charnell's forged metal",
+          "why": "He watched a blacksmith at a craft fair, signed up for welding classes, and now sells his own work here."
+        }
+      ],
+      "tip": "Do not save lunch for Sunday. The gallery opens that day but the soda fountain stays closed. From Monday to Saturday the full menu stops at 4 pm, and ice cream and drinks stop at 5 pm.",
+      "best_for": [
+        "Kids",
+        "Rainy day",
+        "Cheap eats",
+        "Whole house"
+      ],
+      "whole_house": {
+        "answer": "Split up",
+        "how": "The gallery takes any number. For lunch, sit down in shifts, or phone a to-go order to the soda fountain at (828) 254-9210."
+      },
+      "facts": {
+        "price": "Free to look. Shakes $8.50, ice cream sodas $7.50, egg creams $4.50. Art runs from about $20 to $3,000, says Travelmag.",
+        "hours": "Gallery: Monday to Saturday 11 am to 6 pm, Sunday 11 am to 5 pm. Soda fountain: Monday to Saturday 11 am to 5 pm, closed Sunday.",
+        "booking": "Walk-in. Lunch to go by phone at (828) 254-9210.",
+        "kids": "Kids' float and kids' hot dog $5.25 each, and cotton candy ice cream by the scoop.",
+        "time_needed": "1 to 2 hours with a stop at the counter."
+      },
+      "address": "25 Haywood Street, Asheville, NC 28801",
+      "phone": "(828) 254-9234",
+      "url": "https://www.woolworthwalk.com/",
+      "book": null,
+      "parking": {
+        "name": "Rankin Avenue Garage, 12 Rankin Avenue",
+        "text": "Of the 4 city garages, Rankin Avenue is the closest on the map, about 200 feet away in a straight line. It never closes. Leave within the first hour and you pay nothing, then it is $2 an hour, $15 a day at most. Street meters stop at 2 hours, which is tight with lunch.",
+        "address": "12 Rankin Avenue, Asheville, NC 28801",
+        "near": "Rankin Avenue Garage"
+      },
+      "proof": [
+        {
+          "text": "Made a local historic landmark by Asheville City Council, July 2024",
+          "url": "https://828newsnow.com/news/228822-former-classmates-recall-desegregation-efforts-in-downtown-asheville/"
+        },
+        {
+          "text": "Featured by Islands in December 2025 for its art and its counter",
+          "url": "https://www.islands.com/2050671/heart-asheville-north-carolina-downtown-iconic-art-gallery-spotlighting-local-creatives/"
+        },
+        {
+          "text": "4.7 stars from 1,956 Google reviews, read December 2026",
+          "url": "https://wanderlog.com/place/details/110937/woolworth-walk"
+        }
+      ],
+      "open": {
+        "what": "In Explore Asheville's holiday shopping guide, updated December 4, 2026, and its lunch menu is dated November 23, 2026",
+        "date": "2026-12-04",
+        "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+      },
+      "sources": [
+        "https://www.woolworthwalk.com/",
+        "https://www.woolworthwalk.com/gallery.php",
+        "https://www.woolworthwalk.com/soda_fountain.php",
+        "https://www.woolworthwalk.com/artists",
+        "https://drive.google.com/file/d/1JdPPEFxpoT8voP7iUtaZuXjMS6wQENOF/view?usp=sharing",
+        "https://828newsnow.com/news/228822-former-classmates-recall-desegregation-efforts-in-downtown-asheville/",
+        "https://www.islands.com/2050671/heart-asheville-north-carolina-downtown-iconic-art-gallery-spotlighting-local-creatives/",
+        "https://www.travelmag.com/this-old-timey-north-carolina-soda-fountain-still-scoops-milkshakes-the-way-they-did-decades-ago-7ff7f5b2/",
+        "https://www.openheartsartcenter.org/",
+        "https://www.openheartsartcenter.org/paper-flower-project",
+        "https://www.raycharnell.net/",
+        "https://wanderlog.com/place/details/110937/woolworth-walk",
+        "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+        "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
+        "https://www.ashevillenc.gov/service/park-on-the-street/"
+      ],
+      "unsure": [
+        "Islands writes that teenagers held sit-ins at this counter. The former students quoted by 828newsNOW say they negotiated and never had to sit in here. The entry follows the students.",
+        "The building's year is 1938 on Woolworth Walk's own site and 1939 in the landmark report. The entry follows 1939.",
+        "Wanderlog's tips mention a scavenger hunt for kids in the gallery. The gallery's own site does not, so it is not in the entry. Ask at (828) 254-9234.",
+        "The number of seats at the soda fountain is not published.",
+        "The distance to the Rankin Avenue Garage was measured on OpenStreetMap as a straight line, not as a walk.",
+        "Dogs: no rule found."
+      ]
+    },
+    {
+      "id": "grove-arcade",
+      "name": "Grove Arcade",
+      "kind": "1929 arcade of local shops",
+      "area": "Page Avenue, downtown Asheville",
+      "hook": "Winged lions at the door, fossils inside, and a studio that will read your dog's aura.",
+      "story": [
+        "Send the kids on a hunt: the winged lions at the north door, the 88 gargoyle heads on the Battery Park side, and one face indoors, above the first spiral staircases, that is sticking out its tongue. The arcade's free online tour has the answers. Meanwhile you wander a glass-roofed street of shops, with ocean jasper and fossils at Enter the Earth and spices at Spicewalla. At Auratherapy a camera reads your aura. They will do the dog too.",
+        "E.W. Grove wanted a 14-story tower on top. He died in 1927, only the base got built, and it had 13 years of candy, cigars and hats before the federal government took it in 1942. The 74 shops got less than a month to leave, and the windows were bricked up. It did not reopen until 2002. One shop knows the feeling. The Southern Highland Craft Guild moved in after Helene flooded its Biltmore Village store, and a Swannanoa native, Judy Dillingham, runs it."
+      ],
+      "picks_label": "Shop for",
+      "picks": [
+        {
+          "name": "A fossil from Enter the Earth",
+          "why": "The shop imports straight from Madagascar and sells everything from pocket-size pieces to stones for collectors."
+        },
+        {
+          "name": "Mountain craft from the Guild",
+          "why": "Clay, wood, glass and fiber by juried members of a guild that has backed mountain makers for almost a century."
+        },
+        {
+          "name": "Spice blends from Spicewalla",
+          "why": "Meherwan Irani, the chef behind Chai Pani, founded it. The spices are roasted, ground and packed by hand in small batches."
+        }
+      ],
+      "tip": "Book Wake Foot Sanctuary, suite 115, for whoever is done with shops: 45 minutes with both feet in a copper bowl, massage included. Reserve 2 to 3 weeks ahead. More than 6 of you have to phone (828) 575-9799, and 9 or more leave a $200 deposit.",
+      "best_for": [
+        "Rainy day",
+        "Whole house",
+        "Kids"
+      ],
+      "whole_house": {
+        "answer": "Yes",
+        "how": "No booking for browsing. When you lose each other, wait at the elevators in the middle of the arcade, under the winged demons."
+      },
+      "facts": {
+        "price": "Free to walk through. At Wake, a foot soak with a 20-minute massage is $95, plus a 20% tip for groups of 5 or more.",
+        "hours": "Building: Monday to Saturday 9 am to 7 pm, Sunday 10 am to 5 pm. Shops keep their own hours, mostly 10 or 11 am to 5 or 6 pm.",
+        "booking": "Walk-in for shops. Reserve aura readings with Auratherapy, 1-877-840-4242, and foot soaks with Wake, (828) 575-9799.",
+        "limits": "Sitting in the atrium is limited to 2 hours a day, and rolling luggage is banned. Foot soaks start at age 6.",
+        "food": "Summit Coffee, Bebettes New Orleans Coffeehouse, Burger Worx and Huli Sue's BBQ & Grill are all in the building."
+      },
+      "address": "1 Page Avenue, Asheville, NC 28801",
+      "phone": "(828) 252-7799",
+      "url": "https://grovearcade.com/",
+      "book": {
+        "label": "Book a foot soak",
+        "url": "https://wakespa.com/booking-info/"
+      },
+      "parking": {
+        "name": "Wall Street Garage, 45 Wall Street",
+        "text": "Take the Wall Street Garage, across from the south entrance. It is free if you are out within an hour, then $2 an hour with a $15 daily limit. Meters line every side of the arcade, $2.50 an hour for 2 hours at most, and they are free all day Sunday. Pay at the meter, never through a QR sticker.",
+        "address": "45 Wall Street, Asheville, NC 28801",
+        "near": "Wall Street Garage"
+      },
+      "proof": [
+        {
+          "text": "First enclosed mall on the National Register of Historic Places, 1976, by its own account",
+          "url": "https://grovearcade.com/history/"
+        },
+        {
+          "text": "First stop in Explore Asheville's downtown shopping advice, December 2026",
+          "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+        },
+        {
+          "text": "4.4 stars from 981 Google reviews, read December 2026",
+          "url": "https://wanderlog.com/place/details/110938/grove-arcade"
+        }
+      ],
+      "open": {
+        "what": "Explore Asheville's spa guide, updated December 22, 2026, sends people to the arcade for foot soaks",
+        "date": "2026-12-22",
+        "url": "https://www.exploreasheville.com/article/spa-wellness-experiences-asheville-twist"
+      },
+      "sources": [
+        "https://grovearcade.com/",
+        "https://grovearcade.com/shopping/",
+        "https://grovearcade.com/dining/",
+        "https://grovearcade.com/history/",
+        "https://grovearcade.com/parking/",
+        "https://grovearcade.com/grove-arcade-atrium-rules/",
+        "https://grovearcade.com/architecture-tour/",
+        "https://grovearcade.com/architecture-tour/exterior-arcade/",
+        "https://grovearcade.com/architecture-tour/interior-arcade/",
+        "https://grovearcade.com/architecture-tour/arcade-features/",
+        "https://grovearcade.com/stores/enter-the-earth/",
+        "https://grovearcade.com/stores/auratherapy/",
+        "https://grovearcade.com/stores/southern-highland-craft-guild/",
+        "https://grovearcade.com/stores/spicewalla/",
+        "https://grovearcade.com/stores/wake-foot-sanctuary/",
+        "https://auratherapylife.com/",
+        "https://auratherapylife.com/pages/asheville-location-details",
+        "https://www.exploreasheville.com/article/ashevilles-sustainable-shopping-guide",
+        "https://wakespa.com/",
+        "https://wakespa.com/relaxing-foot-spa-experiences/",
+        "https://wakespa.com/policies-and-faqs/",
+        "https://wakespa.com/asheville-nc-spa-massage/",
+        "https://wakespa.com/booking-info/",
+        "https://www.exploreasheville.com/article/holiday-itinerary-shop-downtown-asheville-unforgettable-gifts",
+        "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+        "https://www.exploreasheville.com/article/spa-wellness-experiences-asheville-twist",
+        "https://wanderlog.com/place/details/110938/grove-arcade",
+        "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
+        "https://www.ashevillenc.gov/service/park-on-the-street/"
+      ],
+      "unsure": [
+        "Price of an aura reading: the shop's product pages did not load, so no price is given. Phone 1-877-840-4242.",
+        "Pet readings are on Auratherapy's website, and Explore Asheville's August 2026 guide sends pets to the Asheville shop. Phone 1-877-840-4242 for a slot.",
+        "Dogs inside the arcade itself: no rule found on its website.",
+        "Opening time is 9 am on most of the arcade's pages and 9:30 am on its atrium rules page. The entry follows 9 am.",
+        "One visitor review complains that no public restroom was easy to find.",
+        "The arcade changed owners in September 2025, according to the research notes. Not needed in the entry and not checked further."
+      ]
+    },
+    {
+      "id": "haywood-road-vintage-crawl",
+      "name": "Fleetwood's and the Haywood Road Vintage Crawl",
+      "kind": "Vintage shops and a wedding chapel",
+      "area": "Haywood Road, West Asheville",
+      "hook": "Get fake-married for $75 in a chapel that is also a bar and a vintage shop.",
+      "story": [
+        "For $75 Fleetwood's will marry you to anybody: your partner, your best friend, your dog or your phone. The package is called Fake as Hell. It comes with 2 flashing party rings, your pick of veil, a short funny ceremony and a certificate. The rest of the building, once a pawn shop, is racks of vintage clothes, a wood-paneled bar, a photo booth, a pool table and a back patio. Whoever got dragged along can hold down the bar and still end up in the wedding photos.",
+        "Dress for it on the way there. Reciprocity, at 732 Haywood Road, has jeans and boots. Squirrel House Vintage, at 697, buys, sells and trades clothes, art and music. Emote, at 444 in suite 104, lets you name your own price on one of its racks, reviewers say. Then double back a few minutes to Fleetwood's at 496. End to end it is a little over half a mile. Give everybody the same small budget and 1 rule: whatever you buy, you wear tonight."
+      ],
+      "picks_label": "Do this",
+      "picks": [
+        {
+          "name": "The Fake as Hell wedding",
+          "why": "$75 any day. Pick a script, Married for the Weekend or Fun Fake Wedding, and a witness who can keep a straight face."
+        },
+        {
+          "name": "Dig through Emote",
+          "why": "A queer-owned shop with secondhand clothes and local art between pink walls. All 63 of its Google ratings are 5 stars."
+        },
+        {
+          "name": "Squeeze into the photo booth",
+          "why": "It is right there inside Fleetwood's, and you are already wearing the evidence."
+        }
+      ],
+      "tip": "Go on Saturday or Sunday from 12 pm. On weekdays Fleetwood's opens at 4 pm, an hour before Emote closes, and Emote takes Monday and Tuesday off. Phone Fleetwood's before you start shopping, (828) 505-5525, and fix a time for the wedding.",
+      "best_for": [
+        "Celebration",
+        "Teens",
+        "Live music",
+        "Late night"
+      ],
+      "whole_house": {
+        "answer": "Split up",
+        "how": "These shops are small, so split up by carload and finish together at Fleetwood's. For a private party, its website has a form to rent the chapel."
+      },
+      "facts": {
+        "price": "Fake wedding $75. A real elopement starts at $199 Monday to Thursday and $299 Friday to Sunday, officiant not included.",
+        "hours": "Fleetwood's 4 pm to midnight or later, weekends from 12 pm. Emote from 12 pm, closed Monday and Tuesday. Squirrel House 11 am to 6 pm. Reciprocity from 12 pm, Saturday from 11 am.",
+        "booking": "Walk-in for the shops. Arrange the fake wedding with Fleetwood's by phone.",
+        "kids": "Explore Asheville lists Fleetwood's as an all-ages venue. It is still a bar with live bands at night, so take kids in the afternoon.",
+        "time_needed": "An afternoon for all 4 shops. Visitors spend about 45 minutes at Fleetwood's alone."
+      },
+      "address": "496 Haywood Road, Asheville, NC 28806",
+      "phone": "(828) 505-5525",
+      "url": "https://fleetwoodschapel.com/",
+      "book": {
+        "label": "See the wedding packages",
+        "url": "https://fleetwoodschapel.com/weddings/wedding-packages/"
+      },
+      "parking": {
+        "name": "Haywood Lot, 714 Haywood Road",
+        "text": "Leave the cars in the paid lot at 714 Haywood Road. By street number it sits between Squirrel House and Reciprocity. It is open 24 hours, and SpotHero listed it from $5 in December 2026. Skip spaces marked Reserved. Reciprocity has a free lot next to its building, and reviewers mention one behind Emote. Fleetwood's own lot is small.",
+        "address": "714 Haywood Road, Asheville, NC 28806",
+        "near": "Reciprocity"
+      },
+      "proof": [
+        {
+          "text": "Fleetwood's is on AFAR's 2021 list of Asheville attractions found nowhere else",
+          "url": "https://www.afar.com/magazine/6-asheville-attractions-you-cant-find-anywhere-else"
+        },
+        {
+          "text": "Fleetwood's: 4.6 stars from 288 Google reviews, read December 2026",
+          "url": "https://wanderlog.com/place/details/1045059"
+        },
+        {
+          "text": "All 4 shops named in Explore Asheville's holiday shopping guide, December 2026",
+          "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+        }
+      ],
+      "open": {
+        "what": "Explore Asheville's guide of December 4, 2026 sends vintage shoppers to all 4 of these shops",
+        "date": "2026-12-04",
+        "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+      },
+      "sources": [
+        "https://fleetwoodschapel.com/",
+        "https://fleetwoodschapel.com/weddings/wedding-packages/",
+        "https://fleetwoodschapel.com/special-events/",
+        "https://www.squirrelhousevintage.com/",
+        "https://www.squirrelhousevintage.com/contact",
+        "https://www.reciprocityasheville.com/",
+        "https://www.emoteavl.com/",
+        "https://www.emoteavl.com/about-us",
+        "https://www.emoteavl.com/contact-us",
+        "https://www.afar.com/magazine/6-asheville-attractions-you-cant-find-anywhere-else",
+        "https://www.atlasobscura.com/places/fleetwoods",
+        "https://wanderlog.com/place/details/1045059",
+        "https://wanderlog.com/place/details/4319025/emote",
+        "https://spothero.com/facility/111859/714-haywood-rd-parking",
+        "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+        "https://www.exploreasheville.com/article/best-west-insiders-guide-to-west-asheville-nc"
+      ],
+      "unsure": [
+        "How many guests can watch a fake wedding is not stated. The smallest real package seats 8, with standing room. Ask at (828) 505-5525.",
+        "Twice Round, a fifth vintage shop named by Explore Asheville, was left out because no address or hours could be found.",
+        "Emote's contact page says 12 to 5 pm on weekends, the rest of its site says 12 to 6 pm. Phone (828) 318-2078.",
+        "Emote's name-your-own-price rack is described by reviewers in 2023 and 2024 and by a student paper in 2023, not on the shop's own pages. Phone (828) 318-2078 to ask if it is still there. A $4 bin appears in 1 review from 2023 and was left out. The free lot behind the shop also comes from that review.",
+        "Squirrel House takes 15% off every Monday for what it calls locals' day. Whether visitors get it is not said.",
+        "MapQuest lists Fleetwood's as closed. Its own site, its band calendar and the December 2026 guide say it is open.",
+        "Distances were measured on OpenStreetMap as straight lines. The price at 714 Haywood Road changes with the time of day."
+      ]
+    },
+    {
+      "id": "east-fork",
+      "name": "East Fork",
+      "kind": "Flagship shop for Asheville-made stoneware",
+      "area": "West Walnut Street, downtown Asheville",
+      "hook": "The day East Fork went colorful, 1 car came. Now it makes 1 million pots a year.",
+      "story": [
+        "Collectors used to line up at 8 am when Alex Matisse opened his wood-fired kiln. Then he and his partners pledged everything they had for a new kiln and switched to plain shapes in bright matte glazes. That day the usual line was missing. At 11 am a single car bumped up the gravel drive, and the driver wanted to know if they had gone crazy. Almost every old customer left overnight, Matisse says. Today Gear Patrol calls the $44 mug the internet's favorite and says it sells out wherever it goes on sale.",
+        "Yes, that Matisse: Alex is a great-grandson of the painter. He sold his first East Fork pot in 2011 from an old tobacco farm outside Asheville. For its 15th year the company built a wood kiln again, so ask whether any wood-fired mugs are in. The glazes have names like Heron, Malibu, Bittersweet and Panna Cotta. After Hurricane Helene the factory reopened within 2 weeks and kept everybody on the payroll, the company says. This shop carries the complete collection."
+      ],
+      "picks_label": "Shop for",
+      "picks": [
+        {
+          "name": "The Mug",
+          "why": "$44, or $176 for 4 in whatever colors win the argument. East Fork says it is safe in the dishwasher and the microwave."
+        },
+        {
+          "name": "The Sunday Morning Mug",
+          "why": "Thrown by hand by the workshop crew, who lost their studio to Hurricane Helene in 2024. The colors change with the season."
+        },
+        {
+          "name": "Something not by East Fork",
+          "why": "The shop also picks drinkware, pans and table things from makers it admires, and some of them never reach the website."
+        }
+      ],
+      "tip": "Check East Fork's website before you pay full price. It runs sales of seconds, flawed pieces that work like the rest. In December 2026 a 4-pack of seconds mugs was about $105 instead of $176. There is no pickup at the shop, so shipping is extra.",
+      "best_for": [
+        "Couples",
+        "Splurge",
+        "Quick stop"
+      ],
+      "whole_house": {
+        "answer": "Split up",
+        "how": "It is 1 shop, and everything in it breaks. Take turns, and send whoever is waiting to Malaprop's bookstore, about 200 feet away."
+      },
+      "facts": {
+        "price": "The Mug is $44, a set of 4 is $176.",
+        "hours": "Monday to Saturday 11 am to 6 pm, Sunday 12 to 5 pm. Closed Christmas Day, New Year's Eve and New Year's Day.",
+        "booking": "Walk-in. The shop does not take phone orders.",
+        "limits": "The factory on Short McDowell Street is closed to the public, which rules out a tour."
+      },
+      "address": "15 W Walnut Street, Asheville, NC 28801",
+      "phone": "(828) 575-2150",
+      "url": "https://eastfork.com/pages/locations/asheville-nc-downtown",
+      "book": null,
+      "parking": {
+        "name": "Rankin Avenue Garage, 12 Rankin Avenue",
+        "text": "The Rankin Avenue Garage is about 200 feet from the shop on the map. Choose your mug, be out within the first hour and parking is free. Longer stays cost $2 an hour, $15 a day at most. The city's Lot 15 at 130 North Lexington Avenue, about 800 feet north, is free for the time being.",
+        "address": "12 Rankin Avenue, Asheville, NC 28801",
+        "near": "Rankin Avenue Garage"
+      },
+      "proof": [
+        {
+          "text": "Gear Patrol, September 2026: the mug is the internet's favorite",
+          "url": "https://www.gearpatrol.com/deals/east-fork-pottery-the-mug-four-pack-deal-2026/"
+        },
+        {
+          "text": "Written up by The New York Times and Vogue, Explore Asheville noted in August 2026",
+          "url": "https://www.exploreasheville.com/article/ashevilles-sustainable-shopping-guide"
+        },
+        {
+          "text": "First on Explore Asheville's downtown gift itinerary, October 2026",
+          "url": "https://www.exploreasheville.com/article/holiday-itinerary-shop-downtown-asheville-unforgettable-gifts"
+        }
+      ],
+      "open": {
+        "what": "The shop hosts a makers' market by its own employees from December 4 to 30, 2026",
+        "date": "2026-12",
+        "url": "https://eastfork.com/pages/events"
+      },
+      "sources": [
+        "https://eastfork.com/pages/locations",
+        "https://eastfork.com/pages/locations/asheville-nc-downtown",
+        "https://eastfork.com/pages/workshop",
+        "https://eastfork.com/pages/events",
+        "https://eastfork.com/pages/faq",
+        "https://eastfork.com/blogs/journal/15-years-of-east-fork",
+        "https://www.eastfork.com/products/the-mug-4-pack-seconds",
+        "https://www.gearpatrol.com/deals/east-fork-pottery-the-mug-four-pack-deal-2026/",
+        "https://www.exploreasheville.com/article/ashevilles-sustainable-shopping-guide",
+        "https://www.exploreasheville.com/article/holiday-itinerary-shop-downtown-asheville-unforgettable-gifts",
+        "https://www.ashevillenc.gov/service/park-in-a-parking-garage/"
+      ],
+      "unsure": [
+        "The $44 price comes from Gear Patrol (4 for $176) and from search results for East Fork's own page. The product pages themselves answered with a request to slow down and were not opened.",
+        "The seconds price, $104.72 for 4 mugs, was read in a search result, not on the page. The website was running a Boxing Day Seconds Sale on December 27, 2026. Whether seconds are listed all year is not stated.",
+        "Whether the downtown shop sells seconds is not stated. Ask at (828) 575-2150.",
+        "The city calls Lot 15 temporarily free, on a page reviewed July 2, 2026. Read the sign at the lot.",
+        "Distances were measured on OpenStreetMap as straight lines.",
+        "Dogs: no rule found."
+      ]
+    },
+    {
+      "id": "mast-general-store",
+      "name": "Mast General Store",
+      "kind": "Old-time general store and candy barrels",
+      "area": "Biltmore Avenue, downtown Asheville",
+      "hook": "More than 500 kinds of candy, and a front door that still carries another shop's name.",
+      "story": [
+        "Point every kid at the wooden barrels near the back. The candy in them is sold by the scoop, and the store carries more than 500 old-fashioned kinds. Make it a contest: whoever finds the one that Grandpa ate as a boy wins. Then lose the group on 3 floors of tents, boots, hats, cast iron, board games and toys. One parent wrote in May 2026 that after an hour in the toy section, the son still did not want to leave.",
+        "Before you go in, look down. The tiles in the doorway spell Fain's, the thrift store that bought this building for $27,500 after a fire gutted it in 1943. Fain's had a lunch counter downstairs, where a sit-in took place in the 1960s, and a mechanical horse that people in Asheville still talk about. It closed in 1995, and for a while people came here to buy hot tubs. Mast, which began as a country store in Valle Crucis in 1883, moved in 4 years later."
+      ],
+      "picks_label": "Shop for",
+      "picks": [
+        {
+          "name": "Barrel candy by the scoop",
+          "why": "Fill 1 bag for the car and a second one for the kitchen counter, because the first will not survive the drive."
+        },
+        {
+          "name": "Toys from another decade",
+          "why": "Old-school toys and silly trinkets, the kind you will not see at Target, one shopper points out. Set a timer."
+        },
+        {
+          "name": "A Lodge cast iron skillet",
+          "why": "Buy it last, because somebody has to carry it. Flying home? A visitor warns that it must go in a checked bag."
+        }
+      ],
+      "tip": "Mast looks after groups that reserve at least 2 weeks ahead. Somebody greets you at the door, and some of its stores have a scavenger hunt through the building. Call (828) 232-1883 and ask whether Asheville has one.",
+      "best_for": [
+        "Kids",
+        "Whole house",
+        "Rainy day",
+        "Quick stop"
+      ],
+      "whole_house": {
+        "answer": "Yes",
+        "how": "Walk in, any number of you. Weekdays are calmer than weekends. If somebody goes missing, look by the candy barrels first."
+      },
+      "facts": {
+        "hours": "Monday to Thursday 10 am to 8 pm, Friday and Saturday 10 am to 9 pm, Sunday 11 am to 6 pm.",
+        "booking": "Walk-in. Organized groups should phone at least 2 weeks ahead.",
+        "time_needed": "Most people stay about 30 minutes. With kids in the toy section, count on an hour.",
+        "limits": "Only stairs lead to the bottom floor, a visitor reported in July 2026."
+      },
+      "address": "15 Biltmore Avenue, Asheville, NC 28801",
+      "phone": "(828) 232-1883",
+      "url": "https://www.mastgeneralstore.com/pages/asheville-store",
+      "book": null,
+      "parking": {
+        "name": "Free spots behind the store, then Biltmore Avenue Garage",
+        "text": "Drive around the back first: Mast has a limited number of free spots off South Lexington Avenue. If they are gone, use the city's Biltmore Avenue Garage, 61 South Lexington, 500 to 700 feet away on the map. The first hour is free if you leave within it, then you pay $2 an hour, $15 a day at most.",
+        "address": "61 South Lexington Avenue, Asheville, NC 28801",
+        "near": "Biltmore Avenue Garage"
+      },
+      "proof": [
+        {
+          "text": "4.6 stars from 2,860 Google reviews, read December 2026",
+          "url": "https://wanderlog.com/place/details/509746/mast-general-store-asheville"
+        },
+        {
+          "text": "On Explore Asheville's downtown gift itinerary, October 2026",
+          "url": "https://www.exploreasheville.com/article/holiday-itinerary-shop-downtown-asheville-unforgettable-gifts"
+        },
+        {
+          "text": "Named in Explore Asheville's holiday shopping guide for its barrel candy, December 2026",
+          "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+        }
+      ],
+      "open": {
+        "what": "Explore Asheville's guide of December 4, 2026 sends shoppers here for candy and cold weather gear",
+        "date": "2026-12-04",
+        "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+      },
+      "sources": [
+        "https://www.mastgeneralstore.com/pages/asheville-store",
+        "https://www.mastgeneralstore.com/pages/store-locator",
+        "https://www.mastgeneralstore.com/pages/group-tours",
+        "https://www.exploreasheville.com/asheville/listing/shopping/mast-general-store",
+        "https://www.exploreasheville.com/article/holiday-itinerary-shop-downtown-asheville-unforgettable-gifts",
+        "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+        "https://wanderlog.com/place/details/509746/mast-general-store-asheville",
+        "https://www.ashevillenc.gov/service/park-in-a-parking-garage/"
+      ],
+      "unsure": [
+        "Price of the barrel candy by weight: not found.",
+        "Saturday opening is 10 am on Mast's own site and at Explore Asheville, 9 am on Google. The entry follows 10 am.",
+        "Whether the Asheville store has the scavenger hunt: the group page only says some locations do.",
+        "Mast is a small regional chain, with stores in North Carolina, South Carolina, Tennessee and Virginia.",
+        "Mast's own page also points to a parking deck directly across Biltmore Avenue. It is not on the city's garage list, and no name or price was found, so it is not in the entry.",
+        "Dogs: 1 visitor review calls the store dog friendly. Mast's own site gives no rule, so the entry says nothing. Phone (828) 232-1883."
+      ]
+    },
+    {
+      "id": "malaprops",
+      "name": "Malaprop's Bookstore/Cafe",
+      "kind": "Independent bookstore and cafe",
+      "area": "Haywood Street, downtown Asheville",
+      "hook": "When this bookstore moved, its customers passed the boxes down Haywood Street by hand.",
+      "story": [
+        "Buy a blind date. A shelf of books here is wrapped in brown paper, with only a teaser on the front. One that a visitor found in 2023 asked, \"What if Bjork wrote a novel?\" You pay first and meet the title later. Get 1 per person, unwrap them after dinner and see who married badly. If you would rather know what you are getting, ask. In June 2026 a customer asked for a certain style of book, was led to 2 others and bought both.",
+        "Emöke B'Racz fled communist Hungary, where her father had been dragged away for his writing. When she opened here in 1982, 1 in 3 storefronts in Asheville was boarded up. 15 years on, the shop moved down the street, and people lined the sidewalk to hand the boxes along to an old Elks club, a building that had not let women in. The main owner today, Gretchen Horn, started in the store's cafe as a barista in 2001."
+      ],
+      "picks_label": "Shop for",
+      "picks": [
+        {
+          "name": "A blind date book",
+          "why": "Wrapped, so for once nobody can judge a book by its cover. The booksellers pick what goes inside the paper."
+        },
+        {
+          "name": "Our South by Ashleigh Shanti",
+          "why": "A cookbook by an Asheville chef, and the title Explore Asheville tells people to look for here. Cook from it the same night."
+        },
+        {
+          "name": "Asheville stickers and signed copies",
+          "why": "Small gifts for the people at home, including those who claim they do not read."
+        }
+      ],
+      "tip": "For used and rare books, walk to the sister shop, Downtown Books & News, at 67 North Lexington Avenue. It has old movie theater seats and calls itself the grumbliest bookstore downtown, Explore Asheville reports. Phone (828) 253-8654 for its hours.",
+      "best_for": [
+        "Rainy day",
+        "Couples",
+        "Kids",
+        "Quick stop"
+      ],
+      "whole_house": {
+        "answer": "Split up",
+        "how": "Walk in and spread out by section. The cafe is small. Do not count on a table for all of you."
+      },
+      "facts": {
+        "hours": "Monday to Saturday 10 am to 7 pm, Sunday 11 am to 6 pm, according to Google.",
+        "booking": "Walk-in. No reservation for browsing or the cafe.",
+        "kids": "The children's section has a book buyer of its own. Woolworth Walk and its milkshakes are about 300 feet away.",
+        "food": "Coffee and hot chocolate in the cafe, right beside the shelves.",
+        "dogs": "Pet friendly, wrote a visitor in November 2026. Phone first if yours is large or loud.",
+        "time_needed": "Visitors average 20 minutes. Readers should double that."
+      },
+      "address": "55 Haywood Street, Asheville, NC 28801",
+      "phone": "(828) 254-6734",
+      "url": "https://www.malaprops.com/",
+      "book": null,
+      "parking": {
+        "name": "Rankin Avenue Garage, 12 Rankin Avenue",
+        "text": "Use the city's Rankin Avenue Garage, about 330 feet away on the map. The first hour is free if you leave within it, then you pay $2 an hour, $15 a day at most. When Harrah's Cherokee Center has a show, it is $12 on entry. On Sunday the street meters are free.",
+        "address": "12 Rankin Avenue, Asheville, NC 28801",
+        "near": "Rankin Avenue Garage"
+      },
+      "proof": [
+        {
+          "text": "Publishers Weekly Bookseller of the Year, 2000",
+          "url": "https://www.ourstate.com/malaprops/"
+        },
+        {
+          "text": "WLOS called it an Asheville institution in December 2026",
+          "url": "https://wlos.com/news/local/shop-local-perfect-gift-book-lovers-malaprops-bookstore-cafe-read-asheville-north-carolina-holidays-christmas"
+        },
+        {
+          "text": "4.7 stars from 2,176 Google reviews, read December 2026",
+          "url": "https://wanderlog.com/place/details/29150/malaprops-bookstore"
+        }
+      ],
+      "open": {
+        "what": "WLOS reported from inside the shop on December 7, 2026 for its holiday shopping series",
+        "date": "2026-12-07",
+        "url": "https://wlos.com/news/local/shop-local-perfect-gift-book-lovers-malaprops-bookstore-cafe-read-asheville-north-carolina-holidays-christmas"
+      },
+      "sources": [
+        "https://wlos.com/news/local/shop-local-perfect-gift-book-lovers-malaprops-bookstore-cafe-read-asheville-north-carolina-holidays-christmas",
+        "https://www.ourstate.com/malaprops/",
+        "https://books.substack.com/p/announcing-our-fall-partner-bookstore",
+        "https://lithub.com/interview-with-a-bookstore-ashevilles-legendary-malaprops",
+        "https://dearfiction.substack.com/p/my-blind-date-with-a-book",
+        "https://sweettea.substack.com/p/a-conversation-with-a-bookseller",
+        "https://shelf-awareness.com/theshelf/2019-01-18/new_majority_owner_at_malaprop_s_bookstore_cafe.html",
+        "https://shelf-awareness.com/theshelf/2022-06-03/happy_40th_birthday_malaprop_s_bookstore_cafe_.html",
+        "https://wanderlog.com/place/details/29150/malaprops-bookstore",
+        "https://www.exploreasheville.com/asheville/listing/shopping/malaprops-bookstore-and-cafe",
+        "https://www.exploreasheville.com/article/holiday-itinerary-shop-downtown-asheville-unforgettable-gifts",
+        "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+        "https://www.exploreasheville.com/article/book-lovers-guide-to-asheville",
+        "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
+        "https://www.ashevillenc.gov/service/park-on-the-street/"
+      ],
+      "unsure": [
+        "The store's own website refuses automated visits, so hours come from Google and nothing from its event calendar is quoted. Phone (828) 254-6734.",
+        "Opening hours of Downtown Books & News: sources disagree and its own site did not load. Explore Asheville described it as open on June 4, 2026.",
+        "How many people the cafe seats is not published.",
+        "Distances were measured on OpenStreetMap as straight lines."
+      ]
+    }
+  ],
+  "bench": [
+    {
+      "name": "L.O.F.T. (Lost Objects, Found Treasures)",
+      "area": "Broadway, downtown Asheville",
+      "why": "Silly gifts after dinner, like a Christmas tree candle in a can. Open until 9 pm, Friday and Saturday until 10 pm.",
+      "url": "https://loftofasheville.com/"
+    },
+    {
+      "name": "The Bee Charmer",
+      "area": "32 Broadway Street, downtown Asheville",
+      "why": "Free tastings at a honey bar, and jars from sourwood to ghost pepper. Call before going on a Monday or Tuesday: (828) 505-7736.",
+      "url": "https://shopbeecharmer.com/"
+    },
+    {
+      "name": "WNC Farmers Market",
+      "area": "Brevard Road, West Asheville",
+      "why": "Mountain produce, crafts and shops every day from 8 am to 5 pm, with free parking on site for a whole convoy.",
+      "url": "https://www.ncagr.gov/divisions/marketing/farmers-markets-agricultural-centers/western-north-carolina-farmers-market-asheville"
+    }
+  ],
+  "qa": [
+    {
+      "q": "Where can a big group go antique shopping near Swannanoa, NC?",
+      "a": "The Antique Tobacco Barn on Swannanoa River Road in East Asheville has 77,000 square feet and more than 70 dealers, open daily 10 am to 5 pm. Marquee Asheville in the River Arts District adds 50,000 square feet of local art and antiques, daily 11 am to 6 pm. Both are walk-in. Allow 2 to 3 hours for the barn."
+    },
+    {
+      "q": "What are good Asheville shops for kids, and for people who hate shopping?",
+      "a": "For kids, Mast General Store sells more than 500 kinds of candy, and Woolworth Walk has a soda fountain with an $11.50 banana split, closed on Sunday. In Black Mountain, Town Hardware stocks rubber band guns and marbles. People who hate shopping can take a leather sofa and champagne at Battery Park Book Exchange, closed on Tuesday, or a 45-minute foot soak at Wake Foot Sanctuary in the Grove Arcade."
+    },
+    {
+      "q": "Where do you park for shopping in downtown Asheville, and what does it cost?",
+      "a": "Use a city garage. Wall Street Garage faces the Grove Arcade, Rankin Avenue Garage is closest to Woolworth Walk, Malaprop's and East Fork, and Biltmore Avenue Garage serves Mast General Store. The first hour is free if you leave within it, then it is $2 an hour, $15 a day at most. Street meters are $2.50 an hour, stop at 2 hours, and are free on Sunday."
+    },
+    {
+      "q": "Are shops in Asheville and Black Mountain open on Sunday?",
+      "a": "Yes, but most start late. The Antique Tobacco Barn opens at 10 am as always, Mast General Store and Malaprop's at 11 am, and East Fork at 12 pm. In Black Mountain, Town Hardware and Seven Sisters Gallery run from 12 to 5 pm. Woolworth Walk opens, but its soda fountain does not. Tuesday is the harder day: Battery Park Book Exchange and Emote are both closed."
+    }
+  ]
+}

@@ -1,0 +1,1367 @@
+{
+ "slug": "hikes-medium",
+ "level": "medium",
+ "intro": "AllTrails calls all 10 of these Moderate. Around here that means real climbing, something big at the end, and home by dinner. Eat lunch on a granite dome, stand with a foot in each of 2 states, climb 580 steps beside a waterfall, or share a summit with cows. The closest trailhead is about 25 minutes away. The farthest deserves an alarm clock.",
+ "places": [
+  {
+   "id": "looking-glass-rock",
+   "name": "Looking Glass Rock Trail",
+   "kind": "Summit hike to a granite dome",
+   "area": "Pisgah National Forest, near Brevard",
+   "hook": "Drivers photograph this granite dome from the Parkway while you eat lunch on top of it.",
+   "story": [
+    "Nothing but trees for 3 miles. You climb through tunnels of rhododendron and mountain laurel, one switchback after another, until somebody asks if there is a view at all. Then the woods stop at bare granite, and there is nothing between you and the Blue Ridge. The line along the top of those mountains is the Parkway, where people pull over to photograph the rock you are sitting on.",
+    "The name comes from winter, when water freezes on the rock until it shines like a mirror. Warn your group about the false finish. The true summit is a flat spot in the trees with a couple of campsites and no view at all. Walk on, down a short slope, to the Upper Looking Glass Cliffs. The granite there tilts a little at a time, then falls away nearly 400 feet. People have died by wandering too far down it. Sit high, close to the trees, and you lose none of the view."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "Upper Looking Glass Cliffs",
+     "why": "Open granite facing the Parkway ridge. Find a level spot near the trees, unpack lunch and stay an hour."
+    },
+    {
+     "name": "The helipad at mile 2",
+     "why": "A flat rock where rescuers land helicopters for injured climbers. Eat something here, because a third of the climb is still ahead."
+    },
+    {
+     "name": "Lower Looking Glass Cliffs",
+     "why": "Take the spur on the left past the helipad for an early look at the view."
+    }
+   ],
+   "tip": "Check yesterday's weather too. A December 2026 hiker found the rock very slippery from the rain the day before. If it poured last night, do Catawba Falls instead and keep this one for a dry day.",
+   "best_for": [
+    "Big view",
+    "Half day",
+    "Fall",
+    "Teens"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Pack into 3 or 4 cars, because the lot is small. Make the helipad near mile 2 the checkpoint, where anyone who has had enough can turn back."
+   },
+   "facts": {
+    "fee": "Free. No pass and no ticket.",
+    "time_needed": "3.5 to 4 hours of walking for most hikers, plus lunch on the rock. The drive is about 1 hour 5 minutes each way.",
+    "kids": "Better with teens than with small children. It is 6 miles, and the top ends at a cliff.",
+    "dogs": "Allowed on a leash. Hold them close on the summit rock.",
+    "best_time": "A dry weekday morning from March to November. The lot fills on fall weekends and for sunrise.",
+    "winter": "Open all year, but ice forms on the summit rock. That ice gave the place its name, so stay off the granite after a freeze.",
+    "weather": "Skip it when thunderstorms are in the forecast. The top is bare, open rock.",
+    "wear": "Shoes with sticky rubber soles. The last stretch is smooth granite.",
+    "toilets": "None at the trailhead, and no water on the trail. The nearest are at the Pisgah Center for Wildlife Education, about a mile farther up the same road."
+   },
+   "address": "Fish Hatchery Road (Forest Road 475), off US 276, Pisgah Forest, NC",
+   "phone": "(828) 866-3437",
+   "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/trails/looking-glass-rock-trail",
+   "book": null,
+   "parking": {
+    "name": "Looking Glass Rock Trailhead, Forest Road 475",
+    "text": "Take US 276 into Pisgah National Forest from the NC 280 junction near Brevard. After 5.3 miles turn left at the fish hatchery sign, onto Forest Road 475. The lot is on your right after 0.4 mile. It is paved, small and free, and it fills on fall weekends, so come early.",
+    "address": null,
+    "near": "Looking Glass Rock Trailhead",
+    "lat": 35.290937,
+    "lng": -82.776548,
+    "coords_from": "https://www.exploreasheville.com/article/looking-glass-rock-trail"
+   },
+   "proof": [
+    {
+     "text": "4.8 stars from 10,751 reviews on AllTrails, December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/looking-glass-rock-trail"
+    },
+    {
+     "text": "Top of AllTrails' best trails in Pisgah National Forest, December 2026",
+     "url": "https://www.alltrails.com/parks/us/north-carolina/pisgah-national-forest"
+    }
+   ],
+   "open": {
+    "what": "Forest Service road alert of December 23, 2026 does not list this road, and AllTrails has a December 2026 trip review",
+    "date": "2026-12-23",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/alerts/weather-related-temporary-road-closures-pisgah-ranger-district"
+   },
+   "sources": [
+    "https://www.alltrails.com/trail/us/north-carolina/looking-glass-rock-trail",
+    "https://www.alltrails.com/parks/us/north-carolina/pisgah-national-forest",
+    "https://www.exploreasheville.com/article/looking-glass-rock-trail",
+    "https://www.romanticasheville.com/looking_glass.htm",
+    "https://trailmatesapp.com/guides/trail-guides/looking-glass-rock-trail-hiking-guide.html",
+    "https://www.fs.usda.gov/r08/northcarolina/recreation/trails/looking-glass-rock-trail",
+    "https://www.fs.usda.gov/r08/northcarolina/recreation/looking-glass-rock-trailhead",
+    "https://www.fs.usda.gov/r08/northcarolina/alerts/weather-related-temporary-road-closures-pisgah-ranger-district",
+    "https://www.nps.gov/places/looking-glass-rock-overlook.htm",
+    "https://wlos.com/news/local/containment-30-acres-looking-glass-fire-pisgah-national-forest-rises-75-percent-april-2026-wildfire-season-burn-ban-north-carolina-downed-power-line"
+   ],
+   "unsure": [
+    "Lot position: the Forest Service page says 0.25 mile on the left. Explore Asheville, RomanticAsheville and OpenStreetMap all put it 0.4 mile in, on the right. The entry follows those three.",
+    "Number of spaces: no official figure found. One guide seen only in a search result says about 10 cars.",
+    "Difficulty: AllTrails says Moderate, Explore Asheville says Hard, and several AllTrails reviewers call it harder than Moderate.",
+    "Length: 6.0 miles on AllTrails, 6.4 at Explore Asheville, 6.5 at RomanticAsheville.",
+    "A fire closed this trailhead in April 2026. TrailMates says it reopened after April 11, 2026, and later reviews agree, but no official reopening notice was found.",
+    "Phone: the Pisgah Ranger District page and its December 2026 alert give (828) 866-3437. The older number (828) 877-3265 is still published in places.",
+    "Opening hours of the Pisgah Center for Wildlife Education, where the nearest toilets are, were not found.",
+    "Drive time is an estimate from a route planner."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/looking-glass-rock-trail",
+    "alltrails_label": "Moderate",
+    "miles": 6.0,
+    "gain_ft": 1712,
+    "time": "3.5 to 4 hr",
+    "route": "Out and back",
+    "rating": 4.8,
+    "reviews": 10751
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Start past the signboards, cross the stream and follow the yellow blazes."
+    },
+    {
+     "mile": null,
+     "what": "Switchbacks climb about 600 feet in a mile through thick rhododendron."
+    },
+    {
+     "mile": 2.0,
+     "what": "Helipad on open rock. Keep right for the summit. Left goes to the lower cliffs."
+    },
+    {
+     "mile": null,
+     "what": "Wooded summit with campsites and no view. Do not stop here."
+    },
+    {
+     "mile": 3.0,
+     "what": "The trees end at the Upper Looking Glass Cliffs. Stay high on the slab."
+    }
+   ]
+  },
+  {
+   "id": "black-balsam-tennent",
+   "name": "Black Balsam Knob and Tennent Mountain",
+   "kind": "Ridge walk across open balds",
+   "area": "Blue Ridge Parkway milepost 420, near Canton",
+   "hook": "Somebody in your group will start singing The Sound of Music up here. Let them.",
+   "story": [
+    "One hiker told the website NC Tripping that he was ready to burst into song on this ridge, and that his partner told him to shut his Trapp. You will see how it happens. After half a mile of woods the path runs along an open crest near 6,000 feet, over grass and rock, from one bare summit to the next, with blueberry bushes at your knees and mountains on both sides. The wind is strong and so is the sun, because nothing up here grows tall enough to stop either one.",
+    "It did not always look like this. Loggers stripped these mountains, fires in 1925 and 1942 burned what was left, and the forest has not come back. Readers of Mountain Xpress, the Asheville weekly, voted the result the best day hike in Western North Carolina for 2025-26. The crowd thins after the first summit, so go on to the second. Two AllTrails hikers say the view from Tennent Mountain beats the one from Black Balsam Knob. The plaque on top honors Gaillard Stoney Tennent, first president of the Carolina Mountain Club."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Walk on to Tennent Mountain",
+     "why": "The second summit stands at 6,040 feet, with a plaque, a wider view by some accounts and fewer people."
+    },
+    {
+     "name": "Come in late August",
+     "why": "Wild blueberries ripen beside the trail from mid to late August. Pick a weekday, because those are the busiest weeks of summer."
+    },
+    {
+     "name": "Turn it into a loop",
+     "why": "Go on past Tennent and turn left on Ivestor Gap Trail, a former road that runs nearly level to the end lot."
+    }
+   ],
+   "tip": "Drive to the end of Black Balsam Road first, because the only toilets are there. Then go back half a mile and park on the shoulder by the Art Loeb Trail. The path up from the end lot is the hard way.",
+   "best_for": [
+    "Big view",
+    "Summer",
+    "Fall",
+    "Kids"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "All 19 can walk both summits together. If you do the loop, split up past Tennent, because Shining Rock Wilderness allows 10 people per group at most."
+   },
+   "facts": {
+    "fee": "Free, parking included.",
+    "time_needed": "2 to 2.5 hours for both summits, about an hour for Black Balsam Knob alone. The drive is about 1 hour 20 minutes each way.",
+    "kids": "A gentle first summit. Black Balsam Knob alone is 1.4 miles round trip with 354 feet of climbing.",
+    "dogs": "Welcome on a leash. There is no water on the ridge, so carry some for them.",
+    "best_time": "Weekday mornings. One AllTrails hiker found the lot full by about 9 am on a Saturday.",
+    "winter": "Often out of reach. This stretch of the Parkway closes for snow, ice and repairs, and it was closed on December 20, 2026.",
+    "weather": "Up to 20 degrees cooler than Asheville, very windy, and summer storms build in the afternoon.",
+    "wear": "A windproof layer in July too, plus sunscreen. There is almost no shade.",
+    "toilets": "2 pit toilets in the lot at the end of Black Balsam Road. None where the trail starts.",
+    "signal": "Cell phones do not work in many parts of the Parkway, the park says. Save the map before you leave."
+   },
+   "address": "Black Balsam Road (Forest Road 816), Blue Ridge Parkway milepost 420.2, near Canton, NC",
+   "phone": "(828) 866-3437",
+   "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/black-balsam-trailhead",
+   "book": null,
+   "parking": {
+    "name": "Art Loeb Trail roadside spaces, Black Balsam Road",
+    "text": "Leave the Parkway at the Black Balsam sign, milepost 420.2, and drive 0.7 mile. Park in the paved spaces along the right shoulder, next to the Mountains-to-Sea Trail marker. The big lot at the end of the road is for Sam Knob, and the climb from there is much harder. Spaces go early on weekends.",
+    "address": null,
+    "near": "Black Balsam Knob Trailhead, Art Loeb Trail",
+    "lat": 35.320609,
+    "lng": -82.876243,
+    "coords_from": "https://www.exploreasheville.com/article/black-balsam-hike-art-loeb-trail"
+   },
+   "proof": [
+    {
+     "text": "Voted #1 day hike in Mountain Xpress Best of WNC 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "text": "4.8 stars from 1,928 reviews on AllTrails, December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/black-balsam-knob-and-tennent-mountain"
+    },
+    {
+     "text": "One of Explore Asheville's 10 best Parkway hikes, updated July 2026",
+     "url": "https://www.exploreasheville.com/article/10-best-blue-ridge-parkway-hikes-near-asheville-nc"
+    }
+   ],
+   "open": {
+    "what": "Trail access was open in July 2026. The Parkway around it was closed for maintenance on the park's December 20 report",
+    "date": "2026-12-20",
+    "url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm"
+   },
+   "sources": [
+    "https://www.alltrails.com/trail/us/north-carolina/black-balsam-knob-and-tennent-mountain",
+    "https://www.alltrails.com/trail/us/north-carolina/black-balsam-knob-via-art-loeb-trail",
+    "https://www.exploreasheville.com/article/black-balsam-hike-art-loeb-trail",
+    "https://www.exploreasheville.com/article/10-best-blue-ridge-parkway-hikes-near-asheville-nc",
+    "https://www.romanticasheville.com/black_balsam.htm",
+    "https://www.nctripping.com/black-balsam-knob/",
+    "https://trailmatesapp.com/guides/trail-guides/black-balsam-knob-and-tennent-mountain-hiking-guide.html",
+    "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+    "https://www.nps.gov/blri/planyourvisit/winter-recreation.htm",
+    "https://www.fs.usda.gov/r08/northcarolina/recreation/black-balsam-trailhead",
+    "https://www.fs.usda.gov/r08/northcarolina/recreation/shining-rock-wilderness",
+    "https://en.wikipedia.org/wiki/Tennent_Mountain",
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
+    "https://en.wikipedia.org/wiki/Black_Balsam_Knob",
+    "https://www.romanticasheville.com/graveyard.htm"
+   ],
+   "unsure": [
+    "The road can stay closed for weeks in winter. Check https://www.nps.gov/blri/planyourvisit/roadclosures.htm the same morning.",
+    "Distances differ: AllTrails counts 3.8 miles for both summits, RomanticAsheville puts Tennent 1.5 miles from the car, Explore Asheville 2.5 miles. The entry follows AllTrails.",
+    "A November 2025 AllTrails review says the outer end of a loop here was blocked by erosion. It is not clear which loop, so the loop is offered as an option only.",
+    "The wilderness boundary was checked on 2 public map datasets, both summits fall outside it. The Forest Service was not phoned about it.",
+    "Drive time is an estimate from a route planner.",
+    "The logging and the fires of 1925 and 1942 come from Wikipedia. RomanticAsheville confirms the 1925 fire for Graveyard Fields, the valley next door."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/black-balsam-knob-and-tennent-mountain",
+    "alltrails_label": "Moderate",
+    "miles": 3.8,
+    "gain_ft": 784,
+    "time": "2 to 2.5 hr",
+    "route": "Out and back",
+    "rating": 4.8,
+    "reviews": 1928
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Enter the woods on the right side of the road, on the white-blazed Art Loeb Trail."
+    },
+    {
+     "mile": 0.5,
+     "what": "The trees end. Cross a small bald and follow the ridge uphill."
+    },
+    {
+     "mile": 0.7,
+     "what": "Black Balsam Knob, 6,214 feet. Turn left at the Art Loeb marker."
+    },
+    {
+     "mile": null,
+     "what": "Fork at the foot of a knoll. Go left on the white blazes around it."
+    },
+    {
+     "mile": 1.9,
+     "what": "Tennent Mountain, 6,040 feet, with the plaque. Turn around here."
+    }
+   ]
+  },
+  {
+   "id": "catawba-falls",
+   "name": "Catawba Falls",
+   "kind": "Waterfall loop with a stair tower",
+   "area": "Pisgah National Forest, Old Fort",
+   "hook": "580 steps and a see-through steel tower, with a 250-foot waterfall beside you.",
+   "story": [
+    "Do not look down, or do. Partway up the 580 steps the stairs climb a 60-foot steel tower, and you can see straight through the metal under your shoes. One waterfall guide has watched hikers grip the inside rail there. The cascades stay in view as you go, about 30 stories of climbing in a quarter mile. At the top the upper falls drop into a pool in one plunge, louder than everything below.",
+    "Before the stairs, the only way up was wet rock and ropes that visitors had left behind. There were so many rescues that the Forest Service closed the trail for 2 years and rebuilt it. It reopened in May 2024. Hurricane Helene tore out the upper platform that September, and the new one opened in September 2026. Look left at the first long footbridge on the way in. That old stone building belonged to the 1920s power plant that lit Old Fort."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Climb the stair tower",
+     "why": "The best seat for the lower falls, which spread down a long staircase of ledges."
+    },
+    {
+     "name": "Rest at Upper Catawba Falls",
+     "why": "A new viewing deck, finished in 2026, faces an 80-foot plunge into the pool."
+    },
+    {
+     "name": "Walk back on the Ridge Trail",
+     "why": "2.1 miles to the parking lot without one stair. Steep in places, plain, and much quieter."
+    }
+   ],
+   "tip": "Go counterclockwise. Start on the River Trail, to the right of the restrooms, climb the stairs and come home on the Ridge Trail. A hiker who went the other way called it very steep and long.",
+   "best_for": [
+    "Whole house",
+    "Waterfall",
+    "Close to the house",
+    "Half day"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Walk the easy river path to the lower falls together, 1.1 miles. Stair climbers do the loop while everyone else strolls back the same way. Come early for enough spaces."
+   },
+   "facts": {
+    "fee": "Free, parking included.",
+    "hours": "Open dawn to dusk.",
+    "time_needed": "About 3 hours for the full loop. The drive is about 35 minutes each way.",
+    "kids": "The river path to the lower falls suits most children. Hold small hands on the tower, where the steps are see-through.",
+    "dogs": "Welcome on a leash of 6 feet or less. Some dogs struggle on the punched steel steps of the tower.",
+    "best_time": "A weekday morning, or before 9 am on weekends. Peak weeks have brought up to 10,000 people.",
+    "winter": "One of the better cold-weather hikes. It is low, the bare trees open the view, and ice can form on stairs and rocks.",
+    "safety": "Never climb the rock beside the falls or stand on the old dam. Hikers were hurt and killed there before the stairs were built.",
+    "toilets": "Restrooms at the trailhead. No drinking water, so bring your own."
+   },
+   "address": "3074 Catawba River Road, Old Fort, NC 28762",
+   "phone": "(828) 652-2144",
+   "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/catawba-falls",
+   "book": null,
+   "parking": {
+    "name": "Catawba Falls Trailhead lot, end of Catawba River Road",
+    "text": "Take I-40 east to exit 73 and turn right onto Catawba River Road before the ramp ends. Drive 3 miles to the lot at the end. It is free, with restrooms, and it fills on weekends. Cars parked on the road get towed. If it is full, look for the signed paid lots along the same road.",
+    "address": "3074 Catawba River Road, Old Fort, NC 28762",
+    "near": "Catawba Falls Trailhead",
+    "lat": 35.613256,
+    "lng": -82.23087,
+    "coords_from": "https://ncwaterfalls.com/waterfalls/upper-catawba-falls"
+   },
+   "proof": [
+    {
+     "text": "Voted #1 waterfall in Mountain Xpress Best of WNC 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "text": "4.8 stars from 5,305 reviews of the loop on AllTrails, December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/catawba-falls-river-loop"
+    },
+    {
+     "text": "On Explore Asheville's top winter hikes, updated December 2026",
+     "url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville"
+    }
+   ],
+   "open": {
+    "what": "Explore Asheville reported the full loop open on December 3, 2026",
+    "date": "2026-12-03",
+    "url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville"
+   },
+   "sources": [
+    "https://www.alltrails.com/trail/us/north-carolina/catawba-falls-river-loop",
+    "https://www.alltrails.com/trail/us/north-carolina/catawba-falls-trail",
+    "https://ncwaterfalls.com/waterfalls/upper-catawba-falls",
+    "https://ncwaterfalls.com/waterfalls/catawba-falls",
+    "https://blueridgemountainlife.com/catawba-falls-nc/",
+    "https://smokies.live/2026/09/28/catawba-falls-upper-viewing-platform-reopens-after-helene-damage/",
+    "https://www.exploreasheville.com/article/catawba-falls-trail",
+    "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville",
+    "https://www.romanticasheville.com/catawba_falls.htm",
+    "https://www.destinationmcdowell.com/attractions/catawba-falls/",
+    "https://www.blueridgeoutdoors.com/newswire/trail-access-to-north-carolinas-catawba-falls-reopens-with-safety-improvements/",
+    "https://www.nctripping.com/catawba-falls-old-fort-nc/",
+    "https://www.fs.usda.gov/r08/northcarolina/recreation/catawba-falls",
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+   ],
+   "unsure": [
+    "Upper viewing platform: Smokies Live reported on September 28, 2026 that the rebuilt platform is open, and 2 other guides agree. The Forest Service page and Explore Asheville (December 3, 2026) still list it as closed. Phone the Grandfather Ranger District at (828) 652-2144.",
+    "The Forest Service still lists the short Wildflower Trail as closed, NCWaterfalls describes it as walkable in summer 2026. The entry does not send anyone there.",
+    "Height of the lower falls: 250 feet by rangefinder at NCWaterfalls and at RomanticAsheville, 205 feet at the Forest Service, 100 feet at Explore Asheville. The entry says 250.",
+    "The upper falls are 80 feet in most sources, 65 feet by NCWaterfalls' rangefinder.",
+    "Lot size: a 2024 press release says 30 spaces. OpenStreetMap shows a larger area. The entry gives no number.",
+    "Work on the parking lot against flooding is planned, no dates found.",
+    "Drive time is an estimate from a route planner."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/catawba-falls-river-loop",
+    "alltrails_label": "Moderate",
+    "miles": 3.6,
+    "gain_ft": 836,
+    "time": "About 3 hr",
+    "route": "Loop",
+    "rating": 4.8,
+    "reviews": 5305
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Take the yellow-blazed River Trail from the right side of the restrooms."
+    },
+    {
+     "mile": 0.25,
+     "what": "Cross the 103-foot footbridge beside the old power plant."
+    },
+    {
+     "mile": 1.1,
+     "what": "Base of the lower falls. Non-climbers turn back here."
+    },
+    {
+     "mile": null,
+     "what": "Climb 580 blue-blazed steps and the tower to the upper falls."
+    },
+    {
+     "mile": null,
+     "what": "Cross the river below the upper falls and follow the Ridge Trail back."
+    }
+   ]
+  },
+  {
+   "id": "lookout-trail-montreat",
+   "name": "Lookout Trail",
+   "kind": "Short, steep climb to rock ledges",
+   "area": "Montreat, just past Black Mountain",
+   "hook": "Short enough to finish before breakfast, steep enough that you will have earned it.",
+   "story": [
+    "Your legs find out first. The path starts gently, crosses an old trestle road, and then heads straight up over roots, rocks and wooden steps built for giants. AllTrails hikers call it steep and rough, with railings where it counts. Half a mile from the car you pull yourself onto bare ledges and the valley opens: the rooftops of Montreat below, and the peaks of the Seven Sisters lined up on the far side.",
+    "This is private land with the gate left open. Montreat is a Presbyterian retreat whose story starts in 1897, and in 2004 it put about 2,460 acres of these mountains under a conservation easement, so the forest around you stays forest. The public is welcome on more than 20 trails. In return Montreat asks for 3 things: $5 a day if you use the trailhead lot, a leash on every dog, and approval first for groups larger than 10."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Picnic on Lookout Rocks",
+     "why": "The ledges where the trail officially ends. Flat enough to sit on, so carry breakfast up with you."
+    },
+    {
+     "name": "Scramble to the ridge top",
+     "why": "A little higher than the ledges, the crest of Lookout Mountain, where other trails lead off along the ridge."
+    },
+    {
+     "name": "Wait at Lake Susan",
+     "why": "The better half for anyone skipping the climb: a small lake in the village center, ringed by old stone buildings."
+    }
+   ],
+   "tip": "Do not circle the trailhead lot. Parking is always free at Anderson Auditorium by Lake Susan, right where the public toilets are, and it is a half-mile walk up Lookout Road to the trail.",
+   "best_for": [
+    "Close to the house",
+    "Big view",
+    "Quick stop",
+    "Dogs"
+   ],
+   "whole_house": {
+    "answer": "Call first",
+    "how": "Groups larger than 10 need approval from Montreat. Email wilderness@montreat.org or phone the office on a weekday. Then park everybody at Anderson Auditorium instead of the little trailhead lot."
+   },
+   "facts": {
+    "fee": "Free to hike. Montreat suggests a $5 donation per day for trailhead parking, payable online.",
+    "time_needed": "About an hour up and back, plus time on the rocks. The drive is about 25 minutes.",
+    "kids": "Short but steep, with big steps and small rock scrambles near the top. Hold hands on the ledges.",
+    "dogs": "Leashed at all times, by county ordinance.",
+    "best_time": "Early on a weekday. The lot fills on weekends and in leaf season.",
+    "winter": "The view holds up all year, but shaded steps and rock can stay icy well into the morning.",
+    "wear": "Shoes with real tread. In hunting season add something bright orange, because some Montreat trails cross hunting land.",
+    "toilets": "Public toilets in the Moore Center beside Lake Susan, open most days. Go before you hike.",
+    "signal": "Phone service can be spotty in the Montreat valley. Take a photo of the map sign at the start."
+   },
+   "address": "Lookout Road, Montreat, NC 28757",
+   "phone": "(828) 669-2911",
+   "url": "https://montreat.org/hiking-in-montreat",
+   "book": {
+    "label": "Make the parking donation",
+    "url": "https://host.nxt.blackbaud.com/donor-form?svcid=renxt&formId=70b22de0-2bb5-42a6-936b-af8b490f634e&envid=p-a5y7sdlHv0qkLfPnKBGJ0g&zone=usa"
+   },
+   "parking": {
+    "name": "Lookout Trailhead gravel lot, Lookout Road",
+    "text": "Take NC 9 through Black Mountain and the stone gate into Montreat. Turn left at Lake Susan onto Lookout Road, go straight at the four-way stop, and the gravel lot is on your right after half a mile. It is small and roadside cars get towed. Overflow is free at Anderson Auditorium by the lake.",
+    "address": null,
+    "near": "Lookout Trail trailhead, Montreat",
+    "lat": 35.64269,
+    "lng": -82.29094,
+    "coords_from": "https://www.exploreasheville.com/article/lookout-trail-hike-montreat"
+   },
+   "proof": [
+    {
+     "text": "4.7 stars from 3,917 reviews on AllTrails, December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/lookout-trail"
+    },
+    {
+     "text": "In Explore Asheville's top 10 for Black Mountain, updated November 2026",
+     "url": "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc"
+    },
+    {
+     "text": "Montreat itself calls it one of its most popular trails, February 2026",
+     "url": "https://montreat.org/beginners-guide-to-hiking"
+    }
+   ],
+   "open": {
+    "what": "Explore Asheville recommended it on November 9, 2026, and Montreat's trail page lists no closure",
+    "date": "2026-11-09",
+    "url": "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc"
+   },
+   "sources": [
+    "https://montreat.org/hiking-in-montreat",
+    "https://montreat.org/beginners-guide-to-hiking",
+    "https://montreat.org/about/history",
+    "https://montreat.org/visit/wilderness",
+    "https://www.exploreasheville.com/article/lookout-trail-hike-montreat",
+    "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc",
+    "https://www.alltrails.com/trail/us/north-carolina/lookout-trail",
+    "https://wnctrails.com/lookout-hikes-in-black-mountain-and-montreat/",
+    "https://wnctrails.com/sunrise-hikes-in-black-mountain-and-montreat/",
+    "https://www.romanticasheville.com/montreat.htm",
+    "https://www.openstreetmap.org/way/452831939"
+   ],
+   "unsure": [
+    "How Montreat approves groups larger than 10, and how long it takes, is not written anywhere. Phone (828) 669-2911, Monday to Friday, 8:30 am to 4:30 pm.",
+    "Length: 1.1 miles round trip on AllTrails, 1.4 miles at Explore Asheville.",
+    "No source gives the number of spaces in the gravel lot.",
+    "Opening hours of the Moore Center toilets are not published, only that they are open most days.",
+    "The ledges seem to face west and north, so sunrise from here is not promised in the entry.",
+    "AllTrails marks the longer Lookout Mountain and Brushy Mountain Loop as closed. Only the out and back is described here.",
+    "The 4.7 star rating comes from the December 2026 research notes. Today's search confirmed the review count, the length and the climb.",
+    "Drive time is an estimate from a route planner."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/lookout-trail",
+    "alltrails_label": "Moderate",
+    "miles": 1.1,
+    "gain_ft": 610,
+    "time": "About 1 hr",
+    "route": "Out and back",
+    "rating": 4.7,
+    "reviews": 3917
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Start at the wooden sign with the map, beside the gravel lot."
+    },
+    {
+     "mile": 0.35,
+     "what": "Cross wide, flat Old Trestle Road. Go straight up, not left or right."
+    },
+    {
+     "mile": null,
+     "what": "Roots, steep wooden steps, then a few short scrambles over rock."
+    },
+    {
+     "mile": 0.5,
+     "what": "Lookout Rocks, the official end of the trail and the big view."
+    }
+   ]
+  },
+  {
+   "id": "grassy-ridge-carvers-gap",
+   "name": "Grassy Ridge Bald from Carvers Gap",
+   "kind": "3 open balds, Appalachian Trail",
+   "area": "Roan Highlands, on the Tennessee line",
+   "hook": "One boot in Tennessee, one in North Carolina, and 3 bald summits ahead.",
+   "story": [
+    "From the first summit you can see where the rest of your morning goes. The trail starts in a sweet-smelling spruce forest, climbs wooden steps onto Round Bald, and there it is: the Appalachian Trail drawn along a bare state line, North Carolina on your right, Tennessee on your left. Jane Bald comes next. Then a tunnel of rhododendron lets you out on Grassy Ridge, 6,189 feet up, with a view in every direction.",
+    "All that grass is somebody's idea of a vacation. For more than 40 years, volunteers from the Southern Appalachian Highlands Conservancy have hauled weed whackers up here, camped on the ridge and cut back the blackberry canes that would otherwise swallow the balds. The 2026 crew went up on August 15. One year, their ecologist wrote, the winds roared like airplane engines. On top, find the boulder with a plaque for Cornelius Rex Peake, a local who stood up for this mountain."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "Round Bald",
+     "why": "The first summit, 0.75 mile in at 5,826 feet, is already open on all sides. Small legs can stop here."
+    },
+    {
+     "name": "Jane Bald in June",
+     "why": "A rocky knob 1.5 miles in, where rhododendron and flame azalea bloom along the trail."
+    },
+    {
+     "name": "Grandfather Mountain in profile",
+     "why": "Look east from the last summit. This is where RomanticAsheville sends people to see the mountain from the side."
+    }
+   ],
+   "tip": "Watch for the fork about half a mile past Jane Bald. The Appalachian Trail drops away to the left. Stay on the path that keeps climbing, through the rhododendron, or you will miss the highest of the 3 summits.",
+   "best_for": [
+    "Big view",
+    "Full day",
+    "Summer",
+    "Whole house"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Everyone walks to Round Bald, then the strong hikers go on while the rest picnic on the grass. Share rides, since one small lot serves hikers from 2 states."
+   },
+   "facts": {
+    "fee": "No fee is listed for the Carvers Gap lot. The gardens road beside it charges $3 to $5 per car in season.",
+    "time_needed": "3 to 3.5 hours for all 3 summits. Add 1 hour 45 minutes of driving each way.",
+    "kids": "Round Bald alone is 1.5 miles round trip with about 300 feet of climbing.",
+    "dogs": "Welcome. Explore Asheville lists the trail as pet friendly.",
+    "best_time": "Mid to late June for the rhododendron. Otherwise any clear weekday.",
+    "winter": "The lot stays open and gets a lot of snow. The last miles of NC 261 are steep and curvy, so check the road first.",
+    "weather": "15 to 20 degrees colder than the valley, windy and often in the clouds. Never go up with thunderstorms around.",
+    "wear": "A jacket, even in July. There is no shelter once you leave the first trees.",
+    "toilets": "A toilet and picnic tables at Carvers Gap, across the road from the trail."
+   },
+   "address": "Carvers Gap, NC 261 at the Tennessee line, 13 miles north of Bakersville, NC",
+   "phone": null,
+   "url": "https://www.fs.usda.gov/r08/cherokee/recreation/carvers-gap",
+   "book": null,
+   "parking": {
+    "name": "Carvers Gap parking area, NC 261 at the state line",
+    "text": "From Bakersville drive NC 261 north for 12.8 miles to the top of the pass. The small paved lot sits at the big National Forest sign, with a toilet and picnic tables. The trail starts across the main road, through a gap in the wooden fence. Do not take the side road to the gardens. Come early on June weekends.",
+    "address": null,
+    "near": "Carvers Gap Trailhead",
+    "lat": 36.106386,
+    "lng": -82.110335,
+    "coords_from": "https://www.exploreasheville.com/article/roan-mountain-hike-appalachian-trail"
+   },
+   "proof": [
+    {
+     "text": "4.9 stars from 5,314 reviews on AllTrails, December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/grassy-ridge-bald-via-appalachian-trail"
+    },
+    {
+     "text": "RomanticAsheville calls it one of its favorite hikes, seen December 2026",
+     "url": "https://www.romanticasheville.com/roan.htm"
+    }
+   ],
+   "open": {
+    "what": "The conservancy sent its volunteer crew up this trail on August 15 and 16, 2026",
+    "date": "2026-08-15",
+    "url": "https://appalachian.org/event/2026-grassy-ridge-mow-off/"
+   },
+   "sources": [
+    "https://www.alltrails.com/trail/us/north-carolina/grassy-ridge-bald-via-appalachian-trail",
+    "https://www.exploreasheville.com/article/roan-mountain-hike-appalachian-trail",
+    "https://www.romanticasheville.com/roan.htm",
+    "https://appalachian.org/event/2026-grassy-ridge-mow-off/",
+    "https://appalachian.org/grassy-balds-management-2019/",
+    "https://appalachian.org/event/2025-june-jamboree-carvers-gap-to-grassy-ridge-hike/",
+    "https://www.americasstateparks.org/state-park/roan-mountain/",
+    "https://www.fs.usda.gov/r08/cherokee/recreation/carvers-gap",
+    "https://www.openstreetmap.org/way/120030108"
+   ],
+   "unsure": [
+    "AllTrails shows 5.8 miles and 1,272 feet on the main page, 5.0 miles and 1,099 feet on other pages. Explore Asheville and RomanticAsheville say 5 miles.",
+    "No source gives the number of spaces at Carvers Gap.",
+    "No December 2026 status for the trail was found, only the year-round note about the lot.",
+    "No group size rule was found for day hikers on this stretch.",
+    "Drive time is an estimate from a route planner.",
+    "RomanticAsheville says to look north from Grassy Ridge for Grandfather Mountain. Map coordinates put it almost due east, so the entry says east."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/grassy-ridge-bald-via-appalachian-trail",
+    "alltrails_label": "Moderate",
+    "miles": 5.8,
+    "gain_ft": 1272,
+    "time": "3 to 3.5 hr",
+    "route": "Out and back",
+    "rating": 4.9,
+    "reviews": 5314
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Cross the road and go through the gap in the wooden fence, uphill into spruce."
+    },
+    {
+     "mile": 0.75,
+     "what": "Round Bald, 5,826 feet, marked with a sign. Easy turnaround."
+    },
+    {
+     "mile": 1.5,
+     "what": "Jane Bald, rocky, 5,807 feet, after a dip and a climb."
+    },
+    {
+     "mile": 2.0,
+     "what": "Fork. The Appalachian Trail goes left, you keep climbing toward the rhododendron tunnel."
+    },
+    {
+     "mile": 2.5,
+     "what": "Grassy Ridge, 6,189 feet. Look for the boulder with the plaque."
+    }
+   ]
+  },
+  {
+   "id": "hawksbill-mountain",
+   "name": "Hawksbill Mountain",
+   "kind": "Short climb to gorge cliffs",
+   "area": "Linville Gorge, near Linville Falls",
+   "hook": "A mile in, the ground stops and the gorge drops nearly 2,000 feet.",
+   "story": [
+    "Plenty of hikers reach the top of Hawksbill and turn the wrong way. The obvious path bends left at the big boulder on the ridge. Go right instead, on the narrow one through the woods, and you come out on a broad rock face with all of Linville Gorge in front of you and the river at the bottom of it. Table Rock stands up to the south with Lake James behind it. On the clearest days you can make out the Charlotte skyline, about 90 miles away.",
+    "This canyon beat the loggers. While forests across the East were being cut down, the walls here were too rugged to bother with, so old trees still stand in the deep coves. Today it is 12,000 acres of wilderness, with few signs and open cliffs on top. The climb is over quickly: a gradual start through young hardwoods, then a steep, rocky last stretch of short switchbacks. Save your patience for the drive, because the final 2.5 miles are bumpy gravel."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "The north summit rocks",
+     "why": "Right at the boulder. The widest view of the two, down the whole gorge and north to Grandfather Mountain."
+    },
+    {
+     "name": "The left-hand ledges",
+     "why": "The viewpoint most people find first, with a clearer look at Table Rock and Shortoff Mountain."
+    },
+    {
+     "name": "Brown Mountain overlook after dark",
+     "why": "On NC 181, 12 miles north of Morganton. Ghost lights have been reported here since the Civil War, and rarely seen."
+    }
+   ],
+   "tip": "Phone the rangers at (828) 652-2144 before the long drive and ask if Forest Road 210 is open. Skip the old advice to add Table Rock the same day. Its road has been closed since Hurricane Helene and stays shut for construction into fall 2027.",
+   "best_for": [
+    "Big view",
+    "Thrills",
+    "Fall",
+    "Teens"
+   ],
+   "whole_house": {
+    "answer": "Split up",
+    "how": "Groups in this wilderness are capped at 10 people. Make 2 teams, start them 30 minutes apart, and leave the lowest cars at home."
+   },
+   "facts": {
+    "fee": "No permit is needed for a day hike. Only weekend and holiday campers need one, May through October.",
+    "time_needed": "1.5 to 2.5 hours with time on the summit rocks. The drive takes about 1 hour 45 minutes each way.",
+    "kids": "For older children who listen. The summit is open cliff, so nobody roams alone up there.",
+    "dogs": "Allowed. Keep them leashed and well back from the edge.",
+    "best_time": "A clear weekday morning. Color in the gorge peaks around the third week of October, when the small lot fills early.",
+    "winter": "The clearest long views of the year, but ice can cover the rocks and the gravel road, and the road can close.",
+    "weather": "Storms build fast on summer afternoons. Be off the top before you hear thunder.",
+    "wear": "Shoes with a firm grip. The upper trail is steep rock and slick after rain.",
+    "toilets": "None at the trailhead, and no water or trash cans. Stop on the way up and carry your litter home.",
+    "signal": "Weak or missing. Download the map at the house and tell somebody where you are going."
+   },
+   "address": "Forest Road 210, off Gingercake Road and NC 181, near Linville Falls, NC",
+   "phone": "(828) 652-2144",
+   "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/linville-gorge-wilderness-area",
+   "book": null,
+   "parking": {
+    "name": "Hawksbill Mountain parking area, Forest Road 210",
+    "text": "From NC 183 turn right onto NC 181 and drive about 3 miles south. Take the second Gingercake Road on the right and bear left at the first fork. The pavement ends after a mile. About 2.5 miles of bumpy gravel later the small lot is on your left, marked by big boulders. The trail starts across the road.",
+    "address": null,
+    "near": "Hawksbill Mountain Trailhead",
+    "lat": 35.9145,
+    "lng": -81.8785,
+    "coords_from": "https://www.exploreasheville.com/article/hawksbill-mountain-trail"
+   },
+   "proof": [
+    {
+     "text": "4.9 stars from 6,860 reviews on AllTrails, December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/hawksbill-mountain-trail"
+    },
+    {
+     "text": "RomanticAsheville ranks its views among the state's most spectacular, seen December 2026",
+     "url": "https://www.romanticasheville.com/hawksbill_mountain.htm"
+    }
+   ],
+   "open": {
+    "what": "The Forest Service closed the road to Table Rock for construction and says all trails in the area stay open",
+    "date": "2026-11-03",
+    "url": "https://www.fs.usda.gov/r08/northcarolina/alerts/table-rock-road-construction-starts-nov-2-2026"
+   },
+   "sources": [
+    "https://www.alltrails.com/trail/us/north-carolina/hawksbill-mountain-trail",
+    "https://www.exploreasheville.com/article/hawksbill-mountain-trail",
+    "https://www.romanticasheville.com/hawksbill_mountain.htm",
+    "https://www.romanticasheville.com/linville_gorge.htm",
+    "https://www.romanticasheville.com/brown_mountain_lights.htm",
+    "https://www.nctripping.com/hawksbill-mountain-trail-nc/",
+    "https://www.exploreasheville.com/article/linville-gorge-east-rim-trails-pisgah-national-forest",
+    "https://mountainstoseatrail.org/the-trail/trail-updates/",
+    "https://carolinaclimbers.org/content/work-c4-amphitheater-trail-linville-gorge.html",
+    "https://www.fs.usda.gov/r08/northcarolina/recreation/linville-gorge-wilderness-area",
+    "https://www.fs.usda.gov/r08/northcarolina/alerts/table-rock-road-construction-starts-nov-2-2026",
+    "https://www.openstreetmap.org/way/539830863"
+   ],
+   "unsure": [
+    "Forest Road 210: the Mountains-to-Sea Trail group's status document, last edited December 18, 2026, carries an undated note that this road is closed. Every dated source points to an open road: no Forest Service alert names Forest Road 210, the alert of November 2026 sends Table Rock hikers to Spence Ridge, a mile past Hawksbill on the same road, and Explore Asheville lists the trail as open (July 2026). Settle it with one call to the Grandfather Ranger District, (828) 652-2144.",
+    "Whether the gravel road is passable after snow, ice or a storm. Same number.",
+    "Group limit: the Forest Service applies 10 people to its North Carolina wilderness areas. No page read says in so many words that this covers day hikers at Hawksbill. Ask at the same number.",
+    "Length: 2.1 miles on AllTrails, 2.2 at Explore Asheville and NC Tripping, 1.5 at RomanticAsheville. OpenStreetMap measures 1.08 miles one way.",
+    "The junction near Jonas Ridge Trail is at 0.7 mile by Explore Asheville and NC Tripping, about half a mile by RomanticAsheville.",
+    "Time: AllTrails estimates 1 to 1.5 hours, Explore Asheville 1.5 to 2.5 hours with stops.",
+    "Drive time is an estimate from a route planner plus slow gravel.",
+    "No source gives the number of parking spaces."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/hawksbill-mountain-trail",
+    "alltrails_label": "Moderate",
+    "miles": 2.1,
+    "gain_ft": 679,
+    "time": "1 to 1.5 hr",
+    "route": "Out and back",
+    "rating": 4.9,
+    "reviews": 6860
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Cross the road from the lot. The path dips, then climbs gently through young hardwoods."
+    },
+    {
+     "mile": 0.3,
+     "what": "Pass a shallow rock overhang. The footing gets rockier from here."
+    },
+    {
+     "mile": 0.7,
+     "what": "Signed junction near the Jonas Ridge Trail. Turn left and climb the short switchbacks."
+    },
+    {
+     "mile": 1.0,
+     "what": "Ridge top with a campsite and a big boulder. Go right."
+    },
+    {
+     "mile": 1.05,
+     "what": "The trees open onto the north summit rocks. Stay back from the edge."
+    }
+   ]
+  },
+  {
+   "id": "triple-falls-high-falls",
+   "name": "Triple Falls and High Falls",
+   "kind": "River walk to two huge waterfalls",
+   "area": "DuPont State Recreational Forest, Cedar Mountain",
+   "hook": "Two giant waterfalls for 2.3 miles of walking, one of them straight out of The Hunger Games.",
+   "story": [
+    "Teenagers will recognize the rocks below Triple Falls. This is where Katniss finds Peeta, camouflaged beside the river. The water comes down here in 3 giant steps, 120 feet in all. Half a mile upstream it does the same in one go: High Falls, 150 feet tall, with a covered bridge crossing at the top. You can walk to both in an hour and a half and eat lunch at a picnic shelter that looks straight at the second one.",
+    "That covered bridge is a souvenir of a fight. A developer built it for a private, gated community that was going to have these waterfalls as its centerpiece. Thousands of letters reached the governor. On October 23, 2000, he and his council voted to take the land for the public, all 2,200 acres of it, and the state paid about $24.5 million in the end. Volunteers finished the trails in 3 weeks. On a clear, icy day that December, hundreds of people walked in to see what they had saved."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "The Triple Falls overlook",
+     "why": "The one spot where all 3 drops line up. The old stairs down to the middle ledge are closed and fenced."
+    },
+    {
+     "name": "The base of Triple Falls",
+     "why": "A short, rocky side path about 0.3 mile in puts you right beside the lowest drop."
+    },
+    {
+     "name": "Hooker Falls",
+     "why": "Only 12 feet high but wide, with a big pool where people swim. An easy 0.3 mile from the same lot."
+    }
+   ],
+   "tip": "Reserve the picnic shelter at High Falls: 4 tables with the waterfall in view, $40 for the day. From April to December it is Monday to Thursday only. Send the online form at least 3 weeks ahead, because requests are handled in the order they arrive.",
+   "best_for": [
+    "Waterfall",
+    "Whole house",
+    "Winter",
+    "Free"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Wide gravel paths, room for all 19. Anyone who cannot walk far may ride to High Falls in a van, with a free permit requested online 48 hours ahead."
+   },
+   "facts": {
+    "fee": "Free. No parking fee and no entry fee.",
+    "hours": "Open every day of the year, 5 am to 10 pm.",
+    "time_needed": "1 to 1.5 hours of walking. Allow half a day with lunch and a stop at Hooker Falls. The drive is about 1 hour 10 minutes each way.",
+    "kids": "Good for school-age children. One short stretch is very steep, and the loose gravel gets slippery going down.",
+    "dogs": "Welcome on a leash. Keep them out of the river above the falls.",
+    "best_time": "Tuesday to Thursday, before 10 am or after 3 pm. July, August and October are the busiest months.",
+    "winter": "One of the best cold-weather picks. A hard freeze hangs ice all over High Falls, and the crowds are gone.",
+    "safety": "No climbing, jumping or sliding on the falls, and no swimming within 300 feet above them. People have died here.",
+    "food": "Nothing is sold in the forest. Bring lunch and water. Cookouts and alcohol are not allowed.",
+    "toilets": "Restrooms at the Hooker Falls lot and the High Falls visitor center, open all year.",
+    "signal": "Missing in parts of the forest. Agree on a meeting spot before you split up."
+   },
+   "address": "Hooker Falls Access Area, Staton Road, Cedar Mountain, NC 28718",
+   "phone": "(828) 877-6527",
+   "url": "https://www.ncagr.gov/divisions/nc-forest-service/state-forests/dupont-state-recreational-forest",
+   "book": {
+    "label": "Request the picnic shelter",
+    "url": "https://www.ncagr.gov/divisions/nc-forest-service/state-forests/dupont-state-recreational-forest/permits-and-reservations"
+   },
+   "parking": {
+    "name": "Hooker Falls Access Area, upper lot, Staton Road",
+    "text": "From US 64 in Penrose take Crab Creek Road 4.3 miles, then DuPont Road right for 3.1 miles. Turn in on the right just before the Little River bridge. Drive past the first lot to the upper one beside the restrooms. Free, and full by mid-morning on weekends. The bigger High Falls lot is a mile farther, on the left.",
+    "address": null,
+    "near": "Hooker Falls Access Area",
+    "lat": 35.2028758,
+    "lng": -82.6187987,
+    "coords_from": "https://www.romanticasheville.com/dupont_hooker_falls.htm"
+   },
+   "proof": [
+    {
+     "text": "4.8 stars from about 3,300 reviews on AllTrails, December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/triple-falls-and-high-falls-river-trail"
+    },
+    {
+     "text": "#3 waterfall in Mountain Xpress Best of WNC 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "text": "More than a million visitors a year, says the forest itself, seen December 2026",
+     "url": "https://www.ncagr.gov/divisions/nc-forest-service/state-forests/dupont-state-recreational-forest/faq"
+    }
+   ],
+   "open": {
+    "what": "The forest's closure list, updated November 10, 2026, names only the Triple Falls stairs and one bridge elsewhere",
+    "date": "2026-11-10",
+    "url": "https://www.ncagr.gov/divisions/nc-forest-service/state-forests/dupont-state-recreational-forest/closures"
+   },
+   "sources": [
+    "https://www.ncagr.gov/divisions/nc-forest-service/state-forests/dupont-state-recreational-forest/closures",
+    "https://www.ncagr.gov/divisions/nc-forest-service/state-forests/dupont-state-recreational-forest/faq",
+    "https://www.ncagr.gov/divisions/nc-forest-service/state-forests/dupont-state-recreational-forest/plan-your-visit",
+    "https://www.ncagr.gov/divisions/nc-forest-service/state-forests/dupont-state-recreational-forest/permits-and-reservations",
+    "https://www.alltrails.com/trail/us/north-carolina/triple-falls-and-high-falls-river-trail",
+    "https://blueridgemountainlife.com/triple-falls-nc-dupont-state-park/",
+    "https://www.romanticasheville.com/dupont_triple_falls.htm",
+    "https://www.romanticasheville.com/dupont_high_falls.htm",
+    "https://www.romanticasheville.com/dupont_hooker_falls.htm",
+    "https://www.romanticasheville.com/dupont_history.htm",
+    "https://www.exploreasheville.com/article/dupont-state-recreational-forest",
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+   ],
+   "unsure": [
+    "The stairs to the middle ledge of Triple Falls have been closed since Hurricane Helene. No reopening date is published. Ask at (828) 877-6527.",
+    "AllTrails showed 3,291 reviews in today's search and 3,348 in the research notes, so the entry rounds to about 3,300 and the hike data uses today's number.",
+    "Climb of 308 feet comes from the December 2026 research notes, not from today's search. Map elevations give about 350 feet out and back.",
+    "Length: 2.3 miles on AllTrails, 2.1 miles measured on OpenStreetMap paths.",
+    "An AllTrails reviewer says a viewing area is closed. Blue Ridge Mountain Life walked the trail in August 2026 and found the main overlook and the base path open.",
+    "OpenStreetMap notes a damaged bridge on Buck Forest Road, past the covered bridge. It is not on the official closure list and not on this route.",
+    "Drive time is an estimate from a route planner."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/triple-falls-and-high-falls-river-trail",
+    "alltrails_label": "Moderate",
+    "miles": 2.3,
+    "gain_ft": 308,
+    "time": "1 to 1.5 hr",
+    "route": "Out and back",
+    "rating": 4.8,
+    "reviews": 3291
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Cross the footbridge over the Little River from the upper lot, then duck under Staton Road."
+    },
+    {
+     "mile": 0.3,
+     "what": "Small rocky side path to the base of Triple Falls. Come back to the main trail."
+    },
+    {
+     "mile": 0.5,
+     "what": "After a short, very steep climb, the Triple Falls overlook with all 3 drops."
+    },
+    {
+     "mile": 1.1,
+     "what": "High Falls overlook and the picnic shelter. Go back the way you came."
+    }
+   ]
+  },
+  {
+   "id": "rainbow-turtleback-falls",
+   "name": "Rainbow Falls and Turtleback Falls",
+   "kind": "River gorge hike to 2 waterfalls",
+   "area": "Gorges State Park, Sapphire",
+   "hook": "Go on a sunny morning, because this waterfall makes its own rainbow.",
+   "story": [
+    "Cool mist finds you before the view does. You climb a long run of steps above the Horsepasture River, come out at a wooden fence, and there it is straight across from you: a river dropping more than 120 feet and throwing spray far enough to soak your shirt. When the sun is out a rainbow hangs in it, brightest in the low light of the morning. In a hard freeze the same mist turns to ice on the rocks.",
+    "For a while it looked as if all this would go quiet. A hydroelectric scheme wanted the river's water. Instead the Horsepasture became a National Wild and Scenic River in 1986, only 4.2 miles long, with 5 big waterfalls packed into 2 of them. Give it 10 more minutes and you get a second one: Turtleback, where the water slides over a rock curved like a turtle's shell. Save some strength for the end. The walk in is mostly downhill, and the walk out is not."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "Rainbow Falls from the fence",
+     "why": "The head-on view, 1.5 miles in. This is where the rainbow shows up and where your glasses get wet."
+    },
+    {
+     "name": "The wooden platform",
+     "why": "Take the path on the left at the end of the fence. It drops to a deck much closer to the water."
+    },
+    {
+     "name": "Hidden Falls",
+     "why": "A 14-foot drop into a wide pool, a minute off the trail, just before the last climb to Rainbow Falls."
+    }
+   ],
+   "tip": "Skip the first side path to Hidden Falls. The second one, about 200 feet farther along, takes you much closer. And start early: one guide pulled in at 8:30 am on a Saturday and was only the fourth car, but this lot fills quickly on busy days.",
+   "best_for": [
+    "Waterfall",
+    "Full day",
+    "Summer",
+    "Teens"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "The paved lot holds about 50 cars, with more at the visitor center. Make the fence your meeting point: tired legs wait there while the rest go on to Turtleback."
+   },
+   "facts": {
+    "fee": "Free. The park charges nothing for day use.",
+    "hours": "Opens at 7 am. Closes at 7 pm December to February, 9 or 10 pm from March to October, 8 pm in November. Closed Christmas Day.",
+    "time_needed": "2 to 3 hours with stops at both falls. The drive is about 1 hour 35 minutes each way.",
+    "kids": "For school-age children who are steady walkers. Hold hands past the top of Rainbow Falls, or turn around at the fence.",
+    "dogs": "Allowed if you keep the leash to 6 feet. Expect wet paws at the second creek.",
+    "best_time": "A sunny weekday morning, when the low sun makes the brightest rainbow.",
+    "winter": "Open all winter except Christmas Day. Spray freezes on the rocks in cold snaps, so expect ice near the falls.",
+    "safety": "Someone dies here about every year. Stay out of the water above the falls, stay behind the fences, and skip the slide at Turtleback.",
+    "weather": "About 90 inches of rain fall here each year. Expect showers on summer afternoons.",
+    "wear": "Shoes that can get wet. The second creek crossing is a rock hop, or a shallow wade when the water is up.",
+    "toilets": "Restrooms between the visitor center and the trail lot, and a portable toilet at the lot."
+   },
+   "address": "976 Grassy Ridge Road, Sapphire, NC 28774",
+   "phone": "(828) 556-6056",
+   "url": "https://www.ncparks.gov/state-parks/gorges-state-park",
+   "book": null,
+   "parking": {
+    "name": "Grassy Ridge trailhead lot, Gorges State Park",
+    "text": "From US 64 in Sapphire go south on NC 281 for 0.9 mile and turn left into the park. At the visitor center stop sign turn left again and drive 0.8 mile to the last lot, on the right. It is paved and free, with about 50 spaces. The trail starts at the signboards at the far end.",
+    "address": "976 Grassy Ridge Road, Sapphire, NC 28774",
+    "near": "Rainbow Falls Trailhead, Gorges State Park",
+    "lat": 35.088764,
+    "lng": -82.95187,
+    "coords_from": "https://ncwaterfalls.com/waterfalls/rainbow-falls-horsepasture-river"
+   },
+   "proof": [
+    {
+     "text": "4.8 stars from 10,221 reviews on AllTrails, December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/rainbow-falls-and-turtleback-falls-trail"
+    },
+    {
+     "text": "On Explore Asheville's top winter hikes, updated December 2026",
+     "url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville"
+    },
+    {
+     "text": "Rated 10+ for beauty by NCWaterfalls, seen December 2026",
+     "url": "https://ncwaterfalls.com/waterfalls/rainbow-falls-horsepasture-river"
+    }
+   ],
+   "open": {
+    "what": "The state park's own page lists its hiking trails as open and plans a guided hike for January 1, 2027",
+    "date": "2026-12-27",
+    "url": "https://www.ncparks.gov/state-parks/gorges-state-park"
+   },
+   "sources": [
+    "https://www.ncparks.gov/state-parks/gorges-state-park",
+    "https://www.ncparks.gov/maps/gorges-state-park-map/open",
+    "https://ncwaterfalls.com/waterfalls/rainbow-falls-horsepasture-river",
+    "https://ncwaterfalls.com/waterfalls/turtleback-falls",
+    "https://ncwaterfalls.com/waterfalls/hidden-falls-horsepasture-river",
+    "https://www.rivers.gov/river/horsepasture",
+    "https://www.exploreasheville.com/article/rainbow-falls-turtleback-hike",
+    "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville",
+    "https://www.romanticasheville.com/rainbow_falls.htm",
+    "https://blueridgemountainlife.com/rainbow-falls-trail/",
+    "https://www.nctripping.com/rainbow-falls-nc/",
+    "https://www.alltrails.com/trail/us/north-carolina/rainbow-falls-and-turtleback-falls-trail",
+    "https://www.openstreetmap.org/way/266756066"
+   ],
+   "unsure": [
+    "Height of Rainbow Falls: about 125 feet at rivers.gov and in Explore Asheville's winter list, 146 feet by NCWaterfalls' rangefinder, 150 feet at RomanticAsheville. The entry says more than 120.",
+    "Difficulty: Moderate on AllTrails, strenuous on the state park's own map.",
+    "Length: the AllTrails page shows 4.1 miles and 790 feet, other AllTrails pages 4.0 miles and 767 feet. That listing goes on toward Drift Falls, which is private. OpenStreetMap measures 3.5 miles round trip to Turtleback.",
+    "Time: AllTrails' estimate was not found. Explore Asheville counts 40 minutes of brisk walking each way, the entry allows 2 to 3 hours with stops.",
+    "The number of spaces, about 50, comes from OpenStreetMap, not from the park.",
+    "Creek level after heavy rain. Phone the park at (828) 556-6056.",
+    "Drive time is an estimate from a route planner."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/rainbow-falls-and-turtleback-falls-trail",
+    "alltrails_label": "Moderate",
+    "miles": 4.1,
+    "gain_ft": 790,
+    "time": "2 to 3 hr",
+    "route": "Out and back",
+    "rating": 4.8,
+    "reviews": 10221
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Start at the signboards at the far end of the lot, downhill on gravel."
+    },
+    {
+     "mile": 0.3,
+     "what": "T-junction. Turn right and follow the orange circles."
+    },
+    {
+     "mile": 1.1,
+     "what": "Second and larger creek. Rock hop across, then the river stays on your left."
+    },
+    {
+     "mile": 1.5,
+     "what": "After a long climb on steps, the fence and the head-on view of Rainbow Falls."
+    },
+    {
+     "mile": 1.7,
+     "what": "Right fork, up more stairs to Turtleback Falls. Turn around here."
+    }
+   ]
+  },
+  {
+   "id": "bearwallow-mountain",
+   "name": "Bearwallow Mountain",
+   "kind": "Summit pasture with cows and views",
+   "area": "Bearwallow Gap, between Hendersonville and Gerton",
+   "hook": "This summit could have been million-dollar homes. The family that owns it kept the cows.",
+   "story": [
+    "Bring a kite and a picnic, and expect company. In the warm months a herd of cows grazes this summit, a wide open pasture 4,232 feet up with mountains nearly all the way around. Mount Mitchell stands to the north and Mount Pisgah to the west. South of you the land drops toward Hendersonville and South Carolina. The way up is a shady mile, steep only in the first half, and the old fire tower on top kept watch until the mid-1990s.",
+    "The name is literal: bears used to wallow in a wet hollow on the saddle next door. Cattle came in the 1930s. When an upscale development was approved near the mountain in 2007, the family that owned the top began signing its land into protection instead, 476 acres in all. \"He never wanted to sell,\" Nancy Lyda said of her father. It is still their working farm, and they let strangers walk across it. Leash the dog, and never step between a cow and her calf."
+   ],
+   "picks_label": "Do this",
+   "picks": [
+    {
+     "name": "Stay for sunset",
+     "why": "The meadow looks west to Mount Pisgah and the mountains behind it. Bring a flashlight for the walk down."
+    },
+    {
+     "name": "Claim the big stone bench",
+     "why": "RomanticAsheville says it has the best view on the summit and sends people there with a sunset picnic."
+    },
+    {
+     "name": "Climb to the top of the meadow",
+     "why": "Do not settle where the woods end. The view north to Mount Mitchell opens only at the high side."
+    }
+   ],
+   "tip": "Go up the shaded trail and come down the gravel service road by the fire tower. It turns the walk into a 2-mile loop, it is gentler on knees, and the road stays open in freeze and thaw weeks when the trail closes.",
+   "best_for": [
+    "Sunset",
+    "Kids",
+    "Big view",
+    "Whole house"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "26 parking spaces and a pasture with room for all 19. Slower walkers can take the gravel road up and meet the others at the fire tower."
+   },
+   "facts": {
+    "fee": "No fee is listed. The family and the land trust simply let hikers in.",
+    "time_needed": "1 to 1.5 hours of walking, plus as long as the picnic lasts. The drive is about 1 hour.",
+    "kids": "The easiest summit on this list for children. The first switchbacks are the steep part, then it levels out.",
+    "dogs": "On a leash, because of the cattle. Carry the bag out with you.",
+    "best_time": "The last 2 hours before sunset on a clear day. Wildflowers in spring, cows in summer.",
+    "winter": "The trail sometimes closes when the ground freezes and thaws. The gravel Fire Tower Road to the top stays open all year.",
+    "limits": "Hikers only. No bikes, alcohol, camping, campfires or events. The fire tower is closed to climbers.",
+    "toilets": "None, and no trash cans either. Take care of both at the house."
+   },
+   "address": "Bearwallow Gap, Bearwallow Mountain Road, Hendersonville, NC",
+   "phone": "(828) 697-5777",
+   "url": "https://conservingcarolina.org/bearwallow-mountain/",
+   "book": null,
+   "parking": {
+    "name": "Bearwallow Gap trailhead, crest of Bearwallow Mountain Road",
+    "text": "Do not follow a map through Gerton. That road is still restricted after Helene. Come up the paved side instead, by Hoopers Creek Road and North Bearwallow Road, then left on Bearwallow Mountain Road to the crest. There are 26 free spaces. Leave the rust-colored gate and the driveway clear, because cars outside the parking area get towed.",
+    "address": null,
+    "near": "Bearwallow Mountain Trailhead",
+    "lat": 35.4607,
+    "lng": -82.3681,
+    "coords_from": "https://www.exploreasheville.com/article/bearwallow-mountain-trail"
+   },
+   "proof": [
+    {
+     "text": "#3 day hike and #3 kid-friendly hike, Mountain Xpress Best of WNC 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "text": "4.7 stars from 4,823 reviews on AllTrails, December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/bearwallow-mountain-trail--2"
+    },
+    {
+     "text": "On Explore Asheville's top winter hikes, updated December 2026",
+     "url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville"
+    }
+   ],
+   "open": {
+    "what": "Explore Asheville recommended it on December 3, 2026, and the land trust's page says the trail is open",
+    "date": "2026-12-03",
+    "url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville"
+   },
+   "sources": [
+    "https://conservingcarolina.org/bearwallow-mountain/",
+    "https://conservingcarolina.org/bearwallow-mountain-summit-conserved/",
+    "https://conservingcarolina.org/new-trail-connects-bearwallow-to-wildcat-rock/",
+    "https://www.exploreasheville.com/article/bearwallow-mountain-trail",
+    "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville",
+    "https://www.romanticasheville.com/bearwallow_mountain.htm",
+    "https://www.nctripping.com/bearwallow-mountain/",
+    "https://www.alltrails.com/trail/us/north-carolina/bearwallow-mountain-trail--2",
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
+    "https://www.openstreetmap.org/way/1110018030"
+   ],
+   "unsure": [
+    "Parking: the land trust announced 26 new spaces in 2020, while its trail page still says there is room for only a few cars. The entry follows the announcement. Phone (828) 697-5777.",
+    "The way in by Hoopers Creek Road and North Bearwallow Road comes from a route planner and an AllTrails reviewer. The land trust says only to avoid Gerton, Explore Asheville says to use the Edneyville side. Both reach the same paved last stretch.",
+    "No page says in so many words that the hike is free, and none names a fee.",
+    "Whether the trail or only the gravel road is open during a given freeze and thaw week.",
+    "Difficulty: AllTrails says Moderate on the trail page and Easy on another page.",
+    "Drive time is an estimate from a route planner."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/bearwallow-mountain-trail--2",
+    "alltrails_label": "Moderate",
+    "miles": 2.1,
+    "gain_ft": 574,
+    "time": "1 to 1.5 hr",
+    "route": "Loop",
+    "rating": 4.7,
+    "reviews": 4823
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Squeeze past the right side of the rust-colored gate to the kiosk and log stairs."
+    },
+    {
+     "mile": 0.5,
+     "what": "The switchbacks end and the path levels out around the western ridge."
+    },
+    {
+     "mile": 0.7,
+     "what": "The woods stop at the bottom of the summit meadow. Head uphill across the grass."
+    },
+    {
+     "mile": 1.0,
+     "what": "Fire tower and the full view. Take the gravel road down to close the loop."
+    }
+   ]
+  },
+  {
+   "id": "crabtree-falls",
+   "name": "Crabtree Falls Trail",
+   "kind": "Forest walk down to a waterfall",
+   "area": "Blue Ridge Parkway milepost 339.5, near Little Switzerland",
+   "hook": "After 2 years behind hurricane barricades, the waterfall is yours again.",
+   "story": [
+    "Start with the good news: the way there is all downhill. The trail drops for nearly a mile through oak, hickory and thickets of rhododendron, and it gets steeper as the roar gets louder. Then the creek comes over a 60-foot cliff and breaks across rounded rock all the way down. Ferns and wildflowers fill the hollow because the spray never lets them dry out. Go after a good rain, when the creek runs at full volume. The bad news is waiting on the way back up.",
+    "Helene took this one away. The storm brought down trees and set off landslides, and in October 2026 a hiker still found barricades across the entrance. Crews from Mount Rainier National Park and the Carolina Mountain Club helped bring the Parkway's trails back, and in November this one reopened. The work is not finished. Several bridges need repair, so the old loop is off for now. Walk down, take it in, and climb out the way you came."
+   ],
+   "picks_label": "See this",
+   "picks": [
+    {
+     "name": "The foot of the falls",
+     "why": "The whole 60-foot drop from below. Stay on the trail to look, because the rocks beside the water are slick."
+    },
+    {
+     "name": "Wildflowers in early summer",
+     "why": "Mountain laurel, beardtongue and gentian bloom in the meadows by the old campground, and more grow along the trail."
+    },
+    {
+     "name": "The picnic area down the road",
+     "why": "Plenty of tables and grills with a mountain view, 0.75 mile south. Bring food, because the old camp store is closed."
+    }
+   ],
+   "tip": "Some route planners send you up NC 226A, which bikers call the Diamondback: more than 190 curves in 12 miles. If anybody gets carsick, stay on NC 226 up to the Parkway and drive 8.6 miles south from there. It takes about the same time.",
+   "best_for": [
+    "Waterfall",
+    "Summer",
+    "Half day",
+    "Free"
+   ],
+   "whole_house": {
+    "answer": "Yes",
+    "how": "Room for all your cars at the old camp store on most days. Book nothing, bring lunch, and take over a few picnic tables afterward."
+   },
+   "facts": {
+    "fee": "Free. The Parkway has no entrance fee.",
+    "time_needed": "1 to 1.5 hours on the trail. The drive is about 1 hour 25 minutes each way.",
+    "kids": "Fine for children who can handle a steep, rocky mile back up. There is a small wading pool, too shallow to swim in.",
+    "dogs": "On a leash of 6 feet or less, as everywhere on the Parkway.",
+    "best_time": "Early summer for flowers, or a day or two after rain. In dry spells the falls shrink.",
+    "winter": "Often shut. The Parkway gates here close for snow and ice, and this stretch was closed on December 20, 2026.",
+    "safety": "Stay off the rocks beside the falls. They are slippery, and there is little or no phone service to call for help.",
+    "toilets": "Portable restrooms at the picnic area, less than a mile south of the trail."
+   },
+   "address": "Blue Ridge Parkway milepost 339.5, near Little Switzerland, NC",
+   "phone": "(828) 348-3400",
+   "url": "https://www.nps.gov/blri/planyourvisit/crabtree-falls-trail.htm",
+   "book": null,
+   "parking": {
+    "name": "Old Crabtree Falls Camp Store lot, milepost 339.5",
+    "text": "Turn in at the Crabtree Falls sign, 5.5 miles south of Little Switzerland on the Parkway, and park at the closed camp store. The lot is free and has many spaces, though it can fill in summer and fall. The trail starts 0.3 mile away on foot, behind the campground kiosk. The picnic area farther south has its own lot.",
+    "address": null,
+    "near": "Crabtree Falls Campground, Blue Ridge Parkway"
+   },
+   "proof": [
+    {
+     "text": "4.7 stars from 4,852 reviews of the full loop on AllTrails, December 2026",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/crabtree-falls-trail"
+    },
+    {
+     "text": "The National Park Service itself calls the falls spectacular, seen December 2026",
+     "url": "https://www.nps.gov/blri/planyourvisit/crabtree-falls-trail.htm"
+    }
+   ],
+   "open": {
+    "what": "WLOS reported the parking area and trail open again after more than 2 years",
+    "date": "2026-11-11",
+    "url": "https://wlos.com/news/local/crabtree-falls-trail-reopens-blue-ridge-parkway-helene-damage-recovery"
+   },
+   "sources": [
+    "https://www.nps.gov/blri/planyourvisit/crabtree-falls-trail.htm",
+    "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+    "https://www.nps.gov/blri/planyourvisit/fees.htm",
+    "https://www.nps.gov/blri/planyourvisit/things2know.htm",
+    "https://wlos.com/news/local/crabtree-falls-trail-reopens-blue-ridge-parkway-helene-damage-recovery",
+    "https://www.romanticasheville.com/crabtree_falls.htm",
+    "https://www.romanticasheville.com/little_switzerland.htm",
+    "https://www.nctripping.com/crabtree-falls-nc/",
+    "https://www.alltrails.com/trail/us/north-carolina/crabtree-falls-trail-out-and-back",
+    "https://www.alltrails.com/trail/us/north-carolina/crabtree-falls-trail",
+    "https://www.openstreetmap.org/way/267775045"
+   ],
+   "unsure": [
+    "Whether the Parkway gates are open on a given winter day. Check https://www.nps.gov/blri/planyourvisit/roadclosures.htm the same morning, or phone (828) 348-3400.",
+    "Which bridges still need repair, and whether the footbridge right in front of the falls is one of them. The entry does not promise the bridge.",
+    "The park's trail table still lists the loop as open. WLOS, quoting the Parkway, says out and back only. The entry follows WLOS.",
+    "Length: 2.3 miles on AllTrails' out-and-back page, 2.4 by the park's own figures from the lot, 2.9 measured on OpenStreetMap, about 3 at RomanticAsheville.",
+    "Height: 60 feet by the park, 70 feet at RomanticAsheville and NC Tripping.",
+    "Difficulty: Moderate on AllTrails, strenuous in the park's trail table.",
+    "Drive time is an estimate from a route planner."
+   ],
+   "hike": {
+    "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/crabtree-falls-trail-out-and-back",
+    "alltrails_label": "Moderate",
+    "miles": 2.3,
+    "gain_ft": 541,
+    "time": "1 to 1.5 hr",
+    "route": "Out and back",
+    "rating": 4.7,
+    "reviews": 711
+   },
+   "steps": [
+    {
+     "mile": 0,
+     "what": "Walk from the old camp store into the campground, past the amphitheater."
+    },
+    {
+     "mile": 0.3,
+     "what": "Behind the campground kiosk, find the Crabtree Falls sign and head downhill."
+    },
+    {
+     "mile": null,
+     "what": "At the T-junction turn right, the shorter and easier way."
+    },
+    {
+     "mile": 1.2,
+     "what": "Foot of the falls. Turn around here, because the loop beyond waits on bridge repairs."
+    }
+   ]
+  }
+ ],
+ "bench": [
+  {
+   "name": "John Rock Trail",
+   "area": "Pisgah National Forest, near Brevard",
+   "why": "A 5.7-mile loop to the top of a 200-foot granite cliff that faces Looking Glass Rock, with a waterfall on the way.",
+   "url": "https://www.exploreasheville.com/article/john-rock-trail-pisgah-forest"
+  },
+  {
+   "name": "Rattlesnake Lodge Trail",
+   "area": "Ox Creek Road, north of Asheville",
+   "why": "A gentle climb to the ruins of a doctor's summer home. He paid $5 per rattlesnake and covered his ceiling in skins.",
+   "url": "https://www.exploreasheville.com/article/rattlesnake-lodge-trail"
+  },
+  {
+   "name": "Lovers Leap Loop Trail",
+   "area": "Appalachian Trail, Hot Springs",
+   "why": "A steep 1.6-mile loop to cliffs above the French Broad River, then a soak in the town's rebuilt mineral baths.",
+   "url": "https://www.exploreasheville.com/article/lovers-leap-loop-trail"
+  }
+ ],
+ "qa": [
+  {
+   "q": "What is a good moderate hike near Asheville for a group of 10 to 20 people?",
+   "a": "Black Balsam Knob and Tennent Mountain, at Blue Ridge Parkway milepost 420, is 3.8 miles along an open ridge with room for everyone. If the Parkway is closed, take Triple Falls and High Falls in DuPont State Recreational Forest: 2.3 miles, free parking, restrooms and a picnic shelter for $40 a day. Skip Hawksbill Mountain as one big group, because Linville Gorge caps groups at 10."
+  },
+  {
+   "q": "Which moderate hikes are closest to Swannanoa and Black Mountain?",
+   "a": "Lookout Trail in Montreat is about 25 minutes from Swannanoa: 1.1 miles round trip, 610 feet of climbing and a wide valley view. Montreat suggests a $5 parking donation and wants groups larger than 10 to get approval first, at (828) 669-2911. Catawba Falls in Old Fort is about 35 minutes away, a free 3.6-mile loop with 580 steps beside the water."
+  },
+  {
+   "q": "Which hikes near Asheville can you still do in winter when the Blue Ridge Parkway is closed?",
+   "a": "Catawba Falls in Old Fort, Triple Falls and High Falls in DuPont, Rainbow Falls in Gorges State Park, Looking Glass Rock near Brevard and Bearwallow Mountain near Hendersonville are all reached by ordinary roads. Black Balsam Knob and Crabtree Falls need the Parkway, which closes for snow and ice. Expect ice on stairs and rocks beside the water, even on a sunny day."
+  },
+  {
+   "q": "What is the best moderate hike near Asheville with kids?",
+   "a": "Bearwallow Mountain near Hendersonville: 2.1 miles round trip, 574 feet of climbing, and a summit meadow with cows in the warm months. Mountain Xpress readers voted it the #3 kid-friendly hike for 2025-26. Drive up from the Hendersonville side, because the road through Gerton is still restricted after Hurricane Helene. There are 26 parking spaces and no toilets."
+  }
+ ]
+}
