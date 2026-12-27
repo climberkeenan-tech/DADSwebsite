@@ -1,0 +1,443 @@
+{
+ "list": "casual-family-dining",
+ "candidates": [
+  {
+   "name": "Chai Pani",
+   "area": "South Slope, Asheville",
+   "kind": "Indian street food hall",
+   "thrill": "Crispy kale pakoras, lime okra fries and grilled paneer in a huge, loud, color-soaked room. Its owners were 2026 James Beard finalists.",
+   "signals": [
+    {
+     "what": "Owners Meherwan and Molly Irani: 2026 James Beard finalists, Outstanding Restaurateur",
+     "url": "https://wlos.com/news/local/chai-pani-asheville-james-beard-awards-2026-meherwan-molly-irani-finalists-outstanding-restaurateur"
+    },
+    {
+     "what": "First on The Infatuation's Asheville best restaurants page (updated May 2026)",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "what": "Time Out best restaurants in Asheville (Sept 2025)",
+     "url": "https://www.timeout.com/usa/restaurants/best-restaurants-in-asheville"
+    }
+   ],
+   "open_now": "Holiday hours for Dec 24, 2026 to Jan 1, 2027 posted by the Asheville Independent Restaurant Association",
+   "open_url": "https://airasheville.org/2026-holiday-hours-at-air-member-restaurants/",
+   "site": "https://www.chaipani.com/asheville",
+   "groups": "Private dining for up to 34, per Explore Asheville (April 2025). Otherwise walk-in waitlist.",
+   "risk": "Waits up to an hour at peak. Own site refused my visit, so confirm the private room by phone.",
+   "extra": "Moved to 32 Banks Ave, the former Buxton Hall building. Older guides show the old address.",
+   "excitement": 10
+  },
+  {
+   "name": "Iron and Oak Brisket Co.",
+   "area": "Woodfin, by the French Broad River",
+   "kind": "Texas-style barbecue shack",
+   "thrill": "Prime brisket and smoked ribs from a tiny riverside shack beside a brewery. USA TODAY readers voted it the best Texas-style barbecue in America.",
+   "signals": [
+    {
+     "what": "No. 1, USA TODAY 10Best Readers' Choice, Texas-style barbecue (October 2025)",
+     "url": "https://decorhint.com/this-north-carolina-barbecue-shack-beat-texas-at-its-own-game-and-was-named-no-one-in-america/"
+    },
+    {
+     "what": "Five forks out of five, 828 News NOW review (May 7, 2026)",
+     "url": "https://828newsnow.com/news/228822-fork-dagger-iron-oak-lives-up-to-the-hype-in-local-barbecue-scene/"
+    },
+    {
+     "what": "On The Infatuation's Asheville best restaurants page (May 2026)",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    }
+   ],
+   "open_now": "Latest dated sign found is the May 7, 2026 review. Nothing from the last 90 days",
+   "open_url": "https://828newsnow.com/news/228822-fork-dagger-iron-oak-lives-up-to-the-hype-in-local-barbecue-scene/",
+   "site": "No official site confirmed. Review page: https://www.theinfatuation.com/asheville/reviews/iron-and-oak",
+   "groups": "Walk up and eat outside at the brewery property. Meat sold by the pound. No booking information found.",
+   "risk": "Not proven open in the last 90 days. Limited days, and sources disagree on when brisket and ribs are served. Outdoor seating in winter. Call first.",
+   "extra": "Shares the property with Riverside Rhapsody brewery. The USA TODAY rank comes from a secondary article, so check the original.",
+   "excitement": 9
+  },
+  {
+   "name": "Little Chango",
+   "area": "South Slope, Asheville",
+   "kind": "Arepas and Latin street food",
+   "thrill": "Arepas piled with ropa vieja or pernil, from a counter MICHELIN has given a Bib Gourmand two years running.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide American South 2026 Bib Gourmand",
+     "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
+    },
+    {
+     "what": "Ropa vieja arepa on Food Network's Diners, Drive-Ins and Dives",
+     "url": "https://www.yahoo.com/lifestyle/articles/triple-d-episodes-air-black-100528104.html"
+    }
+   ],
+   "open_now": "Own site lists holiday hours for Dec 24, Dec 25 and 26, and Jan 1",
+   "open_url": "https://www.littlechango.com/",
+   "site": "https://www.littlechango.com/",
+   "groups": "unknown",
+   "risk": "Small and casual, so a party of 19 likely needs to order ahead or split up. Closed Sunday and Monday.",
+   "extra": "At 134 Coxe Ave, on the same street as Bear's Smokehouse (135 Coxe).",
+   "excitement": 9
+  },
+  {
+   "name": "Good Hot Fish",
+   "area": "South Slope, Asheville",
+   "kind": "Modern Southern fish camp",
+   "thrill": "Chef Ashleigh Shanti's fried catfish sandwich, trout bologna and sweet potato cabbage pancake with a cold beer.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide American South 2026 Recommended",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "what": "New York Times 50 best restaurants in the country 2024, plus Diners, Drive-Ins and Dives",
+     "url": "https://en.wikipedia.org/wiki/Good_Hot_Fish"
+    },
+    {
+     "what": "On The Infatuation's Asheville best restaurants page (May 2026)",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    }
+   ],
+   "open_now": "In the MICHELIN Guide selection announced October 21, 2026",
+   "open_url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/",
+   "site": "https://www.goodhotfish.com/",
+   "groups": "Walk-in and online ordering. No group booking information found.",
+   "risk": "Small room. Current hours not confirmed.",
+   "extra": "The New York Times and TV facts come from Wikipedia. Confirm at the source before printing.",
+   "excitement": 9
+  },
+  {
+   "name": "Okie Dokies Smokehouse",
+   "area": "Swannanoa",
+   "kind": "Wood-smoked barbecue joint",
+   "thrill": "Smoked pulled pork and hushpuppies minutes from the house, at a place that took eight feet of floodwater and came back 14 months later.",
+   "signals": [
+    {
+     "what": "Explore Asheville 10 best BBQ restaurants (Dec 2025)",
+     "url": "https://www.exploreasheville.com/article/best-bbq-restaurants-asheville-area"
+    },
+    {
+     "what": "Reopening covered by Black Mountain News (Dec 8, 2025)",
+     "url": "https://www.blackmountainnews.com/story/news/2025/12/08/swannanoas-okie-dokies-smokehouse-reopens-after-helene-closure/87672450007/"
+    },
+    {
+     "what": "4.4 from 370 Tripadvisor reviews",
+     "url": "https://www.tripadvisor.com/Restaurants-g49585-zfg16556-Swannanoa_North_Carolina.html"
+    }
+   ],
+   "open_now": "The governor held a recovery funding event there on November 23, 2026",
+   "open_url": "https://www.yahoo.com/news/us/articles/stein-announces-37-8m-wnc-173930863.html",
+   "site": "No official site confirmed",
+   "groups": "Casual, with an enclosed porch added for extra seating. Phone ahead for 8 or more.",
+   "risk": "Good local barbecue rather than a national award winner. Hours not confirmed.",
+   "extra": "At 2375 US 70. The strongest Swannanoa pick and the best local story.",
+   "excitement": 8
+  },
+  {
+   "name": "Bear's Smokehouse BBQ",
+   "area": "South Slope, Asheville",
+   "kind": "Kansas City barbecue with courtyard",
+   "thrill": "Brisket burnt ends and loaded baked potatoes in a big courtyard with its own bar, in the middle of the brewery district.",
+   "signals": [
+    {
+     "what": "USA TODAY Restaurants of the Year 2026, one of 39 nationwide",
+     "url": "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/"
+    },
+    {
+     "what": "Best of Asheville 2026, Silver, BBQ",
+     "url": "https://bestofavl.com/listings/eat-drink/?cat=1465&listings_campaign=7nbHg8"
+    },
+    {
+     "what": "Explore Asheville 10 best BBQ restaurants (Dec 2025)",
+     "url": "https://www.exploreasheville.com/article/best-bbq-restaurants-asheville-area"
+    }
+   ],
+   "open_now": "Own site says open 7 days a week and takes in-house event bookings (page undated)",
+   "open_url": "https://bearsbbq.com/asheville",
+   "site": "https://bearsbbq.com/asheville",
+   "groups": "Book an in-house event on its site, or walk in to the outdoor courtyard. One of the easiest for 19.",
+   "risk": "No dated sign from the last 90 days found.",
+   "extra": "Dogs welcome. A listing mentions live music on weekends.",
+   "excitement": 8
+  },
+  {
+   "name": "The Bush Farmhouse",
+   "area": "Black Mountain",
+   "kind": "South African farmyard restaurant",
+   "thrill": "Lamb bunny chow and warm malva pudding with live music most days and farm animals for the kids to meet.",
+   "signals": [
+    {
+     "what": "Featured on Diners, Drive-Ins and Dives, per its own site",
+     "url": "https://www.bushfarmhouse.com/"
+    },
+    {
+     "what": "Uncorked Asheville: the author takes all out-of-town visitors here",
+     "url": "https://www.uncorkedasheville.com/black-mountain-restaurants/"
+    }
+   ],
+   "open_now": "Own site shows current daily hours and reservations (page undated)",
+   "open_url": "https://www.bushfarmhouse.com/",
+   "site": "https://www.bushfarmhouse.com/",
+   "groups": "Reservations recommended for 6 or more. Indoor and outdoor seating.",
+   "risk": "No dated sign from the last 90 days found. Sunday closes at 3 pm.",
+   "extra": "The best Black Mountain pick for a mixed group with children.",
+   "excitement": 8
+  },
+  {
+   "name": "Oscar's Pizza at Highland Brewing",
+   "area": "East Asheville",
+   "kind": "New Haven-style pizza at brewery",
+   "thrill": "Brand-new thin, charred New Haven pies on a 40-acre brewery campus with volleyball, disc golf and a big meadow.",
+   "signals": [
+    {
+     "what": "Named in Explore Asheville's new openings release (Nov 30, 2026)",
+     "url": "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection"
+    },
+    {
+     "what": "Opening covered by FSR magazine",
+     "url": "https://www.fsrmagazine.com/industry-news/highland-brewing-to-open-oscars-pizza-honoring-founder-and-oscar-wong/"
+    },
+    {
+     "what": "Early taster's praise, Stu Helm: Food Fan",
+     "url": "https://stuhelmfoodfan.substack.com/p/new-restaurant-thai-street-food"
+    }
+   ],
+   "open_now": "Explore Asheville reported it had opened, November 30, 2026",
+   "open_url": "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection",
+   "site": "https://highlandbrewing.com/oscars-pizza/",
+   "groups": "Large brewery taproom and grounds. 15-inch pies built to feed two. Booking rules unknown.",
+   "risk": "About six weeks old, so no real track record. Highland's site refused my visit, so hours are unconfirmed.",
+   "extra": "Highland is on the Swannanoa side of Asheville. May overlap with the breweries list.",
+   "excitement": 8
+  },
+  {
+   "name": "12 Bones Smokehouse (South)",
+   "area": "Arden, south of Asheville",
+   "kind": "Ribs and brewery",
+   "thrill": "The famous blueberry-chipotle ribs, with a brewery taproom on site.",
+   "signals": [
+    {
+     "what": "Explore Asheville 10 best BBQ restaurants (Dec 2025)",
+     "url": "https://www.exploreasheville.com/article/best-bbq-restaurants-asheville-area"
+    },
+    {
+     "what": "Time Out best restaurants in Asheville (Sept 2025)",
+     "url": "https://www.timeout.com/usa/restaurants/best-restaurants-in-asheville"
+    }
+   ],
+   "open_now": "Own site posts 7 days a week plus Christmas Eve and Christmas Day hours",
+   "open_url": "https://www.12bones.com/",
+   "site": "https://www.12bones.com/",
+   "groups": "Private events and catering offered on its site. Counter-style, easy for families.",
+   "risk": "The River Arts District location is closed for good. Only Arden is open.",
+   "extra": "Address: 2350 Hendersonville Road, Arden.",
+   "excitement": 8
+  },
+  {
+   "name": "Daymakers Slider Bar",
+   "area": "Beacon Village, Swannanoa",
+   "kind": "Chef-made sliders",
+   "thrill": "A flight of little burgers (pork belly, local beef, fried chicken with pimento cheese) plus pimento cheese tater tots, right in Swannanoa.",
+   "signals": [
+    {
+     "what": "Greenville Journal review: worth a day trip to the mountains",
+     "url": "https://greenvillejournal.com/news/city-juice-swannanoa-daymakers-slider-bar-john-malik/"
+    },
+    {
+     "what": "Valley Echo feature on the opening",
+     "url": "https://www.thevalleyecho.com/all-news/new-swannanoa-gathering-spot-wants-to-make-your-day"
+    }
+   ],
+   "open_now": "Listed among 2026 openings by Black Mountain News, December 17, 2026",
+   "open_url": "https://www.yahoo.com/news/articles/opened-swannanoa-valley-2026-check-180018660.html",
+   "site": "https://daymakersliderbar.com/",
+   "groups": "Super casual, and slider flights share well. Group booking unknown.",
+   "risk": "Opened July 2026, few reviews yet. Sources disagree on closing days.",
+   "extra": "Chef Brian Crow was culinary director for Chestnut and Corner Kitchen for nine years. Has hosted live music.",
+   "excitement": 7
+  },
+  {
+   "name": "Taqueria Xico Chico",
+   "area": "South Slope, Asheville",
+   "kind": "Hidden taco window",
+   "thrill": "Ring the bell at a purple-and-yellow door and a little window opens for pastor carved off the trompo.",
+   "signals": [
+    {
+     "what": "The Adventurist: Asheville's best new tacos are behind a hidden window (July 2026)",
+     "url": "https://www.theadventuristmagazine.com/restaurant-news/north-carolina/asheville/taqueria-xico-chico"
+    },
+    {
+     "what": "Cardinal & Pine feature on the secret taco window",
+     "url": "https://cardinalpine.com/local/xico-chico-speakeasy-asheville-secret-taco/"
+    }
+   ],
+   "open_now": "Opened July 1, 2026. Parent restaurant Xico runs New Year's Eve dinner this December",
+   "open_url": "https://www.yahoo.com/lifestyle/food-drink/articles/kiss-2026-goodbye-toast-2027-100128901.html",
+   "site": "https://www.xicoasheville.com/",
+   "groups": "Walk-ins and takeout with a 25-seat patio. Best for up to about 10.",
+   "risk": "No sign from the last 90 days for the window itself. Outdoor patio in winter.",
+   "extra": "Below Xico, which is on the fine dining list. Separate entrance and menu. Drop one if that feels like a repeat.",
+   "excitement": 8
+  },
+  {
+   "name": "Baby Bull",
+   "area": "River Arts District, Asheville",
+   "kind": "Walk-up burger joint",
+   "thrill": "A dripping cheeseburger ground from brisket, chuck and shank, by the team behind The Bull and Beggar. Look for lobster roll specials.",
+   "signals": [
+    {
+     "what": "On The Infatuation's Asheville best restaurants page (May 2026)",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "what": "Uncorked Asheville best burgers list",
+     "url": "https://www.uncorkedasheville.com/best-burgers-in-asheville-nc/"
+    }
+   ],
+   "open_now": "Yelp page updated November 2026 shows it operating with current hours",
+   "open_url": "https://www.yelp.com/biz/baby-bull-asheville-2",
+   "site": "https://babybullavl.com",
+   "groups": "Counter service with indoor seats and picnic tables. No bookings found.",
+   "risk": "Listings disagree on opening days. A few diners were underwhelmed.",
+   "extra": "No menu substitutions.",
+   "excitement": 8
+  },
+  {
+   "name": "Foothills Grange",
+   "area": "Black Mountain",
+   "kind": "Smash burgers and big yard",
+   "thrill": "Butcher-shop smash burgers and hot dogs in a yard with a sandbox and toy trucks, so parents actually finish a beer.",
+   "signals": [
+    {
+     "what": "Diners, Drive-Ins and Dives: chicken parm sausage and Spiral Dog",
+     "url": "https://www.yahoo.com/lifestyle/articles/triple-d-episodes-air-black-100528104.html"
+    },
+    {
+     "what": "Uncorked Asheville best Black Mountain restaurants",
+     "url": "https://www.uncorkedasheville.com/black-mountain-restaurants/"
+    }
+   ],
+   "open_now": "Own site shows current daily hours and a party reservations page (undated)",
+   "open_url": "https://foothillslocalmeats.com/foothills-grange",
+   "site": "https://foothillslocalmeats.com/foothills-grange",
+   "groups": "Party reservations page on its site. Reported seating for over 200, much of it outdoors.",
+   "risk": "No dated sign from the last 90 days found. Mostly an outdoor place, so weaker in winter.",
+   "extra": "Probably the easiest place on this list for all 19 with small children.",
+   "excitement": 7
+  },
+  {
+   "name": "Huli Sue's BBQ and Grill",
+   "area": "Grove Arcade, downtown Asheville",
+   "kind": "Hawaiian and Texas barbecue",
+   "thrill": "Huli huli chicken next to Texas brisket and ribs in a bright surf-themed room.",
+   "signals": [
+    {
+     "what": "Featured on Diners, Drive-Ins and Dives",
+     "url": "https://wlos.com/news/local/huli-sues-bbq-barbecue-grill-featured-diners-drive-ins-dives-guy-fieri-food-network-texas-style-hawaiian-cuisine-aloha-eatery-restaurant"
+    },
+    {
+     "what": "Explore Asheville 10 best BBQ restaurants, noted as good for groups (Dec 2025)",
+     "url": "https://www.exploreasheville.com/article/best-bbq-restaurants-asheville-area"
+    }
+   ],
+   "open_now": "A December 2026 Tripadvisor review describes a happy meal for eight",
+   "open_url": "https://www.tripadvisor.com/Restaurant_Review-g60742-d23805488-Reviews-Huli_Sue_s_BBQ_And_Grill-Asheville_North_Carolina.html",
+   "site": "No official site confirmed",
+   "groups": "A party of eight praised it this month. Put your name on the list. Combo plates feed two.",
+   "risk": "Some diners found the brisket and overall food ordinary.",
+   "extra": "Explore the Grove Arcade shops while you wait.",
+   "excitement": 7
+  },
+  {
+   "name": "Hail Mary",
+   "area": "West Asheville",
+   "kind": "Late-90s nostalgia burger bar",
+   "thrill": "A crab rangoon grilled cheese and double smashburger in a former diner decked out in 1990s nostalgia.",
+   "signals": [
+    {
+     "what": "On The Infatuation's Asheville best restaurants page (May 2026)",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "what": "River Row Suites: 8 new can't-miss Asheville restaurants in 2026",
+     "url": "https://www.riverrowasheville.com/where-to-eat-in-asheville-8-new-cant-miss-restaurants-in-2026/"
+    }
+   ],
+   "open_now": "Latest sign found is a Yelp page updated July 2026 noting a new menu",
+   "open_url": "https://www.yelp.com/biz/hail-mary-asheville",
+   "site": "No official site confirmed. Review page: https://www.theinfatuation.com/asheville/reviews/hail-mary",
+   "groups": "Sizable dog-friendly patio. Group booking unknown.",
+   "risk": "No sign from the last 90 days found.",
+   "extra": "",
+   "excitement": 7
+  },
+  {
+   "name": "All Souls Pizza",
+   "area": "River Arts District, Asheville",
+   "kind": "Sourdough wood-fired pizza",
+   "thrill": "Blistered sourdough pizza with artichoke and mushroom, then dark chocolate soft serve, while kids run on the lawn.",
+   "signals": [
+    {
+     "what": "On The Infatuation's Asheville best restaurants page (May 2026), which suggests coming with a group",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "what": "828 News NOW review: delivers on flavor and charm",
+     "url": "https://828newsnow.com/news/228822-fork-dagger-all-souls-pizza-delivers-on-flavor-charm-in-the-rad/"
+    }
+   ],
+   "open_now": "Yelp page updated November 2026 shows current dinner hours",
+   "open_url": "https://www.yelp.com/biz/all-souls-pizza-asheville",
+   "site": "No official site confirmed. Listing: https://appalachiangrown.org/listing/show/1678-all-souls-pizza",
+   "groups": "Large patio, kitchen garden and lawn. Larger groups have a decent shot at a table.",
+   "risk": "The lawn is a warm-weather draw. Reservation policy unknown. Closed Mondays.",
+   "extra": "",
+   "excitement": 7
+  },
+  {
+   "name": "Vinnie's Neighborhood Italian",
+   "area": "North and South Asheville",
+   "kind": "Red-sauce Italian",
+   "thrill": "Softball-size garlic knots and huge chicken parm at the place locals keep voting No. 1 for Italian, pasta and comfort food.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2026: first place Italian, Pasta and Comfort Food, second place Favorite Restaurant",
+     "url": "https://www.oneforthebooks.com/news/wnc-best-of-awards"
+    },
+    {
+     "what": "Listed by Explore Asheville as a Foodtopian",
+     "url": "https://www.exploreasheville.com/foodtopia/the-foodtopians/vinnies-neighborhood-italian"
+    }
+   ],
+   "open_now": "Holiday hours for Dec 24, 2026 to Jan 1, 2027 posted for both locations",
+   "open_url": "https://airasheville.org/2026-holiday-hours-at-air-member-restaurants/",
+   "site": "https://vinniesitalian.squarespace.com/our-story",
+   "groups": "Merrimon Ave location lists a private room for up to 36 and buyouts for 90.",
+   "risk": "Crowd-pleaser more than a thrill. Room sizes come from an older listing. The awards list was published by its own marketing firm.",
+   "extra": "The safest full-party sit-down booking on this list.",
+   "excitement": 6
+  },
+  {
+   "name": "Addissae Ethiopian Restaurant",
+   "area": "Downtown Asheville",
+   "kind": "Shared Ethiopian platters",
+   "thrill": "No forks: everyone tears injera and scoops spiced lamb, beef and lentils from one giant shared platter.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide American South 2026 Recommended",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "what": "Also in the 2025 debut selection of 15 Asheville restaurants",
+     "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
+    }
+   ],
+   "open_now": "In the MICHELIN Guide selection announced October 21, 2026",
+   "open_url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/",
+   "site": "https://www.opentable.com/r/addissae-ethiopian-restaurant-asheville",
+   "groups": "Platters are made for sharing. Call for 8 or more. Exact limits unknown.",
+   "risk": "Sources list different phone numbers and closing days.",
+   "extra": "Low price level in the MICHELIN listing.",
+   "excitement": 7
+  }
+ ]
+}

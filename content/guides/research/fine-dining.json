@@ -1,0 +1,439 @@
+{
+ "list": "fine-dining",
+ "candidates": [
+  {
+   "name": "Montgomery Sky Farm",
+   "area": "Leicester, northwest of Asheville",
+   "kind": "Ticketed chef's farm dinner",
+   "thrill": "Five courses on a 50-acre farm, cooked by Taylor Montgomery, who won the 2026 James Beard Award for Best Chef: Southeast.",
+   "signals": [
+    {
+     "what": "Winner, 2026 James Beard Award, Best Chef: Southeast (June 15, 2026)",
+     "url": "https://www.bpr.org/arts-performance/2026-06-16/montgomery-sky-farms-taylor-montgomery-brings-a-james-beard-award-to-wnc"
+    },
+    {
+     "what": "WLOS report on the win",
+     "url": "https://wlos.com/news/local/asheville-leicester-chef-wins-james-beard-award-best-chef-southeast-taylor-montgomery-sky-farm-cofounder-2026-foundation-food-restaurant-culinary"
+    }
+   ],
+   "open_now": "Site lists sold-out candlelight dinners for December 18 and 19, 2026 and spring dates",
+   "open_url": "https://www.montgomeryskyfarm.com/",
+   "site": "https://www.montgomeryskyfarm.com/",
+   "groups": "Private dining: reserve the barn, listed at $2,700. Dinners seat 16 to 24.",
+   "risk": "Not a nightly restaurant. Dinners sell out months ahead at $195 to $295 each. Barn guest limit not stated.",
+   "extra": "A 12-seat chef's table, The Pepperweed, is due in spring 2027 with a waitlist. Allow about 40 to 45 minutes (my estimate).",
+   "excitement": 10
+  },
+  {
+   "name": "C\u00farate Bar de Tapas",
+   "area": "Downtown Asheville",
+   "kind": "Spanish tapas, open kitchen",
+   "thrill": "Sizzling garlic shrimp and fried eggplant with honey, watched from the bar as Katie Button's cooks work right in front of you.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide American South 2026 Recommended",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "what": "No. 1 in Time Out's best restaurants in Asheville (Sept 2025)",
+     "url": "https://www.timeout.com/usa/restaurants/best-restaurants-in-asheville"
+    },
+    {
+     "what": "On The Infatuation's best restaurants page (May 2026)",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    }
+   ],
+   "open_now": "Holiday hours to January 1, 2027 posted, including open to midnight on December 31",
+   "open_url": "https://airasheville.org/2026-holiday-hours-at-air-member-restaurants/",
+   "site": "https://curatetapasbar.com",
+   "groups": "Private tapas dinner in the wine cellar, or a buyout of the La Bodega event space nearby.",
+   "risk": "Prime times book out. I did not confirm the exact James Beard award category. The honey on the eggplant is from my general knowledge, so check the menu.",
+   "extra": "La Bodega no longer runs as a restaurant, only for events. Published capacities differ (75 or 90 seated).",
+   "excitement": 10
+  },
+  {
+   "name": "Luminosa",
+   "area": "Flat Iron Hotel, downtown Asheville",
+   "kind": "Wood-fired Italian Appalachian",
+   "thrill": "A lemon-topped pizza and bone-in ribeye from the wood oven in a restored 1920s hotel, at MICHELIN Bib Gourmand value.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide American South 2026 Bib Gourmand",
+     "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
+    },
+    {
+     "what": "USA TODAY Restaurants of the Year 2026, one of 39 nationwide",
+     "url": "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/"
+    },
+    {
+     "what": "The Local Palate 2026 North Carolina guide: Graham House named Best Chef",
+     "url": "https://thelocalpalate.com/articles/the-ultimate-north-carolina-dining-guide-2026/"
+    }
+   ],
+   "open_now": "In the MICHELIN Guide selection announced October 21, 2026",
+   "open_url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south",
+   "site": "https://www.opentable.com/r/luminosa-asheville",
+   "groups": "Private dining for up to 24, per its OpenTable listing.",
+   "risk": "Official site not confirmed. The address flatironhotel.com/luminosa sent me to an unrelated domain, so do not link it.",
+   "extra": "Its 2025 Green Star no longer counts: MICHELIN retired that award in 2026. The 1920s date is unverified.",
+   "excitement": 9
+  },
+  {
+   "name": "The Bull and Beggar",
+   "area": "River Arts District, Asheville",
+   "kind": "European steak and seafood",
+   "thrill": "Big-hearted European cooking in an old industrial building that flooded in Helene and roared back, led by a 2026 James Beard semifinalist.",
+   "signals": [
+    {
+     "what": "Matt Dawes: 2026 James Beard semifinalist, Best Chef: Southeast",
+     "url": "https://www.bpr.org/arts-performance/2026-01-21/three-james-beard-semi-finalists-hail-from-western-north-carolina"
+    },
+    {
+     "what": "Highlighted by Explore Asheville (Nov 30, 2026)",
+     "url": "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection"
+    }
+   ],
+   "open_now": "Own site links a New Year's Eve menu. Also named by Explore Asheville, November 30, 2026",
+   "open_url": "https://thebullandbeggar.com/",
+   "site": "https://thebullandbeggar.com/",
+   "groups": "Seven or more: four-course set menu, $85 per guest, 5 pm seating, requested by form.",
+   "risk": "I could not read the menu PDF, so signature dishes need checking.",
+   "extra": "Clear, published group terms, which is rare on this list.",
+   "excitement": 9
+  },
+  {
+   "name": "Bev's Steak",
+   "area": "Downtown Black Mountain",
+   "kind": "Basement chef's steakhouse",
+   "thrill": "Koji-marinated steaks, bone marrow toast with tartare and rabbit pie in a dark brick cellar under Cherry Street.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2026: first place, New Business",
+     "url": "https://www.oneforthebooks.com/news/wnc-best-of-awards"
+    },
+    {
+     "what": "Named by Eater among the hottest new steakhouses in the country",
+     "url": "https://www.oneforthebooks.com/news/oftb-welcomes-bevs-steak"
+    },
+    {
+     "what": "Valley Echo feature on its opening",
+     "url": "https://www.thevalleyecho.com/all-news/bevs-steak-introduces-fine-dining-experience-below-cherry-street"
+    }
+   ],
+   "open_now": "Own site takes reservations Tuesday to Saturday. A Tripadvisor review cites an October 2026 visit",
+   "open_url": "https://www.tripadvisor.com/Restaurant_Review-g48962-d34745636-Reviews-Bev_s_Steak-Black_Mountain_North_Carolina.html",
+   "site": "https://www.bevsrestaurant.com/",
+   "groups": "Small room with tables and 10 bar stools. Call for 8 or more or a buyout.",
+   "risk": "Both award claims come from its own marketing firm. Verify the Eater list. Group limit unknown.",
+   "extra": "The closest true fine dining to the house. Opened December 2, 2025.",
+   "excitement": 9
+  },
+  {
+   "name": "Neng Jr.'s",
+   "area": "West Asheville",
+   "kind": "Filipino Southern, 17 seats",
+   "thrill": "Adobo oysters, pork lumpia and queso ice cream in a tiny, loud, art-filled room that got national attention.",
+   "signals": [
+    {
+     "what": "Chef Silver Iocovozzi: Food & Wine Best New Chef 2024, James Beard Best Chef: Southeast nomination 2025",
+     "url": "https://en.wikipedia.org/wiki/Silver_Iocovozzi"
+    },
+    {
+     "what": "USA TODAY Restaurants of the Year 2024",
+     "url": "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/"
+    },
+    {
+     "what": "On The Infatuation's best restaurants page (May 2026)",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    }
+   ],
+   "open_now": "A Tripadvisor review dated December 2026 calls it one of Asheville's best",
+   "open_url": "https://www.tripadvisor.com/Restaurant_Review-g60742-d26663584-Reviews-Neng_Jr_s-Asheville_North_Carolina.html",
+   "site": "https://www.nengjrs.com/",
+   "groups": "Only 17 seats. Realistic for 2 to 4, not a full house, unless they agree to a buyout.",
+   "risk": "Very hard to book. Dinner Wednesday to Saturday only. The review date came from a search snapshot.",
+   "extra": "One listing says tables are released Wednesdays at 10 am for the next week.",
+   "excitement": 9
+  },
+  {
+   "name": "Ember",
+   "area": "Downtown Asheville",
+   "kind": "Candlelit live-fire dinner",
+   "thrill": "Asheville's newest room: 48 seats lit by candles and hearth, coal-grilled oysters, ribeye and a s'mores-style dessert called Campfire.",
+   "signals": [
+    {
+     "what": "The Adventurist review: dinner starts with fire (Dec 13, 2026)",
+     "url": "https://www.theadventuristmagazine.com/restaurant-news/the-south/north-carolina/asheville/ember-restaurant"
+    },
+    {
+     "what": "Featured in the Citizen Times",
+     "url": "https://www.yahoo.com/lifestyle/articles/bru-introduces-live-fire-restaurant-090204163.html"
+    },
+    {
+     "what": "In Explore Asheville's new openings release (Nov 30, 2026)",
+     "url": "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection"
+    }
+   ],
+   "open_now": "Opened December 3, 2026 and reviewed December 13, 2026",
+   "open_url": "https://www.theadventuristmagazine.com/restaurant-news/the-south/north-carolina/asheville/ember-restaurant",
+   "site": "https://emberavl.com",
+   "groups": "48 seats, so 19 would mean a big share of the room. Ask about a partial buyout.",
+   "risk": "Under a month old, no awards or volume of reviews yet.",
+   "extra": "The cocktail lounge f\u00e4rm\u0259s\u0113 is downstairs. By day the space is BR\u00dc, a brunch spot.",
+   "excitement": 9
+  },
+  {
+   "name": "Ukiah Japanese Smokehouse",
+   "area": "Downtown Asheville",
+   "kind": "Japanese smokehouse",
+   "thrill": "Wagyu skewers, pork belly bao and smoked meats for the middle of the table, somewhere between an izakaya and a barbecue pit.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide American South 2026 Recommended",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "what": "MICHELIN Guide listing suggests the tasting menu",
+     "url": "https://guide.michelin.com/en/north-carolina/asheville_2147494/restaurant/ukiah"
+    }
+   ],
+   "open_now": "In the MICHELIN Guide selection announced October 21, 2026",
+   "open_url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/",
+   "site": "https://www.ukiahrestaurant.com/",
+   "groups": "Group bookings page. A listing gives tasting menus for 10 to 36. One party of 14 raved.",
+   "risk": "The 10 to 36 figure comes from a listing, not the current site.",
+   "extra": "One of the best fits for the whole house on a special night.",
+   "excitement": 8
+  },
+  {
+   "name": "Golden Hour",
+   "area": "The Radical hotel, River Arts District",
+   "kind": "Wood-fired hotel restaurant",
+   "thrill": "Charred hanger steak, seafood beignets and duck confit off a wood fire inside a wild, art-covered hotel.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide American South 2026 Recommended",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "what": "Time Out best restaurants in Asheville (Sept 2025)",
+     "url": "https://www.timeout.com/usa/restaurants/best-restaurants-in-asheville"
+    }
+   ],
+   "open_now": "In the MICHELIN Guide selection announced October 21, 2026",
+   "open_url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/",
+   "site": "https://www.goldenhouravl.com/",
+   "groups": "Private dining plus full or partial buyouts through its events team.",
+   "risk": "Dishes come from guides and may have changed. Hours not confirmed.",
+   "extra": "The hotel also has a rooftop bar. Check that it is open.",
+   "excitement": 8
+  },
+  {
+   "name": "Soprana Rooftop Cucina",
+   "area": "Embassy Suites, downtown Asheville",
+   "kind": "Rooftop Italian with views",
+   "thrill": "Italian plates and wood-fired pizza on a rooftop with the Blue Ridge spread out behind the city.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2026: first place, Restaurant With a View",
+     "url": "https://www.oneforthebooks.com/news/wnc-best-of-awards"
+    },
+    {
+     "what": "MICHELIN Guide American South 2026 Recommended",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    }
+   ],
+   "open_now": "In the MICHELIN Guide selection announced October 21, 2026",
+   "open_url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/",
+   "site": "https://www.exploreasheville.com/asheville/listing/food-drink/soprana-rooftop",
+   "groups": "Private event room and terrace. Contact its events team. Capacity not confirmed.",
+   "risk": "Less formal than others here. Terrace use depends on weather. Oven type not confirmed.",
+   "extra": "Book for sunset. Could move to a girls' weekend list if that fits better.",
+   "excitement": 8
+  },
+  {
+   "name": "Sunset Terrace, Omni Grove Park Inn",
+   "area": "North Asheville",
+   "kind": "Grand hotel view terrace",
+   "thrill": "Steaks and seafood on the century-old stone inn's terrace as the sun drops behind the mountains.",
+   "signals": [
+    {
+     "what": "OpenTable listing with recent November and December 2026 diner reviews",
+     "url": "https://www.opentable.com/sunset-terrace-omni-grove-park-inn"
+    },
+    {
+     "what": "Explore Asheville private dining guide lists its terraces and rooms for groups",
+     "url": "https://www.exploreasheville.com/meetings/article/restaurants-asheville-private-semi-private-dining"
+    }
+   ],
+   "open_now": "OpenTable showed November and December 2026 reviews and late 2026 bookings, per search results",
+   "open_url": "https://www.opentable.com/sunset-terrace-omni-grove-park-inn",
+   "site": "https://www.omnihotels.com/hotels/asheville-grove-park/dining/sunset-terrace",
+   "groups": "Private terraces and indoor rooms through the hotel. Phone (800) 438-5800.",
+   "risk": "Seasonal and weather dependent. A Tripadvisor banner said it would reopen in spring 2026. Hotel and OpenTable pages would not load for me.",
+   "extra": "No recent award found, so the setting carries it. December visitors can also see the gingerbread display, to January 3, 2027.",
+   "excitement": 9
+  },
+  {
+   "name": "The Dining Room at The Inn on Biltmore Estate",
+   "area": "Biltmore Estate, Asheville",
+   "kind": "Four-star estate dining room",
+   "thrill": "White-glove dinner with estate-raised meats and Biltmore wines, ideally after a day at the house.",
+   "signals": [
+    {
+     "what": "Forbes Travel Guide Four Stars, nine consecutive years through 2026",
+     "url": "https://www.biltmore.com/restaurant/the-dining-room/"
+    },
+    {
+     "what": "Forbes Travel Guide listing",
+     "url": "https://forbestravelguide.com/restaurants/asheville-highlands-north-carolina/dining-room-at-inn-on-biltmore-estate"
+    }
+   ],
+   "open_now": "Own site shows the 2026 Forbes award and current booking rules (page undated)",
+   "open_url": "https://www.biltmore.com/restaurant/the-dining-room/",
+   "site": "https://www.biltmore.com/restaurant/the-dining-room/",
+   "groups": "unknown",
+   "risk": "Needs an estate ticket, annual pass or estate stay. Non-guests can book only within three days of the visit.",
+   "extra": "Dress code at dinner. That three-day rule makes it hard for a big party.",
+   "excitement": 8
+  },
+  {
+   "name": "The Admiral",
+   "area": "West Asheville",
+   "kind": "Fine food in dive-bar room",
+   "thrill": "From outside it is a cinderblock dive. Inside, it is beautiful steak tartare and crudo on a menu that keeps changing.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide American South 2026 Recommended",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "what": "Time Out best restaurants in Asheville (Sept 2025)",
+     "url": "https://www.timeout.com/usa/restaurants/best-restaurants-in-asheville"
+    }
+   ],
+   "open_now": "In the MICHELIN selection of October 2026 and named by Explore Asheville, November 30, 2026",
+   "open_url": "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection",
+   "site": "https://www.theadmiralasheville.com/",
+   "groups": "Groups of 7 or more in the fireplace dining room, per its OpenTable listing.",
+   "risk": "An older guide says no parties over four. Call to settle it. The cinderblock detail needs a check.",
+   "extra": "Phone (828) 252-2541.",
+   "excitement": 8
+  },
+  {
+   "name": "The Market Place",
+   "area": "Wall Street, downtown Asheville",
+   "kind": "Farm-to-table classic",
+   "thrill": "Buttermilk-fried quail, seared scallops and black cod from William Dissen, on pretty Wall Street, with rooms big enough for everyone.",
+   "signals": [
+    {
+     "what": "James Beard semifinalist, Outstanding Restaurant, 2024",
+     "url": "https://en.wikipedia.org/wiki/The_Market_Place_(restaurant)"
+    },
+    {
+     "what": "New Year's Eve pick in the Citizen Times roundup (Dec 2026)",
+     "url": "https://www.yahoo.com/lifestyle/food-drink/articles/kiss-2026-goodbye-toast-2027-100128901.html"
+    }
+   ],
+   "open_now": "Three New Year's Eve seatings on December 31, 2026 and holiday hours posted",
+   "open_url": "https://airasheville.org/2026-holiday-hours-at-air-member-restaurants/",
+   "site": "https://marketplace-restaurant.com/private-dining",
+   "groups": "Back dining room up to 60, mezzanine up to 50, buyout up to 100.",
+   "risk": "The dishes are from the New Year's Eve menu. Not in the 2026 MICHELIN selection.",
+   "extra": "The easiest fine dining booking for all 19.",
+   "excitement": 7
+  },
+  {
+   "name": "Crusco",
+   "area": "River Arts District, Asheville",
+   "kind": "Romantic seasonal pasta spot",
+   "thrill": "Blood orange crudo and hand-shaped caramelle pasta in a candle-soft former warehouse.",
+   "signals": [
+    {
+     "what": "On The Infatuation's best restaurants page (May 2026)",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "what": "Fork & Dagger review: breathes rarified air into the district",
+     "url": "https://rewindasheville.com/news/228822-fork-dagger-crusco-breathes-rarified-air-into-river-arts-district/"
+    }
+   ],
+   "open_now": "Four-course New Year's Eve dinner on December 31, 2026, $85 per person",
+   "open_url": "https://www.yahoo.com/lifestyle/food-drink/articles/kiss-2026-goodbye-toast-2027-100128901.html",
+   "site": "No official site confirmed. Review page: https://www.theinfatuation.com/asheville/reviews/crusco",
+   "groups": "unknown",
+   "risk": "The Adventurist gave it a mixed review, citing portions and precision.",
+   "extra": "In the former Vivian space at 348 Depot St.",
+   "excitement": 7
+  },
+  {
+   "name": "Xico Cocina de Fuego",
+   "area": "South Slope, Asheville",
+   "kind": "Charcoal-fired regional Mexican",
+   "thrill": "Charcoal-seared duck with mole, a tableside Caesar, and tortillas from house-ground heirloom corn.",
+   "signals": [
+    {
+     "what": "No. 5 in Time Out's best restaurants in Asheville (Sept 2025)",
+     "url": "https://www.timeout.com/usa/restaurants/best-restaurants-in-asheville"
+    },
+    {
+     "what": "River Row Suites: 8 new can't-miss Asheville restaurants in 2026",
+     "url": "https://www.riverrowasheville.com/where-to-eat-in-asheville-8-new-cant-miss-restaurants-in-2026/"
+    }
+   ],
+   "open_now": "New Year's Eve set menu on December 31, 2026 and brunch on January 1, 2027",
+   "open_url": "https://www.yahoo.com/lifestyle/food-drink/articles/kiss-2026-goodbye-toast-2027-100128901.html",
+   "site": "https://www.xicoasheville.com/",
+   "groups": "Private dining room for 12 to 24, per Explore Asheville.",
+   "risk": "Room size is from an April 2025 guide. More lively than formal.",
+   "extra": "Its hidden taco window, Xico Chico, is on the casual list.",
+   "excitement": 8
+  },
+  {
+   "name": "Tall John's",
+   "area": "Montford, Asheville",
+   "kind": "Neighborhood bistro",
+   "thrill": "Freezer-cold martinis, steak tartare and duck cassoulet among Montford's old houses, with small plates half price for an hour from 4 pm.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide American South 2026 Recommended",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "what": "On The Infatuation's best restaurants page (May 2026)",
+     "url": "https://theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    }
+   ],
+   "open_now": "Own site and AIR holiday hours list December 31, 2026 service from 4 to 9 pm",
+   "open_url": "https://www.talljohns.com/",
+   "site": "https://www.talljohns.com/",
+   "groups": "Best for small groups. Limits unknown.",
+   "risk": "The half-price hour is reported by The Infatuation. Check current North Carolina happy hour rules before printing it.",
+   "extra": "",
+   "excitement": 7
+  },
+  {
+   "name": "Jettie Rae's Oyster House",
+   "area": "North of downtown Asheville",
+   "kind": "Oysters and seafood",
+   "thrill": "Oysters Bienville, scallops, and Lowcountry boils of crab legs, shrimp, corn and sausage poured down long patio tables.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2026: first place and Hall of Fame, Seafood",
+     "url": "https://www.oneforthebooks.com/news/wnc-best-of-awards"
+    },
+    {
+     "what": "Time Out best restaurants in Asheville (Sept 2025)",
+     "url": "https://www.timeout.com/usa/restaurants/best-restaurants-in-asheville"
+    }
+   ],
+   "open_now": "Holiday hours for Dec 24, 2026 to Jan 1, 2027 posted",
+   "open_url": "https://airasheville.org/2026-holiday-hours-at-air-member-restaurants/",
+   "site": "https://www.exploreasheville.com/asheville/food-drink/steak-seafood/jettie-raes-oyster-house",
+   "groups": "Long patio tables suit a big party. Call about a private boil. Capacity unknown.",
+   "risk": "Relaxed rather than formal, could sit on the casual list. Sunday oyster roasts are seasonal and ended October 18, 2026.",
+   "extra": "The best seafood pick, now that Mother Ocean is winding down.",
+   "excitement": 8
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "list": "happy-hours",
+ "candidates": [
+  {
+   "name": "Tall John's",
+   "area": "Montford, Asheville",
+   "kind": "Bistro with half-price hour",
+   "thrill": "The best legal happy hour in town. Every medium plate is half price from 4 to 5pm, every day, next to a famously cold martini.",
+   "signals": [
+    {
+     "what": "The Infatuation review recommends the 4pm half-price hour, May 2026",
+     "url": "https://www.theinfatuation.com/asheville/reviews/tall-johns"
+    },
+    {
+     "what": "MICHELIN Guide 2026 Recommended",
+     "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
+    }
+   ],
+   "open_now": "Own site states the offer and posts New Year's Eve 2026 hours",
+   "open_url": "https://www.talljohns.com/menu",
+   "site": "https://www.talljohns.com",
+   "groups": "Bar, kitchen counter and patio held for walk-ins. Full buyout for up to 40.",
+   "risk": "",
+   "extra": "Offer: 50% off medium plates, daily 4 to 5pm (own site). Sundays also 25% off bottles of wine. Food only, so legal.",
+   "excitement": 10
+  },
+  {
+   "name": "The Montford Rooftop Bar",
+   "area": "Downtown, DoubleTree hotel",
+   "kind": "West-facing sunset rooftop",
+   "thrill": "The readers' number one bar with a view, facing west over the Blue Ridge, with floor-to-ceiling glass for cold nights. Be seated 45 minutes before sunset.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2026: Bar With a View 1st (posted by its PR firm)",
+     "url": "https://www.oneforthebooks.com/news/wnc-best-of-awards"
+    },
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Bar With a View 1st",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "Explore Asheville rooftop guide, updated Nov 12, 2026",
+     "url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc"
+    }
+   ],
+   "open_now": "Own site posts a Dec 25 closing and January renovation dates",
+   "open_url": "https://themontford.com",
+   "site": "https://themontford.com",
+   "groups": "Private events for up to 75. Free parking for patrons.",
+   "risk": "Closed for renovation January 10 to 18, 2027.",
+   "extra": "Reason for the hour: sunset. No price offer found.",
+   "excitement": 9
+  },
+  {
+   "name": "The Bull and Beggar",
+   "area": "River Arts District",
+   "kind": "French bistro raw bar",
+   "thrill": "Half-price oysters, clams and peel-and-eat shrimp for one hour at a restaurant whose chef was a 2026 James Beard semifinalist.",
+   "signals": [
+    {
+     "what": "Chef Matt Dawes, 2026 James Beard semifinalist, Best Chef Southeast",
+     "url": "https://www.wunc.org/2026-01-21/three-james-beard-semi-finalists-hail-from-western-north-carolina"
+    },
+    {
+     "what": "Raw Bar Happy Hour 5 to 6 listed on Yelp",
+     "url": "https://www.yelp.com/biz/bull-and-beggar-asheville"
+    }
+   ],
+   "open_now": "Own site offers a New Year's Eve menu; Yelp page updated Nov 2026",
+   "open_url": "https://www.thebullandbeggar.com",
+   "site": "https://www.thebullandbeggar.com",
+   "groups": "Reservations for dinner. Phone for big tables.",
+   "risk": "MUST PHONE: the raw bar hour is only on third-party listings, and the menu on its own site does not mention it. Days conflict. Mixed fall 2026 service reviews.",
+   "extra": "Offer as listed: half off oysters, clams and peel-and-eat shrimp, 5 to 6pm, daily or Mon to Sat.",
+   "excitement": 9
+  },
+  {
+   "name": "Little Jumbo",
+   "area": "Five Points, Asheville",
+   "kind": "Award-winning cocktail parlor",
+   "thrill": "A tiny glowing bar in a 1920s grocery with a menu to get lost in. Free jazz Mondays and Tuesdays, and a wild tropical pop-up in winter.",
+   "signals": [
+    {
+     "what": "USA TODAY best bars in America (2025), per listing",
+     "url": "https://www.exploreasheville.com/asheville/listing/food-drink/little-jumbo"
+    },
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Cocktails 2nd, Upscale Bar 2nd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "Chowhound best cocktail bar in every state: North Carolina pick",
+     "url": "https://www.chowhound.com/2020086/best-cocktail-bar-in-every-us-state/"
+    }
+   ],
+   "open_now": "Own calendar lists jazz on Dec 28 and 29, 2026 and all of January",
+   "open_url": "https://www.littlejumbobar.com/events",
+   "site": "https://littlejumbobar.com",
+   "groups": "No reservations. Standing buyouts for larger groups.",
+   "risk": "Very small. A walk-in group of 10 or more will not fit at busy times.",
+   "extra": "Reason for the hour: doors at 4pm daily, first come first served, free lot parking after 4pm. Jazz starts at 7pm.",
+   "excitement": 9
+  },
+  {
+   "name": "Capella on 9",
+   "area": "Downtown, AC Hotel, 9th floor",
+   "kind": "Skyline terrace and tapas",
+   "thrill": "Nine floors up on the terrace with downtown at your feet, mountains behind it, and a different deal most nights of the week.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Hotel Bar 1st, Bar With a View 2nd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "Explore Asheville rooftop guide, updated Nov 12, 2026",
+     "url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc"
+    }
+   ],
+   "open_now": "Own site sells New Year's Eve and lists weekly specials",
+   "open_url": "https://www.capellaon9.com/weeklyspecials",
+   "site": "https://capellaon9.com",
+   "groups": "Has a private events page and takes reservations.",
+   "risk": "Its own pages disagree on opening time (3pm or 4pm).",
+   "extra": "Offers by day: Sun $15 burger and beer, Mon $10 martinis, Tue $10 margaritas, Wed $12 wine, Thu $12 spritz.",
+   "excitement": 8
+  },
+  {
+   "name": "Wildwood Still",
+   "area": "Downtown, Moxy Hotel",
+   "kind": "Whiskey rooftop with fire pits",
+   "thrill": "More than 150 whiskeys, pork gyoza and other Asian snacks, and rooftop fire pits as the city lights come on.",
+   "signals": [
+    {
+     "what": "Explore Asheville rooftop guide, updated Nov 12, 2026",
+     "url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc"
+    },
+    {
+     "what": "Named by Explore Asheville among rooftop bars, July 2026",
+     "url": "https://www.exploreasheville.com/article/where-to-go-cocktails-rooftop-drinks-and-wine-asheville"
+    }
+   ],
+   "open_now": "Own site lists hours daily from 4pm and holiday gift card sale",
+   "open_url": "https://www.wildwoodstill.com/menus",
+   "site": "https://www.wildwoodstill.com",
+   "groups": "Private events form and menu, plus reservations. Strong guys' weekend pick.",
+   "risk": "No independent award found, only tourism listings.",
+   "extra": "Reason for the hour: opens 4pm daily, evening light, fire pits. No price offer found.",
+   "excitement": 8
+  },
+  {
+   "name": "Antidote at Chemist Spirits",
+   "area": "South Slope, Asheville",
+   "kind": "Apothecary cocktail lounge",
+   "thrill": "Three floors styled like a 1900s apothecary above a working gin distillery, with a drink for every mood, live swing on Sundays and a rooftop.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Cocktails 1st, Upscale Bar 1st",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "Explore Asheville rooftop guide, updated Nov 12, 2026",
+     "url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc"
+    }
+   ],
+   "open_now": "Own calendar: Russ Wilson Band Dec 27, New Year's Eve party Dec 31, 2026",
+   "open_url": "https://antidote.bar/events",
+   "site": "https://antidote.bar",
+   "groups": "Has a private events page. The front page has a separate note for parties of six or fewer.",
+   "risk": "Rooftop is staffed on weekends only.",
+   "extra": "Offer: Mondays 25% off beer, wine and food, per a specials list updated Dec 8, 2026 (https://lazytigerhostel.com/asheville_food_drink_specials/).",
+   "excitement": 9
+  },
+  {
+   "name": "Soprana Rooftop Cucina",
+   "area": "Downtown, Embassy Suites, 7th floor",
+   "kind": "Italian rooftop with brick oven",
+   "thrill": "Brick-oven pizza and spritzes with the best restaurant view in the readers' vote. The rooftop where nobody has to pick between drinks and dinner.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2026: Restaurant With a View 1st, Bar With a View 2nd (posted by its PR firm)",
+     "url": "https://www.oneforthebooks.com/news/wnc-best-of-awards"
+    },
+    {
+     "what": "MICHELIN Guide 2026 Recommended",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    }
+   ],
+   "open_now": "MICHELIN list Oct 22, 2026; rooftop guide updated Nov 12, 2026",
+   "open_url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc",
+   "site": "https://www.sopranarooftop.com",
+   "groups": "unknown",
+   "risk": "Own site did not load, so hours and specials are not confirmed.",
+   "extra": "Reason for the hour: sunset with pizza, kids welcome to be checked.",
+   "excitement": 8
+  },
+  {
+   "name": "Hell or High Water",
+   "area": "Broadway Avenue, Black Mountain",
+   "kind": "Small-town rooftop bar",
+   "thrill": "The closest real rooftop to Swannanoa. Seasonal cocktails and Foothills butcher-shop meat with the mountains right there, 15 minutes away.",
+   "signals": [
+    {
+     "what": "Explore Asheville rooftop guide, updated Nov 12, 2026",
+     "url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc"
+    },
+    {
+     "what": "Black Mountain dining article, Oct 2026",
+     "url": "https://bonniecathey.com/blog/why-so-many-black-mountain-dinners-start-at-the-same-butcher-shop"
+    }
+   ],
+   "open_now": "In rooftop guide updated Nov 12, 2026",
+   "open_url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc",
+   "site": "https://foothillslocalmeats.com/hell-or-high-water",
+   "groups": "Takes reservations and hosts private parties. Families use the ground floor and patio.",
+   "risk": "Rooftop is 16 and up. Current hours not found. No awards found. The restaurant's sister Foothills Grange was on Diners, Drive-Ins and Dives.",
+   "extra": "Reason for the hour: view, and no drive into Asheville.",
+   "excitement": 8
+  },
+  {
+   "name": "Character Study",
+   "area": "West Asheville",
+   "kind": "Book-themed cocktail bar",
+   "thrill": "A psychedelic library crossed with an old Hollywood red-sauce joint. Every day has its own $9 classic, all night long.",
+   "signals": [
+    {
+     "what": "Explore Asheville listing confirms daily $9 drink specials",
+     "url": "https://www.exploreasheville.com/asheville/listing/food-drink/character-study"
+    },
+    {
+     "what": "828newsNOW Fork and Dagger review",
+     "url": "https://828newsnow.com/news/228822-fork-dagger-character-study-turns-literature-into-liquid-art/"
+    }
+   ],
+   "open_now": "On the specials list updated Dec 8, 2026",
+   "open_url": "https://lazytigerhostel.com/asheville_food_drink_specials/",
+   "site": "https://www.exploreasheville.com/asheville/listing/food-drink/character-study",
+   "groups": "unknown",
+   "risk": "Own website not reached. Opening time of 4pm comes from an undated result.",
+   "extra": "All-day $9: Sun old fashioned, Mon Manhattan, Tue daiquiri, Wed Negroni, Thu French 75, Fri spritz, Sat martini.",
+   "excitement": 8
+  },
+  {
+   "name": "Leo's House of Thirst",
+   "area": "West Asheville",
+   "kind": "Natural wine bistro",
+   "thrill": "House pasta, inventive vegetable plates and a wine list that changes constantly, on a covered patio that feels like a friend's back porch.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide 2026 Recommended",
+     "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
+    },
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Wine Bar 2nd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "The Infatuation best restaurants, May 2026",
+     "url": "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    }
+   ],
+   "open_now": "MICHELIN list Oct 22, 2026; on specials list Dec 8, 2026",
+   "open_url": "https://www.leosavl.com",
+   "site": "https://www.leosavl.com",
+   "groups": "Takes reservations. Large party policy unknown.",
+   "risk": "",
+   "extra": "Offer: Tuesdays $25 bottles of draft wine (specials list, Dec 8, 2026). Opens 4pm Mon to Thu, noon Fri.",
+   "excitement": 8
+  },
+  {
+   "name": "The Roof at The Radical",
+   "area": "River Arts District",
+   "kind": "DJ rooftop over the river",
+   "thrill": "The only rooftop in the River Arts District, with the French Broad below, DJs up top and a $9 cocktail of the day.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Hotel Bar 3rd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "Explore Asheville rooftop guide, updated Nov 12, 2026",
+     "url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc"
+    }
+   ],
+   "open_now": "Yelp page updated Dec 2026 lists Dec 24 hours, 3 to 9pm",
+   "open_url": "https://www.yelp.com/biz/the-roof-asheville",
+   "site": "https://www.theradicalavl.com/eat-drink",
+   "groups": "Hotel venue, ask for a reserved area. Good girls' weekend stop.",
+   "risk": "Weather dependent. It closed for winter until March 1, 2026 last season, so check in January and February.",
+   "extra": "$9 all day: Sun Aperol spritz, Mon margarita, Tue Paloma, Wed Moscow mule, Thu Tom Collins (specials list, Dec 8, 2026).",
+   "excitement": 8
+  },
+  {
+   "name": "Hemingway's Cuba",
+   "area": "Downtown, Cambria Hotel",
+   "kind": "Cuban rooftop for sunset",
+   "thrill": "Mojitos, Cuban food and one of downtown's best sunsets from a west-facing rooftop that feels like Havana.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Restaurant With a View 2nd, Bar With a View 3rd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "Romantic Asheville: one of downtown's best sunset spots",
+     "url": "https://www.romanticasheville.com/downtown-rooftop-bars"
+    }
+   ],
+   "open_now": "In rooftop guide updated Nov 12, 2026",
+   "open_url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc",
+   "site": "https://www.hemingwayscuba.com",
+   "groups": "unknown",
+   "risk": "Own site refuses automated visits, so hours not read.",
+   "extra": "Reason for the hour: sunset. No price offer found.",
+   "excitement": 7
+  },
+  {
+   "name": "Pillar Rooftop Bar",
+   "area": "Downtown, Hilton Garden Inn, 6th floor",
+   "kind": "Rooftop with winter snow globes",
+   "thrill": "In the holiday season you sit inside a decorated, private snow globe on the roof. The rest of the year: fire pits, live music and garden cocktails.",
+   "signals": [
+    {
+     "what": "Explore Asheville rooftop guide, updated Nov 12, 2026",
+     "url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc"
+    },
+    {
+     "what": "Named in Explore Asheville cocktail guide, July 2026",
+     "url": "https://www.exploreasheville.com/article/where-to-go-cocktails-rooftop-drinks-and-wine-asheville"
+    }
+   ],
+   "open_now": "Own site takes bookings for the holiday Snow Globe Garden",
+   "open_url": "https://pillaravl.com/snow-globe-garden",
+   "site": "https://pillaravl.com",
+   "groups": "Each globe seats six, reservation required. Book two or three globes.",
+   "risk": "Snow globe end date and price not found. The page carries no year. No awards found.",
+   "extra": "Opens 4pm. Live music Fridays and Saturdays.",
+   "excitement": 7
+  },
+  {
+   "name": "Bear's Smokehouse BBQ",
+   "area": "South Slope, Asheville",
+   "kind": "BBQ yard with fire pits",
+   "thrill": "Dollar wings and five-dollar BBQ bites on weekday afternoons, with yard games, fire pits, TVs and breweries on every corner.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Ribs 2nd, Barbecue 3rd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "Own site advertises daily specials and happy hour",
+     "url": "https://www.bearsbbq.com/asheville"
+    }
+   ],
+   "open_now": "On specials list updated Dec 8, 2026",
+   "open_url": "https://lazytigerhostel.com/asheville_food_drink_specials/",
+   "site": "https://www.bearsbbq.com/asheville",
+   "groups": "Best value for 19: counter service, big outdoor yard, private events and catering.",
+   "risk": "Prices come from the third-party list, not Bear's own page.",
+   "extra": "Offer: $5 BBQ bites and $1 wings, Mon to Fri 3 to 6pm. Food only, so legal.",
+   "excitement": 7
+  },
+  {
+   "name": "Vinnie's Neighborhood Italian",
+   "area": "North and South Asheville",
+   "kind": "Red-sauce family favorite",
+   "thrill": "Half-price wine every Monday with house lobster ravioli on Tuesdays and $6 martinis on Fridays. Loud, generous and made for a long table.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2026: Italian 1st (Hall of Fame), Favorite Restaurant 2nd (posted by its PR firm)",
+     "url": "https://www.oneforthebooks.com/news/wnc-best-of-awards"
+    },
+    {
+     "what": "About 980 Yelp reviews at the Merrimon shop, Dec 2026",
+     "url": "https://www.yelp.com/biz/vinnies-neighborhood-italian-asheville?start=400"
+    }
+   ],
+   "open_now": "Holiday hours listed for Dec 24, 2026 to Jan 1",
+   "open_url": "https://airasheville.org/2026-holiday-hours-at-air-member-restaurants/",
+   "site": "https://vinniesitalian.com/weekly-specials",
+   "groups": "Family-style crowd-pleaser with party trays to go. Reservation policy unknown.",
+   "risk": "An older roundup lists half-off appetizers 4 to 5pm. The own site does not show it, so do not print it.",
+   "extra": "Offers from own site: Mon half-price wine, Fri $6 martinis. Opens 4 or 4:30pm by location.",
+   "excitement": 7
+  },
+  {
+   "name": "The Pure & Proper",
+   "area": "State Street, Black Mountain",
+   "kind": "Cocktails in 1941 gas station",
+   "thrill": "Craft cocktails, duck confit and a streetside patio in a storybook 1941 Pure Oil station, in the middle of Black Mountain.",
+   "signals": [
+    {
+     "what": "Black Mountain dining article, Oct 2026",
+     "url": "https://bonniecathey.com/blog/why-so-many-black-mountain-dinners-start-at-the-same-butcher-shop"
+    },
+    {
+     "what": "Explore Asheville bars near Asheville, July 2026",
+     "url": "https://www.exploreasheville.com/article/where-to-go-cocktails-rooftop-drinks-and-wine-asheville"
+    }
+   ],
+   "open_now": "Covered as open in an article modified Oct 15, 2026",
+   "open_url": "https://bonniecathey.com/blog/why-so-many-black-mountain-dinners-start-at-the-same-butcher-shop",
+   "site": "https://www.thepureandproper.com",
+   "groups": "Reservations. Large party policy unknown.",
+   "risk": "Own site carries no 2026 date. No awards found.",
+   "extra": "Reason for the hour: a cocktails-only window 2:30 to 4pm, Tue to Sat, before dinner starts (own site).",
+   "excitement": 7
+  },
+  {
+   "name": "Crusco",
+   "area": "River Arts District",
+   "kind": "Warm warehouse bar and kitchen",
+   "thrill": "Slide onto the bar at five for shrimp toast with togarashi and tomato jam and an absinthe spritz, before the dinner tables fill.",
+   "signals": [
+    {
+     "what": "The Infatuation review and best restaurants list, May 2026",
+     "url": "https://www.theinfatuation.com/contributor/laura-hackett"
+    },
+    {
+     "what": "828newsNOW review praising the bar, Sept 2025",
+     "url": "https://828newsnow.com/?p=29328"
+    }
+   ],
+   "open_now": "On specials list updated Dec 8, 2026",
+   "open_url": "https://lazytigerhostel.com/asheville_food_drink_specials/",
+   "site": "https://www.exploreasheville.com/asheville/listing/food-drink/crusco",
+   "groups": "unknown",
+   "risk": "A third-party list shows $10 martinis 5 to 6pm Sun, Wed and Thu. A one-hour drink price looks contrary to the state rule, so do not print it.",
+   "extra": "Reason for the hour: the bar at opening. Do not advertise the timed drink price.",
+   "excitement": 7
+  }
+ ]
+}

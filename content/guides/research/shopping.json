@@ -1,0 +1,408 @@
+{
+ "list": "shopping",
+ "candidates": [
+  {
+   "name": "Antique Tobacco Barn",
+   "area": "East Asheville, on Swannanoa River Road",
+   "kind": "giant antiques barn, 75+ dealers",
+   "thrill": "77,000 square feet of treasure hunting in an old tobacco barn, from trinkets to a King Kong movie prop. The flood buckled its walls and it came back.",
+   "signals": [
+    {
+     "what": "Garden & Gun 2026 Bucket List",
+     "url": "https://gardenandgun.com/?p=223866"
+    },
+    {
+     "what": "Islands, March 2026: the one to visit if you only pick one",
+     "url": "https://www.islands.com/2122724/asheville-north-carolina-best-antique-shops-reviews/"
+    },
+    {
+     "what": "WLOS: reopened nine months after Helene, June 2025",
+     "url": "https://wlos.com/news/local/gallery/antique-tobacco-barn-reopens-9-months-after-hurricane-helene-swannanoa-river-asheville-vintage-recovery-community-vendors-renovations-wnc"
+    }
+   ],
+   "open_now": "Recommended as open in a guide updated Dec 4, 2026; site says 7 days a week",
+   "open_url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+   "site": "https://www.atbarn.com/",
+   "groups": "Perfect for 19: huge, free, everyone scatters. Allow two to three hours.",
+   "risk": "Its own site shows two closing times, 5 pm and 6 pm. MapQuest wrongly says permanently closed.",
+   "extra": "On the house's side of Asheville.",
+   "excitement": 10
+  },
+  {
+   "name": "Marquee Asheville",
+   "area": "River Arts District, Asheville",
+   "kind": "art and vintage market hall",
+   "thrill": "More than 350 artists and vendors under one roof, in a hall that sat deep underwater in 2024. Jewelry, ceramics, vintage, furniture, wearable art.",
+   "signals": [
+    {
+     "what": "WLOS Ingles Open Road, March 27, 2026: more than 350 vendors",
+     "url": "https://wlos.com/features/open-road/the-ingles-open-road-amazing-art-at-marquee"
+    },
+    {
+     "what": "Asheville Citizen Times via AOL: reopening renews hope in the district",
+     "url": "https://www.aol.com/articles/marquee-reopens-renews-hope-ashevilles-090314108.html"
+    },
+    {
+     "what": "CoStar, 2026: 'awash in art and bigger than ever'",
+     "url": "https://www.costar.com/article/764011368/after-the-flood-marquee-asheville-is-awash-in-art-and-bigger-than-ever"
+    }
+   ],
+   "open_now": "Hosted the Light the Night lantern walk gathering Dec 19, 2026",
+   "open_url": "https://www.exploreasheville.com/asheville/events/light-night-asheville",
+   "site": "https://marqueeasheville.com/",
+   "groups": "About 50,000 square feet. Any group size, no booking.",
+   "risk": "Its site refuses automated visits, so hours not confirmed. A planned bar: opening not confirmed. More showroom than working studio.",
+   "extra": "",
+   "excitement": 9
+  },
+  {
+   "name": "Downtown Black Mountain stroll",
+   "area": "Black Mountain",
+   "kind": "small-town main street shopping",
+   "thrill": "A walkable mountain town 15 minutes away: creaky general store, vintage hall, craft gallery, bookshop with espresso, all within a few blocks.",
+   "signals": [
+    {
+     "what": "The Valley Echo, May 4, 2026: Black Mountain Variety opens big new Sutton Avenue store",
+     "url": "https://www.thevalleyecho.com/all-news/local-business-debuts-new-digs-on-sutton-avenue"
+    },
+    {
+     "what": "Oak & Grist local day guide, updated June 2026",
+     "url": "https://www.oakandgrist.com/blog/dayinblackmountain"
+    }
+   ],
+   "open_now": "Seven Sisters Gallery posts current 7-day hours and its 45th year",
+   "open_url": "https://sevensistersgallery.com/",
+   "site": "https://www.exploreasheville.com/black-mountain",
+   "groups": "Ideal for 8 to 19: park once, split up, meet for dinner.",
+   "risk": "No 2026 award for the town found. The site link is the tourism page and I did not open it.",
+   "extra": "Key stops: Town Hardware, Black Mountain Variety, Seven Sisters Gallery, Sassafras on Sutton. NC Glass Center is on East State Street too.",
+   "excitement": 9
+  },
+  {
+   "name": "Battery Park Book Exchange & Champagne Bar",
+   "area": "Grove Arcade, downtown Asheville",
+   "kind": "used bookstore with champagne bar",
+   "thrill": "Sink into an armchair between 10,000 books with a glass of champagne while a gypsy jazz band plays.",
+   "signals": [
+    {
+     "what": "StyleBlueprint: 11 Dreamy Bookstore Bars in the South (Oct 2024)",
+     "url": "https://styleblueprint.com/everyday/dreamy-bookstore-bars/"
+    },
+    {
+     "what": "Shelf Awareness, Nov 26, 2025: new owners from Story Parlor keep it going",
+     "url": "https://www.shelf-awareness.com/theshelf/2025-11-26/new_owners_for_asheville_s_battery_park_book_exchange_champagne_bar.html"
+    },
+    {
+     "what": "Yelp: about 505 reviews, updated Oct 2026",
+     "url": "https://www.yelp.com/biz/battery-park-book-exchange-and-champagne-bar-asheville-2"
+    }
+   ],
+   "open_now": "Listed in Dec 4, 2026 guide; live music calendar shows Dec 26, 2026",
+   "open_url": "https://livemusicasheville.com/venue/battery-park-book-exchange-champagne-bar/",
+   "site": "https://batteryparkbookexchange.com/",
+   "groups": "Smaller groups walk in. Listed as an event venue, so call to hold space for 8 to 19.",
+   "risk": "Hours conflict between listings and one shows it closed Tuesday. Call first.",
+   "extra": "Best girls' weekend stop on the list.",
+   "excitement": 9
+  },
+  {
+   "name": "Grove Arcade",
+   "area": "Downtown Asheville",
+   "kind": "1929 arcade with local shops",
+   "thrill": "A glass-roofed 1929 palace guarded by stone lions and gargoyles. Fossils from Madagascar, spices, leather, craft stalls, and a champagne bookshop inside.",
+   "signals": [
+    {
+     "what": "Explore Asheville, Dec 4, 2026: first stop for downtown shopping",
+     "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+    },
+    {
+     "what": "WLOS: 2026 holiday block party brings shoppers to the arcade",
+     "url": "https://wlos.com/news/local/asheville-grove-arcade-holiday-block-party-shoppers-local-businesses-tree-lighting-community-western-north-carolina-small-saturday"
+    }
+   ],
+   "open_now": "Tree lighting block party Nov 28, 2026; in Dec 4 shopping guide",
+   "open_url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+   "site": "https://grovearcade.com/",
+   "groups": "Any size, free, indoors, so good in rain.",
+   "risk": "New owner since Sept 2025 and several empty units. Wedge taproom inside closed in 2026.",
+   "extra": "The Southern Highland Craft Guild moved its flooded Biltmore Village shop here. The stone lions detail is from my general knowledge, please verify.",
+   "excitement": 8
+  },
+  {
+   "name": "Woolworth Walk",
+   "area": "Downtown Asheville",
+   "kind": "local art hall, soda fountain",
+   "thrill": "More than 170 local artists fill a 1930s Woolworth's, and the original-style lunch counter still pours milkshakes and floats.",
+   "signals": [
+    {
+     "what": "Islands feature, Dec 15, 2025: iconic gallery, believed the city's largest",
+     "url": "https://www.islands.com/2050671/heart-asheville-north-carolina-downtown-iconic-art-gallery-spotlighting-local-creatives/"
+    },
+    {
+     "what": "Travelmag feature on its old-timey soda fountain",
+     "url": "https://www.travelmag.com/this-old-timey-north-carolina-soda-fountain-still-scoops-milkshakes-the-way-they-did-decades-ago-7ff7f5b2/"
+    }
+   ],
+   "open_now": "In Dec 4, 2026 guide; site posts 7-day hours",
+   "open_url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+   "site": "https://www.woolworthwalk.com/",
+   "groups": "Two roomy floors for any group. The counter seats few, so order in turns.",
+   "risk": "",
+   "extra": "Counter food stops two hours before closing, ice cream one hour before.",
+   "excitement": 8
+  },
+  {
+   "name": "Mast General Store",
+   "area": "Downtown Asheville",
+   "kind": "old-time general store, outdoor gear",
+   "thrill": "Fill a basket from barrels of old-fashioned candy, then find cast iron, toys, boots and hiking gear on three creaky floors.",
+   "signals": [
+    {
+     "what": "Best of WNC: No. 1 store that best represents the spirit of Asheville, 2026 field guide (search excerpt)",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "Explore Asheville downtown shopping itinerary, Oct 1, 2026",
+     "url": "https://www.exploreasheville.com/article/holiday-itinerary-shop-downtown-asheville-unforgettable-gifts"
+    }
+   ],
+   "open_now": "Site shows Christmas Eve 2026 hours for all stores",
+   "open_url": "https://www.mastgeneralstore.com/pages/store-locator",
+   "site": "https://www.mastgeneralstore.com/",
+   "groups": "Any size, all ages.",
+   "risk": "A regional chain of 11 stores, not only in Asheville.",
+   "extra": "",
+   "excitement": 8
+  },
+  {
+   "name": "East Fork Pottery",
+   "area": "Downtown Asheville",
+   "kind": "cult-favorite stoneware flagship",
+   "thrill": "The Asheville mugs people collect by color, at the hometown flagship, made a few miles away.",
+   "signals": [
+    {
+     "what": "Explore Asheville, Oct 1, 2026: co-owned by Henri Matisse's great-grandson",
+     "url": "https://www.exploreasheville.com/article/holiday-itinerary-shop-downtown-asheville-unforgettable-gifts"
+    },
+    {
+     "what": "Certified B Corporation, Explore Asheville sustainable guide, Aug 2026",
+     "url": "https://www.exploreasheville.com/article/ashevilles-sustainable-shopping-guide"
+    }
+   ],
+   "open_now": "Site posts Christmas and New Year 2026 store hours",
+   "open_url": "https://eastfork.com/pages/locations",
+   "site": "https://eastfork.com/pages/locations",
+   "groups": "Small shop, go in twos and threes.",
+   "risk": "Factory is closed to the public, so do not promise a tour. No 2026 national press found.",
+   "extra": "The big 40 percent off seconds sale was Oct 10-11, 2026 in Fletcher. Watch for 2027 dates.",
+   "excitement": 7
+  },
+  {
+   "name": "Malaprop's Bookstore/Cafe",
+   "area": "Downtown Asheville",
+   "kind": "beloved independent bookstore",
+   "thrill": "Asheville's living room for readers since 1982: staff picks, deep Appalachian shelves, and author nights almost every week.",
+   "signals": [
+    {
+     "what": "Explore Asheville guide, Dec 4, 2026: anchoring Haywood Street since 1982",
+     "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+    },
+    {
+     "what": "Publishers Weekly Bookseller of the Year 2000 (old honor)",
+     "url": "https://mycoffeeexplorer.com/shops/malaprops-bookstore-and-cafe-asheville-nc"
+    }
+   ],
+   "open_now": "Events calendar runs Dec 28, 2026 through January 2027",
+   "open_url": "https://malaprops.com/",
+   "site": "https://malaprops.com/",
+   "groups": "Walk in. In-store author events ask for an RSVP.",
+   "risk": "No 2024 to 2026 award confirmed.",
+   "extra": "Sister shop Downtown Books & News on Lexington Avenue sells used books.",
+   "excitement": 7
+  },
+  {
+   "name": "Town Hardware & General Store",
+   "area": "Black Mountain",
+   "kind": "1928 hardware and general store",
+   "thrill": "A bell rings, the floor creaks, and you are in 1928: tin toys, vintage lunch boxes, vinyl, axes, Poppy popcorn and a book nook in the loft.",
+   "signals": [
+    {
+     "what": "Oak & Grist Black Mountain day guide, June 2026",
+     "url": "https://www.oakandgrist.com/blog/dayinblackmountain"
+    },
+    {
+     "what": "Explore Asheville listing",
+     "url": "https://www.exploreasheville.com/black-mountain/listing/shopping/town-hardware-general-store"
+    }
+   ],
+   "open_now": "Site updated July 23, 2026 announcing a second store in Swannanoa",
+   "open_url": "https://townhardwaregeneralstore.com/",
+   "site": "https://townhardwaregeneralstore.com/",
+   "groups": "Any size, kids love it.",
+   "risk": "Newest open sign is July 2026, older than 90 days. No award found.",
+   "extra": "The Swannanoa store is plain hardware: useful for supplies, not for fun. Could merge into the Black Mountain entry.",
+   "excitement": 7
+  },
+  {
+   "name": "L.O.F.T. (Lost Objects, Found Treasures)",
+   "area": "Broadway, downtown Asheville",
+   "kind": "quirky gift shop, open late",
+   "thrill": "The funniest gift shop in town, and it stays open until 9 or 10 pm, so you can go after dinner.",
+   "signals": [
+    {
+     "what": "Best of WNC: No. 2 store that best represents the spirit of Asheville, 2026 field guide (search excerpt)",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "Explore Asheville downtown itinerary, Oct 1, 2026",
+     "url": "https://www.exploreasheville.com/article/holiday-itinerary-shop-downtown-asheville-unforgettable-gifts"
+    }
+   ],
+   "open_now": "Site posts Christmas Eve 2026 hours",
+   "open_url": "https://loftofasheville.com/",
+   "site": "https://loftofasheville.com/",
+   "groups": "Walk in, easy after-dinner stop for a group.",
+   "risk": "",
+   "extra": "Hours: 10 to 9, Friday and Saturday to 10.",
+   "excitement": 7
+  },
+  {
+   "name": "The Bee Charmer (formerly Asheville Bee Charmer)",
+   "area": "Downtown Asheville",
+   "kind": "honey shop with tasting bar",
+   "thrill": "Sit at the honey bar and taste your way from sourwood to ghost pepper. The easiest Asheville gift to carry home.",
+   "signals": [
+    {
+     "what": "Explore Asheville, Dec 4, 2026: a fifty-jar honey tasting",
+     "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+    },
+    {
+     "what": "Explore Asheville sustainable shopping guide, Aug 2026",
+     "url": "https://www.exploreasheville.com/article/ashevilles-sustainable-shopping-guide"
+    }
+   ],
+   "open_now": "In shopping guide updated Dec 4, 2026",
+   "open_url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+   "site": "https://shopbeecharmer.com/",
+   "groups": "Small counter. Call ahead for a group tasting; policy not found.",
+   "risk": "Renamed recently, so older guides use the old name. Both signals come from one publisher.",
+   "extra": "",
+   "excitement": 7
+  },
+  {
+   "name": "French Broad Chocolate Factory & Cafe",
+   "area": "Riverside Drive, Asheville",
+   "kind": "bean-to-bar factory tour and shop",
+   "thrill": "See chocolate made from the bean, taste as you go, eat a fresh bonbon, and leave with a 10 percent coupon for the shop.",
+   "signals": [
+    {
+     "what": "PBS segment on French Broad Chocolate",
+     "url": "https://www.pbs.org/video/french-broad-chocolate-company-lnhjrw"
+    },
+    {
+     "what": "The Daily Meal feature: a neighborhood chocolate factory worth knowing",
+     "url": "https://www.thedailymeal.com/eat/asheville-s-french-broad-chocolate-neighborhood-chocolate-factory-worth-knowing"
+    }
+   ],
+   "open_now": "Tour page live with a December 2026 holiday offer",
+   "open_url": "https://frenchbroadchocolates.com/pages/tours",
+   "site": "https://frenchbroadchocolates.com/pages/tours",
+   "groups": "Tours Monday to Saturday, about 45 minutes, reservation required. Email for a full-group booking.",
+   "risk": "Not confirmed how many fit on one tour. May overlap with the family or rainy-day lists.",
+   "extra": "Tours are at 821 Riverside Drive, not at the Pack Square lounge.",
+   "excitement": 8
+  },
+  {
+   "name": "Vintage crawl: Fleetwood's, Honeypot and friends",
+   "area": "Haywood Road, West Asheville, and North Lexington Avenue",
+   "kind": "vintage clothing crawl",
+   "thrill": "Fleetwood's is part vintage shop, part rock and roll wedding chapel. Then dress up at Honeypot, with clothes and costumes from the 1920s to 1980s.",
+   "signals": [
+    {
+     "what": "Explore Asheville, Dec 4, 2026: West Asheville vintage picks",
+     "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+    },
+    {
+     "what": "Tenderish guide: Honeypot and its 'party corner' of themed vintage",
+     "url": "https://tenderish.com/thrift-asheville"
+    }
+   ],
+   "open_now": "Fleetwood's, Squirrel House, Twice Round named in Dec 4, 2026 guide",
+   "open_url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+   "site": "https://www.exploreasheville.com/article/ashevilles-sustainable-shopping-guide",
+   "groups": "Great for girls' weekends of 4 to 10. Shops are small, so split up.",
+   "risk": "Confirm each shop's hours. Site link is a guide page, no single official site.",
+   "extra": "Fun idea: everyone finds an outfit under a set budget for dinner.",
+   "excitement": 8
+  },
+  {
+   "name": "Lexington Park Antiques",
+   "area": "Downtown Asheville",
+   "kind": "downtown antique mall, 140 booths",
+   "thrill": "A 26,000 square foot maze of oddities right downtown, with owners who tell you the story behind the thing in your hand.",
+   "signals": [
+    {
+     "what": "Islands, March 2026: one of the five best antique shops in Asheville",
+     "url": "https://www.islands.com/2122724/asheville-north-carolina-best-antique-shops-reviews/"
+    },
+    {
+     "what": "Explore Asheville antiquing guide, Sept 2025",
+     "url": "https://www.exploreasheville.com/article/antiquing-asheville-barns-booths-and-boutiques"
+    }
+   ],
+   "open_now": "Latest sign found: Islands article, March 2026",
+   "open_url": "https://www.islands.com/2122724/asheville-north-carolina-best-antique-shops-reviews/",
+   "site": "https://www.exploreasheville.com/article/antiquing-asheville-barns-booths-and-boutiques",
+   "groups": "Any size, browse freely.",
+   "risk": "No open sign from the last 90 days and no official site found. Phone to confirm.",
+   "extra": "Alternatives: Sweeten Creek Antiques (125 vendors, dog-friendly) and Village Antiques (Biltmore Village, high-end, open Monday to Saturday).",
+   "excitement": 6
+  },
+  {
+   "name": "Qualla Arts and Crafts Mutual",
+   "area": "Cherokee, NC (about 70 minutes, my estimate)",
+   "kind": "Cherokee artists' cooperative",
+   "thrill": "River cane baskets, carved masks and pottery by more than 350 Cherokee artists, each tagged with the maker's name. The nation's oldest Native American cooperative.",
+   "signals": [
+    {
+     "what": "Visit Cherokee: over 350 artisan members, since 1946",
+     "url": "https://visitcherokeenc.com/play/attractions/qualla-arts-and-crafts-mutual-inc/"
+    },
+    {
+     "what": "U.S. Department of the Interior page on the cooperative (seen in search, not opened)",
+     "url": "https://edit.doi.gov/node/47556"
+    }
+   ],
+   "open_now": "Hours posted for Dec 26 to 29, 2026",
+   "open_url": "https://visitcherokeenc.com/play/attractions/qualla-arts-and-crafts-mutual-inc/",
+   "site": "https://quallaartsandcrafts.org/",
+   "groups": "Free entry, any size.",
+   "risk": "Closed for inventory Dec 30 to Jan 15. Closed Sundays Jan 16 through February. Long drive.",
+   "extra": "Only worth it paired with the Museum of the Cherokee People.",
+   "excitement": 7
+  },
+  {
+   "name": "WNC Farmers Market",
+   "area": "West Asheville",
+   "kind": "year-round mountain farmers market",
+   "thrill": "Local apples, jams, sourwood honey, country ham and boiled peanuts in long market sheds. Stock the big kitchen and take gifts home.",
+   "signals": [
+    {
+     "what": "State of North Carolina market page: open daily, year-round",
+     "url": "https://www.ncagr.gov/divisions/marketing/farmers-markets-agricultural-centers/western-north-carolina-farmers-market-asheville"
+    },
+    {
+     "what": "Hendersonville Lightning: $380,000 tourism grant to renovate the Market Shops",
+     "url": "https://www.hendersonvillelightning.com/news/5574-wnc-farmers-market-wins-grant-for-retail-upgrade.html"
+    }
+   ],
+   "open_now": "State page: Market Shops daily 8 to 5; closed only on four holidays",
+   "open_url": "https://www.ncagr.gov/divisions/marketing/farmers-markets-agricultural-centers/western-north-carolina-farmers-market-asheville",
+   "site": "https://www.ncagr.gov/divisions/marketing/farmers-markets-agricultural-centers/western-north-carolina-farmers-market-asheville",
+   "groups": "Easy for a big group, parking on site, good for the house grocery run.",
+   "risk": "No reader vote or press award found. Quiet in winter. Product examples are typical, not checked. No dogs indoors.",
+   "extra": "",
+   "excitement": 6
+  }
+ ]
+}

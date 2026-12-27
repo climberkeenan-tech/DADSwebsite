@@ -1,0 +1,439 @@
+{
+ "list": "hikes-moderate",
+ "candidates": [
+  {
+   "name": "Black Balsam Knob and Tennent Mountain",
+   "area": "Blue Ridge Parkway MP 420.2, Canton",
+   "kind": "Ridge walk over open balds",
+   "thrill": "Walk the open ridge from one 6,000-foot bald to the next with nothing but sky on both sides. Voted WNC's best day hike.",
+   "signals": [
+    {
+     "what": "#1 day hike trail, Mountain Xpress Best of WNC 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "AllTrails: 1,928 reviews (short Black Balsam version: 3,626)",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/black-balsam-knob-and-tennent-mountain"
+    },
+    {
+     "what": "Explore Asheville 10 Best Parkway Hikes, July 28, 2026",
+     "url": "https://www.exploreasheville.com/article/10-best-blue-ridge-parkway-hikes-near-asheville-nc"
+    }
+   ],
+   "open_now": "Access open per Explore Asheville, July 2026. Road closed for winter maintenance on NPS report Dec 20, 2026.",
+   "open_url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+   "site": "https://www.exploreasheville.com/article/10-best-blue-ridge-parkway-hikes-near-asheville-nc",
+   "groups": "Great for a group: slower half turns back at Black Balsam (1.4 miles, 354 ft). Not in designated wilderness.",
+   "risk": "Out of reach while the Parkway is closed, often for much of winter. Weather flips fast. Weekend parking lines the road.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/black-balsam-knob-and-tennent-mountain | Moderate | 3.8 mi | 784 ft | 1,928 reviews | about 1 hr 20 min | Black Balsam Road (FR 816) roadside at the Art Loeb crossing, or the lot at its end",
+   "excitement": 10
+  },
+  {
+   "name": "Looking Glass Rock Trail",
+   "area": "Pisgah National Forest near Brevard",
+   "kind": "Granite dome summit",
+   "thrill": "Switchbacks through forest, then you step onto the bare top of a giant granite dome with the Blue Ridge at your feet.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.8 stars, 10,751 reviews, the most of any trail in this scouting",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/looking-glass-rock-trail"
+    },
+    {
+     "what": "#1 on AllTrails' moderate list for Pisgah Forest",
+     "url": "https://www.alltrails.com/us/north-carolina/pisgah-forest/moderate"
+    },
+    {
+     "what": "On the Asheville Trails favorite top ten (undated)",
+     "url": "https://ashevilletrails.com/asheville-hiking-favorite-top-ten-trails/"
+    }
+   ],
+   "open_now": "Explore Asheville lists it open (May 2025). No 2026 closure found, no fresh official notice either.",
+   "open_url": "https://www.exploreasheville.com/article/looking-glass-rock-trail",
+   "site": "https://www.exploreasheville.com/article/looking-glass-rock-trail",
+   "groups": "Works for 8 to 12 fit hikers. Small lot, so two or three cars.",
+   "risk": "Label conflict: Moderate on the current trail page, Hard on an older AllTrails list and at Explore Asheville. Top is a cliff edge, icy in winter.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/looking-glass-rock-trail | Moderate (older list: Hard) | 6.0 mi | 1,712 ft | 10,751 reviews | about 1 hr 5 min | Looking Glass Rock Trailhead lot, FR 475, 0.4 mile from US 276",
+   "excitement": 10
+  },
+  {
+   "name": "Catawba Falls",
+   "area": "Old Fort",
+   "kind": "Waterfall with stair tower",
+   "thrill": "Follow the river to a 100-foot cascade, then climb 580 steps and a 60-foot tower beside it. The closest big waterfall to the house.",
+   "signals": [
+    {
+     "what": "#1 waterfall, #1 kid-friendly hike (tie) and #2 day hike, Mountain Xpress Best of WNC 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "AllTrails: 4.8 stars, 7,871 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/catawba-falls-trail"
+    },
+    {
+     "what": "Explore Asheville top winter hikes, updated Dec 3, 2026",
+     "url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville"
+    }
+   ],
+   "open_now": "Dec 3, 2026: full loop open, upper viewing platform and Wildflower Trail closed for Helene repairs.",
+   "open_url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville",
+   "site": "https://exploreasheville.com/stories/post/catawba-falls-trail",
+   "groups": "Best all-round pick for 19: large free lot, restrooms, easy riverside part for those skipping the stairs.",
+   "risk": "Busy on summer weekends. Never climb the falls, people have been badly hurt.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/catawba-falls-trail | Moderate | 2.2 mi (loop 3.6 mi) | 305 ft (loop 836 ft) | 7,871 reviews (loop 5,305) | about 30 min | Catawba Falls Trailhead lot, end of Catawba River Road, I-40 exit 73",
+   "excitement": 9
+  },
+  {
+   "name": "Hawksbill Mountain",
+   "area": "Linville Gorge, Morganton side",
+   "kind": "Cliff summit above gorge",
+   "thrill": "Just over a mile up to bare cliffs almost 2,000 feet above the Linville River. The best view per step in the region.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.9 stars, 6,860 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/hawksbill-mountain-trail"
+    },
+    {
+     "what": "Explore Asheville trail guide, updated July 15, 2026",
+     "url": "https://www.exploreasheville.com/article/hawksbill-mountain-trail"
+    }
+   ],
+   "open_now": "Listed as an open trail by Explore Asheville, July 15, 2026. Nothing newer found.",
+   "open_url": "https://www.exploreasheville.com/article/hawksbill-mountain-trail",
+   "site": "https://www.exploreasheville.com/article/hawksbill-mountain-trail",
+   "groups": "Wilderness rule: 10 people per group at most. Split a full house. Tiny pull-off.",
+   "risk": "Unpaved forest road, may close in winter. Cliffs without railings, bad for small kids. Drive is over 75 minutes and the router time was unreliable.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/hawksbill-mountain-trail | Moderate | 2.1 mi | 679 ft | 6,860 reviews | about 1 hr 30 min or more (check) | Hawksbill Trailhead gravel pull-off, FR 210",
+   "excitement": 10
+  },
+  {
+   "name": "Exclamation Point and Skyline Trail, Chimney Rock",
+   "area": "Chimney Rock State Park",
+   "kind": "Cliff stairs and waterfall view",
+   "thrill": "Climb stairs bolted to the cliff past the famous Chimney to Exclamation Point, high over Lake Lure, then on toward 404-foot Hickory Nut Falls.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.7 stars, 1,516 reviews (Hickory Nut Falls Trail: 2,719)",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/exclamation-point-and-skyline-trail"
+    },
+    {
+     "what": "Park announced all attraction trails open after Helene, Aug 22, 2025",
+     "url": "https://www.chimneyrockpark.com/?p=68294"
+    }
+   ],
+   "open_now": "State park page lists December hours, 8:30 am to 6 pm. Only Weed Patch, Tunnel and Riverwalk trails closed.",
+   "open_url": "https://www.ncparks.gov/state-parks/chimney-rock-state-park",
+   "site": "https://www.chimneyrockpark.com/visit/plan-your-visit/",
+   "groups": "Strong for big groups: buy tickets online ahead ($17 adult, $8 youth), park has a groups page.",
+   "risk": "AllTrails label for this route not seen, Hickory Nut Falls is Moderate. Check road access before leaving. Falls height is general knowledge.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/exclamation-point-and-skyline-trail | label not confirmed (Moderate for Hickory Nut Falls) | 2.9 mi | 1,040 ft | 1,516 reviews | about 50 min, longer by detour | Chimney Rock upper parking lot (name to verify)",
+   "excitement": 9
+  },
+  {
+   "name": "Lookout Trail",
+   "area": "Montreat, by Black Mountain",
+   "kind": "Short steep sunrise climb",
+   "thrill": "A steep half-mile scramble up wooden steps and rock to a ledge facing the Seven Sisters. Sunrise and back before breakfast.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.7 stars, 3,917 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/lookout-trail"
+    },
+    {
+     "what": "Explore Asheville trail guide, updated July 1, 2026",
+     "url": "https://exploreasheville.com/article/lookout-trail-hike-montreat"
+    }
+   ],
+   "open_now": "Guide updated July 1, 2026 shows no closure. No status from the last 90 days found.",
+   "open_url": "https://exploreasheville.com/article/lookout-trail-hike-montreat",
+   "site": "https://montreat.org/hiking-in-montreat",
+   "groups": "Closest real summit view to the house. Limited lot, overflow at Anderson Auditorium and Lake Susan.",
+   "risk": "Reviewers say harder than its label. Private land, $5 a day suggested. The longer Lookout and Brushy Mountain Loop is marked CLOSED.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/lookout-trail | Moderate | 1.1 mi | 610 ft | 3,917 reviews | about 25 min | gravel trailhead lot on Lookout Road, 0.5 mile past the four-way stop",
+   "excitement": 9
+  },
+  {
+   "name": "Grassy Ridge Bald from Carvers Gap",
+   "area": "Roan Highlands, NC and Tennessee line",
+   "kind": "Three balds, Appalachian Trail",
+   "thrill": "Three grassy summits in a row on the Appalachian Trail, open views nearly the whole way. Purple with rhododendron in mid to late June.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.9 stars, 5,314 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/grassy-ridge-bald-via-appalachian-trail"
+    },
+    {
+     "what": "Explore Asheville Roan Mountain guide (May 2025)",
+     "url": "https://www.exploreasheville.com/article/roan-mountain-hike-appalachian-trail"
+    }
+   ],
+   "open_now": "America's State Parks, Feb 2026: Carver's Gap and AT open. Forest Service: open year-round, snow possible.",
+   "open_url": "https://www.americasstateparks.org/state-park/roan-mountain/",
+   "site": "https://www.fs.usda.gov/r08/cherokee/recreation/carvers-gap",
+   "groups": "Short walkers stop at Round Bald (1.6 miles). Carpool, lot fills quickly.",
+   "risk": "About 1 hr 45 min away, a full day out. Rhododendron Gardens area was closed until late 2026. Icy road in winter.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/grassy-ridge-bald-via-appalachian-trail | Moderate | 5.1 to 5.8 mi | 1,099 to 1,272 ft | 5,314 reviews | about 1 hr 45 min | Carvers Gap paved lot",
+   "excitement": 10
+  },
+  {
+   "name": "Sam Knob",
+   "area": "Blue Ridge Parkway MP 420, Black Balsam Road",
+   "kind": "Meadow walk to 6,000-foot knob",
+   "thrill": "Cross a wide open meadow with the peak in front of you, then climb to ledges with a 360-degree view. Quieter than Black Balsam.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.8 stars, 2,150 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/sam-knob-trail"
+    },
+    {
+     "what": "Afar: Black Dome owner has been up it \"at least 40 times\" (2021)",
+     "url": "https://www.afar.com/magazine/best-hikes-around-asheville"
+    },
+    {
+     "what": "Named as less-traveled option by Explore Asheville, July 28, 2026",
+     "url": "https://www.exploreasheville.com/article/10-best-blue-ridge-parkway-hikes-near-asheville-nc"
+    }
+   ],
+   "open_now": "Black Balsam access open July 2026. Road closed for winter maintenance on NPS report Dec 20, 2026.",
+   "open_url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+   "site": "https://www.alltrails.com/trail/us/north-carolina/sam-knob-trail",
+   "groups": "Best of the Black Balsam hikes for a group: a real lot at the end of the road.",
+   "risk": "Same winter road problem as Black Balsam.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/sam-knob-trail | Moderate | 2.5 mi | 561 ft | 2,150 reviews | about 1 hr 25 min | Black Balsam parking area, end of Black Balsam Road (FR 816)",
+   "excitement": 9
+  },
+  {
+   "name": "Triple Falls and High Falls",
+   "area": "DuPont State Recreational Forest",
+   "kind": "Two giant waterfalls",
+   "thrill": "A three-step, 120-foot waterfall and then a 150-foot one on the same walk. Scenes from The Hunger Games were filmed here.",
+   "signals": [
+    {
+     "what": "#3 waterfall, Mountain Xpress Best of WNC 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "AllTrails: 3,348 reviews (Triple Falls Trail alone: 6,175)",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/triple-falls-and-high-falls-river-trail"
+    }
+   ],
+   "open_now": "DuPont closure page, modified Nov 10, 2026: only Triple Falls stairs and a bridge elsewhere closed.",
+   "open_url": "https://ncagr.gov/divisions/nc-forest-service/state-forests/dupont-state-recreational-forest/closures",
+   "site": "https://www.ncagr.gov/divisions/nc-forest-service/state-forests/dupont-state-recreational-forest",
+   "groups": "Excellent for 19: big access lots, wide trails, picnic shelters. Add Hooker Falls on the way out.",
+   "risk": "Stairs down to Triple Falls are closed, view from the overlook only. Heights, film and shelter details are general knowledge, verify.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/triple-falls-and-high-falls-river-trail | Moderate | 2.3 mi | 308 ft | 3,348 reviews | about 1 hr 10 min | Hooker Falls Access Area or High Falls Access Area",
+   "excitement": 9
+  },
+  {
+   "name": "John Rock Loop",
+   "area": "Pisgah National Forest near Brevard",
+   "kind": "Granite ledge facing Looking Glass",
+   "thrill": "Lunch on a bare granite slab staring straight at Looking Glass Rock, with a waterfall side trip on the way.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.7 stars, 4,552 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/john-rock-trail"
+    },
+    {
+     "what": "Explore Asheville top winter hikes, updated Dec 3, 2026",
+     "url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville"
+    }
+   ],
+   "open_now": "Featured with no closure by Explore Asheville, Dec 3, 2026.",
+   "open_url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville",
+   "site": "https://www.exploreasheville.com/article/john-rock-trail-pisgah-forest",
+   "groups": "Better parking than Looking Glass Rock, so better for 8 to 15 people.",
+   "risk": "Cliff edge, slick when wet or icy. Muddy with creek crossings after rain.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/john-rock-trail | Moderate | 4.8 mi | 1,072 ft | 4,552 reviews | about 1 hr 5 min | fish hatchery lot, Pisgah Center for Wildlife Education, FR 475",
+   "excitement": 9
+  },
+  {
+   "name": "Rainbow Falls and Turtleback Falls",
+   "area": "Gorges State Park, Sapphire",
+   "kind": "125-foot waterfall you feel",
+   "thrill": "A 125-foot waterfall that soaks you in mist from the viewing deck and throws rainbows, with Turtleback Falls just upstream.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.8 stars, 10,221 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/rainbow-falls-and-turtleback-falls-trail"
+    },
+    {
+     "what": "Explore Asheville top winter hikes, updated Dec 3, 2026",
+     "url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville"
+    }
+   ],
+   "open_now": "Featured with no closure by Explore Asheville, Dec 3, 2026.",
+   "open_url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville",
+   "site": "https://www.ncparks.gov/state-parks/gorges-state-park/trails",
+   "groups": "State park lot and restrooms suit a big group. Plan it as a day trip.",
+   "risk": "About 1 hr 35 min, past the limit. Strong current and slick rocks, no sliding advice should be given. State park calls it strenuous.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/rainbow-falls-and-turtleback-falls-trail | Moderate | 4.0 mi | 767 ft | 10,221 reviews | about 1 hr 35 min | Gorges State Park, Grassy Ridge access, Rainbow Falls lot (name to verify)",
+   "excitement": 9
+  },
+  {
+   "name": "Devil's Courthouse",
+   "area": "Blue Ridge Parkway MP 422.4",
+   "kind": "Short climb to cliff platform",
+   "thrill": "Ten hard minutes up a paved path to a jagged rock platform with cliffs on three sides, tied to a Cherokee legend.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.8 stars, 1,791 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/devils-courthouse-trail"
+    },
+    {
+     "what": "Explore Asheville 10 Best Parkway Hikes, July 28, 2026",
+     "url": "https://www.exploreasheville.com/article/10-best-blue-ridge-parkway-hikes-near-asheville-nc"
+    }
+   ],
+   "open_now": "NPS trail table updated Nov 9, 2026 lists it Open. Road closed for winter maintenance Dec 20.",
+   "open_url": "https://www.nps.gov/blri/planyourvisit/nc-trails.htm",
+   "site": "https://www.nps.gov/blri/planyourvisit/nc-trails.htm",
+   "groups": "Fine for a full house as an add-on to Black Balsam, 5 minutes away.",
+   "risk": "Straight uphill despite the length. Winter road closure. Legend detail is general knowledge.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/devils-courthouse-trail | Moderate | 0.9 mi | 278 ft | 1,791 reviews | about 1 hr 20 min | Devil's Courthouse Overlook, MP 422.4",
+   "excitement": 8
+  },
+  {
+   "name": "Fryingpan Mountain Lookout Tower",
+   "area": "Blue Ridge Parkway MP 409.6",
+   "kind": "Fire tower climb",
+   "thrill": "Climb a creaking 70-foot steel fire tower above the treetops for sunset over Cold Mountain and Mount Pisgah.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.6 stars, 3,494 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/fryingpan-mountain-lookout-tower"
+    },
+    {
+     "what": "Noted by Explore Asheville in 10 Best Parkway Hikes, July 28, 2026",
+     "url": "https://www.exploreasheville.com/article/10-best-blue-ridge-parkway-hikes-near-asheville-nc"
+    }
+   ],
+   "open_now": "NPS table updated Nov 9, 2026 lists Frying Pan Mountain Trail Open. Road closed for weather Dec 20.",
+   "open_url": "https://www.nps.gov/blri/planyourvisit/nc-trails.htm",
+   "site": "https://www.nps.gov/blri/planyourvisit/nc-trails.htm",
+   "groups": "Go up the tower a few at a time. Small pull-off, two or three cars.",
+   "risk": "Top cabin may be locked. Windy stairs, not for anyone afraid of heights.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/fryingpan-mountain-lookout-tower | Moderate | 1.5 mi | 354 ft | 3,494 reviews | about 1 hr | Forest Service Road 450 pull-off, MP 409.6",
+   "excitement": 8
+  },
+  {
+   "name": "Bearwallow Mountain",
+   "area": "Gerton and Edneyville, Hickory Nut Gorge",
+   "kind": "Summit meadow with fire tower",
+   "thrill": "A mile up to a huge grassy summit with cows, a historic fire tower and a 360-degree view. Bring the picnic.",
+   "signals": [
+    {
+     "what": "#3 day hike and #3 kid-friendly hike, Mountain Xpress Best of WNC 2025-26",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "AllTrails: 4.7 stars, 4,823 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/bearwallow-mountain-trail--2"
+    },
+    {
+     "what": "Explore Asheville top winter hikes, updated Dec 3, 2026",
+     "url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville"
+    }
+   ],
+   "open_now": "Owner's page says the trail is open. Featured by Explore Asheville Dec 3, 2026.",
+   "open_url": "https://conservingcarolina.org/bearwallow-mountain/",
+   "site": "https://conservingcarolina.org/bearwallow-mountain/",
+   "groups": "Lovely for families, but parking is tight. Carpool in as few cars as possible.",
+   "risk": "Do not drive through Gerton, that road is still restricted. Sources conflict on parking (a few cars, or 26 new spaces). AllTrails pages show both Easy and Moderate. May close during freeze and thaw.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/bearwallow-mountain-trail--2 | Moderate (one page Easy) | 2.1 mi | 574 ft | 4,823 reviews | about 1 hr by the Edneyville side (estimate) | Bearwallow Gap trailhead, Bearwallow Mountain Road",
+   "excitement": 8
+  },
+  {
+   "name": "Mount Pisgah Trail",
+   "area": "Blue Ridge Parkway MP 407.6",
+   "kind": "Landmark summit climb",
+   "thrill": "Climb the pyramid peak you see from Asheville, ending on a 5,721-foot platform looking at Cold Mountain.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.7 stars, 3,337 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/mount-pisgah-trail-via-mount-pisgah-trailhead"
+    },
+    {
+     "what": "Explore Asheville 10 Best Parkway Hikes, July 28, 2026",
+     "url": "https://www.exploreasheville.com/article/10-best-blue-ridge-parkway-hikes-near-asheville-nc"
+    }
+   ],
+   "open_now": "NPS trail table updated Nov 9, 2026 lists it Open. Road closed for weather Dec 20.",
+   "open_url": "https://www.nps.gov/blri/planyourvisit/nc-trails.htm",
+   "site": "https://www.nps.gov/blri/planyourvisit/mt-pisgah-trails.htm",
+   "groups": "Good group hike with a proper trailhead lot. Check if Pisgah Inn is in season for lunch.",
+   "risk": "Large broadcast tower on top and some foliage in the view. Last half mile is steep rock steps.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/mount-pisgah-trail-via-mount-pisgah-trailhead | Moderate | 2.4 mi | 702 ft | 3,337 reviews | about 55 min | Mount Pisgah Trailhead lot, MP 407.6",
+   "excitement": 7
+  },
+  {
+   "name": "Crabtree Falls Loop",
+   "area": "Blue Ridge Parkway MP 339.5, Little Switzerland",
+   "kind": "Fan-shaped waterfall loop",
+   "thrill": "A 70-foot waterfall that fans over dozens of tiny ledges, with a footbridge at its base. Just reopened after two years.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.7 stars, 4,852 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/crabtree-falls-trail"
+    },
+    {
+     "what": "WLOS: Crabtree Falls reopens following Helene repairs (Nov 2026)",
+     "url": "https://wlos.com/news/local/crabtree-falls-trail-reopens-blue-ridge-parkway-helene-damage-recovery"
+    }
+   ],
+   "open_now": "WLOS reported trail and parking reopened Nov 2026. Parkway section closed for weather Dec 20.",
+   "open_url": "https://wlos.com/news/local/crabtree-falls-trail-reopens-blue-ridge-parkway-helene-damage-recovery",
+   "site": "https://www.nps.gov/blri/planyourvisit/crabtree-falls-trail.htm",
+   "groups": "Comfortable for 8 to 15. Portable restrooms at the picnic area nearby.",
+   "risk": "Campground still closed. AllTrails page may still show a partial-closure note. NPS calls it strenuous. Height is general knowledge.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/crabtree-falls-trail | Moderate | 2.6 mi | 570 to 580 ft | 4,852 reviews | about 1 hr 15 to 25 min | old Crabtree Falls Camp Store lot, MP 339.5",
+   "excitement": 8
+  },
+  {
+   "name": "Lovers Leap Loop",
+   "area": "Hot Springs",
+   "kind": "River cliffs, then hot tubs",
+   "thrill": "Follow the French Broad River, climb to cliff ledges over the town, then soak in the mineral baths below.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.7 stars, 2,580 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/lovers-leap-loop-trail"
+    },
+    {
+     "what": "Explore Asheville top winter hikes, updated Dec 3, 2026",
+     "url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville"
+    }
+   ],
+   "open_now": "Featured Dec 3, 2026. The nearby resort has reopened rebuilt mineral baths.",
+   "open_url": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville",
+   "site": "https://www.exploreasheville.com/article/top-winter-hikes-near-asheville",
+   "groups": "Great girls' or guys' weekend combo. Fewer tubs than before Helene, so book baths well ahead.",
+   "risk": "Climb figure differs widely: about 430 ft on AllTrails, 1,000 ft at Explore Asheville.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/lovers-leap-loop-trail | Moderate | 1.6 mi | 429 ft | 2,580 reviews | about 1 hr 10 min | Silvermine trailhead lot, Hot Springs (name to verify)",
+   "excitement": 8
+  },
+  {
+   "name": "Rattlesnake Lodge",
+   "area": "Ox Creek, Weaverville",
+   "kind": "Forest climb to stone ruins",
+   "thrill": "Switchbacks on the Mountains-to-Sea Trail to the stone ruins of a 1900s summer estate that burned in 1920.",
+   "signals": [
+    {
+     "what": "AllTrails: 4.5 stars, 5,886 reviews",
+     "url": "https://www.alltrails.com/trail/us/north-carolina/rattlesnake-lodge-trail"
+    },
+    {
+     "what": "Explore Asheville 10 Best Parkway Hikes, July 28, 2026",
+     "url": "https://www.exploreasheville.com/article/10-best-blue-ridge-parkway-hikes-near-asheville-nc"
+    }
+   ],
+   "open_now": "NPS lists it Open Nov 9, 2026. WLOS: entire Mountains-to-Sea Trail reopened Dec 14, 2026.",
+   "open_url": "https://wlos.com/news/local/story/mountains-to-sea-trail-fully-reopens-north-carolina-2-years-hurricane-storm-helene-debris-removal-wnc-outer-banks-coast-hiking-friends-of-nonprofit",
+   "site": "https://www.nps.gov/blri/planyourvisit/nc-trails.htm",
+   "groups": "Fine for 8 to 12. Roadside parking, some walk along the road.",
+   "risk": "No big view, so weaker on excitement. AllTrails' own label not seen in the results, Explore Asheville and NPS say Moderate.",
+   "extra": "https://www.alltrails.com/trail/us/north-carolina/rattlesnake-lodge-trail | Moderate (to confirm) | 4.0 mi | 875 ft | 5,886 reviews | about 35 min | Ox Creek Road roadside pull-offs (name to verify)",
+   "excitement": 6
+  }
+ ]
+}

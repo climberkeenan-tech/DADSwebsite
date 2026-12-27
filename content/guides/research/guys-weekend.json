@@ -1,0 +1,431 @@
+{
+ "list": "guys-weekend",
+ "candidates": [
+  {
+   "name": "Whitewater rafting with French Broad Adventures",
+   "area": "Marshall to Hot Springs",
+   "kind": "Guided whitewater rafting",
+   "thrill": "Five miles of Class II-III rapids through the French Broad gorge, everyone in rafts racing each other. The outfitter has run it since 1981.",
+   "signals": [
+    {
+     "what": "Own site: 20 Best of WNC awards, 1,250+ five-star Google and 2,500+ five-star TripAdvisor reviews (self-reported)",
+     "url": "https://www.frenchbroadrafting.com/"
+    },
+    {
+     "what": "French Broad voted among USA's top 10 rivers for adventure on the water",
+     "url": "https://www.aol.com/news/french-broad-nantahala-rivers-voted-181543049.html"
+    }
+   ],
+   "open_now": "Own site takes bookings and lists the season; no post-September date seen",
+   "open_url": "https://www.frenchbroadrafting.com/trip/half-day-whitewater-rafting",
+   "site": "https://www.frenchbroadrafting.com/",
+   "groups": "Caters to all group sizes through its group reservations page. Call 800-570-7238.",
+   "risk": "2027 dates not posted explicitly. An old Explore Asheville listing says temporarily closed. The other big outfitter, NOC, did not run this river in 2026.",
+   "extra": "Season: March 1 to Nov 1. Winter: no. Spring: yes. Half-day $74.99, with lunch $86.99, age 8+. Full-day trip also offered.",
+   "excitement": 10
+  },
+  {
+   "name": "Adventure Mountain Off-Road Tours",
+   "area": "Barnardsville",
+   "kind": "Drive-yourself side-by-side tour",
+   "thrill": "You drive a turbo Can-Am Maverick up 1,400 feet of rock, log obstacles and hill climbs to a 4,200-foot peak on 220 private acres.",
+   "signals": [
+    {
+     "what": "Explore Asheville group activities guide: year-round guided tours, Can-Am Maverick Turbos",
+     "url": "https://www.exploreasheville.com/meetings/barnardsville/listing/group-friendly-activities/adventure-mountain-road-tours"
+    },
+    {
+     "what": "Sold through AAA Trip Canvas and Expedia-family sites as Off-Road Backroads Tour (operator match unconfirmed)",
+     "url": "https://ww1.aaa.com/tripcanvas/thing-to-do/off-road-backroads-tour-5582836P8"
+    }
+   ],
+   "open_now": "Listing says \"we are open year round\"; no dated notice seen",
+   "open_url": "https://www.exploreasheville.com/meetings/barnardsville/listing/group-friendly-activities/adventure-mountain-road-tours",
+   "site": "https://www.exploreasheville.com/barnardsville/listing/things-to-do/adventure-mountain-road-tours",
+   "groups": "Four-seat vehicles, so 8 to 16 means 2 to 4 machines. Email groups@adventurecenterofasheville.com; capacity varies.",
+   "risk": "Weak on independent awards; read recent reviews before the write-up. Exact group limit not published. Card on file required for damage.",
+   "extra": "Season: year-round, rain or shine. Winter: yes. Spring: yes. About 1.5 hours. Optional $40 damage cover per vehicle.",
+   "excitement": 9
+  },
+  {
+   "name": "BMW Performance Center driving experience",
+   "area": "Greer, South Carolina",
+   "kind": "Track and off-road driving",
+   "thrill": "Hammer M cars around BMW's own track, take an X5 off-road, then ride along while an instructor drives a flat-out hot lap.",
+   "signals": [
+    {
+     "what": "TripAdvisor 2026 listing with visitor reviews",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g54260-d13009903-Reviews-BMW_Performance_Center-Greer_South_Carolina.html"
+    },
+    {
+     "what": "Livability feature: used for client entertainment and team-building",
+     "url": "https://livability.com/sc/greer/experiences-adventures/discover-the-thrill-of-driving-at-the-bmw-performance-driving-school/"
+    }
+   ],
+   "open_now": "Official site listed school prices in search but returned an error when opened; no recent date",
+   "open_url": "https://bmwperformancecenter.com/driverschool",
+   "site": "https://www.bmwperformancecenter.com/experiences",
+   "groups": "Runs corporate and group programs; call 888-345-4269 for a private session.",
+   "risk": "Prices unclear: two-hour drive was $299 in 2019. 2027 dates not found. Farther than 75 minutes by our estimate, so state the drive.",
+   "extra": "Season: likely all year, confirm. Winter and spring: ask by phone. Two-Day Driver's School listed at $2,400. Valid license and minimum age rules to check.",
+   "excitement": 9
+  },
+  {
+   "name": "The Gorge Zipline",
+   "area": "Saluda",
+   "kind": "Steep canopy zipline tour",
+   "thrill": "Eleven ziplines, three rappels and a skybridge, dropping 1,100 feet into the Green River Gorge. Billed as one of the steepest, fastest in the US.",
+   "signals": [
+    {
+     "what": "Own site: USA TODAY 10Best Aerial Adventure Parks, 11 years running; Newsweek Best Zip-Line Adventures 2025",
+     "url": "https://thegorgezipline.com/about-us/"
+    },
+    {
+     "what": "Explore Asheville listing repeats the 11-year 10Best run",
+     "url": "https://www.exploreasheville.com/saluda/listing/recreation-nature/gorge-zipline"
+    }
+   ],
+   "open_now": "Own site, copyright 2026, says open year-round; no dated winter notice seen",
+   "open_url": "https://thegorgezipline.com/about-us/",
+   "site": "https://thegorgezipline.com/",
+   "groups": "Has a page for groups of 8+, with a shorter Quick Flight Tour for them.",
+   "risk": "The awards are self-reported; we could not open the 10Best or Newsweek pages. Weight and age limits not checked.",
+   "extra": "Season: year-round, rare in this region. Winter: yes. Spring: yes. The best winter zipline pick.",
+   "excitement": 9
+  },
+  {
+   "name": "Canyoneering with French Broad Adventures",
+   "area": "Marshall",
+   "kind": "Waterfall rappelling expedition",
+   "thrill": "Rappel down waterfalls, slide natural chutes and plunge into mountain pools. No experience needed, and the photos win the group chat.",
+   "signals": [
+    {
+     "what": "Own site: 20 Best of WNC awards and thousands of five-star reviews (company-wide, self-reported)",
+     "url": "https://www.frenchbroadrafting.com/"
+    },
+    {
+     "what": "Explore Asheville pick among top guided adventures",
+     "url": "https://www.exploreasheville.com/article/6-top-guided-adventures-asheville-area"
+    }
+   ],
+   "open_now": "Own site: \"open through November 30th\", so now off season",
+   "open_url": "https://www.frenchbroadrafting.com/adventures/canyoneering",
+   "site": "https://www.frenchbroadrafting.com/adventures/canyoneering",
+   "groups": "Use the group reservations page; expect the group to be split among guides.",
+   "risk": "Spring 2027 reopening date not posted. Maximum group size unknown.",
+   "extra": "Season: closed since Nov 30. Winter: no. Spring: ask. $162.99 per person; packages with rafting save money.",
+   "excitement": 9
+  },
+  {
+   "name": "Guided fly fishing with Southern Appalachian Anglers",
+   "area": "Asheville; WNC streams and East Tennessee tailwaters",
+   "kind": "Drift boat trout fishing",
+   "thrill": "A fleet of drift boats on the South Holston or Watauga, two friends per boat, competing for the biggest trout. The rivers fish all winter.",
+   "signals": [
+    {
+     "what": "Own site: year-round guiding, bachelor parties and large groups",
+     "url": "https://www.southernappalachiananglers.com/"
+    },
+    {
+     "what": "Explore Asheville guided fishing list",
+     "url": "https://www.exploreasheville.com/article/get-hooked-guided-fishing-expeditions"
+    },
+    {
+     "what": "TripAdvisor listing with 2026 reviews",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g60742-d8447364-Reviews-Southern_Appalachian_Anglers-Asheville_North_Carolina.html"
+    }
+   ],
+   "open_now": "Own site says guided trips run every month of the year; no dated notice seen",
+   "open_url": "https://www.southernappalachiananglers.com/",
+   "site": "https://www.southernappalachiananglers.com/",
+   "groups": "Large groups by phone only, 828-691-1506. One or two anglers per boat, several boats.",
+   "risk": "East Tennessee rivers are likely over 75 minutes away; closer wade trips exist. Prices come from search results.",
+   "extra": "Season: all year. Winter: yes. Spring: yes, best. About $475 half day, $575 full day per boat. State license needed (NC or TN).",
+   "excitement": 8
+  },
+  {
+   "name": "Ride Kanuga Bike Park",
+   "area": "Hendersonville",
+   "kind": "Downhill mountain bike park",
+   "thrill": "Fourteen built trails, from green flow to double black, with 30-plus berms on Hemlock Epoch and gap jumps near 45 feet for the brave.",
+   "signals": [
+    {
+     "what": "The Loam Wolf review, July 8, 2026: \"should be high on your list\"",
+     "url": "https://theloamwolf.com/?p=64431"
+    },
+    {
+     "what": "Singletracks on the park's year-round riding",
+     "url": "https://www.singletracks.com/?p=659805"
+    }
+   ],
+   "open_now": "Winter Enduro Series Round 1 scheduled for Jan 16-17, 2027",
+   "open_url": "https://www.bikeride.com/events/bike-park-royale-winter-enduro-series-round-1/",
+   "site": "https://www.ridekanuga.com/",
+   "groups": "Has a Group Sales and Park Rentals page. Call 828-436-2002.",
+   "risk": "No lift or shuttle: you pedal up 525 feet. Race weekends may limit public riding.",
+   "extra": "Season: all year, sunrise to sunset. Winter: yes. Spring: yes. Adult day pass $29; e-bikes rent on site.",
+   "excitement": 8
+  },
+  {
+   "name": "A show at The Orange Peel or Hellbender",
+   "area": "Asheville",
+   "kind": "Live music venues",
+   "thrill": "Asheville's famous rock club all winter, then Hellbender, its new 6,000-capacity riverside lawn, with a full first season from spring 2027.",
+   "signals": [
+    {
+     "what": "WLOS on Hellbender opening July 2026",
+     "url": "https://wlos.com/news/local/orange-peel-open-new-outdoor-venue-hellbender-asheville-july-2026-concerts-live-music-performances-organizers-stage-seating-programming-riverside-wnc-helene"
+    },
+    {
+     "what": "Official calendar: G. Love Jan 29, 49 Winchester Feb 12-13, DJ Shadow Mar 27, 2027",
+     "url": "https://theorangepeel.net/events/"
+    }
+   ],
+   "open_now": "Calendar full from January through May 2027",
+   "open_url": "https://theorangepeel.net/events/",
+   "site": "https://theorangepeel.net/events/",
+   "groups": "Buy tickets together early; popular nights sell out.",
+   "risk": "Hellbender's Jack White (Apr 22) and Stephen Wilson Jr. (Apr 15) shows are already sold out. Age limits vary by show.",
+   "extra": "Season: club all year; Hellbender spring to fall. Winter: yes. Spring: yes. Hellbender sits on the old Cursus K\u0115m\u0113 brewery site.",
+   "excitement": 8
+  },
+  {
+   "name": "Black Mountain Golf Course and its par 6",
+   "area": "Black Mountain",
+   "kind": "Mountain golf with bragging rights",
+   "thrill": "Hole 17 is a par 6, once promoted as the world's longest hole. Everyone in the group gets one shot at a story, and all 18 holes are back.",
+   "signals": [
+    {
+     "what": "Valley Echo, Nov 16, 2026: course \"back in full swing\", October rounds more than double July's",
+     "url": "https://www.thevalleyecho.com/all-news/black-mountain-golf-course-back-in-full-swing"
+    },
+    {
+     "what": "GreensVisited hole-by-hole: par 6, 720 yards, opened 1964",
+     "url": "https://www.greensvisited.com/courses/black-mountain-golf-course/tour"
+    }
+   ],
+   "open_now": "18 holes confirmed in Valley Echo, Nov 16, 2026",
+   "open_url": "https://www.thevalleyecho.com/all-news/black-mountain-golf-course-back-in-full-swing",
+   "site": "https://www.greensvisited.com/courses/black-mountain-golf-course/tour",
+   "groups": "Three or four back-to-back foursomes for 12 to 16; online tee times open seven days ahead.",
+   "risk": "Hole 5 plays as a par 3 and cart paths are being redone through fall 2027. Yardage given as 720 or 745. Official site not found.",
+   "extra": "Season: all year except Christmas, weather permitting. Winter: yes. Spring: yes. $35 to $70 in 2026.",
+   "excitement": 8
+  },
+  {
+   "name": "Private brewery bus with Asheville Brewery Tours",
+   "area": "Asheville",
+   "kind": "Guided brewery crawl with driver",
+   "thrill": "Nobody drives, a guide gets you behind the scenes, and three hours of generous pours end with the whole bus being friends.",
+   "signals": [
+    {
+     "what": "Explore Asheville team-building guide (Feb 24, 2026): takes groups up to 150",
+     "url": "https://www.exploreasheville.com/meetings/article/ashevilles-ultimate-team-building-adventures"
+    },
+    {
+     "what": "Own site: private tours, up to 100 people",
+     "url": "https://ashevillebrewerytours.com/"
+    }
+   ],
+   "open_now": "Listed Feb 2026; no sign from the last 90 days found",
+   "open_url": "https://www.exploreasheville.com/meetings/article/ashevilles-ultimate-team-building-adventures",
+   "site": "https://ashevillebrewerytours.com/",
+   "groups": "Private tours built for groups. Damn Good Beer Bus is the backup: 14-seat bus, custom crawls, 828-505-5383.",
+   "risk": "Capacity stated as 100 or 150. Ask about pickup in Swannanoa. Confirm it still runs before publishing.",
+   "extra": "Season: all year, confirm. Winter: yes. Spring: yes. About 3 hours. 21+.",
+   "excitement": 8
+  },
+  {
+   "name": "Asheville Tourists baseball",
+   "area": "Asheville (HomeTrust Park)",
+   "kind": "Minor league night game",
+   "thrill": "A 102-year-old hillside ballpark fresh from a big renovation, calling itself the original home of Thirsty Thursday. Cheap seats, cold beer, party deck.",
+   "signals": [
+    {
+     "what": "MLB.com feature: 102-year-old park kept its charm through major upgrades",
+     "url": "https://www.mlb.com/news/asheville-tourists-renovations-baseball-traveler"
+    },
+    {
+     "what": "MLB.com ballpark guide: original home of Thirsty Thursday",
+     "url": "https://www.mlb.com/news/featured/asheville-tourists-ballpark-guide"
+    }
+   ],
+   "open_now": "Team site offers the 2027 schedule and season tickets",
+   "open_url": "https://www.milb.com/asheville/tickets/",
+   "site": "https://www.milb.com/asheville/tickets/",
+   "groups": "Party deck package seen at 14 tickets plus $200 catering credit for $450; extra tickets $10.",
+   "risk": "Exact opening day not confirmed: resale listings show a home game Apr 3, 2027. Party deck price is undated.",
+   "extra": "Season: April to September. Winter: no. Spring: from April. Tickets $12 to $40.",
+   "excitement": 8
+  },
+  {
+   "name": "Asheville barbecue crawl",
+   "area": "Woodfin, Asheville, Arden",
+   "kind": "Self-made three-stop food crawl",
+   "thrill": "Start with prime brisket and brisket queso at Iron and Oak, then Luella's, then ribs at 12 Bones in Arden. Vote on a winner at the house.",
+   "signals": [
+    {
+     "what": "828 News Now, May 7, 2026: Iron and Oak rated 5 of 5 forks",
+     "url": "https://828newsnow.com/news/228822-fork-dagger-iron-oak-lives-up-to-the-hype-in-local-barbecue-scene/"
+    },
+    {
+     "what": "Yelp 2026 barbecue ranking: Luella's first, about 1,000 reviews",
+     "url": "https://www.yelp.com/search?cflt=bbq&find_loc=Asheville%2C+NC"
+    },
+    {
+     "what": "Our State feature on 12 Bones",
+     "url": "https://www.ourstate.com/12-bones-smokehouse-asheville/"
+    }
+   ],
+   "open_now": "WSPA segment dated Nov 20, 2026 shows 12 Bones operating",
+   "open_url": "https://www.wspa.com/your-carolina/12-bones-asheville-collaborates-with-cheerwine-for-festive-menu-items/",
+   "site": "https://12bones.com",
+   "groups": "Counter-service places: order meat by the pound ahead, share plates at each stop, hire a driver.",
+   "risk": "12 Bones River Arts location is marked closed on Yelp, so list Arden only. Iron and Oak brisket runs Thursday to Saturday and sells out.",
+   "extra": "Season: all year. Winter: yes. Spring: yes. Best on a Friday or Saturday. Not an organized tour.",
+   "excitement": 8
+  },
+  {
+   "name": "Upper Pigeon River rafting with Raft Outdoor Adventures",
+   "area": "Hartford, Tennessee",
+   "kind": "Dam-release whitewater",
+   "thrill": "Bigger water than the French Broad: Class III+ rapids named Powerhouse, Lost Guide, Double Reactionary and Accelerator, packed into about four miles.",
+   "signals": [
+    {
+     "what": "WVLT, Apr 8, 2026: strong demand in second season after Helene",
+     "url": "https://www.wvlt.tv/2026/04/08/hartford-rafting-season-shows-recovery-challenges-remain-after-helene/"
+    },
+    {
+     "what": "American Whitewater: Class II-III+, scheduled summer releases",
+     "url": "https://www.americanwhitewater.org/content/River/view/river-detail/1782/main"
+    }
+   ],
+   "open_now": "Outfitter post, Oct 5, 2026: season closed, \"Book for 2027\", river access fully restored",
+   "open_url": "https://raftoutdooradventures.com/blog/thanks-for-a-great-season-2/",
+   "site": "https://raftoutdooradventures.com/",
+   "groups": "Rafts split the group; call 866-333-7238 to go out together.",
+   "risk": "I-40 roadwork may last into 2027 or 2028 and slow the drive. 2027 dates not posted.",
+   "extra": "Season: about March to October, main releases Memorial Day to Labor Day. Winter: no. Spring: some. In Tennessee: check the drive.",
+   "excitement": 8
+  },
+  {
+   "name": "Night skiing at Cataloochee Ski Area",
+   "area": "Maggie Valley",
+   "kind": "Ski, snowboard and tubing",
+   "thrill": "Eighteen trails under the lights until 10 pm, plus Tube World next door for the friends who refuse to ski.",
+   "signals": [
+    {
+     "what": "Explore Asheville winter guide, updated Dec 3, 2026",
+     "url": "https://www.exploreasheville.com/article/winter-sports-and-activities-asheville-nc"
+    },
+    {
+     "what": "WLOS on the ski area driving Maggie Valley's winter",
+     "url": "https://wlos.com/news/local/cataloochee-ski-area-winter-business-maggie-valley-north-carolina-western-community"
+    }
+   ],
+   "open_now": "Opened Nov 15, 2026 for its 66th season",
+   "open_url": "https://deeparrival.com/news/cataloochee-opening-2026-27-online-account-required/",
+   "site": "https://cataloochee.com/groups",
+   "groups": "Groups of 15 or more can pre-book passes, rentals and lessons. Under 15, buy online early.",
+   "risk": "Snow-dependent and sells out. Every participant needs an online account first. Trails open today not checked.",
+   "extra": "Season: mid-November to March; night skiing projected Dec 11 to Mar 6. Winter: yes. Spring: no. Night pass $32 to $46. Alternative: Hatley Pointe, Mars Hill.",
+   "excitement": 7
+  },
+  {
+   "name": "Navitat Canopy Adventures racing ziplines",
+   "area": "Barnardsville",
+   "kind": "Side-by-side mountaintop ziplines",
+   "thrill": "Race your friends on three side-by-side mountaintop lines, the longest over 3,600 feet. Add the guided off-road RTV tour.",
+   "signals": [
+    {
+     "what": "828 News Now feature on Navitat's season",
+     "url": "https://828newsnow.com/news/228822-soar-into-the-season-navitat-offers-a-high-flying-adventure/"
+    },
+    {
+     "what": "Explore Asheville team-building guide, Feb 24, 2026",
+     "url": "https://www.exploreasheville.com/meetings/article/ashevilles-ultimate-team-building-adventures"
+    },
+    {
+     "what": "Yelp page, Dec 2026: 400 reviews, 15th season",
+     "url": "https://www.yelp.com/biz/navitat-canopy-adventures-barnardsville"
+    }
+   ],
+   "open_now": "Hours page shows fall operation Friday to Monday, closed January and February",
+   "open_url": "https://www.navitat.com/asheville/hours/",
+   "site": "https://www.navitat.com/",
+   "groups": "Runs 8 to 10 at a time; bigger groups go in timed slots. Has bachelor-party bookings.",
+   "risk": "2027 opening date not posted (2026 season began March 6). Weight limits not checked.",
+   "extra": "Season: March to November or December. Winter: no. Spring: yes. In winter, use The Gorge instead.",
+   "excitement": 8
+  },
+  {
+   "name": "Rock or ice climbing with Fox Mountain Guides",
+   "area": "Pisgah Forest / Brevard",
+   "kind": "Guided climbing for beginners",
+   "thrill": "First-timers climb the granite dome of Looking Glass Rock. In a hard cold snap, swing ice axes at a frozen waterfall instead.",
+   "signals": [
+    {
+     "what": "Explore Asheville winter guide, Dec 3, 2026: guided ice climbing, no experience needed",
+     "url": "https://www.exploreasheville.com/article/winter-sports-and-activities-asheville-nc"
+    },
+    {
+     "what": "Climbing Magazine destination guide names it Asheville's go-to guide service",
+     "url": "https://www.climbing.com/travel/asheville-north-carolina-climbing-destination-guide/?scope=anon"
+    }
+   ],
+   "open_now": "Featured in Explore Asheville's winter guide updated Dec 3, 2026",
+   "open_url": "https://www.exploreasheville.com/article/winter-sports-and-activities-asheville-nc",
+   "site": "https://foxmountainguides.com/",
+   "groups": "Guides take small teams, so 8 to 16 needs several guides. Book well ahead.",
+   "risk": "Ice is a gamble that depends on cold; never promise it. Group maximum and prices not checked.",
+   "extra": "Season: rock most of the year; ice late November to February. Winter: yes. Spring: yes, best for rock.",
+   "excitement": 7
+  },
+  {
+   "name": "Mount Mitchell and the Black Mountain Crest to Deep Gap",
+   "area": "Burnsville / Mount Mitchell State Park",
+   "kind": "Big ridge hike",
+   "thrill": "Stand on the highest point east of the Mississippi, then walk a rugged ridge of 6,000-foot summits, starting with Mount Craig.",
+   "signals": [
+    {
+     "what": "NPS, Nov 21, 2026: last Helene-closed 11 miles of Parkway by Mount Mitchell reopened",
+     "url": "https://www.nps.gov/blri/learn/news/blue-ridge-parkway-reopens-final-11-mile-stretch-closed-by-hurricane-helene.htm"
+    },
+    {
+     "what": "WNC Trails guide to winter hikes near Mount Mitchell",
+     "url": "https://wnctrails.com/winter-hikes-near-mount-mitchell-and-burnsville/"
+    }
+   ],
+   "open_now": "Closed by winter weather in a Dec 6, 2026 report; check the day before",
+   "open_url": "https://www.ourlocalcommunityonline.com/2026/12/06/parkway-open-from-highway-80-mount-mitchell-closed/",
+   "site": "https://www.ncparks.gov/state-parks/mount-mitchell-state-park",
+   "groups": "No booking for day hiking. Carpool to the summit parking lot.",
+   "risk": "Snow and ice close the park and road often. Part of the Old Mitchell Trail still closed. AllTrails data not checked; the hike scouts should confirm.",
+   "extra": "Season: late spring to fall is safest. Winter: only on open days with traction gear. Spring: from about April.",
+   "excitement": 8
+  },
+  {
+   "name": "Axeville Throwing Club",
+   "area": "West Asheville",
+   "kind": "Axe throwing with a bar",
+   "thrill": "A private-feeling axe tournament with local beer, cider and wine in hand. The right answer to a rainy or freezing night.",
+   "signals": [
+    {
+     "what": "Explore Asheville team-building guide, Feb 24, 2026: groups up to 60",
+     "url": "https://www.exploreasheville.com/meetings/article/ashevilles-ultimate-team-building-adventures"
+    },
+    {
+     "what": "AVLtoday: Asheville's first axe-throwing club",
+     "url": "https://avltoday.6amcity.com/axeville-axe-throwing-club"
+    }
+   ],
+   "open_now": "Listed in the Feb 2026 guide; no sign from the last 90 days found",
+   "open_url": "https://www.exploreasheville.com/meetings/article/ashevilles-ultimate-team-building-adventures",
+   "site": "https://exploreasheville.com/asheville/axeville-throwing-club",
+   "groups": "Groups up to 60, so all 16 can throw at once. Reserve lanes.",
+   "risk": "Official site could not be reached; confirm it is still open. Only about 40 Yelp reviews. Closed-toe shoes likely required.",
+   "extra": "Season: all year, indoor. Winter: yes. Spring: yes. 99 New Leicester Hwy, near Noble Cider's taproom.",
+   "excitement": 6
+  }
+ ]
+}

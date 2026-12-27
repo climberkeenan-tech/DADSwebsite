@@ -1,0 +1,408 @@
+{
+ "list": "arts-culture",
+ "candidates": [
+  {
+   "name": "River Arts District open studios (Wedge Studios, Cotton Mill, Pink Dog Creative, RAD Rendezvous)",
+   "area": "River Arts District, Asheville",
+   "kind": "working artists' studio district",
+   "thrill": "Voted the best arts district in America 17 months after the flood. Walk into working studios, meet the painter or potter, and buy from the person who made it.",
+   "signals": [
+    {
+     "what": "USA TODAY 10Best Readers' Choice 2026: No. 1 arts district in the U.S. (announced Feb 25, 2026)",
+     "url": "https://wnctimes.com/article/river-arts-district-claims-top-spot-in-usa-today-ranking"
+    },
+    {
+     "what": "AVLtoday, Feb 26, 2026: voted No. 1 arts district in the country",
+     "url": "https://6amcity.com/nc/asheville/city/river-arts-district-no-1-in-the-country"
+    },
+    {
+     "what": "The Laurel of Asheville, Aug 2026: restored Cotton Mill Studios open again",
+     "url": "https://thelaurelofasheville.com/arts/historic-cotton-mill-studios-open-for-business/"
+    }
+   ],
+   "open_now": "District site says OPEN and lists events for Dec 28 and 29, 2026",
+   "open_url": "https://www.riverartsdistrict.com/",
+   "site": "https://www.riverartsdistrict.com/",
+   "groups": "Free walk-in. Split into small groups, since many studios are single rooms.",
+   "risk": "Still partly rebuilding. Hours vary by studio. Riverside parks and some buildings remain closed.",
+   "extra": "Best plan: Second Saturday, when studios open and an outdoor market runs (market May to December). Pink Dog alone has 30+ studios. RADfest was Nov 14-15, 2026.",
+   "excitement": 10
+  },
+  {
+   "name": "North Carolina Glass Center: make your own glass",
+   "area": "River Arts District, Asheville (second studio in Black Mountain)",
+   "kind": "hands-on glassblowing studio",
+   "thrill": "You shape molten glass yourself, beside an instructor, in a 30-minute session, and take the piece home. Everyone else can watch from the side.",
+   "signals": [
+    {
+     "what": "Explore Asheville guide, updated Dec 4, 2026: furnaces running seven days a week, make your own piece",
+     "url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc"
+    },
+    {
+     "what": "The Valley Echo, March 2025: opened a second hot shop at 112 East State Street, Black Mountain",
+     "url": "https://www.thevalleyecho.com/all-news/nc-glass-center-fires-up-new-black-mountain-location"
+    }
+   ],
+   "open_now": "Named as running seven days a week in a guide updated Dec 4, 2026",
+   "open_url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+   "site": "https://www.ncglasscenter.org/",
+   "groups": "Two people at a time, 30 minutes each. Big groups need back-to-back slots or a call about a private session.",
+   "risk": "Its own site refuses automated visits. Confirm price, group options and Black Mountain class times by phone, 828-505-3552.",
+   "extra": "Hot shop session was $112, minimum age 13, on a Nov 15, 2026 listing. FAQ: usually Saturdays and Sundays, pickup next day after 3 pm.",
+   "excitement": 10
+  },
+  {
+   "name": "Titanic: The Human Story at Biltmore",
+   "area": "Biltmore Estate, Asheville",
+   "kind": "blockbuster exhibition plus mansion",
+   "thrill": "More than 200 original Titanic artifacts, rebuilt ship interiors and an audio guide, plus the 250-room Biltmore House on the same ticket. It opened yesterday.",
+   "signals": [
+    {
+     "what": "Explore Asheville feature, Oct 15, 2026: runs Dec 26, 2026 to Jan 9, 2028",
+     "url": "https://www.exploreasheville.com/article/titanic-exhibit-comes-to-biltmore-estate"
+    },
+    {
+     "what": "WLOS News 13 coverage of the 200-artifact exhibition",
+     "url": "https://wlos.com/news/local/titanic-exhibition-200-artifacts-biltmore-estate-late-december-2026-human-story-amherst-history-passengers-crew-ship-display"
+    },
+    {
+     "what": "Blooloop trade press on the Musealia and Biltmore exhibition",
+     "url": "https://blooloop.com/musealia-titanic-exhibition-biltmore-estate/"
+    }
+   ],
+   "open_now": "Opening date Dec 26, 2026; runs to Jan 9, 2028",
+   "open_url": "https://www.exploreasheville.com/article/titanic-exhibit-comes-to-biltmore-estate",
+   "site": "https://www.biltmore.com/",
+   "groups": "Works for 19 with advance tickets. Timed reservations needed for both the exhibition and the house.",
+   "risk": "Expensive for a big group. One WLOS summary implied a January 2027 end; two other sources say 2028.",
+   "extra": "The Luminere night light show ended Oct 18, 2026. No 2027 dates found, so do not promise it.",
+   "excitement": 9
+  },
+  {
+   "name": "Jack of the Wood jam sessions",
+   "area": "Downtown Asheville",
+   "kind": "pub with traditional music jams",
+   "thrill": "Appalachian and Irish players pull up chairs in the middle of a packed pub and play for hours. No stage distance, pints in hand.",
+   "signals": [
+    {
+     "what": "Venue site: voted Asheville's No. 1 bar for live music (self-reported, year not given)",
+     "url": "https://jackofthewood.com/"
+    },
+    {
+     "what": "Featured in Explore Asheville's guide to local bluegrass jams",
+     "url": "https://www.exploreasheville.com/article/pickin-and-grinnin-where-to-find-bluegrass-jams-asheville-nc"
+    }
+   ],
+   "open_now": "Own calendar lists Irish session Dec 27, old-time jam Dec 30, party Dec 31, 2026",
+   "open_url": "https://jackofthewood.com/",
+   "site": "https://jackofthewood.com/",
+   "groups": "Come early. Call ahead for a table for 8 or more; no written group policy found.",
+   "risk": "Awards are undated or self-reported.",
+   "extra": "Old-time jam Wednesdays 5 pm, bluegrass jam Thursdays 7 pm, bluegrass Sundays noon to 2, Irish session Sunday from about 3 pm.",
+   "excitement": 9
+  },
+  {
+   "name": "White Horse Black Mountain",
+   "area": "Black Mountain",
+   "kind": "nonprofit live music listening room",
+   "thrill": "The closest great stage to the house: a small room where people actually listen, rebuilt after part of the building collapsed in January 2026.",
+   "signals": [
+    {
+     "what": "Open mic listed as a Best of WNC award winner, 2026 series",
+     "url": "https://www.exploreasheville.com/black-mountain/events/open-mic-best-wnc-award-winner"
+    },
+    {
+     "what": "Explore Asheville summer 2026 music venue guide",
+     "url": "https://www.exploreasheville.com/article/hellbender-highlights-new-asheville-music-venues-to-know-summer"
+    },
+    {
+     "what": "828newsNOW: reopened April 2026 after the January collapse",
+     "url": "https://1059themountain.com/news/228822-white-horse-rebuilt-music-venue-gallops-back-to-black-mountain/"
+    }
+   ],
+   "open_now": "January 2027 shows listed: Grassy Creek Bluegrass Jan 10, Mo Grass Jan 29",
+   "open_url": "https://www.exploreasheville.com/black-mountain/events/mo-grass",
+   "site": "https://whitehorseblackmountain.org/",
+   "groups": "Buy tickets together in advance. Ask the box office about holding a block of seats.",
+   "risk": "Planned outdoor stage and deck: completion not confirmed.",
+   "extra": "Free open mic listed Jan 13 to Apr 28, 2027.",
+   "excitement": 9
+  },
+  {
+   "name": "The Orange Peel",
+   "area": "South Slope, Asheville",
+   "kind": "legendary standing-room rock club",
+   "thrill": "Big-name bands in a room of about 1,050 people. You are never far from the stage.",
+   "signals": [
+    {
+     "what": "Named in Explore Asheville's most iconic music venues",
+     "url": "https://www.exploreasheville.com/article/ashevilles-most-iconic-music-venues"
+    },
+    {
+     "what": "Rolling Stone top five U.S. rock clubs (2008, old but still its calling card)",
+     "url": "https://mountainx.com/news/042308buzz4/"
+    }
+   ],
+   "open_now": "Own calendar: Mountain Grass Unit Dec 30, 2026, shows into March 2027",
+   "open_url": "https://theorangepeel.net/",
+   "site": "https://theorangepeel.net/",
+   "groups": "Easy for 19: buy tickets together, stand together. Check each show's age limit.",
+   "risk": "The Rolling Stone honor is from 2008. No 2024 to 2026 award found.",
+   "extra": "Its riverside outdoor venue Hellbender opened July 2026; a full season is planned from spring 2027. Good summer alternative.",
+   "excitement": 9
+  },
+  {
+   "name": "Black Mountain College at Lake Eden: guided campus tour",
+   "area": "Black Mountain",
+   "kind": "legendary art school campus tour",
+   "thrill": "Walk the lakeside campus where Buckminster Fuller, John Cage and Ruth Asawa worked, including the 1944 frescoes and the Studies Building students helped build.",
+   "signals": [
+    {
+     "what": "World Monuments Fund 'Irreplaceable America' list of 10 sites, WUNC/BPR, July 1, 2026",
+     "url": "https://www.wunc.org/2026-07-01/black-mountain-college-studies-building-receives-historic-designation-ahead-of-americas-250th"
+    },
+    {
+     "what": "WLOS coverage of the national recognition",
+     "url": "https://wlos.com/news/local/gallery/black-mountain-college-studies-building-earns-national-recognition-irreplaceable-places-world-monuments-fund-western-north-carolina-artists-musicians-arts-education"
+    }
+   ],
+   "open_now": "Spring 2027 tours posted: Feb 19, Mar 26, Apr 9, May 21, 10 am to noon",
+   "open_url": "https://www.blackmountaincollege.org/lake-eden-tours/",
+   "site": "https://www.blackmountaincollege.org/lake-eden-tours/",
+   "groups": "About 20 places per tour, so 19 fits only if booked very early. No private tours.",
+   "risk": "Only four dates this spring. No self-guided visits, it is private camp land. Never send guests there without a ticket.",
+   "extra": "Ticket was $20 in 2026, free for 16 and under. The {Re}HAPPENING arts event also takes place there; 2027 date not checked.",
+   "excitement": 8
+  },
+  {
+   "name": "Asheville Art Museum",
+   "area": "Pack Square, downtown Asheville",
+   "kind": "American art museum, rooftop terrace",
+   "thrill": "New this week: a major Black Mountain College show with Albers, Asawa, de Kooning, Jacob Lawrence and Rauschenberg, plus a rooftop terrace over Pack Square.",
+   "signals": [
+    {
+     "what": "Best of WNC reader vote: No. 1 museum, 2025-26 field guide (seen in search excerpt)",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "Best of Asheville 2026: Silver, Art Gallery",
+     "url": "https://bestofavl.com/listings/things-to-do/?cat=428&listings_campaign=7nbHg8"
+    }
+   ],
+   "open_now": "'Value Studies' listed Dec 2026 to June 6, 2027; museum site updated Dec 21, 2026",
+   "open_url": "https://www.exploreasheville.com/asheville/events/value-studies-artmaking-worldmaking-black-mountain-college",
+   "site": "https://www.ashevilleart.org/",
+   "groups": "Comfortable for 19. Call 828-253-3227 about group admission.",
+   "risk": "Rooftop cafe winter opening not confirmed.",
+   "extra": "Pairs well with the Black Mountain College Museum on College Street nearby.",
+   "excitement": 8
+  },
+  {
+   "name": "Museum of the Cherokee People",
+   "area": "Cherokee, NC (about 70 minutes, my estimate)",
+   "kind": "tribal museum on Cherokee land",
+   "thrill": "The Cherokee story told by Cherokee people, on their own land, in one of the oldest tribal museums in the country.",
+   "signals": [
+    {
+     "what": "USA TODAY top ten Native American experiences (museum site, year not given)",
+     "url": "https://motcp.org/"
+    },
+    {
+     "what": "Smoky Mountain Living coverage of the 2026 exhibit program",
+     "url": "https://www.smliv.com/blog/cherokee-museum-announces-key-2026-exhibit-events/"
+    }
+   ],
+   "open_now": "Own site, Dec 2026: open daily 9 to 5, last ticket 4 pm",
+   "open_url": "https://motcp.org/visit/",
+   "site": "https://motcp.org/",
+   "groups": "Adult group tours are bookable on the museum site.",
+   "risk": "Conflict: museum site says main galleries are open and refreshed; the Visit Cherokee page says closed. Confirm. 'Unrelenting' ends Dec 30, 2026.",
+   "extra": "Closed New Year's Eve and Day. New building not before 2029. Pair with Qualla Arts and Crafts across the street area.",
+   "excitement": 8
+  },
+  {
+   "name": "Folk Art Center",
+   "area": "Blue Ridge Parkway milepost 382, east Asheville",
+   "kind": "mountain craft center, live demonstrations",
+   "thrill": "Watch weavers, carvers and broom makers at work on the Parkway, then buy a dulcimer, quilt or handmade broom. Free, and on the house's side of town.",
+   "signals": [
+    {
+     "what": "Tripadvisor 4.6 from 1,447 reviews, No. 6 of 261 things to do in Asheville (search excerpt)",
+     "url": "https://www.tripadvisor.com/Attraction_Review-g60742-d284822-Reviews-The_Folk_Art_Center_Southern_Highland_Craft_Guild-Asheville_North_Carolina.html"
+    },
+    {
+     "what": "National Park Service gave the Guild a new 10-year contract, Feb 12, 2026",
+     "url": "https://www.nps.gov/blri/learn/news/national-park-service-selects-the-southern-highland-craft-guild-to-operate-visitor-services-at-the-folk-art-center.htm"
+    }
+   ],
+   "open_now": "Recommended as open with daily demonstrations in a guide updated Dec 4, 2026",
+   "open_url": "https://www.exploreasheville.com/article/best-holiday-shopping-asheville-nc",
+   "site": "https://southernhighlandguild.org/",
+   "groups": "Free walk-in, roomy, good for all ages and any group size.",
+   "risk": "Winter demonstration schedule not confirmed. Parkway can close for snow and ice.",
+   "extra": "Could sit in either list. I would keep it here and link to it from shopping.",
+   "excitement": 8
+  },
+  {
+   "name": "The Grey Eagle",
+   "area": "River Arts District, Asheville",
+   "kind": "all-ages music hall",
+   "thrill": "Seated-close Americana, folk and rock most nights. Many shows are all ages, so a family with teens can go together.",
+   "signals": [
+    {
+     "what": "Explore Asheville: stayed open and fed neighbors after Helene, full calendar",
+     "url": "https://www.exploreasheville.com/article/how-ashevilles-arts-music-scene-doing-one-year-after-helene"
+    },
+    {
+     "what": "AVL Sounds Fest 2026 venue",
+     "url": "https://www.exploreasheville.com/article/hellbender-highlights-new-asheville-music-venues-to-know-summer"
+    }
+   ],
+   "open_now": "Own calendar: shows Dec 27 to 31, 2026, Willi Carlisle Jan 30, 2027",
+   "open_url": "https://www.thegreyeagle.com/",
+   "site": "https://www.thegreyeagle.com/",
+   "groups": "Buy tickets together early. All-ages shows are marked on the calendar.",
+   "risk": "No reader-vote award found.",
+   "extra": "",
+   "excitement": 8
+  },
+  {
+   "name": "Black Mountain College Museum + Arts Center",
+   "area": "Downtown Asheville",
+   "kind": "small avant-garde art museum",
+   "thrill": "The tiny college outside your door that changed modern art, explained in an hour: Fuller's domes, Albers' color, Cage's music.",
+   "signals": [
+    {
+     "what": "New $5 million endowment from the Windgate Foundation",
+     "url": "https://www.blackmountaincollege.org/"
+    },
+    {
+     "what": "Hyperallergic feature on its living legacy",
+     "url": "https://hyperallergic.com/black-mountain-college-closed-the-experiment-continues/"
+    }
+   ],
+   "open_now": "'Imaginary Landscapes' to Jan 9, 2027; next show opens Jan 29, 2027",
+   "open_url": "https://www.blackmountaincollege.org/",
+   "site": "https://www.blackmountaincollege.org/",
+   "groups": "Small galleries. Go in two waves. Entry is by donation.",
+   "risk": "Closed between exhibitions, so shut roughly Jan 10 to 28, 2027. Closed Sunday and Monday.",
+   "extra": "",
+   "excitement": 7
+  },
+  {
+   "name": "Moogseum",
+   "area": "Downtown Asheville",
+   "kind": "hands-on synthesizer museum",
+   "thrill": "Play a theremin without touching it and twist the knobs that invented electronic music, in the city where Bob Moog lived.",
+   "signals": [
+    {
+     "what": "Atlas Obscura listing",
+     "url": "https://atlasobscura.com/places/moogseum"
+    },
+    {
+     "what": "Explore Asheville event: Minimoog Through the Ages, Nov 12-16, 2026",
+     "url": "https://www.exploreasheville.com/asheville/events/minimoog-through-ages"
+    }
+   ],
+   "open_now": "Held a special exhibit in November 2026; site says open daily 11 to 5",
+   "open_url": "https://moogseum.org/visit",
+   "site": "https://moogseum.org/visit",
+   "groups": "Private group visits are bookable, good for 8 to 19.",
+   "risk": "Compact: about an hour. No photos inside the exhibits.",
+   "extra": "$11.75, free for 7 and under. The separate Moog Music factory store has closed.",
+   "excitement": 7
+  },
+  {
+   "name": "Basilica of Saint Lawrence",
+   "area": "Downtown Asheville",
+   "kind": "architecture landmark, vast tile dome",
+   "thrill": "Stand under one of the largest freestanding elliptical domes in the country, built by Rafael Guastavino, who is buried here. Fresh copper dome, reopened October 2026.",
+   "signals": [
+    {
+     "what": "WLOS, Oct 11, 2026: restoration finished, reopening ceremony held",
+     "url": "https://wlos.com/news/local/basilica-saint-lawrence-renovations-asheville-community-project-western-north-carolina-complete"
+    },
+    {
+     "what": "$750,000 national preservation grant",
+     "url": "https://catholicreview.org/historic-north-carolina-basilica-famed-for-elliptical-tile-dome-earns-750000-national-grant/"
+    }
+   ],
+   "open_now": "Reopening ceremony Oct 10, 2026",
+   "open_url": "https://wlos.com/news/local/basilica-saint-lawrence-renovations-asheville-community-project-western-north-carolina-complete",
+   "site": "https://www.saintlawrencebasilica.org/",
+   "groups": "Free, any size, quiet voices. Avoid Mass times.",
+   "risk": "Active church, and more restoration phases are planned. Site refuses automated visits, so visiting hours not confirmed.",
+   "extra": "Twenty-minute stop, right by the Grove Arcade.",
+   "excitement": 7
+  },
+  {
+   "name": "Grovewood Village",
+   "area": "North Asheville, beside the Grove Park Inn",
+   "kind": "historic craft village, artist studios",
+   "thrill": "English-cottage workshops where Biltmore wool was woven, now glass, jewelry and furniture makers, plus a free hall of antique cars.",
+   "signals": [
+    {
+     "what": "American Craft Council listing for the 2026 studio tour",
+     "url": "https://craftcouncil.org/?p=27655"
+    },
+    {
+     "what": "Official 2026 studio tour page: eight working studios, two museums",
+     "url": "https://www.grovewood.com/event/bi-annual-grovewood-village-studio-tour-asheville-2026/"
+    }
+   ],
+   "open_now": "Hosted a Holiday Sip & Shop Dec 4-5, 2026; gallery open daily 10 to 5",
+   "open_url": "https://www.exploreasheville.com/article/top-holiday-festivals-events-asheville",
+   "site": "https://www.grovewood.com/",
+   "groups": "Free walk-in. On-site parking is limited, so carpool.",
+   "risk": "Car and homespun museums close January through March. Studios are best on tour weekends.",
+   "extra": "Next studio tour May 2027; one listing says May 1-2.",
+   "excitement": 7
+  },
+  {
+   "name": "The Village Potters Clay Center",
+   "area": "West Asheville (Westgate)",
+   "kind": "working pottery studio and gallery",
+   "thrill": "A potters' collective that lost everything in the flood and rebuilt. Watch pots being thrown and buy a mug with a story.",
+   "signals": [
+    {
+     "what": "Ceramics Monthly 'Rebuilding' spotlight",
+     "url": "https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/spotlight-rebuilding"
+    },
+    {
+     "what": "Southern Highland Craft Guild member studio",
+     "url": "https://www.southernhighlandguild.org/member/thevillagepotters/"
+    }
+   ],
+   "open_now": "Own site posts holiday hours for Dec 2026, open 10 to 5 other days",
+   "open_url": "https://thevillagepotters.com/",
+   "site": "https://thevillagepotters.com/",
+   "groups": "Walk-in gallery. Classes run eight weeks, so ask about a one-off group workshop.",
+   "risk": "UNC Health bought the Westgate center in July 2026 for a hospital, so the studio may have to move. Highway work affects access.",
+   "extra": "For a real one-visit group class: Batton Clayworks, $135 each, four pieces including one on the wheel, more than 8 needs approval.",
+   "excitement": 6
+  },
+  {
+   "name": "Penland School of Craft Gallery",
+   "area": "Penland, near Spruce Pine (about 60 minutes, my estimate)",
+   "kind": "famous craft school gallery",
+   "thrill": "One of America's great craft schools, on a mountainside. The gallery sells work by more than 150 Penland artists.",
+   "signals": [
+    {
+     "what": "EdNC feature: craft school convenes makers from across the world",
+     "url": "https://www.ednc.org/hand-to-hand-mitchell-county-craft-school-convenes-makers-and-materials-from-across-the-world/"
+    },
+    {
+     "what": "Business North Carolina feature, a new chapter for Penland",
+     "url": "https://businessnc.com/penland-school-crafts-a-new-chapter/"
+    }
+   ],
+   "open_now": "Winter hours posted on its site, page updated Dec 22, 2026",
+   "open_url": "https://penland.org/gallery/",
+   "site": "https://penland.org/gallery/",
+   "groups": "Fine for a group at the gallery. Studios are not casual walk-in.",
+   "risk": "Closed Dec 20 to Jan 6. Thursday to Saturday, 11 to 4, only from Jan 7 to Feb 26, 2027. Curated shows run March to December.",
+   "extra": "Best as a spring to fall day trip.",
+   "excitement": 6
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "list": "rainy-day",
+ "candidates": [
+  {
+   "name": "Asheville Pinball Museum",
+   "area": "Downtown Asheville",
+   "kind": "Play-all-day retro arcade",
+   "thrill": "40 pinball machines and 40 classic video games, all unlocked. One $17 ticket, no coins, play until your wrists give out. Non-players walk in free.",
+   "signals": [
+    {
+     "what": "Newsweek best arcade in the country finalist, June 2025",
+     "url": "https://wlos.com/news/local/asheville-pinball-museum-finalist-newsweek-magazine-best-arcade-contest-country-machines-retro-tourism"
+    },
+    {
+     "what": "Named in Mountain Xpress Field Guide to Asheville 2026-27, indoor adventures",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "First pick in Explore Asheville's winter indoor guide for families",
+     "url": "https://www.exploreasheville.com/article/family-friendly-activities-to-enjoy-winter-asheville"
+    }
+   ],
+   "open_now": "Own site lists daily holiday hours Dec 24, 2026 through New Year's Day",
+   "open_url": "https://ashevillepinball.com/",
+   "site": "https://ashevillepinball.com/",
+   "groups": "Just arrive together at opening. It admits 70 players at a time; no party booking shown.",
+   "risk": "No reservations found, so a wet Saturday can mean a wait. Closed Tuesdays.",
+   "extra": "$17 per player. Older articles still say $15 and 35 machines.",
+   "excitement": 10
+  },
+  {
+   "name": "Blue Ridge Putt-Way",
+   "area": "East Asheville (River Ridge)",
+   "kind": "Immersive indoor mini golf",
+   "thrill": "Nine hand-painted Blue Ridge Parkway holes. Halfway through, the lights drop into a night forest with a glowing moon and a giant luna moth.",
+   "signals": [
+    {
+     "what": "Featured in Explore Asheville's 2027 openings press release",
+     "url": "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection"
+    },
+    {
+     "what": "828newsNOW story on the opening",
+     "url": "https://rewindasheville.com/news/228822-blue-ridge-putt-way-9-holes-of-an-immersive-blue-ridge-parkway-experience/"
+    },
+    {
+     "what": "On the Asheville Bucket List, updated Dec 21, 2026",
+     "url": "https://www.exploreasheville.com/article/annual-asheville-bucket-list"
+    }
+   ],
+   "open_now": "Opened Dec 2, 2026; site posts regular hours from January 1, 2027",
+   "open_url": "https://blueridgeputtway.com/",
+   "site": "https://blueridgeputtway.com/",
+   "groups": "Book back-to-back tee times, or a private buyout for up to 120. Black Bear BBQ caters.",
+   "risk": "Brand new, so few reviews and no awards yet. Closed Sunday to Tuesday from January.",
+   "extra": "$10 a player per round plus tax and fee. About 45 minutes. All ages. One of the closest picks to the house.",
+   "excitement": 9
+  },
+  {
+   "name": "North Carolina Glass Center",
+   "area": "Black Mountain",
+   "kind": "Make-your-own glassblowing",
+   "thrill": "Stand at a roaring furnace with an instructor beside you and leave with your own paperweight, ornament or cup. Free-to-watch live demos too.",
+   "signals": [
+    {
+     "what": "Featured in Explore Asheville's make-your-own gifts guide, updated Nov 13, 2026",
+     "url": "https://www.exploreasheville.com/article/where-to-make-your-own-holiday-gifts-asheville"
+    },
+    {
+     "what": "Featured in Explore Asheville's hands-on experiences guide, updated Nov 13, 2026",
+     "url": "https://www.exploreasheville.com/article/hands-experiences-asheville-pottery-glassblowing-cooking-classes-more"
+    },
+    {
+     "what": "On VisitNC's list of NC glassblowing studios",
+     "url": "https://www.visitnc.com/list/nc-glassblowing-studios-will-blow-your-mind"
+    }
+   ],
+   "open_now": "Own site lists Black Mountain hours Wed to Mon; tourism guides dated Nov 2026",
+   "open_url": "https://www.ncglasscenter.org/",
+   "site": "https://www.ncglasscenter.org/",
+   "groups": "Sessions are one at a time, so call to reserve a block; the rest watch demos.",
+   "risk": "Sources differ on open days (Tuesday only closed, or Wed to Sun). Whether 140 Roberts St in Asheville also runs needs a call. That demos are free is my understanding; confirm.",
+   "extra": "A third-party booking page showed about $112 for 30 minutes in the hot shop, ages 13+. Confirm price.",
+   "excitement": 9
+  },
+  {
+   "name": "French Broad Chocolate Factory Tour",
+   "area": "Riverside Drive, Asheville",
+   "kind": "Bean-to-bar chocolate tour",
+   "thrill": "45 minutes inside a working bean-to-bar factory with tastings, then the cafe next door for more chocolate, with a coupon in hand.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Chocolate 1st, Desserts 3rd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "On Explore Asheville's rainy day list, updated Dec 14, 2026",
+     "url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc"
+    }
+   ],
+   "open_now": "2026 holiday shop live; tours offered Monday through Saturday with online booking",
+   "open_url": "https://frenchbroadchocolates.com/pages/tours",
+   "site": "https://frenchbroadchocolates.com/pages/tours",
+   "groups": "Reservation required. Email the factory to hold a tour for a big group; size limit unknown.",
+   "risk": "Tours are at 821 Riverside Drive, NOT the Pack Square lounge. Current price not found.",
+   "extra": "10 minutes late means no entry. No Sunday tours. Tour is wheelchair accessible.",
+   "excitement": 9
+  },
+  {
+   "name": "Breakout Games Asheville",
+   "area": "Downtown Asheville",
+   "kind": "60-minute escape rooms",
+   "thrill": "Split the house into rival teams, lock into different rooms at the same moment, and see who gets out first.",
+   "signals": [
+    {
+     "what": "Best of Asheville 2026 Gold: Escape Room",
+     "url": "https://bestofavl.com/listings/things-to-do/?cat=428&listings_campaign=7nbHg8"
+    },
+    {
+     "what": "On Explore Asheville's rainy day list, updated Dec 14, 2026",
+     "url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc"
+    }
+   ],
+   "open_now": "Booking site live; 2026 award announced Sep 23, 2026",
+   "open_url": "https://breakoutgames.com/asheville/",
+   "site": "https://breakoutgames.com/asheville/",
+   "groups": "Book two or three rooms at the same start time; it also sells team building.",
+   "risk": "National chain, not a local original. Room capacities not checked.",
+   "extra": "60 Patton Ave, an easy walk to the Pinball Museum for a double-header.",
+   "excitement": 8
+  },
+  {
+   "name": "Titanic: The Human Story at Biltmore",
+   "area": "Biltmore Estate, Asheville",
+   "kind": "Exhibition plus mansion tour",
+   "thrill": "More than 200 real Titanic artifacts, letters and 3D recreations of the ship, on the same ticket day as America's largest home.",
+   "signals": [
+    {
+     "what": "WLOS coverage of the 200+ artifact exhibition",
+     "url": "https://wlos.com/news/local/titanic-exhibition-200-artifacts-biltmore-estate-late-december-2026-human-story-amherst-history-passengers-crew-ship-display"
+    },
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Biltmore 1st, Local Attraction",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "Best of Asheville 2026 Silver: Tourist Destination and Holiday Experience",
+     "url": "https://bestofavl.com/listings/things-to-do/?cat=428&listings_campaign=7nbHg8"
+    }
+   ],
+   "open_now": "Opened Dec 26, 2026; runs through Jan 9, 2028",
+   "open_url": "https://www.exploreasheville.com/article/titanic-exhibit-comes-to-biltmore-estate",
+   "site": "https://www.biltmore.com/",
+   "groups": "Buy timed tickets together in advance; Biltmore has a group sales desk (terms not checked).",
+   "risk": "Expensive: house plus Titanic tickets seen from $105 each. One WLOS story implies a January 2027 end; other sources say 2028.",
+   "extra": "A full day, mostly indoors, but parking and shuttles are outside.",
+   "excitement": 8
+  },
+  {
+   "name": "Marquee Asheville",
+   "area": "River Arts District, Asheville",
+   "kind": "Giant indoor makers' market",
+   "thrill": "A warehouse of vintage finds, art, jewelry and oddities, with room for about 320 vendors, reborn after the flood filled it with water.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Mall-Style Market 1st",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "2026 CoStar Impact Award, redevelopment of the year",
+     "url": "https://www.costar.com/article/764011368/after-the-flood-marquee-asheville-is-awash-in-art-and-bigger-than-ever"
+    },
+    {
+     "what": "Reopening one year after Helene covered by the Citizen Times",
+     "url": "https://www.aol.com/articles/marquee-reopens-renews-hope-ashevilles-090314108.html"
+    }
+   ],
+   "open_now": "Hosted the Light the Night gathering on Dec 19, 2026",
+   "open_url": "https://www.exploreasheville.com/asheville/events/light-night-asheville",
+   "site": "https://marqueeasheville.com/",
+   "groups": "No booking needed; any size can wander and meet back at the door.",
+   "risk": "Listings say 11 to 6 daily, but I could not open its own site to confirm.",
+   "extra": "Free entry as far as I know; confirm.",
+   "excitement": 8
+  },
+  {
+   "name": "Linville Caverns",
+   "area": "Marion (about 50 minutes, my estimate)",
+   "kind": "Guided underground cavern walk",
+   "thrill": "Walk inside a mountain on a guided tour. Rain outside makes no difference once you are underground.",
+   "signals": [
+    {
+     "what": "Army Corps video on the 2025 reopening after Helene",
+     "url": "https://www.dvidshub.net/video/967269/linville-caverns-reopens-with-help-usace"
+    },
+    {
+     "what": "Listed among area attractions by Explore Asheville",
+     "url": "https://exploreasheville.com/marion/linville-caverns"
+    }
+   ],
+   "open_now": "Own site: December to March 1, weekends only, 9:00 to 4:30",
+   "open_url": "https://www.linvillecaverns.com/",
+   "site": "https://www.linvillecaverns.com/",
+   "groups": "Tours cap at 15 people and leave every 10 minutes; a full house takes two tours.",
+   "risk": "Winter is weekends only. No recent award found. Explore Asheville's undated page still says closed, which looks out of date.",
+   "extra": "$15 adults, $13 ages 4 to 12, under 4 free. Online booking closes at midnight the day before.",
+   "excitement": 8
+  },
+  {
+   "name": "FOX-N-OTTER Adventure Escapes",
+   "area": "South Asheville and Hendersonville",
+   "kind": "Locally owned escape rooms",
+   "thrill": "Storybook-style rooms built by locals, with clever puzzles that work for kids, grandparents and competitive friends in the same hour.",
+   "signals": [
+    {
+     "what": "Best of Asheville 2026 Silver: Escape Room (6 Golds, 4 Silvers over the years)",
+     "url": "https://bestofavl.com/listings/things-to-do/?cat=428&listings_campaign=7nbHg8"
+    },
+    {
+     "what": "Named in Mountain Xpress Field Guide to Asheville 2026-27",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    }
+   ],
+   "open_now": "2026 award (Sep 23) and Explore Asheville list updated Dec 14, 2026",
+   "open_url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc",
+   "site": "https://foxnotter.com/",
+   "groups": "Book several rooms at once; room sizes not confirmed.",
+   "risk": "Its website did not load for me and the address is my guess from the name. Verify the link before publishing.",
+   "extra": "Better for younger kids than Breakout, by reputation.",
+   "excitement": 7
+  },
+  {
+   "name": "Asheville Retrocade",
+   "area": "West Asheville",
+   "kind": "Late-night arcade bar",
+   "thrill": "Unlimited pinball, skeeball and thousands of retro games for $12, with local beer, open until 2 am every night.",
+   "signals": [
+    {
+     "what": "In Kineticist's guide to pinball in Asheville",
+     "url": "https://www.kineticist.com/news/best-pinball-asheville"
+    },
+    {
+     "what": "On Explore Asheville's rainy day list, updated Dec 14, 2026",
+     "url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc"
+    }
+   ],
+   "open_now": "Own site: every day noon to 2 am; on Dec 14, 2026 tourism list",
+   "open_url": "https://www.ashevilleretrocade.com/",
+   "site": "https://www.ashevilleretrocade.com/",
+   "groups": "Site has a Book Your Party option; walk in for smaller groups.",
+   "risk": "No award found. Site is not dated. The 5,000 games claim includes multi-game cabinets, most likely.",
+   "extra": "All ages until 9 pm, 21+ after. The night-time answer to the Pinball Museum.",
+   "excitement": 7
+  },
+  {
+   "name": "Well Played Board Game Cafe",
+   "area": "South Slope, downtown Asheville",
+   "kind": "Board game cafe and bar",
+   "thrill": "More than 700 games, staff Gamemasters who pick and teach the right one for your table, plus beer, cocktails and brunch trivia.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Bar With Games 1st",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "In Explore Asheville's winter indoor guide for families",
+     "url": "https://www.exploreasheville.com/article/family-friendly-activities-to-enjoy-winter-asheville"
+    }
+   ],
+   "open_now": "Calendar shows New Year's Eve party and trivia brunch Jan 3, 2027",
+   "open_url": "https://wellplayedasheville.com/events-calendar/",
+   "site": "https://wellplayedasheville.com/",
+   "groups": "Reserve tables online; for more than 8, call and ask for tables side by side.",
+   "risk": "MapQuest wrongly shows it closed. Older listings give the previous Wall Street address.",
+   "extra": "162 Coxe Ave. Gaming fee about $7 on its site. Open from 8 am.",
+   "excitement": 7
+  },
+  {
+   "name": "Cultivate Climbing, Foundy Street",
+   "area": "River Arts District, Asheville",
+   "kind": "Bouldering gym, no ropes",
+   "thrill": "13,000 square feet of climbing walls inside a former indoor skatepark. No partner, no ropes, just jump on and fall onto pads.",
+   "signals": [
+    {
+     "what": "Climbing Business Journal feature on its comeback after Helene, Nov 2025",
+     "url": "https://climbingbusinessjournal.com/community-coming-together-cultivate-climbing-reopens-after-hurricane-helene/"
+    },
+    {
+     "what": "On Explore Asheville's rainy day list, updated Dec 14, 2026",
+     "url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc"
+    }
+   ],
+   "open_now": "Named in Dec 2026 tourism guide; first-visit and day pass pages live",
+   "open_url": "https://cultivateclimbing.com/",
+   "site": "https://cultivateclimbing.com/",
+   "groups": "Day passes for all; everyone signs a waiver online first. Call for big groups.",
+   "risk": "Its new Bathhouse (saunas, cold plunges) was only expected in December 2026; I found no proof it has opened.",
+   "extra": "The tall-rope gym at Highland Station is planned for 2027, not open yet.",
+   "excitement": 7
+  },
+  {
+   "name": "Asheville Pizza & Brewing movie theater",
+   "area": "North Asheville (Merrimon Avenue)",
+   "kind": "Pizza, beer and a movie",
+   "thrill": "A cheap movie with a full bar inside the theater, house beer and pizza at your seat, no previews, plus a game room.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Pizza 2nd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "On Explore Asheville's rainy day list with a $3 movie, updated Dec 14, 2026",
+     "url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc"
+    }
+   ],
+   "open_now": "Now Playing page live; tourism list updated Dec 14, 2026",
+   "open_url": "https://www.ashevillebrewing.com/movies/",
+   "site": "https://www.ashevillebrewing.com/movies/",
+   "groups": "Seats are first come. Send two people 30 minutes early to hold a row.",
+   "risk": "One screen, so the film may not suit everyone. No private screening offer found.",
+   "extra": "Films start 7 minutes after the listed time.",
+   "excitement": 7
+  },
+  {
+   "name": "Smoky Mountain Sk8way",
+   "area": "Waynesville (about 50 minutes, my estimate)",
+   "kind": "Old-school roller rink",
+   "thrill": "Lights, music and a whole family rolling (and falling) together, plus an arcade and a cafe.",
+   "signals": [
+    {
+     "what": "Smoky Mountain News feature on the rink",
+     "url": "https://smokymountainnews.com/arts/item/33858-smoky-mountain-sk8way-fun-zone-offering-memories-for-a-lifetime"
+    },
+    {
+     "what": "Listed by VisitNC",
+     "url": "https://www.visitnc.com/listing/smoky-mountain-sk8way-fun-zone"
+    }
+   ],
+   "open_now": "Site shows New Year's events and tickets, and 2027 camp sign-up",
+   "open_url": "https://smokymountainsk8way.com/",
+   "site": "https://smokymountainsk8way.com/",
+   "groups": "Book a private party on its site, or buy skate tickets online for any size.",
+   "risk": "No 2024 to 2026 award found. Longer drive. Check the day's hours; one listing says closed Monday to Wednesday.",
+   "extra": "Saturday lessons for all ages.",
+   "excitement": 7
+  },
+  {
+   "name": "Asheville Mountain Kitchen",
+   "area": "Haw Creek, East Asheville",
+   "kind": "Hands-on cooking class",
+   "thrill": "Cook a full meal together in a home kitchen with mountain views, then sit down and eat what you made.",
+   "signals": [
+    {
+     "what": "On Explore Asheville's rainy day list, updated Dec 14, 2026",
+     "url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc"
+    },
+    {
+     "what": "In Explore Asheville's hands-on experiences guide, updated Nov 13, 2026",
+     "url": "https://www.exploreasheville.com/article/hands-experiences-asheville-pottery-glassblowing-cooking-classes-more"
+    }
+   ],
+   "open_now": "Named in Nov and Dec 2026 tourism guides; booking page live",
+   "open_url": "https://ashevillemountainkitchen.com/",
+   "site": "https://ashevillemountainkitchen.com/",
+   "groups": "Private group classes and team cook-offs, built to order; maximum size not found.",
+   "risk": "Its December 2026 calendar looked empty, so plan on a private booking. Both signals come from the tourism office.",
+   "extra": "Close to the house. Good for a team weekend.",
+   "excitement": 7
+  },
+  {
+   "name": "Asheville Museum of Science (AMOS)",
+   "area": "Downtown Asheville",
+   "kind": "Hands-on kids' science museum",
+   "thrill": "Dig for fossils, stare up at a Teratophoneus dinosaur skeleton, climb the indoor jungle gym. Small, and just right for ages 3 to 12.",
+   "signals": [
+    {
+     "what": "Best of Asheville 2026 Silver: Museum",
+     "url": "https://bestofavl.com/listings/things-to-do/?cat=428&listings_campaign=7nbHg8"
+    },
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Kids Museum 2nd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    }
+   ],
+   "open_now": "Site banner on Dec 27, 2026: open today 1 to 5 pm",
+   "open_url": "https://ashevillescience.org/",
+   "site": "https://ashevillescience.org/",
+   "groups": "Buy tickets online; easy for several families together.",
+   "risk": "Small: an hour or two. Expansion is funded but the opening date is not given. Teens will be bored.",
+   "extra": "Pair with Pinball Museum so older kids have their turn.",
+   "excitement": 6
+  },
+  {
+   "name": "Mountain Play Lodge",
+   "area": "Arden, South Asheville",
+   "kind": "Big indoor playground",
+   "thrill": "A giant jungle gym with six slides and a mini Asheville to run around in. Kids 12 and under come home exhausted.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Place for Indoor Fun 1st",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "On Explore Asheville's rainy day list, updated Dec 14, 2026",
+     "url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc"
+    }
+   ],
+   "open_now": "Site lists break hours Dec 28, 2026 through Jan 3, 2027",
+   "open_url": "https://mountainplaylodge.com/",
+   "site": "https://mountainplaylodge.com/",
+   "groups": "Open play for walk-ins; party rooms and packages can be booked.",
+   "risk": "Only for families with small children. Regular hours are short: Wednesday to Sunday.",
+   "extra": "Best single pick when the group has several under-8s.",
+   "excitement": 6
+  },
+  {
+   "name": "Sierra Nevada Brewing, Mills River",
+   "area": "Mills River (about 35 minutes, my estimate)",
+   "kind": "Brewery tour and taproom",
+   "thrill": "The show-stopper brewery: copper kettles, a tasting tour with up to nine pours, and a huge taproom kitchen for a long wet afternoon.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Taproom and atmosphere 2nd, Family-Friendly Brewery 3rd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "On Explore Asheville's rainy day list, updated Dec 14, 2026",
+     "url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc"
+    }
+   ],
+   "open_now": "In tourism list updated Dec 14, 2026",
+   "open_url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc",
+   "site": "https://sierranevada.com/visit/mills-river/tours/",
+   "groups": "Reserve tour spots early; a private tour form exists for groups.",
+   "risk": "Its site refused my visit, so current tour names and prices are unconfirmed. May already be on the breweries list.",
+   "extra": "Guided tours are mostly 12+, tastings 21+. Self-guided areas need no booking.",
+   "excitement": 7
+  }
+ ]
+}

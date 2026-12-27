@@ -1,0 +1,455 @@
+{
+ "list": "coffee-breakfast",
+ "candidates": [
+  {
+   "name": "ButterPunk",
+   "area": "River Arts District, Asheville",
+   "kind": "Punk-pink biscuit bakery",
+   "thrill": "The OG: souffle egg and cheddar on a crisp, buttery biscuit, or go fried chicken or kimchi. Leopard print, florals, giant cinnamon rolls and a line that moves fast.",
+   "signals": [
+    {
+     "what": "Explore Asheville best breakfast list, updated Aug 2026",
+     "url": "https://www.exploreasheville.com/article/best-breakfast-brunch-spots-asheville"
+    },
+    {
+     "what": "4.8 from 218 ratings on Wanderlog",
+     "url": "https://wanderlog.com/place/details/14510431/butterpunk"
+    },
+    {
+     "what": "Explore Asheville where to eat brunch, updated Nov 11, 2026",
+     "url": "https://www.exploreasheville.com/article/where-eat-brunch-asheville"
+    }
+   ],
+   "open_now": "Own site: Wed to Mon 8am to 2pm, menu file dated Oct 1, 2026; brunch article Nov 11, 2026",
+   "open_url": "https://www.butterpunkavl.com/menu",
+   "site": "https://www.butterpunkavl.com",
+   "groups": "Counter service. Order online ahead and carry a big box back to the house.",
+   "risk": "A few reviewers found the biscuits hard once reheated, so eat them fresh. Closed Tuesdays.",
+   "extra": "Biscuits. From two pastry chefs who worked with Roy Choi in Los Angeles.",
+   "excitement": 10
+  },
+  {
+   "name": "Sunny Point Cafe",
+   "area": "West Asheville",
+   "kind": "Garden brunch institution",
+   "thrill": "Huevos rancheros with black bean cakes, chorizo and green salsa, eaten beside the garden that feeds the kitchen. Sip a mimosa while you wait your turn.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide 2026 Recommended",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Breakfast 1st and Brunch 1st",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "The Infatuation best restaurants in Asheville, May 2026",
+     "url": "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    }
+   ],
+   "open_now": "In the MICHELIN selection of Oct 2026 and the brunch article updated Nov 11, 2026",
+   "open_url": "https://www.exploreasheville.com/article/where-eat-brunch-asheville",
+   "site": "https://sunnypointcafe.com",
+   "groups": "Walk-in, long waits. Split into tables of 4 to 6 on a weekday at opening.",
+   "risk": "Reviewers report weekend waits near two hours. No proof found that it books big groups. Own site refuses automated visits.",
+   "extra": "Brunch institution. Its Rabbit Hole bakery annex next door is the way around the line (hours conflict, check).",
+   "excitement": 10
+  },
+  {
+   "name": "Hole Doughnuts",
+   "area": "West Asheville",
+   "kind": "Made-to-order doughnut shop",
+   "thrill": "Watch your doughnut hand-pulled, fried and glazed to order. It arrives hot, crooked, crunchy outside and airy inside. Only four flavors a day.",
+   "signals": [
+    {
+     "what": "The Infatuation, May 2026: the city's best donuts for more than a decade",
+     "url": "https://www.theinfatuation.com/contributor/laura-hackett"
+    },
+    {
+     "what": "Bon Appetit and National Geographic praise quoted on its site",
+     "url": "https://www.hole-doughnuts.com"
+    },
+    {
+     "what": "Explore Asheville bread and bakery feature, updated Dec 7, 2026",
+     "url": "https://www.exploreasheville.com/article/ashevilles-rising-bread-scene-where-tradition-meets-innovation"
+    }
+   ],
+   "open_now": "Featured in Explore Asheville bakery article updated Dec 7, 2026",
+   "open_url": "https://www.exploreasheville.com/article/ashevilles-rising-bread-scene-where-tradition-meets-innovation",
+   "site": "https://www.hole-doughnuts.com",
+   "groups": "Small shop. Order a couple of dozen online and pick up.",
+   "risk": "The site says it sometimes sells out before the 1pm close. Its posted closed days (Mon, Tue) are old, so confirm.",
+   "extra": "Doughnuts, not a full breakfast.",
+   "excitement": 9
+  },
+  {
+   "name": "OWL Bakery (Old World Levain)",
+   "area": "West Asheville and Charlotte Street",
+   "kind": "European bakery with a line",
+   "thrill": "Croissants, cardamom buns and seasonal pastries built on Appalachian fruit and grain, plus crackling sourdough to take home for the big kitchen.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Bakery (Bread) 1st, Sweets 2nd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "The Infatuation review, May 2026",
+     "url": "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "what": "Explore Asheville bakery feature, updated Dec 7, 2026",
+     "url": "https://www.exploreasheville.com/article/ashevilles-rising-bread-scene-where-tradition-meets-innovation"
+    }
+   ],
+   "open_now": "Own site posts Dec 25-26 and Jan 1 holiday closings, otherwise Tue to Sun 8am to 2pm",
+   "open_url": "https://owlbakery.com",
+   "site": "https://owlbakery.com",
+   "groups": "Special orders for pastries, bread and cakes. Little seating for 8 or more.",
+   "risk": "James Beard semifinalist nod for Outstanding Baker was 2022, not recent.",
+   "extra": "Best bakery pick. Two shops, closed Mondays.",
+   "excitement": 9
+  },
+  {
+   "name": "Biscuit Head",
+   "area": "West Asheville, Biltmore Ave, South Asheville",
+   "kind": "Cat-head biscuits and jam bar",
+   "thrill": "The Filthy Animal: fried chicken, pimento cheese, bacon and eggs under gravy on a biscuit as big as a cat's head. Then raid the house jam bar.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Breakfast 3rd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "The Infatuation, Jan 2026: among the fluffiest biscuits they have had",
+     "url": "https://www.theinfatuation.com/contributor/laura-hackett"
+    },
+    {
+     "what": "About 2,400 Yelp reviews at the Biltmore Ave shop alone",
+     "url": "https://www.yelp.com/biz/biscuit-head-asheville-2"
+    }
+   ],
+   "open_now": "In brunch article updated Nov 11, 2026; Yelp page updated Dec 2026",
+   "open_url": "https://www.exploreasheville.com/article/where-eat-brunch-asheville",
+   "site": "https://biscuitheads.com",
+   "groups": "Big casual rooms. Catering by email, plus a Fried Chicken Brunch Box with six biscuits.",
+   "risk": "The website is partly out of date. Long weekend lines.",
+   "extra": "Best biscuit pick for kids and big groups. Gravies include espresso red-eye and sweet potato coconut.",
+   "excitement": 9
+  },
+  {
+   "name": "Short Sleeves Coffee",
+   "area": "Beacon Village, Swannanoa",
+   "kind": "Roastery in 1920s gas station",
+   "thrill": "The hometown gem. Coffee roasted behind the barn door, surprising coffee and tea mocktails, monkey bread, and a patio with cornhole and chalk for the kids.",
+   "signals": [
+    {
+     "what": "5.0 stars from 541 Google reviews, per Crema",
+     "url": "https://cremaapp.com/shop/d7e10040-968f-42c8-a9b7-f5c1a694caed"
+    },
+    {
+     "what": "Explore Asheville best coffee shops, updated Nov 3, 2026",
+     "url": "https://www.exploreasheville.com/blog/post/fan-faves-ashevilles-best-coffee-shops/"
+    },
+    {
+     "what": "Valley Echo feature, Feb 6, 2026",
+     "url": "https://www.thevalleyecho.com/all-news/short-sleeves-coffee-honors-swannanoas-past-with-new-brew-and-exhibit"
+    }
+   ],
+   "open_now": "Own site banner: open Dec 26; 2026 holiday blend on sale",
+   "open_url": "https://shortsleevescoffee.com/pages/visit-our-cafe",
+   "site": "https://shortsleevescoffee.com",
+   "groups": "Easy drop-in for a crowd: front room, back room and patio.",
+   "risk": "Bagels and pastries, not a hot breakfast. Closed Sundays (Crema also says Mondays, the shop's own site says Mon to Sat).",
+   "extra": "The Swannanoa pick, and it earns it. Opened May 2025, after Helene.",
+   "excitement": 8
+  },
+  {
+   "name": "Mother",
+   "area": "South Slope, Asheville",
+   "kind": "Sourdough bakery and wine bar",
+   "thrill": "Focaccia The Infatuation calls incredible, a proper jambon-beurre and natural wine in an old garage with the big door rolled up.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide 2026 Bib Gourmand",
+     "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
+    },
+    {
+     "what": "The Infatuation best restaurants, May 2026",
+     "url": "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Bakery (Bread) 3rd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    }
+   ],
+   "open_now": "MICHELIN list Oct 22, 2026; bakery article updated Dec 7, 2026",
+   "open_url": "https://www.exploreasheville.com/article/ashevilles-rising-bread-scene-where-tradition-meets-innovation",
+   "site": "https://www.motheravl.com",
+   "groups": "unknown",
+   "risk": "More late brunch and lunch than early breakfast. Morning hours not confirmed.",
+   "extra": "The only bakery among Asheville's three 2026 Bib Gourmands.",
+   "excitement": 8
+  },
+  {
+   "name": "Open Oven Brunch & Bakery",
+   "area": "Church Street, Black Mountain",
+   "kind": "Scratch bakery brunch",
+   "thrill": "Eggs Benedict on house-made sourdough English muffins, chicken and waffles, shrimp and grits in Creole sauce, and a pastry case you will not walk past.",
+   "signals": [
+    {
+     "what": "Tripadvisor about 4.7 of 5, 2026 page",
+     "url": "https://www.tripadvisor.ca/Restaurant_Review-g48962-d20960674-Reviews-Open_Oven_Brunch_and_Bakery-Black_Mountain_North_Carolina.html"
+    },
+    {
+     "what": "Explore Asheville brunch list, updated Nov 11, 2026",
+     "url": "https://www.exploreasheville.com/article/where-eat-brunch-asheville"
+    }
+   ],
+   "open_now": "In brunch article updated Nov 11, 2026; own site lists 8am to 2pm, closed Tuesdays",
+   "open_url": "https://openovenblkmtn.com/",
+   "site": "https://openovenblkmtn.com/",
+   "groups": "A Sept 2024 reviewer came with 17 and was well looked after. Phone for private brunches.",
+   "risk": "Waits on busy weekends. Some listings give different closed days.",
+   "extra": "Best sit-down breakfast for the whole house, and in Black Mountain.",
+   "excitement": 8
+  },
+  {
+   "name": "Beradu",
+   "area": "Cheshire Village, Black Mountain",
+   "kind": "Weekend brunch, deli and bar",
+   "thrill": "Duck hash with poached eggs, wild mushroom toast, corned beef hash and brunch cocktails, then wagyu pastrami and picnic food from the market.",
+   "signals": [
+    {
+     "what": "Explore Asheville best breakfast list, updated Aug 2026",
+     "url": "https://www.exploreasheville.com/article/best-breakfast-brunch-spots-asheville"
+    },
+    {
+     "what": "4.7 from 297 Google reviews, per Wanderlog",
+     "url": "https://wanderlog.com/place/details/3481960/beradu-specialty-market--restaurant"
+    }
+   ],
+   "open_now": "Own site lists a Dec 25 closing and a Feb 13 dinner event",
+   "open_url": "https://www.beradublkmtn.com/",
+   "site": "https://www.beradublkmtn.com/",
+   "groups": "Phone ahead. Also does catering, charcuterie boards and packed picnic lunches.",
+   "risk": "Brunch days conflict: own site says Sat and Sun 9am to 2pm, Explore Asheville says Wed to Sat. Trust the own site and call.",
+   "extra": "The most ambitious brunch in Black Mountain.",
+   "excitement": 8
+  },
+  {
+   "name": "Tall John's Sunday Brunch",
+   "area": "Montford, Asheville",
+   "kind": "Neighborhood bistro brunch",
+   "thrill": "A Dutch baby with caramelized apples in a dark, clubby bistro, and 25% off bottles of wine because it is Sunday.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide 2026 Recommended",
+     "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
+    },
+    {
+     "what": "The Infatuation best restaurants, May 2026",
+     "url": "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    }
+   ],
+   "open_now": "Own site posts New Year's Eve 2026 hours and Sunday brunch 9am to 2pm",
+   "open_url": "https://www.talljohns.com/menu",
+   "site": "https://www.talljohns.com",
+   "groups": "Small tables on Resy. Full buyout for up to 40.",
+   "risk": "Sundays only.",
+   "extra": "Also the top happy hour pick, so use it on one list only.",
+   "excitement": 8
+  },
+  {
+   "name": "All Day Darling",
+   "area": "Montford, Asheville",
+   "kind": "All-day market cafe",
+   "thrill": "Fried chicken biscuits, shakshuka and a legendary egg sandwich called The Standard from James Beard nominee Jacob Sessoms, on a sunny Montford patio.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide 2026 Recommended",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Brunch 2nd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    }
+   ],
+   "open_now": "MICHELIN list Oct 22, 2026; own site lists open every day 7am to 8pm",
+   "open_url": "https://www.alldaydarlingavl.com",
+   "site": "https://www.alldaydarlingavl.com",
+   "groups": "Order at the counter, spread over patio and inside. No line on group booking found.",
+   "risk": "",
+   "extra": "Open early and every day, which few others on this list are.",
+   "excitement": 8
+  },
+  {
+   "name": "Liberty House Cafe",
+   "area": "Five Points, Asheville",
+   "kind": "1920s cottage garden cafe",
+   "thrill": "The sourdough blueberry pancake, eaten at a garden table outside a 1920s cottage. The Infatuation calls it the quintessential Asheville meal.",
+   "signals": [
+    {
+     "what": "The Infatuation review and best restaurants list, May 2026",
+     "url": "https://www.theinfatuation.com/contributor/laura-hackett"
+    },
+    {
+     "what": "Explore Asheville brunch list, updated Nov 11, 2026",
+     "url": "https://www.exploreasheville.com/article/where-eat-brunch-asheville"
+    }
+   ],
+   "open_now": "In brunch article updated Nov 11, 2026 and coffee article Nov 3, 2026",
+   "open_url": "https://www.exploreasheville.com/article/where-eat-brunch-asheville",
+   "site": "https://libertyhousecafe.com",
+   "groups": "unknown",
+   "risk": "Seating is mostly outdoors, so weaker in winter or rain. Own site not opened.",
+   "extra": "Best on a warm morning.",
+   "excitement": 7
+  },
+  {
+   "name": "Flour",
+   "area": "Wall Street, downtown Asheville",
+   "kind": "Biscuit cafe, new home",
+   "thrill": "Started as a food hall counter, outgrew it, and moved into a sunny, plant-filled room in July 2026. Biscuit sandwiches, shakshuka, pancakes and a real pastry case.",
+   "signals": [
+    {
+     "what": "Mountain Xpress on the July 31, 2026 move and new menu",
+     "url": "https://mountainx.com/files/issues/08.12.26_mx_opt.pdf"
+    },
+    {
+     "what": "Explore Asheville best breakfast list, updated Aug 2026",
+     "url": "https://www.exploreasheville.com/article/best-breakfast-brunch-spots-asheville"
+    },
+    {
+     "what": "Explore Asheville bakery feature, updated Dec 7, 2026",
+     "url": "https://www.exploreasheville.com/article/ashevilles-rising-bread-scene-where-tradition-meets-innovation"
+    }
+   ],
+   "open_now": "In bakery article updated Dec 7, 2026",
+   "open_url": "https://www.exploreasheville.com/article/ashevilles-rising-bread-scene-where-tradition-meets-innovation",
+   "site": "https://www.flouravl.com",
+   "groups": "unknown",
+   "risk": "Days conflict: own site says Wed to Sun, Explore Asheville says Thu to Mon.",
+   "extra": "Best breakfast right in the middle of downtown.",
+   "excitement": 7
+  },
+  {
+   "name": "Curate Spanish Brunch",
+   "area": "Downtown Asheville",
+   "kind": "Spanish tapas brunch",
+   "thrill": "Fried eggs over potato chips, brulee brioche torrijas and hand-carved jamon at Katie Button's famous bar, when tables are easier than at dinner.",
+   "signals": [
+    {
+     "what": "MICHELIN Guide 2026 Recommended",
+     "url": "https://www.foxcarolina.com/2026/10/22/list-2026-michelin-guide-american-south-restaurants-revealed/"
+    },
+    {
+     "what": "The Infatuation best restaurants, May 2026",
+     "url": "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    },
+    {
+     "what": "4.7 from about 3,600 OpenTable reviews",
+     "url": "https://www.opentable.com/r/curatebardetapas"
+    }
+   ],
+   "open_now": "Independent restaurant association lists its Dec 24, 2026 to Jan 1 hours",
+   "open_url": "https://airasheville.org/2026-holiday-hours-at-air-member-restaurants/",
+   "site": "https://curatetapasbar.com",
+   "groups": "Takes reservations. Ask about large parties.",
+   "risk": "Brunch days not confirmed. Likely to appear on the dining lists already.",
+   "extra": "Late brunch, served until 4pm.",
+   "excitement": 8
+  },
+  {
+   "name": "Dripolator Coffeehouse",
+   "area": "West State Street, Black Mountain",
+   "kind": "Beloved mountain-town coffeehouse",
+   "thrill": "The porch-and-regulars heart of Black Mountain and the readers' choice for best coffee in the whole region. The right start to a Cherry Street morning.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Best Coffee 1st",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "AVLtoday's Best 2025: coffee shop winner (Candler shop)",
+     "url": "https://avltoday.6amcity.com/small-business/winners-announced-avltodays-best-2025"
+    }
+   ],
+   "open_now": "In Explore Asheville coffee article updated Nov 3, 2026",
+   "open_url": "https://www.exploreasheville.com/blog/post/fan-faves-ashevilles-best-coffee-shops/",
+   "site": "https://www.dripolator.com",
+   "groups": "Walk in and scatter over indoor and outdoor tables.",
+   "risk": "Own site is script-only, so no current hours read.",
+   "extra": "Best coffee in Black Mountain.",
+   "excitement": 7
+  },
+  {
+   "name": "Dynamite Roasting Co.",
+   "area": "US 70, between Swannanoa and Black Mountain",
+   "kind": "Organic roastery coffee bar",
+   "thrill": "Smell the roaster from the parking lot. The region's top-voted roaster pours its own beans every day until 6pm, minutes from Swannanoa.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Coffee Roaster 1st",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "Own site, open 7am to 6pm daily",
+     "url": "https://dynamiteroasting.com"
+    }
+   ],
+   "open_now": "Holiday hours listed for Dec 24, 2026 to Jan 1",
+   "open_url": "https://airasheville.org/2026-holiday-hours-at-air-member-restaurants/",
+   "site": "https://dynamiteroasting.com",
+   "groups": "Easy drop-in. Buy beans for the house.",
+   "risk": "Coffee first, light on food.",
+   "extra": "Good alternative on Sundays, when Short Sleeves is closed.",
+   "excitement": 6
+  },
+  {
+   "name": "Blue Ridge at the Omni Grove Park Inn",
+   "area": "North Asheville",
+   "kind": "Grand hotel buffet brunch",
+   "thrill": "The big-group splurge: the Sunday brunch buffet inside the 1913 stone lodge, then coffee by the giant fireplaces with a mountain view.",
+   "signals": [
+    {
+     "what": "Explore Asheville brunch list, updated Nov 11, 2026",
+     "url": "https://www.exploreasheville.com/article/where-eat-brunch-asheville"
+    },
+    {
+     "what": "Hotel's Sunset Terrace, Best of WNC 2025-26 Restaurant With a View 3rd",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    }
+   ],
+   "open_now": "Brunch article updated Nov 11, 2026 gives days and prices",
+   "open_url": "https://www.exploreasheville.com/article/where-eat-brunch-asheville",
+   "site": "https://www.omnihotels.com/hotels/asheville-grove-park/dining",
+   "groups": "Reservations recommended. A buffet suits 19 people of every age.",
+   "risk": "$58 adults and $25 kids as of Nov 2026. Paid parking likely, check. Hotel site refuses automated visits.",
+   "extra": "Sunday brunch noon to 2:30pm, daily breakfast buffet 7 to 10:30am.",
+   "excitement": 7
+  },
+  {
+   "name": "Taco Billy",
+   "area": "Cherry Street, Black Mountain and West Asheville",
+   "kind": "Breakfast tacos and margaritas",
+   "thrill": "Breakfast tacos and migas named after famous Billys, one stroll from the Black Mountain shops. Frozen margaritas once it is noon.",
+   "signals": [
+    {
+     "what": "Mountain Xpress Best of WNC 2025-26: Taco 1st",
+     "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "what": "The Infatuation best restaurants, May 2026",
+     "url": "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
+    }
+   ],
+   "open_now": "Own site posts Nov 2026 to Jan 2027 holiday hours",
+   "open_url": "https://www.tacobilly.com",
+   "site": "https://www.tacobilly.com",
+   "groups": "Online group order feature. Pick up a stack for the house.",
+   "risk": "Limited seating at the West Asheville shop.",
+   "extra": "The fun wildcard for a list full of biscuits.",
+   "excitement": 7
+  }
+ ]
+}

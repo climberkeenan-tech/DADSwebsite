@@ -1,0 +1,276 @@
+{
+  "_what": "Which ten places go on which Top 10 list, in rank order, and which wait on the bench. 'research' names the file in content/guides/research/ and 'pick' the start of the name used there. Written 2026-12-27 from 265 researched candidates.",
+  "casual-family-dining": {
+    "title": "Casual and family dining",
+    "research": "casual-family-dining",
+    "angle": "Loud, generous, no dress code. Food worth a drive, places where kids are welcome and a big group can actually eat. Two barbecue places at most.",
+    "places": [
+      {"pick": "Chai Pani", "note": "Settle the current address (32 Banks Ave), the waitlist system, and the private room for big groups."},
+      {"pick": "Good Hot Fish", "note": "Settle current hours and whether you can order ahead."},
+      {"pick": "Little Chango", "note": "MICHELIN Bib Gourmand, never write 'star'. How does a group order ahead?"},
+      {"pick": "Bear's Smokehouse", "note": "The easiest big-group table in town. The weekday food deals belong to the happy hours list, mention them in half a sentence at most."},
+      {"pick": "The Bush Farmhouse", "note": "South African food with farm animals, in Black Mountain, 10 minutes from the house area. Sunday closes early."},
+      {"pick": "Okie Dokies", "note": "The closest one, in Swannanoa. Tell the comeback after the flood with care, sourced facts only."},
+      {"pick": "Baby Bull", "note": "The burger pick. Settle opening days."},
+      {"pick": "All Souls Pizza", "note": "The pizza pick."},
+      {"pick": "Foothills Grange", "note": "Black Mountain, outdoors, room for a crowd. What works in winter?"},
+      {"pick": "Vinnie's", "note": "The easy Italian night with a private room. Settle which location has the room and how many it holds."}
+    ],
+    "alternates": ["Addissae", "Taqueria Xico Chico", "Daymakers", "12 Bones", "Hail Mary", "Huli Sue"]
+  },
+  "fine-dining": {
+    "title": "Fine dining",
+    "research": "fine-dining",
+    "angle": "The one big night out. Say what to wear, how far ahead to book, what it costs in honest words, and how a large party gets a table.",
+    "places": [
+      {"pick": "Montgomery Sky Farm", "note": "Ticketed farm dinners by the 2026 James Beard Best Chef Southeast winner. Say plainly that it is not a nightly restaurant. How does a group reserve the barn?"},
+      {"pick": "Cúrate", "note": "Settle the exact James Beard award. How does a big group book (wine cellar, La Bodega space)?"},
+      {"pick": "Luminosa", "note": "MICHELIN Bib Gourmand. Do NOT link flatironhotel.com/luminosa, it led to an unrelated site. Find a safe official link or use its Resy or OpenTable page."},
+      {"pick": "The Bull and Beggar", "note": "Set menu for 7 or more. Do not print any timed oyster or drink price unless the restaurant's own page shows it."},
+      {"pick": "Bev's Steak", "note": "The close one, a basement steakhouse in Black Mountain. Awards only if someone other than its marketing firm says so."},
+      {"pick": "Ember", "note": "Opened December 2026. Say that it is brand new."},
+      {"pick": "Neng Jr.'s", "note": "17 seats, for 2 to 4 people. Honest: not for the whole house."},
+      {"pick": "Ukiah", "note": "Japanese smokehouse with tasting menus for groups."},
+      {"pick": "The Dining Room at The Inn on Biltmore", "note": "Settle the estate ticket rule and how far ahead outsiders can book."},
+      {"pick": "Golden Hour", "note": "At The Radical hotel. Settle hours and signature dishes from its own menu."}
+    ],
+    "alternates": ["The Market Place", "The Admiral", "Jettie Rae", "Xico Cocina", "Soprana"]
+  },
+  "coffee-breakfast": {
+    "title": "Coffee and breakfast",
+    "research": "coffee-breakfast",
+    "angle": "The first good decision of the day: biscuits, doughnuts from the fryer, serious coffee. Say when the line starts and what sells out.",
+    "places": [
+      {"pick": "ButterPunk", "note": ""},
+      {"pick": "Sunny Point", "note": "Its own site refuses automated visits. Settle the wait and the waitlist system from other sources."},
+      {"pick": "Short Sleeves", "note": "The closest one, in Beacon Village, Swannanoa. Also mention what else is in Beacon Village if sourced."},
+      {"pick": "Biscuit Head", "note": "Settle which locations are open today and which is closest to Swannanoa."},
+      {"pick": "Hole Doughnuts", "note": "Settle opening days and preorder."},
+      {"pick": "OWL Bakery", "note": ""},
+      {"pick": "Open Oven", "note": "Black Mountain."},
+      {"pick": "Mother", "note": "MICHELIN Bib Gourmand. Settle when it opens and what is served in the morning. If it is a lunch place only, drop it and move up an alternate."},
+      {"pick": "Beradu", "note": "Black Mountain weekend brunch. Trust its own site on the days."},
+      {"pick": "Dripolator", "note": "Black Mountain coffeehouse. Settle hours."}
+    ],
+    "alternates": ["All Day Darling", "Dynamite", "Blue Ridge at the Omni", "Taco Billy", "Tall John's Sunday"]
+  },
+  "arts-culture": {
+    "title": "Arts and culture",
+    "research": "arts-culture",
+    "angle": "Things made by hand and music played by ear. Hot glass, jam sessions, the school that changed modern art. Not a museum crawl.",
+    "places": [
+      {"pick": "River Arts District", "note": "Name the buildings that are open now and where to park. Be honest that parts are still rebuilding."},
+      {"pick": "North Carolina Glass Center", "note": "Making your own piece. Two studios, Asheville and Black Mountain: settle which one runs what, prices, minimum age."},
+      {"pick": "Jack of the Wood", "note": "The jam sessions: days and times from its own calendar."},
+      {"pick": "White Horse", "note": "Black Mountain listening room."},
+      {"pick": "The Orange Peel", "note": "Include its riverside outdoor venue Hellbender and its season."},
+      {"pick": "Black Mountain College at Lake Eden", "note": "Write ONE entry for Black Mountain College: the museum in downtown Asheville (always the main address) plus the ticketed Lake Eden campus tours on set dates in 2027. Name the entry 'Black Mountain College Museum + Arts Center'. Say the campus is private and cannot be visited without a tour ticket."},
+      {"pick": "Asheville Art Museum", "note": ""},
+      {"pick": "Museum of the Cherokee People", "note": "Settle what is open in January 2027. It is a long drive, so say why it is worth it."},
+      {"pick": "Folk Art Center", "note": "On the Parkway at milepost 382, close to the house. Settle winter hours and access when the Parkway is closed."},
+      {"pick": "Moogseum", "note": ""}
+    ],
+    "alternates": ["The Grey Eagle", "Basilica", "Grovewood", "Penland"]
+  },
+  "family-fun": {
+    "title": "Family fun",
+    "research": "family-fun",
+    "angle": "Days the kids talk about on the way home. Mix summer and winter, wet and dry, wild and easy. Always give ages, heights and what it costs.",
+    "places": [
+      {"pick": "Adventure Center of Asheville", "note": "Treetops Adventure Park and KidZip. Ages, weights, winter opening."},
+      {"pick": "Sliding Rock", "note": "Only in the staffed season. Never suggest sliding when it is not staffed. Settle the season, fee, rules for children, parking."},
+      {"pick": "WNC Nature Center", "note": "Close to the house. Red pandas, otters, wolves: settle what lives there now."},
+      {"pick": "Elijah Mountain Gem Mine", "note": "Buckets are filled for customers, so never call it a natural mine."},
+      {"pick": "Black Bear Snow Tubing", "note": "Winter pick. Settle this winter's dates and prices."},
+      {"pick": "Wilderness Run Alpine Coaster", "note": "Settle heights, ages, prices, opening days."},
+      {"pick": "Zen Tubing", "note": "Summer pick. Arden location only."},
+      {"pick": "Great Smoky Mountains Railroad", "note": "Settle which trips run in 2027, prices and how long the drive is."},
+      {"pick": "Asheville Tourists", "note": "Baseball at HomeTrust Park, the rebuilt McCormick Field. Settle the 2027 season dates and group options."},
+      {"pick": "Lake Lure Beach", "note": "Settle what reopened after Helene and the 2027 season."}
+    ],
+    "alternates": ["Navitat", "LaZoom Lil Boogers", "Tweetsie", "Linville Caverns"]
+  },
+  "breweries-wineries": {
+    "title": "Breweries and wineries",
+    "research": "breweries-wineries",
+    "angle": "Beer campuses and mountaintop vineyards. Say who drives, what to taste first, where kids can run, and what a group of 19 should book. Recommend a hired driver.",
+    "places": [
+      {"pick": "Sierra Nevada", "note": "Its site refuses automated visits. Settle tours, taproom hours and closing dates from search results and other sources."},
+      {"pick": "Burial", "note": "The Forestry Camp location."},
+      {"pick": "Point Lookout", "note": "Best of Asheville 2026 Gold: Winery. Settle the group tasting and the drive."},
+      {"pick": "Highland Brewing", "note": "The closest big brewery, with the new Oscar's Pizza kitchen. Confirm that Oscar's is open. Dogs outdoors only once a kitchen runs: settle the rule."},
+      {"pick": "Marked Tree", "note": "Flat Rock."},
+      {"pick": "Pisgah Brewing", "note": "Black Mountain. Free live music, big outdoor stage. Settle the jam night."},
+      {"pick": "Wicked Weed", "note": "The Funkatorium, sour beer hall on Coxe Avenue."},
+      {"pick": "Stone Ashe", "note": "21 and over. Settle days and group rules."},
+      {"pick": "Riverside Rhapsody", "note": "Woodfin, with Iron and Oak Brisket on site Thursday to Saturday. Confirm both are open."},
+      {"pick": "Biltmore Winery", "note": "Needs an estate ticket. Say that plainly and early."}
+    ],
+    "alternates": ["Burntshirt", "Saint Paul", "New Belgium", "Zillicoah", "Diatribe"]
+  },
+  "rainy-day": {
+    "title": "Rainy day",
+    "research": "rainy-day",
+    "angle": "The forecast is bad and 12 people are staring at you. All indoors, all doable on short notice or with one phone call.",
+    "places": [
+      {"pick": "Asheville Pinball Museum", "note": ""},
+      {"pick": "Blue Ridge Putt-Way", "note": "Opened December 2026, close to the house. Say it is new."},
+      {"pick": "French Broad Chocolate", "note": "The factory tour at 821 Riverside Drive, not the lounge on Pack Square."},
+      {"pick": "Titanic", "note": "The exhibition at Biltmore, December 26, 2026 to January 9, 2028: settle the dates, tickets and prices. The must-do list covers Biltmore House, so stay on the exhibition here."},
+      {"pick": "Linville Caverns", "note": "Winter is weekends only. Groups of 15 at most."},
+      {"pick": "Breakout Games", "note": "Rival teams from one house. Settle room sizes."},
+      {"pick": "Well Played", "note": "162 Coxe Ave."},
+      {"pick": "Cultivate Climbing", "note": "The Foundy Street gym. Do not say the bathhouse is open unless you confirm it."},
+      {"pick": "Asheville Pizza & Brewing", "note": "The movie theater on Merrimon Avenue."},
+      {"pick": "Asheville Mountain Kitchen", "note": "Private cooking class for a group. If a private class cannot be confirmed, move up an alternate."}
+    ],
+    "alternates": ["Asheville Retrocade", "FOX-N-OTTER", "Smoky Mountain Sk8way", "Asheville Museum of Science", "Mountain Play Lodge"]
+  },
+  "shopping": {
+    "title": "Shopping",
+    "research": "shopping",
+    "angle": "Treasure hunting, not errands. What to look for in each place, what it costs, how long to give it, and where the people who hate shopping can sit down.",
+    "places": [
+      {"pick": "Antique Tobacco Barn", "note": "Close to the house. Settle the closing time."},
+      {"pick": "Marquee", "note": "River Arts District. Its site refuses automated visits, settle hours elsewhere."},
+      {"pick": "Downtown Black Mountain", "note": "Write it as a walk: Town Hardware & General Store plus 3 or 4 other named shops that you confirmed are open. Settle public parking."},
+      {"pick": "Battery Park Book Exchange", "note": "Books, champagne and dogs on sofas. Settle hours."},
+      {"pick": "Woolworth Walk", "note": "Art gallery with a soda fountain."},
+      {"pick": "Grove Arcade", "note": "Name the shops that are open now."},
+      {"pick": "Vintage crawl", "note": "Lead with Fleetwood's. Give a walkable route on Haywood Road with confirmed shops."},
+      {"pick": "East Fork", "note": "Do not promise a factory tour."},
+      {"pick": "Mast General Store", "note": "The candy barrels are the draw for kids, if sourced."},
+      {"pick": "Malaprop", "note": "Independent bookstore."}
+    ],
+    "alternates": ["L.O.F.T.", "The Bee Charmer", "WNC Farmers Market", "Qualla"]
+  },
+  "happy-hours": {
+    "title": "Happy hours",
+    "research": "happy-hours",
+    "angle": "North Carolina has no happy hour: a state rule bars cheaper drinks for part of the day. So this list is what people here do instead: food deals at set hours, all-day drink specials, rooftops at the right time and jazz before dinner. Confirm the state of the law (rule 14B NCAC 15B .0223, and the 2025-26 bills H921 and H198) and explain it in the intro and in one question. Never print a drink price that applies only at certain hours. A food price at set hours is fine. Recommend a driver.",
+    "places": [
+      {"pick": "Tall John's", "note": "Half-price medium plates in the first hour, from its own site."},
+      {"pick": "Antidote", "note": "Bar at Chemist Spirits, a gin distillery on Coxe Avenue."},
+      {"pick": "The Montford Rooftop", "note": "Closed January 10 to 18, 2027 for renovation: confirm. Free parking for patrons is a real selling point."},
+      {"pick": "Little Jumbo", "note": "Live jazz nights. In winter it turns into a tiki or holiday pop-up: settle the dates."},
+      {"pick": "Capella on 9", "note": ""},
+      {"pick": "Hell or High Water", "note": "The rooftop closest to the house, in Black Mountain. Settle hours."},
+      {"pick": "Leo's House of Thirst", "note": ""},
+      {"pick": "Wildwood Still", "note": ""},
+      {"pick": "Character Study", "note": "The all-day classic cocktail price is legal because it runs all day. Confirm it."},
+      {"pick": "Bear's Smokehouse", "note": "Weekday afternoon food deals for a crowd. The dining list covers the barbecue itself, so stay on the late afternoon here. If the deal cannot be confirmed on a dated page, move up an alternate."}
+    ],
+    "alternates": ["Soprana", "Pillar", "The Roof at The Radical", "The Pure & Proper", "Hemingway", "The Bull and Beggar"]
+  },
+  "must-do": {
+    "title": "Must do",
+    "research": "must-do",
+    "angle": "If they only come once. The ten things to do before going home, with the right hour to do each one.",
+    "places": [
+      {"pick": "Biltmore House", "note": "Include the Titanic exhibition in one or two sentences (dates). Settle ticket prices as a range and the timed entry."},
+      {"pick": "Blue Ridge Parkway at Craggy", "note": "The drive and the overlooks. The hikes page covers the Craggy Pinnacle trail. Explain the winter closures and give the road status page https://www.nps.gov/blri/planyourvisit/roadclosures.htm"},
+      {"pick": "LaZoom", "note": "The comedy bus. Ages by tour, private bus, prices."},
+      {"pick": "Mount Mitchell", "note": "The highest point east of the Mississippi. The summit you can drive to. Say what is closed until 2027 (restaurant, shop) if confirmed."},
+      {"pick": "Chimney Rock", "note": "Reopened after Helene. Settle the elevator, prices, hours and which trails are open."},
+      {"pick": "River Arts District", "note": "The arts list covers the studios one by one. Here: how to do the district in one afternoon, with a place to eat."},
+      {"pick": "Sunset at the Omni Grove Park Inn", "note": "Settle where non-guests can sit in winter (the Great Hall, its fireplaces and rocking chairs) and in summer (Sunset Terrace), and the parking fee."},
+      {"pick": "Mile High Swinging Bridge", "note": "Grandfather Mountain. Tickets, wind closures, drive time."},
+      {"pick": "Friday drum circle", "note": "Warm months only. Free."},
+      {"pick": "DuPont State", "note": "Triple Falls, High Falls and Hooker Falls. People have died climbing on the falls: say plainly to stay off the rocks. The hikes page covers the trail itself, so write this as the waterfall afternoon."}
+    ],
+    "alternates": ["Thursday bluegrass", "French Broad Chocolate", "The Gorge", "Downtown Black Mountain"]
+  },
+  "girls-weekend": {
+    "title": "Girls weekend",
+    "research": "girls-weekend",
+    "angle": "Bookable things for 6 to 19 women: rooftops with a guide, open-air hot tubs, a private wine van, a show at brunch. Say what each costs a head and how far ahead to book. No health claims for saunas, soaks or salt.",
+    "places": [
+      {"pick": "Asheville Rooftop Bar Tours", "note": ""},
+      {"pick": "Shoji", "note": "Settle price, people per tub, how many tubs."},
+      {"pick": "LaZoom", "note": "The must-do list covers the bus in general. Here: Ghosted, Fender Bender and the private bus."},
+      {"pick": "Drip Sauna", "note": "Settle where it operates in 2027."},
+      {"pick": "Asheville Wine Tours", "note": "A private van with a driver to the vineyards. Settle the price and pickup outside Asheville."},
+      {"pick": "The Sassy Rose", "note": "New tea parlor, opened November 2026."},
+      {"pick": "Asheville Drag Brunch", "note": "Link the calendar. Give the 2027 dates you confirm."},
+      {"pick": "Goat Yoga", "note": "Asheville Wellness Tours. They also bring tarot, sound baths and massage to a rental house: settle this, it matters most here."},
+      {"pick": "Blue Ghost Firefly", "note": "Only in May. Settle the 2027 dates and price."},
+      {"pick": "Ignite Jewelry", "note": "Make a silver ring. Settle the address."}
+    ],
+    "alternates": ["Round Mountain Creamery", "Grove Arcade and Wake", "Asheville Salt Cave", "Burlesque Brunch", "Flourish Flower Farm"]
+  },
+  "guys-weekend": {
+    "title": "Guys weekend",
+    "research": "guys-weekend",
+    "angle": "Things you cannot do at home: big water, off-road machines, a par 6, somebody else's M car. Say the season, the limits, the price and how 8 to 16 guys go together.",
+    "places": [
+      {"pick": "Whitewater rafting", "note": "French Broad Adventures, Marshall. Settle the 2027 season and prices."},
+      {"pick": "Adventure Mountain Off-Road", "note": ""},
+      {"pick": "The Gorge", "note": "Settle weights, ages, winter days, price."},
+      {"pick": "BMW Performance Center", "note": "A road trip into South Carolina. Settle the drive, the programs and the 2026 or 2027 prices."},
+      {"pick": "Guided fly fishing", "note": "Southern Appalachian Anglers. North Carolina licence: settle how it works."},
+      {"pick": "Asheville barbecue crawl", "note": "A plan for one day: Bear's in South Slope, Iron and Oak in Woodfin, 12 Bones in Arden. Settle which days all three are open and the driving order. Recommend a driver. Use Bear's or 12 Bones for address and parking."},
+      {"pick": "Ride Kanuga", "note": ""},
+      {"pick": "Black Mountain Golf", "note": "The par 6, close to the house. Settle the yardage and this year's course work."},
+      {"pick": "Canyoneering", "note": "Settle the season."},
+      {"pick": "Private brewery bus", "note": "Settle that Asheville Brewery Tours still runs and whether it picks up in Swannanoa."}
+    ],
+    "alternates": ["Asheville Tourists baseball", "Upper Pigeon", "Night skiing", "Axeville", "Navitat"]
+  },
+  "hikes-easy": {
+    "title": "Easy hikes",
+    "research": "hikes-easy",
+    "level": "easy",
+    "angle": "Big reward for little work: under 2.5 miles for most, fine for kids and grandparents.",
+    "places": [
+      {"pick": "Craggy Pinnacle", "note": "Use the upper lot at Craggy Dome, not the visitor center. Winter road closures."},
+      {"pick": "Max Patch", "note": "Settle the current rules (day use, group size) and the parking on Max Patch Road."},
+      {"pick": "Moore Cove", "note": "You can walk behind the falls: say to stay on the path."},
+      {"pick": "Linville Falls", "note": "Settle what is open since Helene, the lot and the facilities."},
+      {"pick": "Graveyard Fields", "note": ""},
+      {"pick": "Balsam Nature Trail", "note": "The easy way to the highest point east of the Mississippi."},
+      {"pick": "Toms Creek Falls", "note": "Near Marion, open when the Parkway is closed."},
+      {"pick": "Hooker Falls", "note": "DuPont State Forest. Stay off the rocks at the lip."},
+      {"pick": "Looking Glass Falls", "note": "Roadside. Good in winter."},
+      {"pick": "Skinny Dip Falls", "note": "Settle whether it is open and what Helene and the 2021 storm changed. If you cannot, move up an alternate."}
+    ],
+    "alternates": ["Bridal Veil Falls", "Toms Spring Falls", "Lower Falls", "Mile High Swinging Bridge"]
+  },
+  "hikes-medium": {
+    "title": "Medium hikes",
+    "research": "hikes-moderate",
+    "level": "medium",
+    "angle": "Half a day, real climbing, summits and waterfalls you earn. AllTrails calls these Moderate.",
+    "places": [
+      {"pick": "Looking Glass Rock", "note": "The big slab. Say where the cliff edge is and that it is wet and slick."},
+      {"pick": "Black Balsam", "note": "The bald summits on the Art Loeb Trail. Parkway closes in winter."},
+      {"pick": "Catawba Falls", "note": "30 minutes from Swannanoa. Settle what is closed (upper platform, Wildflower Trail) and opening hours of the gate."},
+      {"pick": "Lookout Trail", "note": "The closest one, in Montreat. Settle parking, the suggested donation and the rule for larger groups."},
+      {"pick": "Grassy Ridge", "note": "Carvers Gap, Roan Highlands."},
+      {"pick": "Hawksbill", "note": "Linville Gorge. Gravel road, group limit."},
+      {"pick": "Triple Falls", "note": "DuPont. Say plainly to stay off the rocks."},
+      {"pick": "Rainbow Falls", "note": "Gorges State Park."},
+      {"pick": "Bearwallow", "note": "Settle the road that is open to reach it."},
+      {"pick": "Crabtree Falls", "note": "Reopened November 2026: confirm."}
+    ],
+    "alternates": ["John Rock", "Mount Pisgah", "Sam Knob", "Rattlesnake Lodge", "Lovers", "Exclamation Point"]
+  },
+  "hikes-hard": {
+    "title": "Hard hikes",
+    "research": "hikes-hard",
+    "level": "hard",
+    "angle": "For the ones who brought boots. Ladders, 3,000 foot climbs, the rim of Linville Gorge. Say what can go wrong and who should not go.",
+    "places": [
+      {"pick": "Mount Mitchell Trail", "note": "From the bottom to the highest point east of the Mississippi. South Toe River Road closes in winter: settle."},
+      {"pick": "Grandfather Trail", "note": "Ladders and cables to Calloway Peak. The free way up is the Profile Trail: put it in the tip."},
+      {"pick": "Mount Craig", "note": "From the Mount Mitchell summit lot along the crest to Big Tom."},
+      {"pick": "Shortoff", "note": "Linville Gorge from Wolf Pit. Settle parking and towing."},
+      {"pick": "Graybeard", "note": "The closest hard one, in Montreat. Settle that it is open and the rule for larger groups."},
+      {"pick": "Cold Mountain", "note": "The mountain of the novel. Group limit."},
+      {"pick": "The Pinnacle", "note": "Pinnacle Park, Sylva."},
+      {"pick": "Table Rock and The Chimneys", "note": "From Spence Ridge. Settle the road access."},
+      {"pick": "Babel Tower", "note": "Down into Linville Gorge and back up."},
+      {"pick": "Lane Pinnacle", "note": "Mountains-to-Sea Trail from Craven Gap. Long, close to Asheville. Settle parking when the Parkway is closed."}
+    ],
+    "alternates": ["Calloway Peak via Profile", "Black Balsam", "Table Rock Mountain via"]
+  }
+}

@@ -1,0 +1,427 @@
+{
+ "list": "family-fun",
+ "candidates": [
+  {
+   "name": "Adventure Center of Asheville: Treetops Park and KidZip",
+   "area": "West of downtown Asheville",
+   "kind": "Treetop courses and kids' ziplines",
+   "thrill": "Kids 4 to 10 fly down nine ziplines built just for them, while teens and parents take on seven treetop trails up to 50 feet high.",
+   "signals": [
+    {
+     "what": "In Explore Asheville's winter family guide, updated Nov 20, 2026",
+     "url": "https://www.exploreasheville.com/article/family-friendly-activities-enjoy-winter-asheville"
+    },
+    {
+     "what": "Explore Asheville zipline guide: a level for everyone, open all year",
+     "url": "https://www.exploreasheville.com/article/where-to-go-ziplining-asheville-and-blue-ridge-mountains"
+    }
+   ],
+   "open_now": "Open winter weekends per guide updated Nov 20, 2026.",
+   "open_url": "https://www.exploreasheville.com/article/family-friendly-activities-enjoy-winter-asheville",
+   "site": "https://ashevilletreetopsadventurepark.com/",
+   "groups": "Yes. Books group adventures and birthday parties, with a heated tent for private parties.",
+   "risk": "Both signals come from the tourism office. Its own site would not load for me, so confirm winter hours by phone.",
+   "extra": "Season: all year, weekends in winter, daily in summer. Ages: KidZip 4 to 10, Treetops 4+, big ziplines 8+.",
+   "excitement": 10
+  },
+  {
+   "name": "Sliding Rock",
+   "area": "Pisgah National Forest, near Brevard",
+   "kind": "Natural 60-foot water slide",
+   "thrill": "Slide down a smooth 60-foot rock in a mountain stream and splash into a cold pool, then run back up and do it again.",
+   "signals": [
+    {
+     "what": "Explore Asheville guide, updated Feb 2026",
+     "url": "https://www.exploreasheville.com/article/sliding-rock-natural-waterslide-near-asheville-nc"
+    },
+    {
+     "what": "National Park Service places page",
+     "url": "https://www.nps.gov/places/sliding-rock.htm"
+    }
+   ],
+   "open_now": "Sliding is closed for winter. Staffed Memorial Day to Labor Day.",
+   "open_url": "https://www.exploreasheville.com/article/sliding-rock-natural-waterslide-near-asheville-nc",
+   "site": "https://www.visitnc.com/listing/sliding-rock",
+   "groups": "Any number, pay per person. Arrive early, the lot fills on summer days.",
+   "risk": "No sliding outside the staffed season. 2027 dates and fee not confirmed. No reader award found. About an hour away, not measured.",
+   "extra": "Season: late May to early September, lifeguards about 9 am to 6 pm, $5 per person in 2026. No pets in season.",
+   "excitement": 10
+  },
+  {
+   "name": "WNC Nature Center",
+   "area": "East Asheville",
+   "kind": "Mountain wildlife park",
+   "thrill": "See red pandas, river otters, black bears, red wolves and cougars on one paved loop, only about 10 minutes from downtown.",
+   "signals": [
+    {
+     "what": "Earned its sixth AZA accreditation, October 2026",
+     "url": "https://www.asheville.com/news/2026/10/wnc-nature-center-earns-sixth-aza-accreditation/"
+    },
+    {
+     "what": "New entrance, farmyard and barn project opened April 2026",
+     "url": "https://www.asheville.com/news/2026/04/wnc-nature-center-celebrates-the-official-opening-of-the-gateway-to-the-southern-appalachians/"
+    },
+    {
+     "what": "Mountain Xpress readers: multiyear Best Daytrip for Kids (2020 guide)",
+     "url": "https://issuu.com/mountainx/docs/fieldguide_2020_opt/s/10386886"
+    }
+   ],
+   "open_now": "In the news in December 2026 with a school wildlife program.",
+   "open_url": "https://www.asheville.com/news/2026/12/buncombe-fourth-graders-will-study-wildlife-with-the-wnc-nature-center/",
+   "site": "https://wildwnc.org/",
+   "groups": "Yes, simply buy tickets. Group rates not checked.",
+   "risk": "Its own site refused my visit. The reader vote is old. Animals can be off view.",
+   "extra": "Season: all year, 10 am to 4:30 pm, last entry 3:30 pm. Closed Thanksgiving, Christmas Eve, Christmas and New Year's Day.",
+   "excitement": 9
+  },
+  {
+   "name": "Asheville Pinball Museum",
+   "area": "Downtown Asheville",
+   "kind": "Play-all-day arcade museum",
+   "thrill": "Pay once and play as long as you like on 40 pinball machines and 40 classic arcade games. No quarters, and parents get as hooked as the kids.",
+   "signals": [
+    {
+     "what": "Atlas Obscura listing",
+     "url": "https://atlasobscura.com/places/asheville-pinball-museum"
+    },
+    {
+     "what": "In Explore Asheville's winter family guide, updated Nov 20, 2026",
+     "url": "https://www.exploreasheville.com/article/family-friendly-activities-enjoy-winter-asheville"
+    }
+   ],
+   "open_now": "Site posts a Christmas week schedule through New Year's Day.",
+   "open_url": "https://ashevillepinball.com/",
+   "site": "https://ashevillepinball.com/",
+   "groups": "No reservations. Arrive at opening, or join the text waiting list and eat nearby.",
+   "risk": "Only 70 players at a time and rainy days are packed, so 19 people may wait. The posted holiday schedule shows no year.",
+   "extra": "Season: all year, indoors, closed Tuesdays. $17 per player, people who only watch are free.",
+   "excitement": 9
+  },
+  {
+   "name": "Elijah Mountain Gem Mine and goat barn",
+   "area": "Hendersonville",
+   "kind": "Gem mining and goats",
+   "thrill": "Kids wash buckets of dirt in a flume, keep every ruby and emerald they find, watch one get cut into jewelry, then feed the goats.",
+   "signals": [
+    {
+     "what": "Islands.com, Dec 2024: Tripadvisor users' No. 6 family activity in the U.S.",
+     "url": "https://www.islands.com/1723253/elijah-mountain-gem-mine-goat-farm-america-best-family-friendly-fun-filled-adventure-accroding-trip-advisor"
+    },
+    {
+     "what": "Only In Your State feature on mining here",
+     "url": "https://www.onlyinyourstate.com/north-carolina/elijah-mountain-gem-mine-hendersonville-nc/"
+    }
+   ],
+   "open_now": "Not proven. A guide lists it, but undated.",
+   "open_url": "https://www.romanticasheville.com/gem_mining.htm",
+   "site": "https://elijahmountain.com/",
+   "groups": "Good for groups, several flumes and shareable buckets up to 50 gallons.",
+   "risk": "Its site was down when I tried (error 503), so winter opening needs a phone call. Buckets are filled for customers, so do not call it a natural mine.",
+   "extra": "Season: listed 7 days, 10 am to 5 pm, with indoor and covered flumes. A brewery is on site for the adults.",
+   "excitement": 9
+  },
+  {
+   "name": "Navitat Canopy Adventures",
+   "area": "Barnardsville",
+   "kind": "Big mountain ziplines",
+   "thrill": "Race a friend side by side on ziplines up to 3,600 feet long and 350 feet above the ground, at speeds up to 65 miles an hour.",
+   "signals": [
+    {
+     "what": "PBS North Carolina feature",
+     "url": "https://www.pbs.org/video/navitat-canopy-adventures-8ged6n/"
+    },
+    {
+     "what": "Best of WNC, 8 years in a row, per an undated travel guide",
+     "url": "https://www.romanticasheville.com/navitat_zipline.htm"
+    },
+    {
+     "what": "In Explore Asheville's 2026 family summer guide",
+     "url": "https://www.exploreasheville.com/article/top-2026-family-friendly-summer-activities-asheville"
+    }
+   ],
+   "open_now": "Closed January and February. Limited dates in November and December.",
+   "open_url": "https://navitat.com/llms.txt",
+   "site": "https://navitat.com/",
+   "groups": "8 or 9 per tour, so a big group splits. Discounts for 10 or more.",
+   "risk": "Not possible in January or February. The Best of WNC claim shows no year.",
+   "extra": "Season: about March to December. Ages 5+. Weight: Treetop Express 35 to 225 lb, Mountaintop 60 to 265 lb.",
+   "excitement": 9
+  },
+  {
+   "name": "Black Bear Snow Tubing",
+   "area": "Hendersonville",
+   "kind": "Snow tubing hill",
+   "thrill": "Two full hours of flying down 500-foot snow lanes on a tube, then straight back up for another run.",
+   "signals": [
+    {
+     "what": "Kidding Around Greenville: winter family feature",
+     "url": "https://kiddingaroundgreenville.com/black-bear-snow-tubing-winter"
+    },
+    {
+     "what": "Local coverage of its 500-foot real snow runs",
+     "url": "https://www.aol.com/news/ultimate-guide-best-skiing-snowboarding-120000607.html"
+    }
+   ],
+   "open_now": "2026-27 season began Dec 19. Calendar shows open Dec 28 to 31, noon to 6 pm.",
+   "open_url": "https://blackbearsnowtubing.com/",
+   "site": "https://blackbearsnowtubing.com/",
+   "groups": "Yes. 20 or more in one purchase get $5 off each.",
+   "risk": "Depends on cold weather, so check the calendar that day. No minimum age posted. The second signal is my best match for the runs and was seen in search results only.",
+   "extra": "Season: mid-December to about February. $40 for 2 hours in 2026-27. Open right now.",
+   "excitement": 9
+  },
+  {
+   "name": "Wilderness Run Alpine Coaster",
+   "area": "Banner Elk",
+   "kind": "Mountain coaster you steer",
+   "thrill": "You hold the brake on your own coaster car and drop through the woods on 2,390 feet of track at up to 27 miles an hour, even in winter.",
+   "signals": [
+    {
+     "what": "Best of North Carolina 2025: finalist, Best Family-Friendly Attraction",
+     "url": "https://www.nctripping.com/best-of-north-carolina-2025-winners/"
+    },
+    {
+     "what": "WNC Magazine feature",
+     "url": "https://wncmagazine.com/node/17293"
+    }
+   ],
+   "open_now": "Own site posts current daily hours, closed only Thanksgiving and Christmas. Undated.",
+   "open_url": "https://www.wildernessrunalpinecoaster.com/",
+   "site": "https://www.wildernessrunalpinecoaster.com/",
+   "groups": "Yes, book back-to-back check-in times. Walk-ins are not guaranteed a spot.",
+   "risk": "One coaster database still shows a Helene closure, while the official site sells rides. Height rules not found. Roughly 80 to 90 minutes away, not measured.",
+   "extra": "Season: all year, 10 am to 6 or 7 pm. Pair it with Grandfather Mountain.",
+   "excitement": 9
+  },
+  {
+   "name": "Great Smoky Mountains Railroad",
+   "area": "Bryson City",
+   "kind": "Scenic train ride",
+   "thrill": "Ride open-air cars through the Nantahala Gorge, or take The Polar Express in pajamas with hot cocoa through January 3.",
+   "signals": [
+    {
+     "what": "Voted Best Attraction in the Smokies 2026",
+     "url": "https://www.visitsmokies.org/voted-best-in-the-smokies-2026/"
+    },
+    {
+     "what": "USA TODAY 10Best 2024: 4th best scenic train ride",
+     "url": "https://www.yahoo.com/lifestyle/hiking-trails-concert-series-scenic-204629104.html"
+    }
+   ],
+   "open_now": "Polar Express to Jan 3, 2027. River trips on select dates to March 31, 2027.",
+   "open_url": "https://gsmr.com/tickets/",
+   "site": "https://gsmr.com/",
+   "groups": "Yes. Has a groups page. Book seats together early.",
+   "risk": "Farther than the rest, roughly 90 minutes each way, not measured. January dates are few. The cocoa and pajamas detail is general knowledge of the event.",
+   "extra": "Season: spring to fall is fullest. Tuckasegee trip 4 hours, Nantahala 4.5 hours, Polar Express 75 minutes. A KidZip Train package suits ages 4 to 12.",
+   "excitement": 8
+  },
+  {
+   "name": "Zen Tubing",
+   "area": "Arden, South Asheville",
+   "kind": "Lazy river tubing",
+   "thrill": "Tie your tubes together and float the French Broad for about two hours with the whole crew and a floating cooler.",
+   "signals": [
+    {
+     "what": "Best of WNC winner 2026 and Best of Asheville 2026, per its own site",
+     "url": "https://zentubing.com/"
+    },
+    {
+     "what": "828 News NOW: tubing season report",
+     "url": "https://828newsnow.com/?p=18443"
+    }
+   ],
+   "open_now": "Closed for winter. Season is usually May to September.",
+   "open_url": "https://828newsnow.com/?p=18443",
+   "site": "https://zentubing.com/",
+   "groups": "Excellent for 8 to 19. Has a group reservations page.",
+   "risk": "The award is self-reported. The River Arts District location stayed closed in 2025. Rain can cancel trips.",
+   "extra": "Season: about May to September. Ages about 6+. $30 to $32.50 with tube, life jacket and shuttle in 2026.",
+   "excitement": 9
+  },
+  {
+   "name": "Linville Caverns",
+   "area": "North of Marion",
+   "kind": "Underground cave tour",
+   "thrill": "Walk deep inside a mountain past a stream with native trout. Guides usually switch off the lights so you see true darkness.",
+   "signals": [
+    {
+     "what": "Our State magazine feature",
+     "url": "https://www.ourstate.com/linville-caverns"
+    },
+    {
+     "what": "Kidding Around Greenville family feature",
+     "url": "https://kiddingaroundgreenville.com/?p=75224"
+    }
+   ],
+   "open_now": "Site says weekends only from December 1 to March 1, 9 am to 4:30 pm.",
+   "open_url": "https://linvillecaverns.com/",
+   "site": "https://linvillecaverns.com/",
+   "groups": "15 people maximum per tour, so 19 split in two. Tours leave every 10 minutes.",
+   "risk": "Site is undated, and its contact page gives different days. Tour is short, about 30 minutes as I know it. Lights-off moment is from general knowledge, confirm.",
+   "extra": "Season: all year, weekends only in winter. $15 adults, $13 ages 4 to 12, under 4 free.",
+   "excitement": 8
+  },
+  {
+   "name": "Blue Ridge Putt-Way",
+   "area": "East Asheville",
+   "kind": "Indoor glow mini golf",
+   "thrill": "Nine indoor holes copy the Parkway: climb Mount Mitchell's tower to putt, then step into a dark tunnel with a glowing moon and a giant moth.",
+   "signals": [
+    {
+     "what": "828 News NOW feature, Nov 20, 2026",
+     "url": "https://828newsnow.com/news/228822-blue-ridge-putt-way-9-holes-of-an-immersive-blue-ridge-parkway-experience/"
+    },
+    {
+     "what": "On Explore Asheville's 2027 Bucket List, updated Dec 21, 2026",
+     "url": "https://www.exploreasheville.com/article/annual-asheville-bucket-list"
+    }
+   ],
+   "open_now": "Opened December 2026. Posts regular hours from January 1, 2027.",
+   "open_url": "https://blueridgeputtway.com/",
+   "site": "https://blueridgeputtway.com/",
+   "groups": "Yes. Four per tee time, private buyouts and parties offered. Call for 8 or more.",
+   "risk": "Brand new, so few reviews yet. Only nine holes, about an hour at most.",
+   "extra": "Season: all year, indoors, Wednesday to Saturday noon to 9 pm. $10 per round. Black Bear BBQ is in the same building.",
+   "excitement": 8
+  },
+  {
+   "name": "LaZoom Lil Boogers kids' comedy tour",
+   "area": "Downtown Asheville",
+   "kind": "Kids' comedy bus",
+   "thrill": "A comedy bus made for ages 5 to 12, with silly stories and surprises at every turn. Kids laugh, and parents learn the city without a lecture.",
+   "signals": [
+    {
+     "what": "LaZoom: 5,500+ five-star reviews across its tours, by its own count",
+     "url": "https://www.exploreasheville.com/asheville/tours/comedy/lazoom-tours"
+    },
+    {
+     "what": "In Explore Asheville's winter family guide, updated Nov 20, 2026",
+     "url": "https://www.exploreasheville.com/article/family-friendly-activities-enjoy-winter-asheville"
+    }
+   ],
+   "open_now": "Listed weekly from Jan 2 to Dec 25, 2027.",
+   "open_url": "https://www.exploreasheville.com/asheville/events/lazoom-lil-boogers-kids-comedy-tour-0",
+   "site": "https://www.lazoomtours.com/lil-boogers/",
+   "groups": "Buy a block of seats early. Ask about a private bus.",
+   "risk": "Times and price not confirmed. The review count covers all tours, not only this one.",
+   "extra": "Season: all year, daily in summer. If the must-do list keeps LaZoom, list only one of the two.",
+   "excitement": 8
+  },
+  {
+   "name": "Lake Lure Beach, water park and Aqua Park",
+   "area": "Lake Lure",
+   "kind": "Mountain lake beach",
+   "thrill": "A sandy beach under granite cliffs, with water slides and a new floating obstacle course on a lake that only came back in 2026.",
+   "signals": [
+    {
+     "what": "ABC11: Lake Lure reopened for Memorial Day weekend 2026",
+     "url": "https://abc11.com/post/lake-lure-reopening-memorial-day-weekend-hurricane-helene-damage-officials-say/19150764/"
+    },
+    {
+     "what": "Best of North Carolina 2025: winner, Best Lake",
+     "url": "https://www.nctripping.com/best-of-north-carolina-2025-winners/"
+    }
+   ],
+   "open_now": "Closed for winter. Beach ran May 23 to Labor Day 2026.",
+   "open_url": "https://www.townoflakelure.com/node/9339",
+   "site": "https://www.townoflakelure.com/parksreclak/page/lake-lure-beach-and-water-park",
+   "groups": "Yes, simple walk-up. Aqua Park runs in 50-minute sessions.",
+   "risk": "2027 dates not posted. Some shore areas and buildings are still being rebuilt.",
+   "extra": "Season: late May to Labor Day. 2026 prices: adults $12, ages 4 to 12 $8, Aqua Park $5 to $10 extra. Pair with Chimney Rock.",
+   "excitement": 8
+  },
+  {
+   "name": "Asheville Tourists baseball at HomeTrust Park",
+   "area": "Downtown Asheville",
+   "kind": "Minor league baseball",
+   "thrill": "A 102-year-old hillside ballpark, freshly rebuilt, with $1 hot dogs and Friday fireworks after the game.",
+   "signals": [
+    {
+     "what": "MLB.com 2026 feature: kept its historic charm through major upgrades",
+     "url": "https://www.mlb.com/news/asheville-tourists-renovations-baseball-traveler"
+    },
+    {
+     "what": "City of Asheville: renovation finished for Opening Day 2026",
+     "url": "https://www.ashevillenc.gov/news/city-of-asheville-completes-renovations-at-hometrust-park-for-2026-opening-day/"
+    }
+   ],
+   "open_now": "Off season. Games return in spring 2027.",
+   "open_url": "https://www.exploreasheville.com/article/top-2026-family-friendly-summer-activities-asheville",
+   "site": "https://www.milb.com/asheville",
+   "groups": "Excellent for 19 seats together. Ask about group tickets.",
+   "risk": "2027 schedule and promotions not checked. Many people still call it McCormick Field, the old name.",
+   "extra": "Season: about April to early September.",
+   "excitement": 8
+  },
+  {
+   "name": "Holiday Ice Rink at Asheville Yards",
+   "area": "Downtown Asheville",
+   "kind": "Outdoor ice skating",
+   "thrill": "Skate under the lights in the middle of downtown, with skating aids for little ones. Anyone who does not skate gets in free.",
+   "signals": [
+    {
+     "what": "WLOS: rink back for the 2026-27 season",
+     "url": "https://wlos.com/news/local/ice-skating-holiday-rink-season-asheville-fun-activity-winter-community-western-north-carolina-tourism-economy"
+    },
+    {
+     "what": "In Explore Asheville's winter family guide, updated Nov 20, 2026",
+     "url": "https://www.exploreasheville.com/article/family-friendly-activities-enjoy-winter-asheville"
+    }
+   ],
+   "open_now": "Open Nov 20, 2026 to Jan 18, 2027.",
+   "open_url": "https://wlos.com/news/local/ice-skating-holiday-rink-season-asheville-fun-activity-winter-community-western-north-carolina-tourism-economy",
+   "site": "https://ashevilleyards.com/ice-rink",
+   "groups": "Yes, book one 70-minute session online for everyone. Sessions often sell out.",
+   "risk": "Seasonal, gone after Jan 18. Better as a 'right now' box than as a permanent top 10 entry.",
+   "extra": "Season: late November to mid-January. $15 weekdays, $20 weekends and holidays, skates included.",
+   "excitement": 7
+  },
+  {
+   "name": "Winter Lights at the North Carolina Arboretum",
+   "area": "South Asheville",
+   "kind": "Walk-through light show",
+   "thrill": "Walk through gardens glowing with about a million lights, with giant dragonflies among this year's new displays.",
+   "signals": [
+    {
+     "what": "Explore Asheville guide to Winter Lights",
+     "url": "https://www.exploreasheville.com/article/north-carolina-arboretums-winter-lights"
+    },
+    {
+     "what": "NC Tripping feature",
+     "url": "https://www.nctripping.com/nc-arboretum-winter-lights/"
+    }
+   ],
+   "open_now": "Open Nov 13, 2026 to Jan 3, 2027.",
+   "open_url": "https://www.ncarboretum.org/winter-lights/",
+   "site": "https://www.ncarboretum.org/winter-lights/",
+   "groups": "Sold per vehicle, so fill the cars. Reserve a date and time slot.",
+   "risk": "Ends Jan 3, and many nights sell out. Price from $45 per car is not confirmed. The Arboretum's site refused earlier automated checks.",
+   "extra": "Season: mid-November to early January. For summer 2027 swap in Nature Connects, the LEGO sculpture show, June 26 to Sept 26.",
+   "excitement": 7
+  },
+  {
+   "name": "Tweetsie Railroad",
+   "area": "Between Boone and Blowing Rock",
+   "kind": "Wild West train park",
+   "thrill": "A real narrow-gauge train ride that gets held up by outlaws, plus rides, live shows and a deer park for younger kids.",
+   "signals": [
+    {
+     "what": "Best of North Carolina 2025: runner-up, Best Family-Friendly Attraction",
+     "url": "https://www.nctripping.com/best-of-north-carolina-2025-winners/"
+    },
+    {
+     "what": "Only In Your State: feature on the Christmas train",
+     "url": "https://www.onlyinyourstate.com/north-carolina/tweetsie-christmas-train-blowing-rock-nc"
+    }
+   ],
+   "open_now": "Tweetsie Christmas runs to Dec 30, 2026. Park reopens April 24, 2027.",
+   "open_url": "https://tweetsie.com/special-events/tweetsie-christmas",
+   "site": "https://tweetsie.com/",
+   "groups": "Yes. Has group tickets.",
+   "risk": "Far, roughly 90 minutes each way, not measured. Best for ages 3 to 10. Show and ride details are general knowledge, check before publishing.",
+   "extra": "Season: late April to October, Ghost Train on Friday and Saturday nights Sept 24 to Oct 30, 2027, Christmas nights in late November and December.",
+   "excitement": 7
+  }
+ ]
+}

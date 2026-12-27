@@ -1,0 +1,400 @@
+{
+ "list": "must-do",
+ "candidates": [
+  {
+   "name": "Biltmore House, plus the new Titanic exhibition",
+   "area": "Asheville, Biltmore Village",
+   "kind": "Historic mansion and exhibition",
+   "thrill": "Walk through America's largest private home, then see 200+ original Titanic artifacts and the story of the Vanderbilts who were booked on the maiden voyage.",
+   "signals": [
+    {
+     "what": "Forbes, May 2026: named North Carolina's quintessential summer getaway",
+     "url": "https://www.exploreasheville.com/media-center/accolades"
+    },
+    {
+     "what": "Tripadvisor: listed #1 of 256 things to do in Asheville, 2026 Travelers' Choice",
+     "url": "https://www.tripadvisor.com/--d102846.html"
+    },
+    {
+     "what": "HGTV 2025: best garden in North Carolina",
+     "url": "https://cardinalpine.com/2025/09/11/hgtv-named-this-spot-as-the-best-garden-in-north-carolina-heres-why"
+    }
+   ],
+   "open_now": "Titanic runs Dec 26, 2026 to Jan 9, 2028. Candlelight evenings run to Jan 9, 2027.",
+   "open_url": "https://www.exploreasheville.com/article/titanic-exhibit-comes-to-biltmore-estate",
+   "site": "https://www.biltmore.com",
+   "groups": "Book everyone online early. Group rate and minimum size not checked.",
+   "risk": "Ticket prices not confirmed. The Tripadvisor rank was read in a search result, not on the page.",
+   "extra": "Exact thing to do: daytime house visit plus the Titanic exhibition at Amherst. That ticket also includes grounds access the next day. All year.",
+   "excitement": 10
+  },
+  {
+   "name": "Blue Ridge Parkway at Craggy Gardens (milepost 364)",
+   "area": "Northeast of Asheville",
+   "kind": "Scenic drive and sunset",
+   "thrill": "Climb out of Asheville to open ridgelines with mountains stacked on both sides. All of the Parkway in North Carolina is drivable again for the first time since Helene.",
+   "signals": [
+    {
+     "what": "National Park Service: final Helene-closed stretch reopened Nov 21, 2026",
+     "url": "https://www.nps.gov/blri/learn/news/blue-ridge-parkway-reopens-final-11-mile-stretch-closed-by-hurricane-helene.htm"
+    },
+    {
+     "what": "First item on Explore Asheville's 2027 Bucket List, updated Dec 21, 2026",
+     "url": "https://www.exploreasheville.com/article/annual-asheville-bucket-list"
+    }
+   ],
+   "open_now": "Reopened Nov 21, 2026, but this stretch was shut for weather and maintenance on Dec 20, 2026.",
+   "open_url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+   "site": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+   "groups": "Free, no booking. Go in several cars and meet at the overlook.",
+   "risk": "Not plowed or salted, so it closes often in winter. Guests must check the road page that morning. Craggy picnic area was reported still closed after Helene.",
+   "extra": "Best from late spring to fall. The entry needs a winter plan B.",
+   "excitement": 10
+  },
+  {
+   "name": "Mount Mitchell summit",
+   "area": "Mount Mitchell State Park, off the Parkway",
+   "kind": "Highest peak in the East",
+   "thrill": "Stand at 6,684 feet, the highest point east of the Mississippi, with a short walk from the summit parking lot to the round observation deck.",
+   "signals": [
+    {
+     "what": "Named on Explore Asheville's 2027 Bucket List, updated Dec 21, 2026",
+     "url": "https://www.exploreasheville.com/article/annual-asheville-bucket-list"
+    },
+    {
+     "what": "WFAE: reopening restored access to Craggy Gardens and Mount Mitchell, Sept 2025",
+     "url": "https://www.wfae.org/2025-09-16/stretch-of-blue-ridge-parkway-reopens-restoring-access-to-craggy-gardens-and-mount-mitchell"
+    }
+   ],
+   "open_now": "Open since Sept 2025. Listed as closed for weather on Dec 20, 2026.",
+   "open_url": "https://www.nps.gov/blri/planyourvisit/roadclosures.htm",
+   "site": "https://www.ncparks.gov/mount-mitchell-state-park/home",
+   "groups": "Works for all 19, no booking for the summit.",
+   "risk": "Long winter closures. Museum, shop and restaurant are reported as May to October only. No reader award found.",
+   "extra": "Best May to October. Bring jackets even in July.",
+   "excitement": 9
+  },
+  {
+   "name": "Chimney Rock State Park: the rock and Hickory Nut Falls",
+   "area": "Chimney Rock village",
+   "kind": "Cliff-top view and waterfall",
+   "thrill": "Ride an elevator up through the mountain, or climb 499 steps, onto a 315-foot rock tower above Lake Lure, then walk to a 404-foot waterfall.",
+   "signals": [
+    {
+     "what": "Southern Living: best state park near Charlotte",
+     "url": "https://aol.com/news/best-state-park-near-charlotte-185521610.html"
+    },
+    {
+     "what": "Charlotte news: ranked among the nation's best state parks",
+     "url": "https://www.aol.com/news/state-park-north-carolina-ranks-161430753.html"
+    }
+   ],
+   "open_now": "Site says open daily, elevator running, with a weather notice for Dec 23, 2026.",
+   "open_url": "https://www.chimneyrockpark.com/",
+   "site": "https://www.chimneyrockpark.com/",
+   "groups": "Yes. The park has group rates and guidelines. Reserve on busy weekends.",
+   "risk": "The state's own park page has shown 'closed until further notice', which conflicts. Trust the attraction's site. The dates of both press signals were not confirmed.",
+   "extra": "Year round. Prices and hours change in early January and early March. Youth 5 to 15 pay less, under 5 free.",
+   "excitement": 9
+  },
+  {
+   "name": "LaZoom comedy bus tour",
+   "area": "Downtown Asheville",
+   "kind": "Comedy sightseeing bus",
+   "thrill": "A big purple bus rolls through downtown while comedians tell Asheville's true and not so true stories for 90 minutes. The whole group laughs together.",
+   "signals": [
+    {
+     "what": "More than 5,500 five-star Google and Tripadvisor reviews, by its own count",
+     "url": "https://www.exploreasheville.com/asheville/tours/comedy/lazoom-tours"
+    },
+    {
+     "what": "AVLtoday feature on the holiday comedy tour",
+     "url": "https://avltoday.6amcity.com/fa-la-la-laugh-with-lazooms-comedy-bus-tour"
+    }
+   ],
+   "open_now": "Holiday tour listed to Dec 27, 2026. Kids' tour listed from Jan 2, 2027.",
+   "open_url": "https://www.exploreasheville.com/asheville/events/lazoom-lil-boogers-kids-comedy-tour-0",
+   "site": "https://www.lazoomtours.com/",
+   "groups": "Buy a block of seats early. Ask about a private bus, capacity not confirmed.",
+   "risk": "Its own site would not load for me. The review count is the company's. January schedule for the adult tours not confirmed.",
+   "extra": "Ages: Hey Asheville 13+, Ghosted ghost tour 17+, Fender Bender band and brewery tour 21+.",
+   "excitement": 9
+  },
+  {
+   "name": "River Arts District: watch artists work, then make your own glass",
+   "area": "Asheville, French Broad River",
+   "kind": "Working studios and glassblowing",
+   "thrill": "Voted the number one arts district in America in 2026. Walk in on painters and potters at work, then shape your own cup or ornament from molten glass.",
+   "signals": [
+    {
+     "what": "USA TODAY 10Best 2026: No. 1 Best Arts District in the U.S.",
+     "url": "https://www.aol.com/articles/ashevilles-river-arts-district-ranks-185726115.html"
+    },
+    {
+     "what": "EatingWell, May 2026: studio visits in its Asheville itinerary",
+     "url": "https://www.exploreasheville.com/media-center/accolades"
+    }
+   ],
+   "open_now": "District site lists studio events for Dec 28 and 29, 2026.",
+   "open_url": "https://www.riverartsdistrict.com/",
+   "site": "https://www.riverartsdistrict.com/",
+   "groups": "Walk in free. Glass sessions are 30-minute slots, so stagger bookings for a big group.",
+   "risk": "Helene damaged about 80 percent of the district and some studios are still rebuilding. Glass prices conflict between listings ($50 to $112).",
+   "extra": "Glass sessions: North Carolina Glass Center, 140 Roberts St, closed Tuesdays. Pieces are ready the next day. It also has a Black Mountain studio.",
+   "excitement": 9
+  },
+  {
+   "name": "Thursday bluegrass jam at Jack of the Wood",
+   "area": "Downtown Asheville",
+   "kind": "Live bluegrass in a pub",
+   "thrill": "Pickers squeeze around a table and play fast mountain bluegrass a few feet from your pint. This is the sound people come to these mountains for.",
+   "signals": [
+    {
+     "what": "Explore Asheville bluegrass jam guide, updated June 2026",
+     "url": "https://www.exploreasheville.com/article/pickin-and-grinnin-where-to-find-bluegrass-jams-asheville-nc"
+    },
+    {
+     "what": "Rolling Stone, June 2025: Asheville recognized as a best music city",
+     "url": "https://www.exploreasheville.com/media-center/accolades"
+    }
+   ],
+   "open_now": "Listed Thursdays 7 to 9:30 pm as of June 4, 2026. Nothing newer seen.",
+   "open_url": "https://www.exploreasheville.com/article/pickin-and-grinnin-where-to-find-bluegrass-jams-asheville-nc",
+   "site": "https://jackofthewood.com",
+   "groups": "Hard for 19 at once. Come early or split into tables of 6 to 8.",
+   "risk": "No sign from the last 90 days. The Rolling Stone item is about the city, not this pub. Website address not opened by me.",
+   "extra": "Also a Sunday bluegrass brunch, noon to 3 pm. All year.",
+   "excitement": 8
+  },
+  {
+   "name": "A concert at The Orange Peel, or at Hellbender in summer",
+   "area": "Downtown Asheville and Swannanoa River",
+   "kind": "Live music venue",
+   "thrill": "National bands in a 1,100-person room where nobody stands far from the stage. In summer, its new 6,000-capacity outdoor venue plays right on the river.",
+   "signals": [
+    {
+     "what": "Rolling Stone, June 2025: says to catch a show at The Orange Peel",
+     "url": "https://www.exploreasheville.com/media-center/accolades"
+    },
+    {
+     "what": "828 News NOW: opening of Hellbender, summer 2026",
+     "url": "https://828newsnow.com/?p=48268"
+    }
+   ],
+   "open_now": "Nov 30, 2026 release lists Hellbender's permanent stage for spring 2027.",
+   "open_url": "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection",
+   "site": "https://theorangepeel.net/",
+   "groups": "Yes. Buy tickets together early, standing room.",
+   "risk": "The night depends on who is playing. The Hellbender article was read in search results only.",
+   "extra": "Orange Peel all year, Hellbender spring to fall. Hellbender listings already include May and October 2027.",
+   "excitement": 8
+  },
+  {
+   "name": "Sunset at the Omni Grove Park Inn",
+   "area": "North Asheville",
+   "kind": "Grand stone lodge at sunset",
+   "thrill": "Watch the sun drop behind the Blue Ridge from a huge 1913 stone lodge, then warm up in the Great Hall by fireplaces that take 12-foot logs.",
+   "signals": [
+    {
+     "what": "Best of North Carolina 2025: winner, Most Romantic Destination",
+     "url": "https://www.nctripping.com/best-of-north-carolina-2025-winners/"
+    },
+    {
+     "what": "Hosts the 34th National Gingerbread House Competition, winners named Nov 2026",
+     "url": "https://www.omnihotels.com/media-center/recent-news/2026/11/19/16/42/the-omni-grove-park-inn-spa-crowns-2026-national-gingerbread-house-competition-winners"
+    }
+   ],
+   "open_now": "Gingerbread display open to the public on set days to Jan 3, 2027.",
+   "open_url": "https://www.exploreasheville.com/article/family-friendly-activities-enjoy-winter-asheville",
+   "site": "https://www.omnihotels.com/hotels/asheville-grove-park",
+   "groups": "Reserve the terrace or a hotel restaurant. Drop-in is tight for more than 8.",
+   "risk": "Sunset Terrace is outdoor and seasonal, and one undated listing calls it temporarily closed. Call first. Holiday dates are for hotel guests only.",
+   "extra": "Public gingerbread viewing: Monday to Thursday and Sunday after 6 pm, not Dec 30, 31 or Jan 1.",
+   "excitement": 8
+  },
+  {
+   "name": "Mile High Swinging Bridge, Grandfather Mountain",
+   "area": "Linville",
+   "kind": "Suspension bridge and wildlife park",
+   "thrill": "Walk out over an 80-foot drop on a steel bridge a mile above sea level that hums in the wind, then visit the otters, bears and cougars below.",
+   "signals": [
+    {
+     "what": "Best of North Carolina 2025: runner-up, Best Park",
+     "url": "https://www.nctripping.com/best-of-north-carolina-2025-winners/"
+    },
+    {
+     "what": "WBTV, March 2026: rugged beauty keeps drawing visitors back",
+     "url": "https://www.wbtv.com/2026/03/19/grandfather-mountains-rugged-beauty-continues-draw-visitors-back-north-carolina-high-country/?outputType=amp"
+    }
+   ],
+   "open_now": "Winter season Nov 1, 2026 to March 13, 2027, 9 am to 5 pm.",
+   "open_url": "https://grandfather.com/hours",
+   "site": "https://grandfather.com",
+   "groups": "Yes. Book tickets online in advance.",
+   "risk": "The bridge closes in high wind or ice, so call the gate first. Roughly 75 minutes away, not measured. The 80-foot figure is from general knowledge.",
+   "extra": "The bridge turns 75 in 2027. A sunset evening on it is listed for Feb 13, 2027.",
+   "excitement": 8
+  },
+  {
+   "name": "The Gorge Zipline",
+   "area": "Saluda",
+   "kind": "Mountain zipline canopy tour",
+   "thrill": "Eleven ziplines, three rappels and a sky bridge that drop you 1,100 feet down the Green River Gorge.",
+   "signals": [
+    {
+     "what": "USA TODAY 10Best Aerial Adventures, 11 years in a row, per its listing",
+     "url": "https://www.exploreasheville.com/saluda/listing/recreation-nature/gorge-zipline"
+    },
+    {
+     "what": "Explore Asheville zipline guide: one of the steepest and fastest in the country",
+     "url": "https://www.exploreasheville.com/article/where-to-go-ziplining-asheville-and-blue-ridge-mountains"
+    }
+   ],
+   "open_now": "Visit NC lists it as year round, weather permitting in winter. Undated.",
+   "open_url": "https://www.visitnc.com/listing/the-gorge-a-zip-line-canopy-adventure",
+   "site": "https://thegorgezipline.com/zipline/",
+   "groups": "Yes. Offers a shorter Quick Flight tour for groups of 8 or more.",
+   "risk": "No dated proof from the last 90 days. The award claim comes from its own listing. Confirm winter days by phone.",
+   "extra": "Weight 70 to 250 lb, suggested age 10+. Plan about 3 to 4 hours. Also strong for guys' and team weekends.",
+   "excitement": 9
+  },
+  {
+   "name": "Whitewater rafting on the French Broad (Section 9)",
+   "area": "Marshall and Hot Springs",
+   "kind": "Whitewater rafting",
+   "thrill": "Five miles of Class II and III rapids, with a Class IV drop possible, through a forest gorge. Beginners can do it and everyone gets soaked.",
+   "signals": [
+    {
+     "what": "Town of Hot Springs: the place to go for whitewater near Asheville",
+     "url": "https://www.hotspringsnc.org/?p=328"
+    },
+    {
+     "what": "Nantahala Outdoor Center runs half-day and full-day trips here",
+     "url": "https://noc.com/trips/french-broad-river-rafting-half-day/"
+    }
+   ],
+   "open_now": "Closed for winter. NOC says its French Broad outpost ended the 2026 season.",
+   "open_url": "https://noc.com/french-broad-river-nc/",
+   "site": "https://noc.com/french-broad-river-nc/",
+   "groups": "Good for 8 to 19, in several rafts on one trip. Book weeks ahead in summer.",
+   "risk": "Not possible in January. No reader award found. 2027 opening date not posted.",
+   "extra": "NOC season is about April to October, ages 8+. French Broad Adventures in Marshall is another outfitter.",
+   "excitement": 8
+  },
+  {
+   "name": "DuPont State Forest: Triple, High and Hooker Falls",
+   "area": "Near Brevard and Hendersonville",
+   "kind": "Three waterfalls, one walk",
+   "thrill": "Three big waterfalls on one easy to moderate walk, in the forest used as a Hunger Games filming location. Swim below Hooker Falls in summer.",
+   "signals": [
+    {
+     "what": "USA TODAY 10Best 2024: DuPont's Bridal Veil Falls loop, 4th best hiking trail",
+     "url": "https://www.yahoo.com/lifestyle/hiking-trails-concert-series-scenic-204629104.html"
+    },
+    {
+     "what": "State notice: Triple Falls Trail reopened after Helene, May 2025",
+     "url": "https://www.ncagr.gov/news/press-releases/2025/05/21/triple-falls-trail-dupont-state-recreational-forest-has-reopened"
+    }
+   ],
+   "open_now": "Trail reopened May 2025, guide updated Feb 2026. No December 2026 notice seen.",
+   "open_url": "https://www.exploreasheville.com/article/dupont-state-recreational-forest",
+   "site": "https://www.ncagr.gov/divisions/nc-forest-service/state-forests/dupont-state-recreational-forest/faq",
+   "groups": "Yes, free with no booking. Park at Hooker Falls or High Falls.",
+   "risk": "People have died climbing the rocks at Triple Falls. Say so plainly. It may also appear in the hikes lists.",
+   "extra": "All year, best spring to fall.",
+   "excitement": 8
+  },
+  {
+   "name": "Downtown Black Mountain and the Tuesday jam at Pisgah Brewing",
+   "area": "Black Mountain",
+   "kind": "Small mountain town evening",
+   "thrill": "Rocking chairs on the sidewalk, an old general store you can lose an hour in, then an unplugged bluegrass circle in the Pisgah taproom.",
+   "signals": [
+    {
+     "what": "Best of North Carolina 2025: finalist, Best Mountain Town",
+     "url": "https://www.nctripping.com/best-of-north-carolina-2025-winners/"
+    },
+    {
+     "what": "Tripadvisor: named Prettiest Small Town in America (older award)",
+     "url": "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc"
+    }
+   ],
+   "open_now": "Town guide updated Nov 9, 2026, listing Pisgah Brewing and White Horse for live music.",
+   "open_url": "https://www.exploreasheville.com/article/top-10-things-to-do-black-mountain-nc",
+   "site": "https://exploreblackmountain.com",
+   "groups": "Easy for 19. Pisgah has a taproom, patio and outdoor space.",
+   "risk": "The Tuesday 6 pm jam was last confirmed June 2026. Town website address not opened by me.",
+   "extra": "A local's pick and the closest one, about 15 minutes. All year.",
+   "excitement": 7
+  },
+  {
+   "name": "Friday drum circle in Pritchard Park",
+   "area": "Downtown Asheville",
+   "kind": "Free street drumming and dancing",
+   "thrill": "Dozens of drummers fill a tiny downtown park at dusk while strangers, kids and grandparents dance in the middle. Free, loud and very Asheville.",
+   "signals": [
+    {
+     "what": "Atlas Obscura: Pritchard Park Drum Circle",
+     "url": "https://assets.atlasobscura.com/places/pritchard-park-drum-circle"
+    },
+    {
+     "what": "Explore Asheville: weekly local tradition",
+     "url": "https://www.exploreasheville.com/article/ashevilles-weekly-drum-circle-local-tradition"
+    }
+   ],
+   "open_now": "Listed Fridays 6 to 9:45 pm from June 26, 2026. Warm months only.",
+   "open_url": "https://www.exploreasheville.com/asheville/events/asheville-drum-circle",
+   "site": "https://www.exploreasheville.com/asheville/events/asheville-drum-circle",
+   "groups": "Perfect for any number, free, no booking.",
+   "risk": "Not running in winter. 2027 start date not posted.",
+   "extra": "Roughly April to October. A locals' pick.",
+   "excitement": 8
+  },
+  {
+   "name": "French Broad Chocolate factory tour and lounge",
+   "area": "Riverside Drive and Pack Square, Asheville",
+   "kind": "Chocolate factory tour",
+   "thrill": "Taste chocolate where it is made from the bean, then go downtown to the lounge on Pack Square for drinking chocolate and dessert.",
+   "signals": [
+    {
+     "what": "The Daily Meal: a neighborhood chocolate factory worth knowing",
+     "url": "https://www.thedailymeal.com/eat/asheville-s-french-broad-chocolate-neighborhood-chocolate-factory-worth-knowing"
+    },
+    {
+     "what": "Only In Your State: feature on the factory tour",
+     "url": "https://www.onlyinyourstate.com/experiences/north-carolina/french-broad-chocolate-factory-tour-asheville-nc"
+    }
+   ],
+   "open_now": "In Explore Asheville's winter guide, updated Nov 20, 2026.",
+   "open_url": "https://www.exploreasheville.com/article/family-friendly-activities-enjoy-winter-asheville",
+   "site": "https://frenchbroadchocolates.com/pages/tours",
+   "groups": "Reserve ahead. Email the tour desk for a big group, maximum size unknown.",
+   "risk": "Company page says tours run Monday to Saturday, the guide says daily. No 2026 award found.",
+   "extra": "45 minutes. Tours are at the factory, 821 Riverside Drive, not at the lounge. Arrive 10 minutes early.",
+   "excitement": 7
+  },
+  {
+   "name": "Taylor's Wave",
+   "area": "Riverside Park, Woodfin",
+   "kind": "River surfing to watch",
+   "thrill": "Watch surfers and kayakers ride a standing wave in the middle of a mountain river. It is brand new, free, and most visitors have not heard of it.",
+   "signals": [
+    {
+     "what": "WLOS: wave now open, October 2026",
+     "url": "https://wlos.com/news/local/taylors-wave-in-woodfin-now-open-grand-opening-celebration-scheduled-marc-hunt-son-death-whitewater-accident-construction-complete-riverside-drive-french-broad-river"
+    },
+    {
+     "what": "On Explore Asheville's 2027 Bucket List, updated Dec 21, 2026",
+     "url": "https://www.exploreasheville.com/article/annual-asheville-bucket-list"
+    }
+   ],
+   "open_now": "Opened fall 2026, listed as open Dec 21, 2026.",
+   "open_url": "https://www.exploreasheville.com/article/taylors-wave-open-surf-french-broad-river-woodfin",
+   "site": "https://www.exploreasheville.com/article/taylors-wave-open-surf-french-broad-river-woodfin",
+   "groups": "Free for any number to watch from the bank.",
+   "risk": "Riding it is for intermediate and expert paddlers only. Do not suggest it for swimming. Few surfers on cold days or at the wrong river level.",
+   "extra": "A short stop, best in warm months. Pair it with the River Arts District.",
+   "excitement": 6
+  }
+ ]
+}

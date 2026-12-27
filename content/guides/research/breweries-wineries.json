@@ -1,0 +1,459 @@
+{
+ "list": "breweries-wineries",
+ "candidates": [
+  {
+   "name": "Sierra Nevada Brewing Co., Mills River",
+   "area": "Mills River",
+   "kind": "Destination brewery campus",
+   "thrill": "A beer theme park in the woods: 400-seat farm-to-table taproom, 23 taps, pilot-brewhouse beers sold only here, beer garden, outdoor amphitheater and behind-the-scenes tours.",
+   "signals": [
+    {
+     "what": "USA TODAY 10Best Readers' Choice 2025, Best Brewery Tours, No. 7 (shared with the Chico, CA brewery)",
+     "url": "https://www.yahoo.com/lifestyle/beer-honors-western-nc-city-204127462.html"
+    },
+    {
+     "what": "Great American Beer Festival 2025 gold for its Weizenbock (Citizen Times, Oct 24, 2025)",
+     "url": "https://www.yahoo.com/lifestyle/articles/asheville-food-bites-restaurants-cold-090338474.html"
+    },
+    {
+     "what": "Citizen Times 2026 beer review features its two-day Hazy Hideaway festival at Mills River (Aug 2026)",
+     "url": "https://www.yahoo.com/news/articles/shakeups-triumphs-changed-ashevilles-brewery-110522892.html"
+    }
+   ],
+   "open_now": "Citizen Times year-end beer review, Dec 21, 2026, covers its 2026 festival; own site could not be opened",
+   "open_url": "https://www.yahoo.com/news/articles/shakeups-triumphs-changed-ashevilles-brewery-110522892.html",
+   "site": "https://www.sierranevada.com/visit/mills-river/tours",
+   "groups": "Private tours by request form, up to 2 weeks' notice. Large taproom. Table policy for big parties unconfirmed.",
+   "risk": "Official site refuses automated visits. Tour prices in search results conflict, and closure dates (Jan 20, 27, 28) are undated.",
+   "extra": "Brewery. Most tours need age 12+, some 21+. Tour help line 828-708-6176.",
+   "excitement": 10
+  },
+  {
+   "name": "Burial Beer Co., Forestry Camp",
+   "area": "Asheville (Shady Oak Dr)",
+   "kind": "Brewery, kitchen and winery compound",
+   "thrill": "Cult-favorite beer in a 1930s Civilian Conservation Corps camp: 24 taps, serious kitchen, weekend brunch, covered garden, and a Saturday tour with tastings and a keepsake glass.",
+   "signals": [
+    {
+     "what": "USA TODAY 10Best Readers' Choice 2025, Best Brewery Tours, No. 5 in the US",
+     "url": "https://www.yahoo.com/lifestyle/beer-honors-western-nc-city-204127462.html"
+    },
+    {
+     "what": "N.C. Beer Industry Awards, Nov 17, 2026: Community Contributor award for Helene recovery work",
+     "url": "https://www.hendersonvillelightning.com/news/16477-breweries.html"
+    }
+   ],
+   "open_now": "Own site lists current hours Tue to Sun, new Friday lunch and Saturday tours; award coverage Nov 29, 2026",
+   "open_url": "https://burialbeer.com/pages/asheville-forestry-camp",
+   "site": "https://burialbeer.com/pages/asheville-forestry-camp",
+   "groups": "Communal beer hall tables; private event request form. Tours have limited group size, so split or email ahead.",
+   "risk": "No dated notice on the page itself. Closed Mondays.",
+   "extra": "Brewery plus VISUALS Winery on site. Tour $35, 60 minutes, Saturdays 1, 3 and 5 pm, 21+, closed-toe shoes.",
+   "excitement": 9
+  },
+  {
+   "name": "Point Lookout Vineyards",
+   "area": "Hendersonville",
+   "kind": "Mountaintop winery and meadery",
+   "thrill": "A glass of Petit Verdot on top of a 3,000-foot mountain with a 270-degree Blue Ridge view, a hand-hewn cedar pavilion, a fire in winter and live music.",
+   "signals": [
+    {
+     "what": "2026 N.C. Wine Competition: Best Single Red Varietal, Petit Verdot 2023",
+     "url": "https://www.ncagr.gov/news/press-releases/2026/08/14/north-carolina-wines-ciders-and-meads-earn-top-honors-2026-state-competition"
+    },
+    {
+     "what": "2026 North Carolina Fine Wines: three double golds and two wines in the winners' case",
+     "url": "https://www.ncfinewines.com/_files/ugd/7c0023_113a8ce43d41470499ed2fb61120772f.pdf"
+    },
+    {
+     "what": "Romantic Asheville: 3,000-foot mountaintop, 270-degree views",
+     "url": "https://romanticasheville.com/hendersonville-wineries"
+    }
+   ],
+   "open_now": "Own site sells New Year's Eve 2026 party and Jan 1, 2027 lunch tickets",
+   "open_url": "https://www.pointlookoutvineyards.com/",
+   "site": "https://www.pointlookoutvineyards.com/",
+   "groups": "Runs weddings, concerts and ticketed dinners, so space exists. Call 828-808-8923 for a group tasting.",
+   "risk": "Group tasting terms not confirmed. Site says \"Voted Best Winery 4th year in a row\" without naming the poll.",
+   "extra": "Winery, about 11 miles from Chimney Rock. Ten wines and seven meads per Romantic Asheville.",
+   "excitement": 9
+  },
+  {
+   "name": "Highland Brewing Company and Oscar's Pizza",
+   "area": "East Asheville",
+   "kind": "40-acre brewery campus",
+   "thrill": "Asheville's first craft brewery since Prohibition: 40 acres, a rooftop bar, a meadow, live music, and brand-new Oscar's thin, crispy pies, including a jerk-meatball pizza.",
+   "signals": [
+    {
+     "what": "2026 NC Brewers Cup: silver for Gaelic Ale, bronze for Citranova IPA",
+     "url": "https://www.americancraftbeer.com/2026-nc-brewers-cup-winners/"
+    },
+    {
+     "what": "FSR Magazine on Oscar's Pizza opening on the 40-acre campus, Nov 2026",
+     "url": "https://www.fsrmagazine.com/industry-news/highland-brewing-to-open-oscars-pizza-honoring-founder-and-oscar-wong/"
+    },
+    {
+     "what": "Citizen Times 2026 brewery review features the pizzeria opening",
+     "url": "https://www.yahoo.com/news/articles/shakeups-triumphs-changed-ashevilles-brewery-110522892.html"
+    }
+   ],
+   "open_now": "Citizen Times, Dec 21, 2026: Oscar's media preview held Oct 29, opening set for November",
+   "open_url": "https://www.yahoo.com/news/articles/shakeups-triumphs-changed-ashevilles-brewery-110522892.html",
+   "site": "https://highlandbrewing.com/",
+   "groups": "Explore Asheville's group guide lists private tours and lawn-game space here. Easy for 19.",
+   "risk": "No report found confirming Oscar's opened as planned. Official site refuses automated visits. Verify volleyball and disc golf before printing.",
+   "extra": "Brewery on the Swannanoa side of Asheville, so among the closest big ones to the house. Climbing gym with 45-foot walls planned, not open.",
+   "excitement": 9
+  },
+  {
+   "name": "Biltmore Winery",
+   "area": "Asheville (Antler Hill Village)",
+   "kind": "Estate winery with free tasting",
+   "thrill": "The most-visited winery in the US, set in the Vanderbilts' old dairy barn. The tasting comes with estate admission, so it pairs with the house and gardens.",
+   "signals": [
+    {
+     "what": "Newsweek Readers' Choice 2025, Best Winery Tour, No. 10",
+     "url": "https://www.newsweek.com/readerschoice/best-winery-tour-2025"
+    },
+    {
+     "what": "2026 N.C. Wine Competition: Best Sparkling (Chateau Reserve Brut Red 2022) and Best Ros\u00e9 Blend",
+     "url": "https://www.ncagr.gov/news/press-releases/2026/08/14/north-carolina-wines-ciders-and-meads-earn-top-honors-2026-state-competition"
+    },
+    {
+     "what": "Explore Asheville: most-visited winery in the US (updated July 2026)",
+     "url": "https://www.exploreasheville.com/article/ashevilles-top-wine-experiences-tours-tastings-wine-bars"
+    }
+   ],
+   "open_now": "Winetraveler guide updated Dec 26, 2026; Christmas at Biltmore runs through Jan 10, 2027",
+   "open_url": "https://www.winetraveler.com/north-carolina/top-wineries-to-visit-near-asheville/",
+   "site": "https://www.biltmore.com/visit/winery/visit-our-winery/",
+   "groups": "Biltmore has a group sales office. Book estate tickets together and reserve a tasting time.",
+   "risk": "Not a cheap stop: an estate ticket is required, from about $70 and more at holidays.",
+   "extra": "Winery. Best sold as part of a full Biltmore day, not a stand-alone tasting.",
+   "excitement": 8
+  },
+  {
+   "name": "Marked Tree Vineyard",
+   "area": "Flat Rock",
+   "kind": "High-elevation vineyard and winery",
+   "thrill": "The most double golds we found for one mountain winery in 2026: five, including Cabernet Franc and Watershed. Book the Skyward estate tour or the barrel-room food and wine experience.",
+   "signals": [
+    {
+     "what": "2026 North Carolina Fine Wines: five double golds, two silvers",
+     "url": "https://www.ncfinewines.com/_files/ugd/7c0023_113a8ce43d41470499ed2fb61120772f.pdf"
+    },
+    {
+     "what": "Winetraveler best wineries near Asheville, updated Dec 26, 2026",
+     "url": "https://www.winetraveler.com/north-carolina/top-wineries-to-visit-near-asheville/"
+    },
+    {
+     "what": "USA TODAY 10Best Best New Winery 2022, No. 5 (older)",
+     "url": "https://hendersonvillelightning.com/news/11835-one-local-winery-is-no-1-another-ranked-fifth-in-usa-today-readers-choice-poll.html"
+    }
+   ],
+   "open_now": "Winetraveler guide updated Dec 26, 2026; own site shows a Dec 8 early closing",
+   "open_url": "https://www.markedtreevineyard.com/",
+   "site": "https://www.markedtreevineyard.com/",
+   "groups": "Reservations through Tock; the site has a private events page. Call 828-513-3773 for 8 or more.",
+   "risk": "Hours differ within its own site. Group size limits not stated.",
+   "extra": "Winery. Estate tour and tasting $60. Second tasting room, The Grape, at 14 Aston St in downtown Asheville.",
+   "excitement": 8
+  },
+  {
+   "name": "Pisgah Brewing Company",
+   "area": "Black Mountain",
+   "kind": "Brewery and live music venue",
+   "thrill": "The local hang with a real stage: free live music most nights in January, open bluegrass jams, tribute nights, and national touring acts on the big outdoor stage in season.",
+   "signals": [
+    {
+     "what": "Own calendar: about 15 shows from Dec 27, 2026 to Jan 31, 2027, nearly all free",
+     "url": "https://www.pisgahbrewing.com/events"
+    },
+    {
+     "what": "Songkick lists outdoor-stage concerts for 2026-2027",
+     "url": "https://www.songkick.com/venues/2003724-outdoor-stage-pisgah-brewing-company"
+    }
+   ],
+   "open_now": "Events calendar runs through Jan 31, 2027, with a New Year's Eve party",
+   "open_url": "https://www.pisgahbrewing.com/events",
+   "site": "https://www.pisgahbrewing.com/events",
+   "groups": "Free shows, so walk in together. Call ahead for tables with 10 or more.",
+   "risk": "No 2024-2026 award found, so the case rests on the music and location.",
+   "extra": "Brewery, on the Black Mountain side of the house. New Year's Eve: Hustle Souls, $22 advance.",
+   "excitement": 8
+  },
+  {
+   "name": "Wicked Weed Funkatorium",
+   "area": "Asheville (South Slope)",
+   "kind": "Sour beer hall and biergarten",
+   "thrill": "The East Coast's first taproom devoted to sour and wild beer, rebuilt with a German-style beer garden, wood-fired food and murals after the hurricane.",
+   "signals": [
+    {
+     "what": "World Beer Cup 2026 silver for Lime Drop (Wicked Weed)",
+     "url": "https://828newsnow.com/?p=44196"
+    },
+    {
+     "what": "Great American Beer Festival 2026 medal (Wicked Weed), per Citizen Times",
+     "url": "https://www.yahoo.com/news/articles/shakeups-triumphs-changed-ashevilles-brewery-110522892.html"
+    },
+    {
+     "what": "WLOS on the reopening with new menu and beer garden",
+     "url": "https://wlos.com/news/local/wicked-weed-funkatorium-reopens-updated-menu-new-designs-artwork-murals-hurricane-helene-asheville-beer-cocktails-menu-food-drinks-bier-garden"
+    }
+   ],
+   "open_now": "AshevilleLoop guide dated Nov 16, 2026 describes it open; brewery site says \"newly reopened\"",
+   "open_url": "https://ashevilleloop.com/wicked-weed-funkatorium-guide/",
+   "site": "https://www.wickedweedbrewing.com/",
+   "groups": "Large hall and garden; the brewery site has a \"Host An Event\" page.",
+   "risk": "Medals belong to the brewery, not this taproom. Owned by Anheuser-Busch InBev, which bothers some craft fans.",
+   "extra": "Brewery. Closed by Helene, reopened April 30, 2025. HopFly's new taproom (Oct 2026) is also in South Slope.",
+   "excitement": 8
+  },
+  {
+   "name": "Stone Ashe Vineyards",
+   "area": "Hendersonville",
+   "kind": "Bordeaux-style hilltop vineyard",
+   "thrill": "Floor-to-ceiling windows at 2,700 feet and French-style reds good enough for the state's 2026 winners' case. The most polished tasting room of the group.",
+   "signals": [
+    {
+     "what": "2026 North Carolina Fine Wines: two double golds, one gold; Coppedge Hill 2022 in the winners' case",
+     "url": "https://www.ncfinewines.com/_files/ugd/7c0023_113a8ce43d41470499ed2fb61120772f.pdf"
+    },
+    {
+     "what": "Winetraveler best wineries near Asheville, updated Dec 26, 2026",
+     "url": "https://www.winetraveler.com/north-carolina/top-wineries-to-visit-near-asheville/"
+    },
+    {
+     "what": "USA TODAY 10Best Best New Winery 2022, No. 1 in the US (older)",
+     "url": "https://hendersonvillelightning.com/news/11835-one-local-winery-is-no-1-another-ranked-fifth-in-usa-today-readers-choice-poll.html"
+    }
+   ],
+   "open_now": "Winetraveler guide with hours updated Dec 26, 2026",
+   "open_url": "https://www.winetraveler.com/north-carolina/top-wineries-to-visit-near-asheville/",
+   "site": "https://www.stoneashevineyards.com/",
+   "groups": "More than 6 should reserve on weekends; automatic 20% gratuity. Intimate, so better for 8 than 19.",
+   "risk": "Not for families: 21+ only. Closed Tuesday and Wednesday.",
+   "extra": "Winery. Tastings from $25. Best fit for girls' weekends and couples.",
+   "excitement": 8
+  },
+  {
+   "name": "Burntshirt Vineyards",
+   "area": "Hendersonville",
+   "kind": "Vineyard with full restaurant",
+   "thrill": "Vineyard, tasting room and a proper restaurant in one place, with live bands on Saturday afternoons and winter winemaker dinners.",
+   "signals": [
+    {
+     "what": "2026 North Carolina Fine Wines: double gold for Petit Verdot 2023",
+     "url": "https://www.ncfinewines.com/_files/ugd/7c0023_113a8ce43d41470499ed2fb61120772f.pdf"
+    },
+    {
+     "what": "Own calendar: live music Dec 27, Jan 2, 9, 16, 30; winemaker dinner Jan 14, 2027",
+     "url": "https://burntshirtvineyards.com/"
+    }
+   ],
+   "open_now": "Holiday hours and events posted through Jan 30, 2027",
+   "open_url": "https://burntshirtvineyards.com/",
+   "site": "https://burntshirtvineyards.com/",
+   "groups": "The Vintner's Table restaurant makes a group lunch plus tasting workable. Call 828-685-2402.",
+   "risk": "Do not send guests to its Chimney Rock tasting room: the site says closed until further notice.",
+   "extra": "Winery open daily. Gnocchi class Jan 23 for 40 people. Families can eat here.",
+   "excitement": 7
+  },
+  {
+   "name": "Riverside Rhapsody Beer Co. with Iron and Oak Brisket",
+   "area": "Woodfin",
+   "kind": "Medal-winning brewery and barbecue",
+   "thrill": "Two national medals in 2026 for its porters, with one of Asheville's most talked-about briskets attached to the building. Get there before it sells out.",
+   "signals": [
+    {
+     "what": "Great American Beer Festival 2026: silver for Weather Re-Porter, bronze for Baltic Porter",
+     "url": "https://brewpublic.com/beer-awards/2026-great-american-beer-festival-winners-oregon-wins-35-medals-as-washington-wins-17-medals/"
+    },
+    {
+     "what": "2026 NC Brewers Cup: gold for Weather Re-Porter",
+     "url": "https://www.americancraftbeer.com/2026-nc-brewers-cup-winners/"
+    },
+    {
+     "what": "828 News Now review, May 7, 2026: Iron and Oak rated 5 of 5 forks",
+     "url": "https://828newsnow.com/news/228822-fork-dagger-iron-oak-lives-up-to-the-hype-in-local-barbecue-scene/"
+    }
+   ],
+   "open_now": "GABF medals Oct 2026 and Citizen Times mention Dec 21, 2026",
+   "open_url": "https://www.yahoo.com/news/articles/shakeups-triumphs-changed-ashevilles-brewery-110522892.html",
+   "site": "unknown, official site not checked",
+   "groups": "Casual, order at the counter. Pre-order brisket for a big group. Booking policy unknown.",
+   "risk": "Brisket served Thursday to Saturday only and can sell out. Taproom hours and seating not confirmed.",
+   "extra": "Brewery. Zillicoah is just down the same road, so the two make one stop.",
+   "excitement": 8
+  },
+  {
+   "name": "Saint Paul Mountain Vineyards and Appalachian Ridge Cidery",
+   "area": "Hendersonville",
+   "kind": "Farm winery and sister cidery",
+   "thrill": "Two tastings on one farm road: wine by a roaring fire, then cider from Henderson County and Normandy apples, with live music nearly every weekend.",
+   "signals": [
+    {
+     "what": "Winetraveler best wineries near Asheville, updated Dec 26, 2026",
+     "url": "https://www.winetraveler.com/north-carolina/top-wineries-to-visit-near-asheville/"
+    },
+    {
+     "what": "2026 N.C. Wine Competition results list several Saint Paul wines",
+     "url": "https://ncwine.org/the-nc-wine-competition/2026-nc-wine-competition-results/"
+    },
+    {
+     "what": "Yelp Best Winery in North Carolina, 2022 (older)",
+     "url": "https://hendersonvillelightning.com/news/11730-best-winery-in-the-state-is-in-hendersonville.html"
+    }
+   ],
+   "open_now": "Own site lists live music Dec 26 and 27, 2026",
+   "open_url": "https://www.saintpaulfarms.com/",
+   "site": "https://www.saintpaulfarms.com/",
+   "groups": "No reservation needed and indoor plus outdoor seating. Phone ahead for 10 or more.",
+   "risk": "Cidery hours are listed Thursday to Sunday only. Sunday winery hours conflict on the site.",
+   "extra": "Winery $18 to $25, cidery from $15. Relaxed enough for mixed family groups.",
+   "excitement": 7
+  },
+  {
+   "name": "Diatribe Brewing Company",
+   "area": "West Asheville",
+   "kind": "Small award-winning neighborhood brewery",
+   "thrill": "The hottest medal streak in town: 2026 World Beer Cup gold for its Irish stout, against 31 other beers, and four 2026 state medals from a brewery founded in 2023.",
+   "signals": [
+    {
+     "what": "World Beer Cup 2026 gold, Irish Extra Stout",
+     "url": "https://828newsnow.com/?p=44196"
+    },
+    {
+     "what": "2026 NC Brewers Cup: two golds, one silver, one bronze",
+     "url": "https://www.hendersonvillelightning.com/news/16477-breweries.html"
+    },
+    {
+     "what": "WNC Business headline, Nov 25, 2026: ties for NC Brewery of the Year",
+     "url": "https://www.wncbusiness.com/2026/11/25/591743/ashevilles-diatribe-brewing-ties-for-nc-brewery-of-the-year-at-industry-awards"
+    }
+   ],
+   "open_now": "Award coverage Nov 29, 2026, giving its Haywood Road address",
+   "open_url": "https://www.hendersonvillelightning.com/news/16477-breweries.html",
+   "site": "unknown, official site not checked",
+   "groups": "unknown",
+   "risk": "Size of the room not checked; may not hold 19. The Brewery of the Year article itself could not be opened.",
+   "extra": "Brewery, for beer lovers rather than for grounds or views.",
+   "excitement": 7
+  },
+  {
+   "name": "New Belgium Brewing, Asheville",
+   "area": "Asheville (Craven St, French Broad River)",
+   "kind": "Riverside brewery with tours",
+   "thrill": "A deck cantilevered over the French Broad River, bookable brewery tours, and winter line dancing in the brewhouse on Saturday nights.",
+   "signals": [
+    {
+     "what": "Shortlisted for USA TODAY 10Best Brewery Tours with Burial and Sierra Nevada",
+     "url": "https://www.biltmorebeacon.com/community/cast-your-vote-for-local-breweries-up-for-usa-today-s-10best/article_509dccfc-89c0-47ce-9e69-2c8b9b2209f2.html"
+    },
+    {
+     "what": "Own calendar of weekly events January to March 2027",
+     "url": "https://www.newbelgium.com/visit/asheville"
+    }
+   ],
+   "open_now": "Winter hours, New Year's Eve hours and events posted through March 2027",
+   "open_url": "https://www.newbelgium.com/visit/asheville",
+   "site": "https://www.newbelgium.com/visit/asheville",
+   "groups": "Private event booking page. An older listing caps tours at 25 people, so 19 could fit one tour.",
+   "risk": "Tour length and price conflict between sources. Closes 8 pm in winter; closed Jan 1, Jan 18 and Feb 15.",
+   "extra": "Brewery. Line dancing dates include Jan 30, Feb 6, Feb 13, Mar 6, Mar 13.",
+   "excitement": 7
+  },
+  {
+   "name": "Zillicoah Beer Company",
+   "area": "Woodfin",
+   "kind": "Riverside lager and farmhouse brewery",
+   "thrill": "The comeback story: floodwater wrecked it, regulars waited 11 months, and the rebuilt riverside taproom is pouring again right beside the French Broad.",
+   "signals": [
+    {
+     "what": "Fox Carolina: beloved brewery reopens 11 months after Helene, Aug 22, 2025",
+     "url": "https://www.foxcarolina.com/2025/08/22/beloved-brewery-reopens-11-months-after-hurricane-helene/?outputType=amp"
+    },
+    {
+     "what": "Named by HopFly's founder as an inspiration for coming to Asheville (Citizen Times, Dec 2026)",
+     "url": "https://www.yahoo.com/news/articles/shakeups-triumphs-changed-ashevilles-brewery-110522892.html"
+    }
+   ],
+   "open_now": "Concert listed for Dec 16, 2026",
+   "open_url": "https://venunite.com/events/anya-hinkle",
+   "site": "unknown, official site not checked",
+   "groups": "Outdoor riverside space suits a crowd in warm weather. Winter indoor capacity unknown.",
+   "risk": "Best from spring to fall. No recent award found. Food setup (trucks or permanent) unclear.",
+   "extra": "Brewery. Reopened August 2025 after Helene.",
+   "excitement": 7
+  },
+  {
+   "name": "Hi-Wire Brewing, RAD Beer Garden",
+   "area": "Asheville (River Arts District)",
+   "kind": "Big beer garden and events campus",
+   "thrill": "Came back from about 15 feet of floodwater, then won medals at both big beer competitions in 2026. The campus throws circus-style parties and a stout festival.",
+   "signals": [
+    {
+     "what": "World Beer Cup 2026 bronze, 10W-40 Coconut Candy Bar",
+     "url": "https://828newsnow.com/?p=44196"
+    },
+    {
+     "what": "Great American Beer Festival 2026 silver, Hi-Wire Lager",
+     "url": "https://brewpublic.com/beer-awards/2026-great-american-beer-festival-winners-oregon-wins-35-medals-as-washington-wins-17-medals/"
+    }
+   ],
+   "open_now": "Hosted the Stout Bout festival on Nov 7, 2026",
+   "open_url": "https://www.simpletix.com/e/stout-bout-festival-2026-tickets-294447",
+   "site": "https://hiwirebrewing.com/events-asheville/",
+   "groups": "Large campus, easy for a crowd. Booking terms not checked.",
+   "risk": "Beer garden is better in warm months. Group booking details unknown.",
+   "extra": "Brewery. Reopened May 2025 after Helene. Three Asheville locations.",
+   "excitement": 7
+  },
+  {
+   "name": "Parker-Binns Vineyard",
+   "area": "Mill Spring (Tryon Foothills)",
+   "kind": "Family vineyard with kitchen",
+   "thrill": "A four-generation farm winery with three double golds in 2026 and a kitchen turning out wonton pork tacos and shrimp gumbo beside the vines.",
+   "signals": [
+    {
+     "what": "2026 North Carolina Fine Wines: three double golds; Petit Verdot Reserve in the winners' case",
+     "url": "https://www.ncfinewines.com/_files/ugd/7c0023_113a8ce43d41470499ed2fb61120772f.pdf"
+    },
+    {
+     "what": "Featured on PBS North Carolina Weekend (per its site)",
+     "url": "https://www.parkerbinnsvineyard.com/"
+    }
+   ],
+   "open_now": "Own site lists current Wednesday to Sunday hours; no dated notice seen",
+   "open_url": "https://www.parkerbinnsvineyard.com/",
+   "site": "https://www.parkerbinnsvineyard.com/",
+   "groups": "40-acre estate with a barn that hosts events and weddings. Call 828-894-0154.",
+   "risk": "Drive from Swannanoa probably exceeds 45 minutes; check. Tasting room closes at 5 pm. No proof of opening from the last 90 days.",
+   "extra": "Winery in the Tryon Foothills AVA.",
+   "excitement": 7
+  },
+  {
+   "name": "Noble Cider",
+   "area": "West Asheville / Leicester Highway",
+   "kind": "State-champion cidery taproom",
+   "thrill": "North Carolina's 2026 Cider Cup winner (tied): pours bone-dry single-orchard ciders from rare apples next to fun ones like apricot and black tea.",
+   "signals": [
+    {
+     "what": "2026 N.C. Wine Competition: Cider Cup (tie) for Porter's Perfection",
+     "url": "https://www.ncagr.gov/news/press-releases/2026/08/14/north-carolina-wines-ciders-and-meads-earn-top-honors-2026-state-competition"
+    },
+    {
+     "what": "Same competition: three Best of Category wins, high-tannin, modern dry and fruited dry",
+     "url": "https://wineindustryadvisor.com/2026/08/17/north-carolinas-wines-ciders-and-meads-earn-top-honors-in-2026-state-competition/"
+    }
+   ],
+   "open_now": "Aug 2026 awards only; no sign from the last 90 days found",
+   "open_url": "https://www.ncagr.gov/news/press-releases/2026/08/14/north-carolina-wines-ciders-and-meads-earn-top-honors-2026-state-competition",
+   "site": "unknown, official site not checked",
+   "groups": "unknown",
+   "risk": "Taproom hours come from an undated article. The downtown taproom on Rankin Ave closed; only 356 New Leicester Hwy should be listed.",
+   "extra": "Cidery. Both signals are from one competition.",
+   "excitement": 6
+  }
+ ]
+}
