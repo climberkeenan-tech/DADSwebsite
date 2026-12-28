@@ -7,10 +7,10 @@
   ],
   "pos_from": "w403093656",
   "lot": [
-   35.59183,
-   -82.55465
+   35.59356,
+   -82.55473
   ],
-  "lot_from": "w897243235"
+  "lot_from": "osm w827504557, Sears Alley deck"
  },
  "casual-family-dining/good-hot-fish": {
   "mode": "street",
@@ -20,10 +20,10 @@
   ],
   "pos_from": "address",
   "lot": [
-   35.59117,
-   -82.55448
+   35.58875,
+   -82.55574
   ],
-  "lot_from": "w897243241"
+  "lot_from": "osm w1258399745, Ironwood garage"
  },
  "casual-family-dining/little-chango": {
   "mode": "street",
@@ -33,10 +33,10 @@
   ],
   "pos_from": "w1157620132",
   "lot": [
-   35.59183,
-   -82.55465
+   35.58875,
+   -82.55574
   ],
-  "lot_from": "w897243235"
+  "lot_from": "osm w1258399745, Ironwood garage"
  },
  "casual-family-dining/bears-smokehouse-bbq": {
   "mode": "street",
@@ -46,10 +46,10 @@
   ],
   "pos_from": "address",
   "lot": [
-   35.59117,
-   -82.55448
+   35.59356,
+   -82.55473
   ],
-  "lot_from": "w897243241"
+  "lot_from": "osm w827504557, Sears Alley deck"
  },
  "casual-family-dining/the-bush-farmhouse": {
   "mode": "street",
@@ -114,7 +114,7 @@
    35.61543,
    -82.31887
   ],
-  "lot_from": "address"
+  "lot_from": "gravel public lot on NC 9, just south of the tracks"
  },
  "casual-family-dining/vinnies-neighborhood-italian": {
   "mode": "street",
@@ -148,7 +148,7 @@
    35.59277,
    -82.55163
   ],
-  "lot_from": "w1390547953"
+  "lot_from": "osm w1390547953, Biltmore Avenue garage"
  },
  "fine-dining/luminosa": {
   "mode": "street",
@@ -161,7 +161,7 @@
    35.59471,
    -82.55633
   ],
-  "lot_from": "w202110619"
+  "lot_from": "osm w202110619, Wall Street garage"
  },
  "fine-dining/the-bull-and-beggar": {
   "mode": "street",
@@ -200,7 +200,7 @@
    35.59578,
    -82.55384
   ],
-  "lot_from": "w202105397"
+  "lot_from": "osm w202105397, Rankin Avenue garage"
  },
  "fine-dining/neng-jrs": {
   "mode": "street",
@@ -226,7 +226,7 @@
    35.59277,
    -82.55163
   ],
-  "lot_from": "w1390547953"
+  "lot_from": "osm w1390547953, Biltmore Avenue garage"
  },
  "fine-dining/the-dining-room-inn-on-biltmore": {
   "mode": "street",
@@ -353,10 +353,10 @@
   ],
   "pos_from": "address",
   "lot": [
-   35.5887,
-   -82.55568
+   35.58875,
+   -82.55574
   ],
-  "lot_from": "https://www.openstreetmap.org/way/1258399745"
+  "lot_from": "osm w1258399745, Ironwood garage"
  },
  "coffee-breakfast/beradu": {
   "mode": "street",
@@ -416,6 +416,14 @@
   ],
   "src": "https://www.openstreetmap.org/way/267166145"
  },
+ "hikes-easy/wisemans-view": {
+  "mode": "trail",
+  "lot": [
+   35.90314,
+   -81.90732
+  ],
+  "src": "https://www.openstreetmap.org/way/805401988"
+ },
  "hikes-easy/graveyard-fields": {
   "mode": "trail",
   "lot": [
@@ -455,14 +463,6 @@
    -82.77026
   ],
   "src": "https://www.openstreetmap.org/way/267298475"
- },
- "hikes-easy/bridal-veil-falls": {
-  "mode": "trail",
-  "lot": [
-   35.19155,
-   -82.62205
-  ],
-  "src": "https://www.openstreetmap.org/way/973008255"
  },
  "hikes-medium/looking-glass-rock": {
   "mode": "trail",
@@ -661,7 +661,7 @@
    35.59471,
    -82.55633
   ],
-  "lot_from": "w202110619"
+  "lot_from": "osm w202110619, Wall Street garage"
  },
  "arts-culture/white-horse-black-mountain": {
   "mode": "street",
@@ -671,10 +671,10 @@
   ],
   "pos_from": "w727516087",
   "lot": [
-   35.61786,
-   -82.32116
+   35.61863,
+   -82.32018
   ],
-  "lot_from": "w727516087"
+  "lot_from": "https://www.openstreetmap.org/way/996730815"
  },
  "arts-culture/the-orange-peel": {
   "mode": "street",
@@ -687,7 +687,7 @@
    35.59277,
    -82.55163
   ],
-  "lot_from": "w1390547953"
+  "lot_from": "osm w1390547953, Biltmore Avenue garage"
  },
  "arts-culture/black-mountain-college-museum": {
   "mode": "street",
@@ -697,10 +697,10 @@
   ],
   "pos_from": "w490446943",
   "lot": [
-   35.59724,
-   -82.54908
+   35.59722,
+   -82.54919
   ],
-  "lot_from": "w490446954"
+  "lot_from": "https://s3.amazonaws.com/avl-parking-decks/all-spaces.json"
  },
  "arts-culture/asheville-art-museum": {
   "mode": "street",
@@ -713,7 +713,7 @@
    35.59277,
    -82.55163
   ],
-  "lot_from": "w1390547953"
+  "lot_from": "osm w1390547953, Biltmore Avenue garage"
  },
  "arts-culture/museum-of-the-cherokee-people": {
   "mode": "street",
@@ -736,10 +736,10 @@
   ],
   "pos_from": "w269011373",
   "lot": [
-   35.5923,
-   -82.48115
+   35.59225,
+   -82.48118
   ],
-  "lot_from": "w269011408"
+  "lot_from": "https://www.openstreetmap.org/way/269011408"
  },
  "arts-culture/moogseum": {
   "mode": "street",
@@ -749,10 +749,10 @@
   ],
   "pos_from": "address",
   "lot": [
-   35.59681,
-   -82.55429
+   35.5967,
+   -82.55416
   ],
-  "lot_from": "w202105396"
+  "lot_from": "https://s3.amazonaws.com/avl-parking-decks/all-spaces.json"
  },
  "family-fun/adventure-center-asheville": {
   "mode": "street",
@@ -869,7 +869,7 @@
    35.58875,
    -82.55574
   ],
-  "lot_from": "https://www.openstreetmap.org/way/1258399745"
+  "lot_from": "osm w1258399745, Ironwood garage"
  },
  "family-fun/lake-lure-beach-water-park": {
   "mode": "street",
@@ -973,7 +973,7 @@
    35.59356,
    -82.55473
   ],
-  "lot_from": "w827504557"
+  "lot_from": "osm w827504557, Sears Alley deck"
  },
  "breweries-wineries/stone-ashe-vineyards": {
   "mode": "street",
@@ -1025,7 +1025,7 @@
    35.59471,
    -82.55633
   ],
-  "lot_from": "https://www.openstreetmap.org/way/202110619"
+  "lot_from": "osm w202110619, Wall Street garage"
  },
  "rainy-day/blue-ridge-putt-way": {
   "mode": "street",
@@ -1087,10 +1087,10 @@
   ],
   "pos_from": "address",
   "lot": [
-   35.59471,
-   -82.55633
+   35.59356,
+   -82.55473
   ],
-  "lot_from": "https://www.openstreetmap.org/way/202110619"
+  "lot_from": "osm w827504557, Sears Alley deck"
  },
  "rainy-day/well-played-board-game-cafe": {
   "mode": "street",
@@ -1103,7 +1103,7 @@
    35.58875,
    -82.55574
   ],
-  "lot_from": "https://www.openstreetmap.org/way/1258399745"
+  "lot_from": "osm w1258399745, Ironwood garage"
  },
  "rainy-day/cultivate-climbing-foundy-street": {
   "mode": "street",
@@ -1194,7 +1194,7 @@
    35.59471,
    -82.55633
   ],
-  "lot_from": "w202110619"
+  "lot_from": "osm w202110619, Wall Street garage"
  },
  "shopping/woolworth-walk": {
   "mode": "street",
@@ -1207,7 +1207,7 @@
    35.59578,
    -82.55384
   ],
-  "lot_from": "w202105397"
+  "lot_from": "osm w202105397, Rankin Avenue garage"
  },
  "shopping/grove-arcade": {
   "mode": "street",
@@ -1220,7 +1220,7 @@
    35.59471,
    -82.55633
   ],
-  "lot_from": "w202110619"
+  "lot_from": "osm w202110619, Wall Street garage"
  },
  "shopping/haywood-road-vintage-crawl": {
   "mode": "street",
@@ -1246,7 +1246,7 @@
    35.59578,
    -82.55384
   ],
-  "lot_from": "w202105397"
+  "lot_from": "osm w202105397, Rankin Avenue garage"
  },
  "shopping/mast-general-store": {
   "mode": "street",
@@ -1259,7 +1259,7 @@
    35.59277,
    -82.55163
   ],
-  "lot_from": "w1390547953"
+  "lot_from": "osm w1390547953, Biltmore Avenue garage"
  },
  "shopping/malaprops": {
   "mode": "street",
@@ -1272,7 +1272,7 @@
    35.59578,
    -82.55384
   ],
-  "lot_from": "w202105397"
+  "lot_from": "osm w202105397, Rankin Avenue garage"
  },
  "happy-hours/tall-johns": {
   "mode": "street",
@@ -1295,10 +1295,10 @@
   ],
   "pos_from": "w831922188",
   "lot": [
-   35.59277,
-   -82.55163
+   35.59356,
+   -82.55473
   ],
-  "lot_from": "w1390547953"
+  "lot_from": "osm w827504557, Sears Alley deck"
  },
  "happy-hours/the-montford-rooftop-bar": {
   "mode": "street",
@@ -1321,10 +1321,10 @@
   ],
   "pos_from": "n9293858041",
   "lot": [
-   35.60299,
-   -82.55674
+   35.60319,
+   -82.55695
   ],
-  "lot_from": "w1086461219"
+  "lot_from": "w1082722171"
  },
  "happy-hours/capella-on-9": {
   "mode": "street",
@@ -1337,7 +1337,7 @@
    35.59578,
    -82.55384
   ],
-  "lot_from": "w202105397"
+  "lot_from": "osm w202105397, Rankin Avenue garage"
  },
  "happy-hours/hell-or-high-water": {
   "mode": "street",
@@ -1376,7 +1376,7 @@
    35.59277,
    -82.55163
   ],
-  "lot_from": "w1390547953"
+  "lot_from": "osm w1390547953, Biltmore Avenue garage"
  },
  "happy-hours/character-study": {
   "mode": "street",
@@ -1389,7 +1389,7 @@
    35.57748,
    -82.59222
   ],
-  "lot_from": "address"
+  "lot_from": "osm address, 714 Haywood Road"
  },
  "happy-hours/bears-smokehouse-bbq": {
   "mode": "street",
@@ -1399,10 +1399,10 @@
   ],
   "pos_from": "address",
   "lot": [
-   35.59277,
-   -82.55163
+   35.59356,
+   -82.55473
   ],
-  "lot_from": "w1390547953"
+  "lot_from": "osm w827504557, Sears Alley deck"
  },
  "must-do/biltmore-house-titanic": {
   "mode": "street",
@@ -1441,7 +1441,7 @@
    35.59277,
    -82.55163
   ],
-  "lot_from": "w1390547953"
+  "lot_from": "osm w1390547953, Biltmore Avenue garage"
  },
  "must-do/mount-mitchell-summit": {
   "mode": "street",
@@ -1480,7 +1480,7 @@
    35.58605,
    -82.5659
   ],
-  "lot_from": "w952348416"
+  "lot_from": "osm North Carolina Glass Center"
  },
  "must-do/omni-grove-park-inn-sunset": {
   "mode": "street",
@@ -1519,7 +1519,7 @@
    35.59471,
    -82.55633
   ],
-  "lot_from": "w202110619"
+  "lot_from": "osm w202110619, Wall Street garage"
  },
  "must-do/dupont-forest-waterfalls": {
   "mode": "street",
@@ -1572,7 +1572,7 @@
    35.59277,
    -82.55163
   ],
-  "lot_from": "w1390547953"
+  "lot_from": "osm w1390547953, Biltmore Avenue garage"
  },
  "girls-weekend/drip-sauna": {
   "mode": "street",
@@ -1601,7 +1601,7 @@
    35.59578,
    -82.55384
   ],
-  "lot_from": "w202105397"
+  "lot_from": "osm w202105397, Rankin Avenue garage"
  },
  "girls-weekend/asheville-drag-brunch": {
   "mode": "street",
@@ -1614,7 +1614,7 @@
    35.59356,
    -82.55473
   ],
-  "lot_from": "w827504557"
+  "lot_from": "osm w827504557, Sears Alley deck"
  },
  "girls-weekend/goat-yoga-asheville-wellness-tours": {
   "mode": "street",
@@ -1648,7 +1648,7 @@
    35.59578,
    -82.55384
   ],
-  "lot_from": "w202105397"
+  "lot_from": "osm w202105397, Rankin Avenue garage"
  },
  "guys-weekend/french-broad-adventures-rafting": {
   "mode": "street",

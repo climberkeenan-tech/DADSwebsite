@@ -1,7 +1,7 @@
 {
  "slug": "hikes-medium",
  "level": "medium",
- "intro": "AllTrails calls all 10 of these Moderate. Around here that means real climbing, something big at the end, and home by dinner. Eat lunch on a granite dome, stand with a foot in each of 2 states, climb 580 steps beside a waterfall, or share a summit with cows. The closest trailhead is about 25 minutes away. The farthest deserves an alarm clock.",
+ "intro": "AllTrails calls all 10 of these Moderate. Around here that means real climbing, something big at the end, and home by dinner. Eat lunch on a granite dome, stand with a foot in each of two states, climb 580 steps beside a waterfall, or share a summit with cows. The closest trailhead is about 25 minutes away. The farthest deserves an alarm clock.",
  "places": [
   {
    "id": "looking-glass-rock",
@@ -37,11 +37,11 @@
    ],
    "whole_house": {
     "answer": "Yes",
-    "how": "Pack into 3 or 4 cars, because the lot is small. Make the helipad near mile 2 the checkpoint, where anyone who has had enough can turn back."
+    "how": "Pack into three or four cars, because the lot is small. Make the helipad near mile 2 the checkpoint, where anyone who has had enough can turn back."
    },
    "facts": {
     "fee": "Free. No pass and no ticket.",
-    "time_needed": "3.5 to 4 hours of walking for most hikers, plus lunch on the rock. The drive is about 1 hour 5 minutes each way.",
+    "time_needed": "3.5 to 4 hours of walking for most hikers, plus lunch on the rock.",
     "kids": "Better with teens than with small children. It is 6 miles, and the top ends at a cliff.",
     "dogs": "Allowed on a leash. Hold them close on the summit rock.",
     "best_time": "A dry weekday morning. The lot fills on fall weekends and for sunrise.",
@@ -181,7 +181,7 @@
    },
    "facts": {
     "fee": "Free, parking included.",
-    "time_needed": "2 to 2.5 hours for both summits, about an hour for Black Balsam Knob alone. The drive is about 1 hour 20 minutes each way.",
+    "time_needed": "2 to 2.5 hours for both summits, about an hour for Black Balsam Knob alone.",
     "kids": "A gentle first summit. Black Balsam Knob alone is about 1.4 miles round trip with 400 feet of climbing.",
     "dogs": "Welcome on a leash. There is no water on the ridge, so carry some for them.",
     "best_time": "Weekday mornings. The roadside spaces go fast, most of all on fall weekends.",
@@ -296,7 +296,7 @@
    "hook": "580 steps and a see-through steel tower, with a 250-foot waterfall beside you.",
    "story": [
     "Do not look down, or do. Partway up the 580 steps the stairs climb a 60-foot steel tower, and the metal under your shoes is see-through. One waterfall guide has watched hikers grip the inside rail there. You gain about 30 stories in a quarter mile, right beside the lower falls. Catch your breath on the landings and turn around for Green Knob and Kitsuma Peak. At the top the upper falls drop 80 feet in a single plunge.",
-    "Before the stairs, the only way up was wet rock and ropes that visitors had left behind. There were so many rescues that the Forest Service closed the trail for 2 years, built the stairs and reopened in May 2024. That September, Hurricane Helene destroyed the upper platform and scrubbed the moss off the falls. A new platform opened in September 2026, and the moss is growing back. On the way in, look left at the first long footbridge. That old stone building belonged to the 1920s power plant that lit Old Fort."
+    "Before the stairs, the only way up was wet rock and ropes that visitors had left behind. There were so many rescues that the Forest Service closed the trail for two years, built the stairs and reopened in May 2024. That September, Hurricane Helene destroyed the upper platform and scrubbed the moss off the falls. A new platform opened in September 2026, and the moss is growing back. On the way in, look left at the first long footbridge. That old stone building belonged to the 1920s power plant that lit Old Fort."
    ],
    "picks_label": "Do this",
    "picks": [
@@ -327,7 +327,7 @@
    "facts": {
     "fee": "Free, parking included.",
     "hours": "Open dawn to dusk.",
-    "time_needed": "About 3 hours for the full loop. The drive is about 35 minutes each way.",
+    "time_needed": "About 3 hours for the full loop.",
     "kids": "The river path to the lower falls suits most children. Hold small hands on the tower, where the steps are see-through.",
     "dogs": "Welcome on a leash of 6 feet or less. Some dogs struggle on the punched steel steps of the tower.",
     "best_time": "A weekday morning. Before the rebuild, peak weeks brought up to 10,000 people, and the lot still fills early.",
@@ -438,7 +438,7 @@
    "hook": "Short enough to finish before breakfast, steep enough that you will have earned it.",
    "story": [
     "Your legs find out first. The path starts gently, crosses an old trestle road, and then goes straight up over roots, rocks and steep wooden steps. The last stretch is a few short scrambles over bare rock. Then, half a mile from the car, you pull yourself onto the ledges and the peaks of the Seven Sisters stand across the valley. That is the official end of the trail. The ridge top is one more scramble above your head.",
-    "This is private land with the gate left open. Montreat is a Presbyterian retreat that began in 1897, and Dr. Martin Luther King Jr. spoke from the stage of its Anderson Auditorium in 1965. That is the building where you leave the cars when the trailhead lot is full. The public is welcome on more than 20 trails, over 40 miles in all. In return Montreat asks for 3 things: $5 a day if you use the trailhead lot, a leash on every dog, and approval first for groups larger than 10."
+    "This is private land with the gate left open. Montreat is a Presbyterian retreat that began in 1897, and Dr. Martin Luther King Jr. spoke from the stage of its Anderson Auditorium in 1965. That is the building where you leave the cars when the trailhead lot is full. The public is welcome on more than 20 trails, over 40 miles in all. In return Montreat asks for three things: $5 a day if you use the trailhead lot, a leash on every dog, and approval first for groups larger than 10."
    ],
    "picks_label": "Do this",
    "picks": [
@@ -468,7 +468,7 @@
    },
    "facts": {
     "fee": "Free to hike. Montreat suggests a $5 donation per day for trailhead parking, payable online.",
-    "time_needed": "About an hour up and back, plus time on the rocks. The drive is about 25 minutes.",
+    "time_needed": "About an hour up and back, plus time on the rocks.",
     "kids": "Short but steep, with big steps and small rock scrambles near the top. Hold hands on the ledges.",
     "dogs": "Leashed at all times, by county ordinance.",
     "best_time": "Early on a weekday. The lot fills on weekends and in leaf season.",
@@ -576,7 +576,7 @@
    "name": "Grassy Ridge Bald from Carvers Gap",
    "kind": "3 open balds, Appalachian Trail",
    "area": "Roan Highlands, on the Tennessee line",
-   "hook": "One boot in Tennessee, one in North Carolina, and 3 bald summits ahead.",
+   "hook": "One boot in Tennessee, one in North Carolina, and three bald summits ahead.",
    "story": [
     "Tennessee is on your left, North Carolina is on your right, and for most of this walk no tree gets in the way of either one. The trail starts in a sweet-smelling spruce forest and soon lets you out on Round Bald. Jane Bald comes next, a rocky knob on the far side of a dip. The last climb is the steep one, up through a tunnel of rhododendron to Grassy Ridge, 6,189 feet up. Sit down by the big boulder with your lunch. You have views in every direction and the wind for company.",
     "All that grass is somebody's idea of a vacation. For more than 40 years, volunteers from the Southern Appalachian Highlands Conservancy have hauled weed whackers up here, camped on the ridge and cut back the blackberry canes that would otherwise swallow the balds. In 2019 a storm caught them with winds that \"roared like airplane engines,\" their ecologist wrote, and rain that came in sideways. They still mowed almost 5 acres. The plaque on the boulder honors Cornelious Rex Peake, a local who spoke up for this mountain."
@@ -596,7 +596,7 @@
      "why": "Look east from the last summit. This is where RomanticAsheville sends people to see the mountain from the side."
     }
    ],
-   "tip": "Watch for the fork about half a mile past Jane Bald. The Appalachian Trail drops away to the left. Stay on the path that keeps climbing, through the rhododendron, or you will miss the highest of the 3 summits.",
+   "tip": "Watch for the fork about half a mile past Jane Bald. The Appalachian Trail drops away to the left. Stay on the path that keeps climbing, through the rhododendron, or you will miss the highest of the three summits.",
    "best_for": [
     "Big view",
     "Full day",
@@ -605,11 +605,11 @@
    ],
    "whole_house": {
     "answer": "Yes",
-    "how": "Everyone walks to Round Bald, then the strong hikers go on while the rest picnic on the grass. Share rides, since one small lot serves hikers from 2 states."
+    "how": "Everyone walks to Round Bald, then the strong hikers go on while the rest picnic on the grass. Share rides, since one small lot serves hikers from two states."
    },
    "facts": {
     "fee": "No fee is listed for the Carvers Gap lot. The gardens road beside it charges $3 to $5 per car in season.",
-    "time_needed": "3 to 3.5 hours for all 3 summits. Add 1 hour 45 minutes of driving each way.",
+    "time_needed": "3 to 3.5 hours for all 3 summits.",
     "kids": "Round Bald alone is 1.5 miles round trip with about 300 feet of climbing.",
     "dogs": "Welcome. Explore Asheville lists the trail as pet friendly.",
     "best_time": "Mid to late June for the rhododendron. Otherwise any clear weekday.",
@@ -741,11 +741,11 @@
    ],
    "whole_house": {
     "answer": "Split up",
-    "how": "Groups in this wilderness are capped at 10 people. Make 2 teams, start them 30 minutes apart, and leave the lowest cars at home."
+    "how": "Groups in this wilderness are capped at 10 people. Make two teams, start them 30 minutes apart, and leave the lowest cars at home."
    },
    "facts": {
     "fee": "No permit is needed for a day hike. Only weekend and holiday campers need one, May through October.",
-    "time_needed": "1.5 to 2.5 hours with time on the summit rocks. The drive takes about 1 hour 45 minutes each way.",
+    "time_needed": "1.5 to 2.5 hours with time on the summit rocks.",
     "kids": "For older children who listen. The summit is open cliff, so nobody roams alone up there.",
     "dogs": "Allowed. Keep them leashed and well back from the edge.",
     "best_time": "A clear weekday morning. Color in the gorge peaks around the third week of October, when the small lot fills early.",
@@ -851,14 +851,14 @@
    "area": "DuPont State Recreational Forest, Cedar Mountain",
    "hook": "Two giant waterfalls for 2.3 miles of walking, one of them straight out of The Hunger Games.",
    "story": [
-    "Teenagers will recognize the rocks below Triple Falls. In The Hunger Games this is where Katniss finds Peeta, camouflaged beside the river. The water comes down here in 3 giant steps, about 120 feet in all. Half a mile upstream the same river does it in one go. High Falls slides about 120 feet over a single sheet of granite, with a covered bridge across the top. Walk to both in an hour and a half, and eat lunch at a picnic shelter that looks straight at the second one.",
-    "That covered bridge is a souvenir of a fight. A developer built it for a private, gated community that was going to have these waterfalls as its centerpiece. Thousands of letters reached the governor. On October 23, 2000, he and his council voted to take the land for the public, all 2,200 acres of it, and the state paid about $24.5 million in the end. Volunteers finished the trails in 3 weeks. On a clear, icy day that December, hundreds of people walked in to see what they had saved."
+    "Teenagers will recognize the rocks below Triple Falls. In The Hunger Games this is where Katniss finds Peeta, camouflaged beside the river. The water comes down here in three giant steps, about 120 feet in all. Half a mile upstream the same river does it in one go. High Falls slides about 120 feet over a single sheet of granite, with a covered bridge across the top. Walk to both in an hour and a half, and eat lunch at a picnic shelter that looks straight at the second one.",
+    "That covered bridge is a souvenir of a fight. A developer built it for a private, gated community that was going to have these waterfalls as its centerpiece. Thousands of letters reached the governor. On October 23, 2000, he and his council voted to take the land for the public, all 2,200 acres of it, and the state paid about $24.5 million in the end. Volunteers finished the trails in three weeks. On a clear, icy day that December, hundreds of people walked in to see what they had saved."
    ],
    "picks_label": "See this",
    "picks": [
     {
      "name": "The Triple Falls overlook",
-     "why": "The one spot where all 3 drops line up. The old stairs down to the middle ledge are closed and fenced."
+     "why": "The one spot where all three drops line up. The old stairs down to the middle ledge are closed and fenced."
     },
     {
      "name": "The base of Triple Falls",
@@ -869,7 +869,7 @@
      "why": "Only 12 feet high, but The Last of the Mohicans sent canoes over it. People swim in its pool, 0.3 mile from your lot."
     }
    ],
-   "tip": "Reserve the picnic shelter at High Falls: 4 tables with the waterfall in view, $40 for the day. Send the online form at least 3 weeks ahead. From April to December it is Monday to Thursday only, in February and March weekends only, and never in January.",
+   "tip": "Reserve the picnic shelter at High Falls: four tables with the waterfall in view, $40 for the day. Send the online form at least three weeks ahead. From April to December it is Monday to Thursday only, in February and March weekends only, and never in January.",
    "best_for": [
     "Waterfall",
     "Whole house",
@@ -883,7 +883,7 @@
    "facts": {
     "fee": "Free. No parking fee and no entry fee.",
     "hours": "Open every day of the year, 5 am to 10 pm.",
-    "time_needed": "1 to 1.5 hours of walking. Allow half a day with lunch and a stop at Hooker Falls. The drive is about 1 hour 10 minutes each way.",
+    "time_needed": "1 to 1.5 hours of walking. Allow half a day with lunch and a stop at Hooker Falls.",
     "kids": "Good for school-age children. One short stretch is very steep, and the loose gravel gets slippery going down.",
     "dogs": "Welcome on a leash. Keep them out of the river above the falls.",
     "best_time": "Tuesday to Thursday, before 10 am or after 3 pm. July, August and October are the busiest months.",
@@ -1006,7 +1006,7 @@
    "hook": "Go on a sunny morning, because this waterfall makes its own rainbow.",
    "story": [
     "Cool mist finds you before the view does. You climb a long run of steps above the Horsepasture River and come out at a wooden fence. Straight across from you the whole river drops more than 120 feet and throws spray far enough to soak your shirt. When the sun is out a rainbow hangs in it, brightest in the low light of the morning. In a hard freeze the same mist turns to ice on the rocks.",
-    "For a while it looked as if all this would go quiet. A hydroelectric scheme wanted the river's water. Instead the Horsepasture became a National Wild and Scenic River in 1986, only 4.2 miles long, with 5 big waterfalls packed into 2 of them. The next one up is less than a quarter mile past the fence: Turtleback, where the water slides over a rock curved like a turtle's shell. People ride it like a slide. Do not join them, because Rainbow Falls is waiting just downstream."
+    "For a while it looked as if all this would go quiet. A hydroelectric scheme wanted the river's water. Instead the Horsepasture became a National Wild and Scenic River in 1986, only 4.2 miles long, with five big waterfalls packed into two of them. The next one up is less than a quarter mile past the fence: Turtleback, where the water slides over a rock curved like a turtle's shell. People ride it like a slide. Do not join them, because Rainbow Falls is waiting just downstream."
    ],
    "picks_label": "See this",
    "picks": [
@@ -1037,7 +1037,7 @@
    "facts": {
     "fee": "Free. The park charges nothing for day use.",
     "hours": "Opens at 7 am. Closes at 7 pm December to February, 9 or 10 pm from March to October, 8 pm in November. Closed Christmas Day.",
-    "time_needed": "2 to 3 hours with stops at both falls, and most of the climbing comes on the way back. The drive is about 1 hour 35 minutes each way.",
+    "time_needed": "2 to 3 hours with stops at both falls, and most of the climbing comes on the way back.",
     "kids": "For older children who walk steadily. NC Tripping does not recommend it for younger ones, because narrow paths run beside steep drops. The fence is a good turnaround.",
     "dogs": "Allowed if you keep the leash to 6 feet. Expect wet paws at the second creek.",
     "best_time": "A sunny weekday morning, when the low sun makes the brightest rainbow.",
@@ -1146,7 +1146,7 @@
    "hook": "This summit could have been million-dollar homes. The family that owns it kept the cows.",
    "story": [
     "Bring a kite and a picnic, and expect company. In the warm months a herd of cows grazes this summit, a wide open pasture 4,232 feet up with mountains nearly all the way around. Mount Mitchell stands to the north and Mount Pisgah to the west. South of you the land drops toward Hendersonville and South Carolina. The way up is a shady mile, steep only in the first half, and the old fire tower on top kept watch until the mid-1990s. Turn your back on the radio towers next to it.",
-    "The name is literal: bears once wallowed in a wet hollow on the saddle next door. In 2007 an upscale development was approved near the mountain, and 2 years later the family that owned the top began signing its land into protection, 476 acres in all. \"He never wanted to sell,\" Nancy Lyda said of her father. Hikers had followed a cow path for a century, so in 2011 the Carolina Mountain Club built them a real trail. This is still a farm. Leash the dog, and never step between a cow and her calf."
+    "The name is literal: bears once wallowed in a wet hollow on the saddle next door. In 2007 an upscale development was approved near the mountain, and two years later the family that owned the top began signing its land into protection, 476 acres in all. \"He never wanted to sell,\" Nancy Lyda said of her father. Hikers had followed a cow path for a century, so in 2011 the Carolina Mountain Club built them a real trail. This is still a farm. Leash the dog, and never step between a cow and her calf."
    ],
    "picks_label": "Do this",
    "picks": [
@@ -1176,7 +1176,7 @@
    },
    "facts": {
     "fee": "No fee is listed. The family and the land trust simply let hikers in.",
-    "time_needed": "1 to 1.5 hours of walking, plus as long as the picnic lasts. The drive is about 1 hour.",
+    "time_needed": "1 to 1.5 hours of walking, plus as long as the picnic lasts.",
     "kids": "The easiest summit on this list for children. The first switchbacks are the steep part, then it levels out.",
     "dogs": "On a leash, because of the cattle. Carry the bag out with you.",
     "best_time": "The last 2 hours before sunset on a clear day. Wildflowers in spring, cows in summer.",
@@ -1274,10 +1274,10 @@
    "name": "Crabtree Falls Trail",
    "kind": "Forest walk down to a waterfall",
    "area": "Blue Ridge Parkway milepost 339.5, near Little Switzerland",
-   "hook": "Hurricane Helene kept this waterfall to herself for 2 years. Now it is your turn.",
+   "hook": "Hurricane Helene kept this waterfall to herself for two years. Now it is your turn.",
    "story": [
     "Start with the good news: the way there is all downhill. The trail drops for nearly a mile through oak, hickory and thickets of rhododendron, and it gets steeper as the roar gets louder. Then the creek comes over a 60-foot cliff and breaks across rounded rock all the way down. Ferns and wildflowers fill the hollow because the spray never lets them dry out. Go after a good rain, when the creek runs at full volume. The bad news is waiting on the way back up.",
-    "The 2024 hurricane brought down trees and set off landslides, and the trail stayed shut for more than 2 years. Crews from as far off as Mount Rainier National Park, along with the Carolina Mountain Club, helped bring the Parkway's trails back, and in November 2026 this one reopened. The job is not finished. Several bridges still need repair, so the old loop is off for now. Walk down, take it in, and climb out the way you came."
+    "The 2024 hurricane brought down trees and set off landslides, and the trail stayed shut for more than two years. Crews from as far off as Mount Rainier National Park, along with the Carolina Mountain Club, helped bring the Parkway's trails back, and in November 2026 this one reopened. The job is not finished. Several bridges still need repair, so the old loop is off for now. Walk down, take it in, and climb out the way you came."
    ],
    "picks_label": "See this",
    "picks": [
@@ -1307,7 +1307,7 @@
    },
    "facts": {
     "fee": "Free. The Parkway has no entrance fee.",
-    "time_needed": "1 to 1.5 hours on the trail. The drive is about 1 hour 25 minutes each way.",
+    "time_needed": "1 to 1.5 hours on the trail.",
     "kids": "Fine for children who can handle a steep, rocky mile back up. There is a small wading pool, too shallow to swim in.",
     "dogs": "On a leash of 6 feet or less, as everywhere on the Parkway.",
     "best_time": "Early summer for flowers, or a day or two after rain. In dry spells the falls shrink.",
@@ -1323,7 +1323,10 @@
     "name": "Old Crabtree Falls Camp Store lot, milepost 339.5",
     "text": "Turn in at the Crabtree Falls sign, 5.5 miles south of Little Switzerland on the Parkway, and park at the closed camp store. The lot is free and has many spaces, though it can fill in summer and fall. The trail starts 0.3 mile away on foot, behind the campground kiosk. The picnic area farther south has its own lot.",
     "address": null,
-    "near": "Crabtree Falls Campground, Blue Ridge Parkway"
+    "near": "Crabtree Falls Campground, Blue Ridge Parkway",
+    "lat": 35.81268,
+    "lng": -82.14374,
+    "coords_from": "https://www.openstreetmap.org/way/267775045"
    },
    "proof": [
     {
@@ -1422,7 +1425,7 @@
   },
   {
    "q": "Which moderate hikes are closest to Swannanoa and Black Mountain?",
-   "a": "Lookout Trail in Montreat is about 25 minutes from Swannanoa: 1.1 miles round trip, 610 feet of climbing and a view across to the Seven Sisters. Montreat suggests a $5 parking donation and wants groups larger than 10 to get approval first, at (828) 669-2911. Catawba Falls in Old Fort is about 35 minutes away, a free 3.6-mile loop with 580 steps beside the water."
+   "a": "Lookout Trail in Montreat is about 25 minutes from Swannanoa: 1.1 miles round trip, 610 feet of climbing and a view across to the Seven Sisters. Montreat suggests a $5 parking donation and wants groups larger than 10 to get approval first, at (828) 669-2911. Catawba Falls in Old Fort is about 30 minutes away, a free 3.6-mile loop with 580 steps beside the water."
   },
   {
    "q": "Which hikes near Asheville can you still do in winter when the Blue Ridge Parkway is closed?",

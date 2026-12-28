@@ -61,6 +61,20 @@ FIX = {
     'shopping/downtown-black-mountain': dict(lot=(35.61863, -82.32018), src='osm Town Square lot w996730815'),
 }
 
+# Public garages and lots that several entries send people to. The street address in the entry decides, so every map pins the same spot.
+SHARED = {
+    '11 sears aly': (35.59356, -82.55473, 'osm w827504557, Sears Alley deck'),
+    '45 federal aly': (35.58875, -82.55574, 'osm w1258399745, Ironwood garage'),
+    '61 s lexington ave': (35.59277, -82.55163, 'osm w1390547953, Biltmore Avenue garage'),
+    '45 wall st': (35.59471, -82.55633, 'osm w202110619, Wall Street garage'),
+    '12 rankin ave': (35.59578, -82.55384, 'osm w202105397, Rankin Avenue garage'),
+    '152 9': (35.61543, -82.31887, 'gravel public lot on NC 9, just south of the tracks'),
+    '714 haywood rd': (35.57748, -82.59222, 'osm address, 714 Haywood Road'),
+}
+def shared(pk):
+    m = re.match(r'\s*(\d+)\s+([^,]+)', pk.get('address') or ''); m = m or re.search(r'(\d+)\s+([^,]+)$', pk.get('name') or '')
+    return SHARED.get(m.group(1) + ' ' + short(m.group(2)).replace('alley', 'aly')) if m else None
+
 def norm(s): return re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFKD', s.lower().replace('&', ' and ').replace('’', "'")).encode('ascii', 'ignore').decode().replace("'", '')).strip()
 NAMES, ADDR, LOTS, GARAGES = {}, {}, [], {}
 def plain(s): return ' '.join(w for w in norm(s).split() if w not in ('public', 'parking', 'garage', 'deck', 'lot', 'county', 'city', 'the', 'at'))
@@ -152,6 +166,7 @@ def main():
             same = split(pk.get('address') or '') and split(p.get('address') or '') and split(pk['address'])[:2] == split(p['address'])[:2]
             if fx.get('street'): lot = (*pos[:2], fx['src'])
             elif isinstance(fx.get('lot'), tuple): lot = (*fx['lot'], fx['src'])
+            elif shared(pk): lot = shared(pk)
             elif pk.get('lat'): lot = (pk['lat'], pk['lng'], pk.get('coords_from') or 'entry')
             else:
                 lot = garage((pk.get('near'), re.split(r'[,:]', pk.get('name') or '')[0]), pos)

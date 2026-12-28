@@ -79,6 +79,7 @@ def peaks(n):
 def minutes(key):
     """Minutes from the house by car, or None where somebody comes to the house or a guide sets the meeting point."""
     d = MAPS['drives'].get(key)
+    if key in X['drive_set']: return X['drive_set'][key]
     return None if not d or key in X['no_map'] else max(5, round((d[0] + X['house_extra_minutes']) / 5) * 5)
 
 
@@ -310,10 +311,9 @@ def entry(part, p, n, up, ic):
             <div class="entry__meta"><p class="entry__kind">{esc(p['kind'])}</p><p class="entry__where"><span>{esc(p['area'])}</span> <span>{esc(drive)}</span></p></div>
           </header>
           <p class="entry__hook">{esc(p['hook'])}</p>'''
-    stats = ''
+    stats = ''; park = '' if key not in X['parkway'] else f'<p class="warn">{ic("snowflake")}<span>This one needs the Blue Ridge Parkway, which closes in snow and ice. {out(PARKWAY, "Check the road first")}.</span></p>'
     if hike:
         rate = f'<span class="at__rate"><span class="at__stars">{ic("star-fill")}{hike["rating"]:.1f}</span> {hike["reviews"]:,} reviews</span>' if hike.get('rating') else ''
-        park = '' if key not in X['parkway'] else f'<p class="warn">{ic("snowflake")}<span>This one needs the Blue Ridge Parkway, which closes in snow and ice. {out(PARKWAY, "Check the road first")}.</span></p>'
         stats = f'''
           <ul class="stats">
             <li>{ic('ruler')}<b>{hike['miles']:g} mi</b> <span>{esc(hike['route'])}</span></li>
@@ -338,7 +338,7 @@ def entry(part, p, n, up, ic):
           <div class="entry__a">
           <div class="entry__say">
           {head}{stats}
-          <div class="entry__story">{story}</div>
+          <div class="entry__story">{story}</div>{'' if hike else park}
           {steps if photo else ''}</div>
           <div class="menu"><h{H} class="label">{ic(PICKS_ICON.get(p['picks_label'], 'star'))}{esc(p['picks_label'])}</h{H}><ul>{picks}</ul></div>
           </div>

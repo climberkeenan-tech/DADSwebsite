@@ -41,7 +41,7 @@ def spread(anchors, D, W, H, keep):
 US64 = [(35.3388, -82.4352)]
 AROUND = {'hikes-medium/bearwallow-mountain': [(35.4392, -82.4518), (35.4496, -82.4077)], 'must-do/chimney-rock-hickory-nut-falls': US64, 'family-fun/lake-lure-beach-water-park': US64}
 # OSRM rates the last miles of these forest roads at walking pace. Here the time is Valhalla's plus 10 minutes for the gravel. Valhalla in turn has no road up to the Chimney Rock lot, so that one is OSRM's
-GRAVEL = {'hikes-medium/hawksbill-mountain', 'hikes-hard/table-rock-chimneys', 'hikes-hard/babel-tower'}
+GRAVEL = {'hikes-easy/wisemans-view', 'hikes-medium/hawksbill-mountain', 'hikes-hard/table-rock-chimneys', 'hikes-hard/babel-tower'}
 OSRM_ONLY = {'must-do/chimney-rock-hickory-nut-falls'}
 LONG = 38      # minutes: a longer drive is the middle of two route planners, because OSRM alone is slow on highways and very slow on gravel
 
