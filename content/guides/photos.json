@@ -58,48 +58,6 @@
    "credit": "A. Armstrong, National Park Service",
    "url": "https://npgallery.nps.gov/AssetDetail/d917609a-0f2f-40d7-a3e0-fe981c373404"
   },
-  "basilica": {
-   "sizes": [
-    800,
-    1600
-   ],
-   "w": 1600,
-   "h": 1920,
-   "color": "#797c92",
-   "focus": "50% 30%",
-   "alt": "A red brick church with two domed towers against a blue sky.",
-   "caption": "The Basilica of Saint Lawrence, downtown Asheville",
-   "credit": "Carol M. Highsmith, Library of Congress",
-   "url": "https://www.loc.gov/item/2017880313/"
-  },
-  "summit-viewers": {
-   "sizes": [
-    800,
-    1600
-   ],
-   "w": 1600,
-   "h": 1067,
-   "color": "#6e767c",
-   "focus": "55% 40%",
-   "alt": "Two coin viewers standing on bare summit rock between spruce trees, with blue ridges in the distance.",
-   "caption": "On top of Grandfather Mountain",
-   "credit": "Carol M. Highsmith, Library of Congress",
-   "url": "https://www.loc.gov/item/2017880309/"
-  },
-  "downtown": {
-   "sizes": [
-    800,
-    1600
-   ],
-   "w": 1600,
-   "h": 1067,
-   "color": "#5e636d",
-   "focus": "60% 45%",
-   "alt": "The county courthouse and the domed City Hall of Asheville above the trees, with a crowd at an outdoor stage in the park.",
-   "caption": "Pack Square Park, downtown Asheville",
-   "credit": "Carol M. Highsmith, Library of Congress",
-   "url": "https://www.loc.gov/item/2017880640/"
-  },
   "winter-garden": {
    "sizes": [
     800,
@@ -128,20 +86,6 @@
    "credit": "Carol M. Highsmith, Library of Congress",
    "url": "https://www.loc.gov/item/2017880324/"
   },
-  "neon-sign": {
-   "sizes": [
-    800,
-    1600
-   ],
-   "w": 1600,
-   "h": 1210,
-   "color": "#142245",
-   "focus": "55% 40%",
-   "alt": "A tall neon sign of a mountaineer in a green hat glowing against a dark blue evening sky.",
-   "caption": "The Mountaineer Inn sign on Tunnel Road, Asheville",
-   "credit": "Carol M. Highsmith, Library of Congress",
-   "url": "https://www.loc.gov/item/2017880347/"
-  },
   "biltmore": {
    "sizes": [
     800,
@@ -155,34 +99,6 @@
    "caption": "Biltmore House",
    "credit": "Carol M. Highsmith, Library of Congress",
    "url": "https://www.loc.gov/item/2011633308/"
-  },
-  "loggia": {
-   "sizes": [
-    800,
-    1600
-   ],
-   "w": 1600,
-   "h": 1245,
-   "color": "#898d74",
-   "focus": "55% 50%",
-   "alt": "A long stone terrace with arches, columns, potted plants and white wicker chairs, open to the mountains on one side.",
-   "caption": "A terrace at Biltmore House",
-   "credit": "Carol M. Highsmith, Library of Congress",
-   "url": "https://www.loc.gov/item/2011633366/"
-  },
-  "linn-cove-viaduct": {
-   "sizes": [
-    800,
-    1600
-   ],
-   "w": 1600,
-   "h": 1120,
-   "color": "#848fa0",
-   "focus": "75% 60%",
-   "alt": "A road on tall pillars curving around a mountainside covered in fall color, with long blue ridges behind.",
-   "caption": "The Linn Cove Viaduct on the Blue Ridge Parkway",
-   "credit": "Carol M. Highsmith, Library of Congress",
-   "url": "https://www.loc.gov/item/2017883509/"
   },
   "parkway-sunset": {
    "sizes": [
@@ -793,22 +709,6 @@
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "contra-dance": {
-   "sizes": [
-    800,
-    1600
-   ],
-   "w": 1600,
-   "h": 1205,
-   "color": "#685341",
-   "focus": "60% 60%",
-   "alt": "Dancers blurred with speed on a wooden floor, in a brick hall with a timber ceiling and strings of lights.",
-   "caption": "A contra dance in Asheville",
-   "credit": "Sdkb",
-   "url": "https://commons.wikimedia.org/wiki/File:Contra_dance_in_Asheville,_North_Carolina_long_exposure.jpg",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },
   "sliding-rock-run": {
    "sizes": [
     800,
@@ -1062,6 +962,86 @@
    "url": "https://commons.wikimedia.org/wiki/File:Highland_Brewery_-_sign.jpg",
    "license": "CC BY-SA 2.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "malaprops": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1128,
+   "color": "#767471",
+   "focus": "40% 8%",
+   "alt": "A bookstore front of tan brick with a hanging black and gold sign, tall windows and a chalkboard on the sidewalk.",
+   "caption": "Malaprop's on Haywood Street",
+   "credit": "Stilfehler",
+   "url": "https://commons.wikimedia.org/wiki/File:Malaprop%27s_Bookstore%26Cafe_Asheville.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "winery-barrels": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 900,
+   "color": "#74634b",
+   "focus": "40% 50%",
+   "alt": "An oak barrel stamped Biltmore 2930 in front of racks of barrels stacked to the ceiling.",
+   "caption": "Barrels at the Biltmore Winery in 2017",
+   "credit": "Timothyjosephwood",
+   "url": "https://commons.wikimedia.org/wiki/File:Biltmore_Winery_Storage_Facility_2017.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "pinball-museum": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 936,
+   "color": "#909087",
+   "focus": "72% 60%",
+   "alt": "A corner building with black and white curtains in its windows, a round red Pinball sign and a tree in white bloom.",
+   "caption": "The museum on Battle Square, in April",
+   "credit": "Stilfehler",
+   "url": "https://commons.wikimedia.org/wiki/File:Asheville_Pinball_Museum.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "moogseum": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1493,
+   "color": "#646b6c",
+   "focus": "50% 45%",
+   "alt": "A stone storefront with green window frames and a white awning that says Moogseum.",
+   "caption": "The front on Broadway Street",
+   "credit": "LittleT889",
+   "url": "https://commons.wikimedia.org/wiki/File:Moogseum.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "cake-case": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1029,
+   "color": "#7c7874",
+   "focus": "40% 45%",
+   "alt": "A long glass case of cakes, brownies and tarts under white pendant lamps.",
+   "caption": "The cake case at the company's Chocolate Lounge on Pack Square, 2019",
+   "credit": "Stilfehler",
+   "url": "https://commons.wikimedia.org/wiki/File:French_Broad_Chocolate_Lounge_Asheville.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
  },
  "places": {
@@ -1109,6 +1089,11 @@
   "arts-culture/the-orange-peel": "orange-peel",
   "fine-dining/curate-bar-de-tapas": "curate",
   "shopping/mast-general-store": "mast",
+  "shopping/malaprops": "malaprops",
+  "breweries-wineries/biltmore-winery": "winery-barrels",
+  "rainy-day/asheville-pinball-museum": "pinball-museum",
+  "arts-culture/moogseum": "moogseum",
+  "rainy-day/french-broad-chocolate-factory-tour": "cake-case",
   "shopping/downtown-black-mountain": "state-street",
   "hikes-medium/lookout-trail-montreat": "montreat-lookout",
   "shopping/marquee-asheville": "marquee",

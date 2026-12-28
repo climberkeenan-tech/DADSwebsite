@@ -966,6 +966,7 @@ html:root { scroll-padding-top: calc(var(--header-h) + .75rem); }      /* these 
 html main > .level.level[id] { scroll-margin-top: 2.25rem; }
 .level .entry { scroll-margin-top: 3.25rem; }
 html:not(.tj) .level + .level { margin-top: 4rem; }
+@media (min-width: 48em) and (max-width: 61.99em) { html main > .level.level[id] { scroll-margin-top: 4.25rem; } }      /* tablets: the title comes first, so it must clear the switch */
 @media (min-width: 62em) {
   html main > .level.level[id] { scroll-margin-top: 0; }
   .level .entry { scroll-margin-top: .5rem; }
