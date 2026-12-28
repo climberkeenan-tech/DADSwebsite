@@ -23,6 +23,8 @@ REPO = Path(__file__).resolve().parent.parent
 kit = json.loads((REPO / 'content' / 'content.json').read_text(encoding='utf-8'))
 rental = json.loads((REPO / 'content' / 'jsonld.json').read_text(encoding='utf-8'))
 
+import guide_pages as G      # noqa: E402  (tools/guide_pages.py reads content/guides/)
+
 SITE = 'https://www.ashevilleviews.com/'
 FACTS_URL = SITE + 'facts/'
 prop, addr, links, seo = kit['property'], kit['property']['address'], kit['links'], kit['seo']
@@ -42,8 +44,8 @@ def esc(s):
 
 
 def text(s):
-    """Visible text: escaped, with a few hyphenated words kept on one line."""
-    out = esc(s)
+    """Visible text: escaped, curly quotes, with a few hyphenated words kept on one line."""
+    out = G.esc(s)
     for word in ('Pack-n-Play', 'Wi-Fi', '8-person', 'walk-in', 'check-out?'):
         out = out.replace(word, f'<span class="nowrap">{word}</span>')
     return out
@@ -112,7 +114,6 @@ def fill(page, name, body):
 
 
 # ---------------------------------------------------------------- the Top 10 lists: data and page code
-import guide_pages as G      # noqa: E402  (tools/guide_pages.py reads content/guides/)
 GUIDES_URL = SITE + 'guides/'
 
 
@@ -517,9 +518,9 @@ def status_block(up):
     if not st.get('items'):
         return ''
     pairs = [(i['topic'], text(i['text']) + ' <span class="sources">Sources: '
-              + ', '.join(ext(x['url'], esc(x['label'])) for x in i['sources']) + '.</span>') for i in st['items']]
+              + ', '.join(ext(x['url'], text(x['label'])) for x in i['sources']) + '.</span>') for i in st['items']]
     return f'''    <section class="wrap roads" id="status" aria-labelledby="g-status">
-      <h2 class="h2" id="g-status">{esc(st['title'])}</h2>
+      <h2 class="h2" id="g-status">{text(st['title'])}</h2>
       <div class="roads__text">
         <dl class="fact-list">
 {rows(pairs)}
@@ -538,11 +539,16 @@ shared = dict(crumbs=crumbs, prop=prop, summ=summ, links=links, new_tab=NEW_TAB)
 GUIDE_FILES = '  <link rel="stylesheet" href="{up}css/guides.css">\n  <script>document.documentElement.classList.add("tj")</script>\n  <script src="{up}js/guides.js" defer></script>\n'
 
 
+# a new line between two blocks of text, for readers that take the tags out and would join the words
+BLOCKS = re.compile(r'(</(?:p|li|dt|dd|h[1-6]|div|figcaption|blockquote|summary)>)(?=<(?:p|li|dt|dd|h[1-6]|div|figcaption|blockquote|ul|ol|dl|details|summary)\b)')
+
+
 def write_guide(path, url, title, description, up, trail, body, end, more, share):
     """One Top 10 page. The structured data and the icons come after the text, so a reader that stops early has read the words."""
     when = G.X['checked']['time']
     top = page_top(title, description, url, up, None, GUIDE_FILES.format(up=up), share, 'tt-page')
     page = top + body + '\n' + plain_footer(up, 'guides' if up == '../' else 'guide') + '\n' + end + ld(page_ld(url, title, description, when, trail, more, share[0])) + '\n</body>\n</html>\n'
+    page = BLOCKS.sub('\\1\n', page)
     (REPO / path).parent.mkdir(exist_ok=True)
     (REPO / path).write_text(page, encoding='utf-8')
     guide_pages.append((path, url, when))

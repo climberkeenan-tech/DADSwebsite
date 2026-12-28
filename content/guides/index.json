@@ -1,6 +1,6 @@
 {
  "_about": "The 13 Top 10 lists: the words on each cover, the photos, and what every list page shares. Read by tools/guide_pages.py. The lists themselves are in the files named by slug (hikes: one file per level).",
- "title": "Top 10 Lists for Asheville, Swannanoa and Black Mountain, NC | Swannanoa Sanctuary at Hope Views",
+ "title": "Top 10 Lists for Asheville, Swannanoa and Black Mountain, NC",
  "h1": "Top 10 lists",
  "where": "for Asheville, Swannanoa and Black Mountain",
  "description": "Thirteen Top 10 lists for a stay near Asheville, NC: restaurants, breakfast, hikes in three levels, breweries, family fun, rainy days and more, with maps, parking and booking for every place.",
@@ -316,15 +316,15 @@
   }
  ],
  "status": {
-  "title": "Roads and the area after Hurricane Helene",
+  "title": "Roads in winter, and after Hurricane Helene",
   "as_of": {
-   "date": "2026-12-12",
-   "shown": "December 12, 2026"
+   "date": "2026-12-28",
+   "shown": "December 28, 2026"
   },
   "items": [
    {
     "topic": "The Asheville area",
-    "text": "Explore Asheville, the area's tourism office, says the Asheville area is open to visitors after Hurricane Helene of September 2024. It lists downtown shops and restaurants, the towns of Weaverville and Black Mountain, Biltmore Estate and Asheville Regional Airport as open, and says major highways into the area are open.",
+    "text": "Open. More than two years after Hurricane Helene of September 2024, the area's tourism office, Explore Asheville, says downtown shops, restaurants and galleries are open, and so are Weaverville, Black Mountain, Biltmore Estate and Asheville Regional Airport.",
     "sources": [
      {
       "label": "Explore Asheville",
@@ -334,7 +334,7 @@
    },
    {
     "topic": "Blue Ridge Parkway",
-    "text": "The National Park Service reopened the last section closed by the hurricane on November 21, 2026, from milepost 344 to Mount Mitchell State Park. The high sections still close in winter weather. On December 12, 2026 the park listed the section through Asheville as open, from Bull Gap at milepost 375.7 past the Folk Art Center to milepost 405.5, and listed the sections north toward Craggy Gardens and Mount Mitchell and south toward Mount Pisgah as closed for weather or maintenance.",
+    "text": "The National Park Service reopened the last section closed by the hurricane on November 21, 2026. Ice and snow still close the high sections in winter. The park's list of December 20, 2026 showed the roads to Craggy Gardens, Mount Mitchell and Mount Pisgah all closed, most of them for weather. Look at the list on the morning you go.",
     "sources": [
      {
       "label": "National Park Service road status",
@@ -347,12 +347,34 @@
     ]
    },
    {
-    "topic": "Interstate 40 to Tennessee",
-    "text": "The hurricane destroyed or badly damaged about five miles of Interstate 40 in the Pigeon River Gorge, near the Tennessee line. The North Carolina Department of Transportation restored traffic and is rebuilding the road while it stays in use. On September 2, 2026 the department said it expects all four lanes back by late 2029. Check DriveNC.gov before a trip to or from Tennessee.",
+    "topic": "Interstate 40 from Tennessee",
+    "text": "Open, with one lane each way through the Pigeon River Gorge near the state line while the state rebuilds the road. The work should be done by late 2029. Expect slow traffic on busy weekends. From Knoxville, the state suggests Interstate 81 to Interstate 26 instead.",
     "sources": [
+     {
+      "label": "Explore Asheville",
+      "url": "https://www.exploreasheville.com/travel-information-asheville-area-post-hurricane-helene"
+     },
      {
       "label": "NCDOT news release",
       "url": "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-09-02-i-40-reconstruction-update.aspx"
+     },
+     {
+      "label": "DriveNC.gov",
+      "url": "https://www.drivenc.gov/"
+     }
+    ]
+   },
+   {
+    "topic": "Chimney Rock and Lake Lure",
+    "text": "Drive in on US 64 from Hendersonville, whatever your phone says. The state plans to rebuild US 74A through Gerton until 2030, one lane at a time, with full closures on some nights and weekends. NC 9 from Black Mountain looks shortest on a map, but it was torn up by the storm too, and the state expected its repairs to last until late 2027.",
+    "sources": [
+     {
+      "label": "NCDOT on US 74A",
+      "url": "https://www.publicinput.com/US74AGerton"
+     },
+     {
+      "label": "828newsNOW on NC 9",
+      "url": "https://828newsnow.com/news/228822-ncdot-bat-cave-roadwork-to-stretch-into-2026-27/"
      },
      {
       "label": "DriveNC.gov",

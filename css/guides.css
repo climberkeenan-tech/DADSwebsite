@@ -26,16 +26,14 @@
   text-transform: uppercase;
 }
 .tt .h2 { text-wrap: balance; }
+.tt .tel { color: inherit; white-space: nowrap; text-decoration-color: var(--gold); text-decoration-thickness: 1px; text-underline-offset: .2em; }
 :root { --bubble: radial-gradient(circle at 34% 24%, #F6E6BF 0, #DDC28A 26%, #C8A45C 62%, #AD8940 100%); }
 
 /* ---------- The cover ---------- */
 .cover {
+  --shot: calc(var(--header-h) + clamp(25rem, 58vw, 36rem));
   position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  min-height: min(50rem, 96svh);
-  padding: calc(var(--header-h) + 1.5rem) 0 7.5rem;
+  padding: calc(var(--header-h) + .9rem) 0 7.5rem;
   overflow: hidden;
   isolation: isolate;
   background: var(--night-950);
@@ -43,24 +41,29 @@
 }
 .cover__photo {
   position: absolute;
-  inset: 0;
+  inset: 0 0 auto;
   z-index: -2;
+  height: var(--shot);
+  overflow: hidden;
 }
 .cover__photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
+/* Phones: the photo stays bright at the top and melts into the dark where the words start */
 .cover::before {
   content: "";
   position: absolute;
-  inset: 0;
+  inset: 0 0 auto;
   z-index: -1;
+  height: calc(var(--shot) + 1px);
   background:
-    linear-gradient(0deg, rgba(8, 17, 32, .97) 0, rgba(8, 17, 32, .86) 26%, rgba(8, 17, 32, .44) 56%, rgba(8, 17, 32, .34) 72%, rgba(8, 17, 32, .74) 92%, rgba(8, 17, 32, .8) 100%),
-    linear-gradient(90deg, rgba(8, 17, 32, .55) 0, rgba(8, 17, 32, 0) 70%);
+    linear-gradient(180deg, rgba(8, 17, 32, .72) 0, rgba(8, 17, 32, .5) 5.5rem, rgba(8, 17, 32, .06) 10rem, rgba(8, 17, 32, 0) 42%, rgba(8, 17, 32, .5) 68%, rgba(8, 17, 32, .93) 90%, var(--night-950) 100%),
+    linear-gradient(90deg, rgba(8, 17, 32, .42) 0, rgba(8, 17, 32, 0) 62%);
 }
-.cover .crumbs { color: var(--mist); }
+.cover .ten { margin-top: clamp(4.5rem, 21vw, 9rem); }
+.cover .crumbs { color: #D5DBE4; text-shadow: 0 0 .7rem rgba(8, 17, 32, .9); }
 .cover .crumbs li + li::before { color: var(--gold); }
 .cover .crumbs a { text-decoration-color: rgba(200, 164, 92, .7); text-underline-offset: .25em; }
 .ten {
@@ -77,8 +80,10 @@
   line-height: 1;
   letter-spacing: .42em;
   text-transform: uppercase;
+  text-shadow: 0 0 .9rem rgba(8, 17, 32, .85), 0 0 .3rem rgba(8, 17, 32, .7);
 }
 .ten__num {
+  filter: drop-shadow(0 .15rem .9rem rgba(8, 17, 32, .6));
   margin: .02em 0 .04em -.045em;
   background: linear-gradient(178deg, #FBEFCF 8%, #E3C98F 38%, #C8A45C 62%, #9C7A35 96%);
   background-clip: text;
@@ -121,9 +126,18 @@
 }
 .cover__credit a { text-underline-offset: .2em; }
 @media (min-width: 62em) {
-  .cover { min-height: min(54rem, 100svh); padding-bottom: 9rem; }
-  .cover__photo { left: 26%; }
+  .cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: min(54rem, 100svh);
+    padding: calc(var(--header-h) + 1.5rem) 0 9rem;
+  }
+  .cover__photo { inset: 0 0 0 26%; height: auto; }
+  .cover .ten { margin-top: 0; }
   .cover::before {
+    inset: 0;
+    height: auto;
     background:
       linear-gradient(0deg, rgba(8, 17, 32, .94) 0, rgba(8, 17, 32, .42) 26%, rgba(8, 17, 32, 0) 56%, rgba(8, 17, 32, .4) 100%),
       linear-gradient(90deg, var(--night-950) 26%, rgba(8, 17, 32, .86) 36%, rgba(8, 17, 32, .5) 54%, rgba(8, 17, 32, .08) 78%, rgba(8, 17, 32, 0) 90%);
@@ -292,17 +306,15 @@
 }
 .board__osm a { text-decoration: none; }
 @media (min-width: 48em) {
-  .board { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
-  .board__map { order: 2; height: 100%; aspect-ratio: auto; min-height: 40rem; }
-  .board__map picture, .board__lines { position: absolute; }
-  .board__map { aspect-ratio: 900 / 1000; height: auto; min-height: 0; }
+  .board { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; overflow: clip; }
+  .board__map { position: sticky; top: var(--header-h); order: 2; }
+  .board__map picture { position: absolute; -webkit-mask-image: linear-gradient(transparent, #000 9%, #000 88%, transparent); mask-image: linear-gradient(transparent, #000 9%, #000 88%, transparent); }
   .board__list { padding: 2rem 0 2rem 2rem; }
   .board__map::after { inset: 0 auto 0 0; width: 14%; height: auto; background: linear-gradient(90deg, var(--night-900), rgba(11, 22, 38, 0)); }
 }
 @media (min-width: 78em) {
   .board { display: block; }
-  .board { min-height: 0; aspect-ratio: auto; }
-  .board__map { position: absolute; inset: 0 0 auto; aspect-ratio: 5 / 3; }
+  .board__map { position: absolute; top: 0; inset: 0 0 auto; aspect-ratio: 5 / 3; }
   .board__map picture { inset: 0; -webkit-mask-image: linear-gradient(#000 90%, transparent); mask-image: linear-gradient(#000 90%, transparent); }
   .board__map::after { width: 58%; background: linear-gradient(90deg, rgba(11, 22, 38, .97) 0, rgba(11, 22, 38, .95) 70%, rgba(11, 22, 38, 0) 100%); }
   .board__lines--wide { display: block; }
@@ -999,7 +1011,8 @@ html:not(.tj) .level + .level { margin-top: 4rem; }
 .bento-wrap { position: relative; z-index: 2; margin-top: -4.5rem; }
 .bento { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
 .bento .tt-card { width: auto; }
-.bento .tt-card a { aspect-ratio: auto; min-height: 16.5rem; padding: .875rem; }
+.bento .tt-card { --pad: .875rem; }
+.bento .tt-card a { aspect-ratio: auto; min-height: 16.5rem; }
 .bento .tt-card--big { grid-column: 1 / -1; order: -1; }
 .bento .tt-card--big a { min-height: 19rem; }
 .bento .tt-card--big .tt-card__title { font-size: 2.25rem; }
@@ -1008,9 +1021,10 @@ html:not(.tj) .level + .level { margin-top: 4rem; }
 .bento .tt-card--big .tt-card__levels svg { height: 1.75rem; }
 @media (min-width: 48em) {
   .bento { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
-  .bento .tt-card a { height: 100%; min-height: 19rem; padding: 1.125rem; }
+  .bento .tt-card { --pad: 1.125rem; }
+  .bento .tt-card a { height: 100%; min-height: 19rem; }
   .bento .tt-card--big { grid-column: span 2; grid-row: span 2; }
-  .bento .tt-card--big a { padding: 1.75rem; }
+  .bento .tt-card--big { --pad: 1.75rem; }
   .bento .tt-card--big .tt-card__title { font-size: 3.5rem; }
   .bento .tt-card--big .tt-card__ten { font-size: 1rem; }
   .bento .tt-card--big .tt-card__text { max-width: 24rem; margin-top: .75rem; font-size: 1.0625rem; }

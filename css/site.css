@@ -2369,7 +2369,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   overflow: hidden;
   height: 100%;
   aspect-ratio: 4 / 5;
-  padding: 1rem;
+  padding: var(--pad, 1rem);
   border-radius: 1.5rem;
   isolation: isolate;
   background: var(--night-900);
@@ -2392,7 +2392,16 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(0deg, rgba(8, 17, 32, .95) 0, rgba(8, 17, 32, .74) 30%, rgba(8, 17, 32, .04) 64%, rgba(8, 17, 32, .1) 100%);
+  background: linear-gradient(0deg, rgba(8, 17, 32, .3) 0, rgba(8, 17, 32, 0) 60%);
+}
+/* the shade starts just above the words, however many lines they take */
+.tt-card__body { position: relative; display: block; }
+.tt-card__body::before {
+  content: "";
+  position: absolute;
+  inset: -4.25rem calc(var(--pad, 1rem) * -1) calc(var(--pad, 1rem) * -1);
+  z-index: -1;
+  background: linear-gradient(0deg, rgba(8, 17, 32, .95) 0, rgba(8, 17, 32, .86) 45%, rgba(8, 17, 32, .74) calc(100% - 4.75rem), rgba(8, 17, 32, 0) 100%);
 }
 .tt-card__icon {
   position: absolute;
@@ -2410,6 +2419,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 }
 .tt-card__icon .i { width: 1.9rem; height: 1.9rem; fill: currentColor; }
 .tt-card__title {
+  display: block;
   font-family: var(--serif);
   font-size: clamp(1.3125rem, 1.15rem + .7vw, 1.625rem);
   line-height: 1.1;
@@ -2426,7 +2436,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   letter-spacing: .18em;
   text-transform: uppercase;
 }
-.tt-card__text { margin-top: .45rem; color: #D3DAE4; font-size: .8125rem; line-height: 1.45; }
+.tt-card__text { display: block; margin-top: .45rem; color: #D3DAE4; font-size: .8125rem; line-height: 1.45; }
 .tt-card__levels { position: absolute; top: 1rem; right: 1rem; display: flex; align-items: flex-end; gap: .7rem; color: var(--ivory); }
 .tt-card__levels svg { width: auto; height: 1.35rem; filter: drop-shadow(0 1px 4px rgba(0, 0, 0, .5)); }
 .tt-card a:hover { box-shadow: 0 0 0 2px var(--gold), 0 24px 44px -26px rgba(8, 17, 32, .8); transform: translateY(-3px); }

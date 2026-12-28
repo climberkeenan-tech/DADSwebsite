@@ -48,6 +48,12 @@ def esc(s):
     return html.escape(s, quote=True)
 
 
+def txt(s):
+    """Running text: esc(), with phone numbers to tap and email addresses that Cloudflare leaves readable (its email_off marks)."""
+    s = re.sub(r'\((\d{3})\) (\d{3})-(\d{4})', r'<a class="tel" href="tel:+1\1\2\3">\g<0></a>', esc(s))
+    return re.sub(r'[\w.+-]+@[\w-]+\.[\w.-]*\w', r'<!--email_off--><a class="tel" href="mailto:\g<0>">\g<0></a><!--/email_off-->', s)
+
+
 def out(href, label, cls=''):
     """A link to another site: new tab, with the notice for screen readers on the shared note at the foot of the page."""
     return f'<a{f" class={chr(34)}{cls}{chr(34)}" if cls else ""} href="{esc(href)}" target="_blank" rel="noopener" aria-describedby="new-tab">{label}</a>'
@@ -103,7 +109,8 @@ def img(name, up, sizes, cls='', eager=False, alt=None):
 
 def credit(name):
     p = PHOTO['photos'][name]
-    return f'{esc(p["caption"])}. Photo: {out(p["url"], esc(p["credit"]))}'
+    lic = f', {out(p["license_url"], esc(p["license"]))}' if p.get('license') else ''
+    return f'{esc(p["caption"])}. Photo: {out(p["url"], esc(p["credit"]))}{lic}'
 
 
 def cover(li):
@@ -124,8 +131,8 @@ def short_name(p):
 def card(li, folder, up, ic, sizes, tag='li', cls=''):
     levels = '' if 'levels' not in li else '<span class="tt-card__levels" aria-hidden="true">' + ''.join(f'<span>{peaks(n)}</span>' for n in (1, 2, 3)) + '</span>'
     return (f'<{tag} class="tt-card{" " + cls if cls else ""}"><a href="{folder}{li["slug"]}/">{img(cover(li), up, sizes, alt="")}'
-            f'<span class="tt-card__icon">{ic(li["icon"])}</span>{levels}<span class="tt-card__title"><span class="tt-card__ten">Top 10</span> {esc(li["name"])}</span>'
-            f'<span class="tt-card__text">{esc(top_names(li))}</span></a></{tag}>')
+            f'<span class="tt-card__icon">{ic(li["icon"])}</span>{levels}<span class="tt-card__body"><span class="tt-card__title"><span class="tt-card__ten">Top 10</span> {esc(li["name"])}</span>'
+            f'<span class="tt-card__text">{esc(top_names(li))}</span></span></a></{tag}>')
 
 
 def arrows(ic):
@@ -292,7 +299,7 @@ def facts_html(p, ic):
     f = p['facts']; rows = [k for k in FACTS if f.get(k)]
     assert not set(f) - set(FACTS), (p['id'], set(f) - set(FACTS))
     top = [k for k in rows if k in TOP_FACTS][:3]
-    one = lambda k: f'<div{"" if k in top else " class=" + chr(34) + "more" + chr(34)}><dt>{ic(FACTS[k][1])}{FACTS[k][0]}</dt><dd>{esc(f[k])}</dd></div>'
+    one = lambda k: f'<div{"" if k in top else " class=" + chr(34) + "more" + chr(34)}><dt>{ic(FACTS[k][1])}{FACTS[k][0]}</dt><dd>{txt(f[k])}</dd></div>'
     rest = [k for k in rows if k not in top]; where = ''
     if p.get('address'): where = f'<div class="more"><dt>{ic("map-pin")}Address</dt><dd><address>{esc(p["address"])}</address></dd></div>'
     names = [FACTS[k][0].lower() for k in rest][:3]
@@ -322,11 +329,11 @@ def entry(part, p, n, up, ic):
             <li>{peaks({'Easy': 1, 'Moderate': 2, 'Hard': 3}[hike['alltrails_label']])}<b>{esc(hike['alltrails_label'])}</b> <span>AllTrails says</span></li>
           </ul>
           <p class="at">{out(hike['alltrails_url'], f'<span class="at__say"><b>Open on AllTrails</b> {rate}</span>{ic("arrow-up-right")}', 'at__link')}</p>{park}'''
-    story = ''.join(f'<p>{esc(s)}</p>' for s in p['story'])
-    picks = ''.join(f'<li><b>{esc(k["name"])}</b> <span>{esc(k["why"])}</span></li>' for k in p['picks'])
+    story = ''.join(f'<p>{txt(s)}</p>' for s in p['story'])
+    picks = ''.join(f'<li><b>{esc(k["name"])}</b> <span>{txt(k["why"])}</span></li>' for k in p['picks'])
     word, tone = GROUP[p['whole_house']['answer']]
     steps = '' if not p.get('steps') else ('<div class="steps"><h4 class="label">On the trail</h4><ol>' + ''.join(
-        f'<li><span class="steps__mile" data-ed-fixed>{"Start" if s["mile"] == 0 else str(s["mile"]) + " mi" if s["mile"] is not None else ""}</span> <span>{esc(s["what"])}</span></li>' for s in p['steps']) + '</ol></div>')
+        f'<li><span class="steps__mile" data-ed-fixed>{"Start" if s["mile"] == 0 else str(s["mile"]) + " mi" if s["mile"] is not None else ""}</span> <span>{txt(s["what"])}</span></li>' for s in p['steps']) + '</ol></div>')
     go = directions(key, p); pk = p['parking']; H = 4 if level else 3
     picture = '' if not photo else f'<figure class="shot">{img(photo, up, "(min-width: 62em) 34rem, 92vw")}<figcaption data-ed-ignore>{credit(photo)}</figcaption></figure>'
     book = '' if not p.get('book') else out(p['book']['url'], f'{ic("calendar-check")}{esc(p["book"]["label"])}', 'chip chip--gold')
@@ -345,9 +352,9 @@ def entry(part, p, n, up, ic):
           <div class="entry__b">
           <div class="entry__map">{trail(part, p, up) if hike else tile(part, p, up, ic)}</div>
           {picture}{'' if photo else steps}
-          <div class="park"><h{H} class="park__title"><span class="park__p" aria-hidden="true">P</span><span class="label">Where to park</span> <span class="park__name">{esc(pk['name'])}</span></h{H}><p>{esc(pk['text'])}</p>{f'<p class="park__go">{out(go, ic("navigation-arrow") + "Directions to the parking" if SPOTS[key].get("lot") or hike else ic("navigation-arrow") + "Directions", "btn btn--gold btn--sm")}</p>' if go else ''}</div>
-          <div class="tip">{ic('lightbulb-filament')}<p>{esc(p['tip'])}</p></div>
-          <div class="group group--{tone}"><h{H} class="group__q">{ic('users-three')}Can all 19 of you come? <strong>{word}</strong></h{H}><p>{esc(p['whole_house']['how'])}</p></div>
+          <div class="park"><h{H} class="park__title"><span class="park__p" aria-hidden="true">P</span><span class="label">Where to park</span> <span class="park__name">{esc(pk['name'])}</span></h{H}><p>{txt(pk['text'])}</p>{f'<p class="park__go">{out(go, ic("navigation-arrow") + "Directions to the parking" if SPOTS[key].get("lot") or hike else ic("navigation-arrow") + "Directions", "btn btn--gold btn--sm")}</p>' if go else ''}</div>
+          <div class="tip">{ic('lightbulb-filament')}<p>{txt(p['tip'])}</p></div>
+          <div class="group group--{tone}"><h{H} class="group__q">{ic('users-three')}Can all 19 of you come? <strong>{word}</strong></h{H}><p>{txt(p['whole_house']['how'])}</p></div>
           </div>
           {facts_html(p, ic)}
           <div class="act"><p class="act__row">{book}{call}{site}<button type="button" class="chip chip--share" hidden data-ed-ignore data-share="{pid}" data-title="{esc(p['name'])}">{ic('share-network')}<span>Send to the group</span></button></p>
@@ -367,7 +374,7 @@ def tel(phone):
 
 def bench(part, level):
     H = 4 if level else 3
-    cards = ''.join(f'<li><h{H} class="bench__name">{out(b["url"], esc(b["name"]))}</h{H}><p class="bench__area">{esc(b["area"])}</p><p>{esc(b["why"])}</p></li>' for b in part['bench'])
+    cards = ''.join(f'<li><h{H} class="bench__name">{out(b["url"], esc(b["name"]))}</h{H}><p class="bench__area">{esc(b["area"])}</p><p>{txt(b["why"])}</p></li>' for b in part['bench'])
     return f'''      <section class="bench" aria-labelledby="{part['key']}-bench">
         <h{3 if level else 2} class="h2" id="{part['key']}-bench">Three more if you have time</h{3 if level else 2}>
         <ul>{cards}</ul>
@@ -378,7 +385,7 @@ def questions(part, level):
     H = 4 if level else 3
     return f'''      <section class="asked" aria-labelledby="{part['key']}-asked">
         <h{3 if level else 2} class="h2" id="{part['key']}-asked">Good to know before you go</h{3 if level else 2}>
-        <div>{''.join(f'<div><h{H}>{esc(q["q"])}</h{H}><p>{esc(q["a"])}</p></div>' for q in part['qa'])}</div>
+        <div>{''.join(f'<div><h{H}>{esc(q["q"])}</h{H}><p>{txt(q["a"])}</p></div>' for q in part['qa'])}</div>
       </section>'''
 
 
@@ -407,7 +414,7 @@ def house(li, up, prop, summ, links, new_tab):
       <div class="home-panel__text">
         <p class="eyebrow">Back at the house</p>
         <h2 class="h2" id="home-panel-title">{esc(h['title'])}</h2>
-        <p>{esc(h['text'])}</p>
+        <p>{esc(h['text']).replace('8-person', '<span class="nowrap">8-person</span>')}</p>
         <p class="home-panel__small">{esc(summ['text'])}</p>
         <p class="home-panel__links"><a class="btn btn--gold" href="{up}">See the house</a> <a class="text-link" href="{esc(links['book_direct'])}" target="_blank" rel="noopener">Book direct{new_tab}</a></p>
       </div>
@@ -419,6 +426,7 @@ def credits(names):
     for n in names:
         if n not in seen: seen.append(n)
     shots = ''.join(f'<li>{credit(n)}</li>' for n in seen)
+    if any(PHOTO['photos'][n].get('license') for n in seen): shots += '<li>Photos are cropped to fit. Our crops of the BY-SA photos carry the same license.</li>'
     return f'''<details class="credits"><summary>Photo and map credits</summary>
           <ul>{shots}<li>Maps: {out(OSM, '&copy; OpenStreetMap contributors')}. Roads across the state line: U.S. Census Bureau. Terrain: 3DEP, SRTM and GMTED2010 data courtesy of the U.S. Geological Survey, via Terrain Tiles on AWS.</li><li>Icons: {out('https://phosphoricons.com', 'Phosphor Icons')}, MIT License.</li></ul></details>'''
 

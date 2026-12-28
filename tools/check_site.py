@@ -7,7 +7,8 @@ structured data matches the fact file, that nothing tells search or AI crawlers 
 stay away, that every local file and every section a page links to exists, that the
 two files the host reads (_redirects, _headers) point at pages and sections that
 exist, that the contact address stays readable on a host that hides email addresses,
-and that each local guide prints what its data file holds, in the agreed plain style.
+and that each Top 10 list prints every word of its data file, with a way to reach, park at and
+book every place.
 
 Usage: python3 tools/check_site.py        exit code 1 when a check fails
 """
@@ -80,11 +81,14 @@ pages = {'index.html': (REPO / 'index.html').read_text(encoding='utf-8'),
 text = {k: visible(v) for k, v in pages.items()}
 glued = {k: glue(v) for k, v in text.items()}
 
-# The local guides: content/guides/index.json names them, and each has a data file and a page
+# The Top 10 lists: content/guides/index.json names them. Each has one page, and one data file (the hikes have one file per level)
 GUIDES = REPO / 'content' / 'guides'
 gindex = json.loads((GUIDES / 'index.json').read_text(encoding='utf-8')) if (GUIDES / 'index.json').exists() else None
-guides = [json.loads((GUIDES / f'{slug}.json').read_text(encoding='utf-8')) for slug in gindex['order']] if gindex else []
-guide_files = (['guides/index.html'] + [f"guides/{g['slug']}/index.html" for g in guides]) if gindex else []
+lists = gindex['lists'] if gindex else []
+for li in lists:
+    li['_parts'] = [{**json.loads((GUIDES / f'{name}.json').read_text(encoding='utf-8')), '_file': name, '_level': level}
+                    for name, level in ([(lv['file'], lv['id']) for lv in li['levels']] if 'levels' in li else [(li['slug'], None)])]
+guide_files = (['guides/index.html'] + [f"guides/{li['slug']}/index.html" for li in lists]) if gindex else []
 guide_pages = {f: (REPO / f).read_text(encoding='utf-8') if (REPO / f).exists() else '' for f in guide_files}
 for f, raw in guide_pages.items():
     check(bool(raw), f'{f}: the page is missing (run tools/build_site.py)')
@@ -324,133 +328,154 @@ for page, raw in every_page.items():
         check(any(kit['property']['email'] in k for k in kept), f'{page}: the contact address is not marked to stay readable')
     check(not re.search(r'[\w.+-]+@[\w-]+\.[\w.-]+', rest), f'{page}: an email address the host would hide')
 
-# ---- 9. The local guides print what their data files hold, in the plain style agreed for them
+# ---- 9. The Top 10 lists: every word of the data files is on the page, every place can be reached, nothing that must not be said
 SITE = 'https://www.ashevilleviews.com/'
-PRAISE = ('amazing', 'awesome', 'stunning', 'breathtaking', 'world-class', 'world class', 'must-see', 'must-visit', 'must see', 'must visit',
-          'hidden gem', 'unforgettable', 'incredible', 'gorgeous', 'legendary', 'top-rated', 'top rated', 'mouthwatering', 'delicious',
-          'perfect', 'the best', 'best-kept', 'iconic', 'charming', 'cozy', 'vibrant', 'nestled', 'boasts', 'famous', 'favorite', 'beloved')
+GONE = ('cradleofforestry.com', 'flatironhotel.com/luminosa')      # taken over by a gambling site, and a page that is gone
+LEVEL = {'easy': ('Easy',), 'medium': ('Moderate',), 'hard': ('Hard',)}      # AllTrails' own word for each level
 
 
-def prose_faults(words):
-    """What the guide text must not hold. Returns the list of faults found in one piece of text."""
-    out = []
-    low = words.lower()
-    for bad, why in (('—', 'an em dash'), ('–', 'an en dash'), (';', 'a semicolon'), ('!', 'an exclamation mark'), ('$', 'an amount'), ('[', 'a placeholder')):
-        if bad in words:
-            out.append(why)
-    out += [f'the praise word "{w}"' for w in PRAISE if re.search(r'\b' + re.escape(w) + r'\b', low)]
-    if re.search(r'\b(we|our|ours|us|We|Our)\b', words):
-        out.append('first person (we, our, us)')
-    if re.search(r'\b\d{1,2}(:\d\d)?\s?(am|pm|a\.m\.|p\.m\.)(?![a-z])', low):
-        out.append('a clock time (opening hours go out of date)')
+def faults(words):
+    """What the text of a list must not hold."""
+    out = [why for bad, why in (('—', 'an em dash'), ('–', 'an en dash'), (';', 'a semicolon'), ('!', 'an exclamation mark')) if bad in words]
+    if re.search(r'\[[^\]]*\]|\b(TODO|TBD|XXX|lorem)\b', words):
+        out.append('a placeholder')
+    if re.search(r'\b(happy ending|discount code)\b', words, re.I):
+        out.append('words that do not belong here')
     return out
 
 
-def slug_of(name):
-    return re.sub(r'[^a-z0-9]+', '-', name.lower().replace('&', ' and ')).strip('-')
+def every_text(node, skip=('sources', 'unsure', 'open', 'url', 'alltrails_url', 'coords_from', 'id', 'near', 'lat', 'lng')):
+    """Every string of a data file that the page prints."""
+    if isinstance(node, dict):
+        for k, v in node.items():
+            if k not in skip and not k.startswith('_'):
+                yield from every_text(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from every_text(v)
+    elif isinstance(node, str):
+        yield node
 
 
 if gindex:
-    check(not gindex.get('draft'), 'guides: content/guides/index.json is still marked as a draft')
     home, facts_page = pages['index.html'], pages['facts/index.html']
-    check('href="guides/"' in home, 'index.html: no link to the local guides')
+    photos = json.loads((GUIDES / 'photos.json').read_text(encoding='utf-8'))
+    coords = json.loads((GUIDES / 'coords.json').read_text(encoding='utf-8'))
     gi = guide_pages.get('guides/index.html', '')
-    gi_text = visible(gi) if gi else ''
-    check(f'<link rel="canonical" href="{SITE}guides/">' in gi, 'guides/index.html: canonical')
-    check(f'<title>{html.escape(gindex["title"])}</title>' in gi, 'guides/index.html: title differs from its data file')
-    check(gi.count(f'content="{html.escape(gindex["description"], quote=True)}"') == 3, 'guides/index.html: description differs from its data file')
-    for para in gindex['intro'] + gindex['method'] + [gindex['drive_note'], gindex['teaser'], gindex['also_note']]:
-        for fault in prose_faults(para):
-            check(False, f'guides index text has {fault}: {para[:60]}')
-    # The drive times to the towns are the fact file's own sentence, so the guides and the homepage cannot disagree
-    for para in gindex['intro'] + gindex['method'] + [kit['summary']['drive_sentence']]:
-        check(glue(para) in glue(gi_text), f'guides/index.html: text missing: {para[:60]}')
-    check(glue(gindex['teaser']) in glued['index.html'], 'index.html: the line about the local guides is missing')
-    check(f'<lastmod>{gindex["checked"]["time"]}</lastmod>' in sm and f'<loc>{SITE}guides/</loc>' in sm, 'sitemap.xml: the guides page or its date is missing')
-    for item in (gindex.get('status') or {}).get('items', []):
-        check(glue(item['text']) in glue(gi_text) and all(x['url'] in gi for x in item['sources']) and item['sources'], f'guides/index.html: status or its sources missing: {item["topic"]}')
-        for fault in prose_faults(item['text']):
-            check(False, f'guides status "{item["topic"]}" has {fault}')
-    # A sentence about the guides may name only guides that are on the site, and the answer that sends readers
-    # to the guides names every one of them. Both went wrong once, when a guide was written before it was published.
-    topics = {'restaurants': r'restaurant', 'hikes': r'\bhik', 'things-to-do': r'things to do', 'breweries': r'brewer',
-              'cocktail-bars': r'cocktail', 'art-and-culture': r'\bart and culture\b', 'outdoor-adventures': r'outdoor adventure'}
-    said = [('guides index', x) for x in gindex['intro'] + gindex['method'] + [gindex['teaser'], gindex['description']]]
-    said += [(f"guides/{g['slug']}", x) for g in guides for x in g['intro'] + g['method'] + [g['description'], g['card']]]
-    said += [('faq: ' + i['q'], i['a']) for i in kit['faq']['items']]
-    for where, words in said:
-        for sentence in re.split(r'(?<=[.?])\s+', words):
-            if 'guide' in sentence.lower():
-                for slug, pattern in topics.items():
-                    check(slug in gindex['order'] or not re.search(pattern, sentence, re.I), f'{where}: names a guide that is not on the site ({slug}): {sentence[:70]}')
-    to_guides = [i for i in kit['faq']['items'] if (i.get('link') or {}).get('page') == 'guides/']
-    check(len(to_guides) == 1, 'faq: one answer should link to the local guides page')
-    for i in to_guides:
-        for slug in gindex['order']:
-            check(re.search(topics.get(slug, slug.replace('-', ' ')), i['a'], re.I) is not None, f'faq: "{i["q"]}" does not name the guide {slug}')
-    seen_names = {}
-    for g in guides:
-        f = f"guides/{g['slug']}/index.html"
+    gi_text = glue(visible(gi)) if gi else ''
+    share = lambda name: f'{SITE}assets/img/guides/share-{name}.jpg'      # noqa: E731
+    check('href="guides/"' in home, 'index.html: no link to the page with all the lists')
+    check(len(lists) == 13, f'guides: {len(lists)} lists in the index, and the owner asked for 13')
+    check(glue(gindex['teaser']) in glued['index.html'], 'index.html: the line about the Top 10 lists is missing')
+    for page, raw, words in [('index.html', home, ''), ('facts/index.html', facts_page, '')] + [(f, r, '') for f, r in guide_pages.items()]:
+        check(not re.search(r'\b(the|our) local guides?\b|local guides on this', visible(raw), re.I), f'{page}: still speaks of the local guides (they are Top 10 lists now)')
+
+    def head_of(f, raw, url, title, description, name):
+        check(f'<link rel="canonical" href="{url}">' in raw, f'{f}: canonical')
+        check(f'<title>{html.escape(title)}</title>' in raw, f'{f}: title differs from its data file')
+        check(raw.count(f'content="{html.escape(description, quote=True)}"') == 3, f'{f}: description differs from its data file')
+        check(len(title) <= 95 and 90 <= len(description) <= 200, f'{f}: the title has {len(title)} characters and the description {len(description)}')
+        check(f'<meta property="og:image" content="{share(name)}">' in raw, f'{f}: no picture for a shared link')
+        check(f'<loc>{url}</loc><lastmod>{gindex["checked"]["time"]}</lastmod>' in sm, f'sitemap.xml: {url} or its date is missing')
+        check(gindex['checked']['shown'] in visible(raw) and f'datetime="{gindex["checked"]["date"]}"' in raw, f'{f}: does not say when it was checked')
+        for note in gindex['how'] + [gindex['drive_note']]:
+            check(glue(note) in glue(visible(raw)), f'{f}: how we picked: text missing: {note[:60]}')
+        shown = set(re.findall(r'assets/img/guides/photo-([a-z0-9-]+?)-\d+\.webp', raw))
+        for ph in shown:
+            p = photos['photos'][ph]
+            check(p['url'] in raw or any(ph == li['photo'] for li in lists), f'{f}: the photo {ph} is shown without its credit')
+            check(not p.get('license_url') or f == 'guides/index.html' or ph not in photos['places'].values() or p['license_url'] in raw or any(ph == li['photo'] for li in lists), f'{f}: the photo {ph} is shown without its license')
+        used, have = set(re.findall(r'<use href="#(i-[a-z0-9-]+)"', raw)), set(re.findall(r'<symbol id="(i-[a-z0-9-]+)"', raw))
+        check(used <= have, f'{f}: icons without a drawing: {sorted(used - have)}')
+        ids_here = re.findall(r'\bid="([^"]+)"', raw)
+        check(len(ids_here) == len(set(ids_here)), f'{f}: an id is used twice: {sorted({i for i in ids_here if ids_here.count(i) > 1})}')
+        for bad in GONE:
+            check(bad not in raw, f'{f}: links to {bad}')
+        for word in ('—', '['):
+            check(word not in visible(raw), f'{f}: the page has "{word}"')
+        for href in re.findall(r'href="(http[^"]*)"', raw):
+            check(href.startswith(('https://', 'http://www.loc.gov', 'http://www.elijahmountain.com')), f'{f}: a link that is not https: {href[:90]}')
+
+    if gi:
+        head_of('guides/index.html', gi, SITE + 'guides/', gindex['title'], gindex['description'], 'index')
+        for item in (gindex.get('status') or {}).get('items', []):
+            check(glue(item['text']) in gi_text and item['sources'] and all(html.escape(x['url'], quote=True) in gi for x in item['sources']), f'guides/index.html: road notes or their sources missing: {item["topic"]}')
+        check(gindex['status']['as_of']['shown'] in visible(gi), 'guides/index.html: the road notes do not say when they were checked')
+    for words in every_text({k: gindex[k] for k in ('title', 'description', 'intro', 'teaser', 'how', 'how_hikes', 'drive_note', 'house', 'no_map', 'lists', 'status')}):
+        for fault in faults(words):
+            check(False, f'guides index text has {fault}: {words[:70]}')
+
+    answer = [i for i in kit['faq']['items'] if (i.get('link') or {}).get('page') == 'guides/']
+    check(len(answer) == 1, 'faq: one answer should link to the page with all the lists')
+    for word in ('hikes', 'fine dining', 'coffee and breakfast', 'breweries', 'arts and culture', 'family fun', 'rainy day', 'shopping', 'happy hour', 'must do', 'girls and guys weekend'):
+        check(answer and word in answer[0]['a'].lower(), f'faq: the answer about things to do does not name: {word}')
+
+    for li in lists:
+        f, url = f"guides/{li['slug']}/index.html", f"{SITE}guides/{li['slug']}/"
         raw = guide_pages.get(f, '')
         if not raw:
             continue
-        t, url = visible(raw), f"{SITE}guides/{g['slug']}/"
-        check(not g.get('draft'), f'{f}: its data file is still marked as a draft')
-        check(f'<link rel="canonical" href="{url}">' in raw, f'{f}: canonical')
-        check(f'<title>{html.escape(g["title"])}</title>' in raw, f'{f}: title differs from its data file')
-        check(raw.count(f'content="{html.escape(g["description"], quote=True)}"') == 3, f'{f}: description differs from its data file')
-        check(f'<h1 class="page-title">{html.escape(g["h1"])}</h1>' in raw, f'{f}: h1 differs from its data file')
+        g = glue(visible(raw))
+        head_of(f, raw, url, li['title'], li['description'], li['slug'])
+        check(f'href="guides/{li["slug"]}/"' in home, f'index.html: no link to the list {li["slug"]}')
+        check(f'href="../guides/{li["slug"]}/"' in facts_page, f'facts/index.html: no link to the list {li["slug"]}')
+        check(f'href="{li["slug"]}/"' in gi, f'guides/index.html: no link to the list {li["slug"]}')
+        for other in lists:
+            check(other is li or f'href="../{other["slug"]}/"' in raw, f'{f}: no link to the list {other["slug"]}')
         blocks_g = [json.loads(b) for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', raw, re.S)]
-        ok = len(blocks_g) == 1 and [n['@type'] for n in blocks_g[0]['@graph']] == ['WebPage', 'BreadcrumbList']
-        check(ok, f'{f}: structured data should be one WebPage and one BreadcrumbList')
-        if ok:
-            check(blocks_g[0]['@graph'][0]['dateModified'] == g['checked']['time'], f'{f}: dateModified differs from the date it was checked')
-            check([i['item'] for i in blocks_g[0]['@graph'][1]['itemListElement']] == [SITE, SITE + 'guides/', url], f'{f}: breadcrumb data is wrong')
-        check(re.fullmatch(re.escape(g['checked']['date']) + r'T\d\d:\d\d:\d\d\+00:00', g['checked']['time']) is not None, f'{f}: checked.time is not on checked.date with a UTC offset')
-        check(g['checked']['shown'] in t and f'datetime="{g["checked"]["date"]}"' in raw, f'{f}: no Checked date')
-        check(f'<loc>{url}</loc><lastmod>{g["checked"]["time"]}</lastmod>' in sm, f'sitemap.xml: {url} or its date is missing')
-        check(f'href="guides/{g["slug"]}/"' in home, f'index.html: no link to the guide {g["slug"]}')
-        check(f'href="../guides/{g["slug"]}/"' in facts_page, f'facts/index.html: no link to the guide {g["slug"]}')
-        check(f'href="{g["slug"]}/"' in gi, f'guides/index.html: no link to the guide {g["slug"]}')
-        for para in g['intro'] + g['method'] + [g['card'], g['description'], g['title'], g['h1']]:
-            for fault in prose_faults(para):
-                check(False, f'{f}: {fault} in: {para[:60]}')
-        for para in g['intro'] + g['method']:
-            check(glue(para) in glue(t), f'{f}: text missing: {para[:60]}')
-        places = g['places'][:10]
-        check(6 <= len(places) <= 10 and str(len(places)) in g['title'], f'{f}: {len(places)} places, and the title must give that number')
-        order = [p['miles_from_swannanoa_center'] for p in places]
-        check(order == sorted(order), f'{f}: the places are not listed from nearest to farthest (by road miles)')
-        check(len({slug_of(p['name']) for p in places}) == len(places), f'{f}: two places share a name')
-        heads = re.findall(r'<h2 class="place__name"[^>]*><span class="place__num">(\d+)\.</span> (.*?)</h2>', raw)
-        check(heads == [(str(n), html.escape(p['name'])) for n, p in enumerate(places, 1)], f'{f}: the numbered headings differ from the data file')
-        for p in places:
-            name = p['name']
-            check(seen_names.setdefault(name, f) == f, f'{f}: {name} is also in {seen_names[name]}')
-            check(glue(p['summary']) in glue(t), f'{f}: summary missing: {name}')
-            check(f'href="#{slug_of(name)}"' in raw and f'id="{slug_of(name)}"' in raw, f'{f}: no jump link for {name}')
-            for fact in p.get('facts', []):
-                check(glue(fact['value']) in glue(t), f'{f}: {name}: fact missing: {fact["label"]}')
-            for field in ('address', 'phone'):
-                if p.get(field):
-                    check(glue(p[field]) in glue(t), f'{f}: {name}: {field} missing')
-            if p.get('phone'):
-                check(f'href="tel:+1{re.sub(r"[^0-9]", "", p["phone"])[:10]}"' in raw, f'{f}: {name}: the phone link does not dial the number shown')
-            check(p.get('url', '').startswith('https://') and f'href="{html.escape(p["url"], quote=True)}"' in raw, f'{f}: {name}: no link to its website')
-            check(bool(p.get('area')) and bool(p.get('kind')), f'{f}: {name}: kind or area missing')
-            for words in [p['summary'], p['kind'], p.get('helene', '')] + p.get('good_for', []) + [x for fact in p.get('facts', []) for x in (fact['label'], fact['value'])]:
-                for fault in prose_faults(words):
-                    check(False, f'{f}: {name}: {fault} in: {words[:60]}')
-        if g.get('also_consider'):
-            check(glue(gindex['also_note']) in glue(t), f'{f}: the note above "Also worth a look" is missing')
-        check(not {a['name'] for a in g.get('also_consider', [])} & {p['name'] for p in places}, f'{f}: a place is both on the list and under "Also worth a look"')
-        for a in g.get('also_consider', []):
-            check(a.get('url', '').startswith('https://') and f'href="{html.escape(a["url"], quote=True)}"' in raw, f'{f}: also worth a look: no link for {a["name"]}')
-            check(glue(a['why']) in glue(t), f'{f}: also worth a look missing: {a["name"]}')
-            for fault in prose_faults(a['why'] + ' ' + a['kind']):
-                check(False, f'{f}: {a["name"]}: {fault}')
-        for bad, why in (('—', 'an em dash'), ('$', 'an amount'), ('[', 'a placeholder')):
-            check(bad not in spoken(raw), f'{f}: the page has {why}')
+        graph = blocks_g[0]['@graph'] if len(blocks_g) == 1 else []
+        kinds = [n['@type'] for n in graph]
+        check(kinds == ['WebPage', 'BreadcrumbList'] + ['ItemList'] * len(li['_parts']) + ['FAQPage'], f'{f}: structured data holds {kinds}')
+        check(not re.search(r'"(aggregateRating|review|ratingValue)"', json.dumps(graph)), f'{f}: structured data holds a rating (ratings of others are not ours to mark up)')
+        if graph:
+            check(graph[0]['dateModified'] == gindex['checked']['time'], f'{f}: dateModified differs from the date it was checked')
+            check([i['item'] for i in graph[1]['itemListElement']] == [SITE, SITE + 'guides/', url], f'{f}: breadcrumb data is wrong')
+            said = [(q['name'], q['acceptedAnswer']['text']) for q in graph[-1]['mainEntity']]
+            check(said == [(q['q'], q['a']) for part in li['_parts'] for q in part['qa']], f'{f}: the question data differs from the data file')
+        for k, part in enumerate(li['_parts']):
+            level, spot = part['_level'], f"{f} ({part['_file']})"
+            places = part['places']
+            check(len(places) == 10, f'{spot}: {len(places)} places')
+            if graph:
+                items = graph[2 + k]['itemListElement']
+                check([(i['position'], i['item']['name'], i['url']) for i in items] == [(n, p['name'], f"{url}#{p['id']}") for n, p in enumerate(places, 1)], f'{spot}: the list data differs from the data file')
+            heads = re.findall(r'<span class="entry__num" data-ed-fixed>(\d+)</span>\s*<h[23] class="entry__name" id="([^"]+)-name">(.*?)</h[23]>', raw)
+            for n, p in enumerate(places, 1):
+                check((str(n), p['id']) in [(a, b) for a, b, _ in heads] and any(b == p['id'] and norm(c) == norm(p['name']) for a, b, c in heads), f'{spot}: no numbered heading for {n}. {p["name"]}')
+                where = f'{spot}: {p["name"]}'
+                m = re.search(r'<section class="entry[^"]*" id="' + re.escape(p['id']) + r'".*?</section>', raw, re.S)
+                check(m is not None, f'{where}: no entry')
+                if not m:
+                    continue
+                block, words = m.group(0), glue(re.sub(r'<[^>]+>', ' ', m.group(0)))
+                for text_ in [p['name'], p['kind'], p['area'], p['hook'], p['tip'], p['whole_house']['how'], p['parking']['name'], p['parking']['text'], *p['story'], *p['best_for'], *p['facts'].values()] \
+                        + [x for q in p['picks'] for x in (q['name'], q['why'])] + [q['text'] for q in p['proof']] + [s['what'] for s in p.get('steps', [])] + [x for x in (p.get('address'), p.get('phone')) if x]:
+                    check(glue(text_) in words, f'{where}: text missing: {text_[:60]}')
+                check(len(' '.join(p['story']).split()) >= 90 and len(p['picks']) == 3 and len(p['parking']['text'].split()) >= 15 and p['proof'], f'{where}: the write-up is too thin')
+                links_ = [p.get('url')] + [q['url'] for q in p['proof']] + ([p['book']['url']] if p.get('book') else []) + ([p['hike']['alltrails_url']] if p.get('hike') else [])
+                for u in links_:
+                    check(not u or f'href="{html.escape(u, quote=True)}"' in block, f'{where}: link missing: {u}')
+                if p.get('phone'):
+                    digits = re.sub(r'\D', '', re.split(r'\b(?:ext|x)\b', p['phone'])[0])
+                    check(len(digits) == 10 and f'href="tel:+1{digits}"' in block, f'{where}: the phone link does not dial the number shown')
+                key_ = f"{part['_file']}/{p['id']}"
+                check(p.get('phone') or p.get('url') or p.get('book'), f'{where}: no way to reach the place')
+                check('google.com/maps/dir/' in block or key_ in gindex['no_map'] or coords[key_]['mode'] in ('home', 'area'), f'{where}: no directions to the parking')
+                if level:
+                    h = p['hike']
+                    check(h['alltrails_url'].startswith('https://www.alltrails.com/') and h['alltrails_label'] in LEVEL[level], f'{where}: AllTrails calls it {h["alltrails_label"]}, and it is on the {level} list')
+                    check(f'{h["miles"]:g} mi' in norm(re.sub(r'<[^>]+>', '', block)) and f'{h["gain_ft"]:,} ft' in block, f'{where}: miles or climb missing')
+                    check('google.com/maps/dir/' in block and 'class="trail"' in block and len(p.get('steps', [])) >= 2, f'{where}: directions, trail map or steps missing')
+                if key_ in gindex['parkway']:
+                    check('planyourvisit/roadclosures.htm' in block, f'{where}: needs the Parkway, and the road status link is missing')
+            for q in part['qa']:
+                check(glue(q['q']) in g and glue(q['a']) in g, f'{spot}: question missing: {q["q"]}')
+            for b in part['bench']:
+                check(glue(b['name']) in g and glue(b['why']) in g and f'href="{html.escape(b["url"], quote=True)}"' in raw, f'{spot}: one of the three more is missing: {b["name"]}')
+            check(not {b['name'] for b in part['bench']} & {p['name'] for p in places}, f'{spot}: a place is on the list and among the three more')
+            for words in every_text({k_: v for k_, v in part.items() if not k_.startswith('_')}):
+                for fault in faults(words):
+                    check(False, f'{spot}: {fault} in: {words[:70]}')
 
 print(f'{passes} checks passed, {len(fails)} failed')
 for f in fails:
