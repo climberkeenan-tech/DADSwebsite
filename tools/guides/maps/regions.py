@@ -1,10 +1,10 @@
 """The overview map of each list: where the ten places are, seen from Swannanoa. Used by make.py.
 Pins that would cover each other are pushed apart, with a thin line back to the real spot. The house itself is never on the map:
 the marker is the public junction of US 70 and Whitson Avenue in Swannanoa."""
-import json, subprocess
+import json, subprocess, time
 from draw import *
 HOME = (35.60193, -82.39779)
-SHAPE = {'wide': dict(W=2000, H=1000, win=(.47, .955, .13, .87), D=70, text=1.0), 'narrow': dict(W=900, H=1000, win=(.11, .89, .10, .89), D=88, text=1.18)}
+SHAPE = {'wide': dict(W=2000, H=1200, win=(.475, .955, .12, .88), D=70, text=1.0), 'narrow': dict(W=900, H=1000, win=(.11, .89, .10, .89), D=88, text=1.18)}
 
 def frame(pts, W, H, win, min_km=9):
     """A Frame whose window (fractions of the picture) holds all the points."""
@@ -37,14 +37,42 @@ def spread(anchors, D, W, H, keep):
         if done: break
     return settle(p, .02)
 
+# Places whose short way goes over a road that is still closed or restricted after Hurricane Helene (US 74A through Gerton): the drive is measured by way of these points
+US64 = [(35.3388, -82.4352)]
+AROUND = {'hikes-medium/bearwallow-mountain': [(35.4392, -82.4518), (35.4496, -82.4077)], 'must-do/chimney-rock-hickory-nut-falls': US64, 'family-fun/lake-lure-beach-water-park': US64}
+# OSRM rates the last miles of these forest roads at walking pace. Here the time is Valhalla's plus 10 minutes for the gravel. Valhalla in turn has no road up to the Chimney Rock lot, so that one is OSRM's
+GRAVEL = {'hikes-medium/hawksbill-mountain', 'hikes-hard/table-rock-chimneys', 'hikes-hard/babel-tower'}
+OSRM_ONLY = {'must-do/chimney-rock-hickory-nut-falls'}
+LONG = 38      # minutes: a longer drive is the middle of two route planners, because OSRM alone is slow on highways and very slow on gravel
+
+def ask(url, *more):
+    for wait in (2, 8, 20, 0):
+        r = subprocess.run(['curl', '-s', '-m', '60', '-A', 'guide-map-builder/1.0', *more, url], capture_output=True, text=True).stdout
+        try: return json.loads(r)
+        except ValueError: time.sleep(wait)
+    raise SystemExit('no answer from ' + url[:60])
+
+def by_osrm(pts):
+    r = ask('https://router.project-osrm.org/route/v1/driving/' + ';'.join(f'{lo:.5f},{la:.5f}' for la, lo in pts) + '?overview=false')['routes'][0]
+    return r['duration'] / 60, r['distance'] / 1609.344
+
+def by_valhalla(pts):
+    q = {'locations': [{'lat': la, 'lon': lo, 'type': 'through' if 0 < i < len(pts) - 1 else 'break'} for i, (la, lo) in enumerate(pts)], 'costing': 'auto', 'units': 'miles'}
+    r = ask('https://valhalla1.openstreetmap.de/route', '--get', '--data-urlencode', 'json=' + json.dumps(q, separators=(',', ':')))['trip']['summary']
+    return r['time'] / 60, r['length']
+
 def minutes(points):
-    """Driving minutes and miles from the junction, by the open routing service OSRM."""
+    """Driving minutes and miles from the junction. Short drives come from OSRM. Longer ones, and the ones around a closed road, are the middle of OSRM and Valhalla."""
     out = {}
     keys = list(points)
     for a in range(0, len(keys), 60):
         part = keys[a:a + 60]; q = ';'.join(f'{lo:.5f},{la:.5f}' for la, lo in [HOME] + [points[k] for k in part])
-        r = json.loads(subprocess.run(['curl', '-s', '-m', '60', '--retry', '3', '-A', 'guide-map-builder/1.0', f'https://router.project-osrm.org/table/v1/driving/{q}?sources=0&annotations=duration,distance'], capture_output=True, text=True).stdout)
+        r = ask(f'https://router.project-osrm.org/table/v1/driving/{q}?sources=0&annotations=duration,distance')
         for k, t, d in zip(part, r['durations'][0][1:], r['distances'][0][1:]): out[k] = [round(t / 60, 1), round(d / 1609.344, 1)]
+    for k in keys:
+        if out[k][0] <= LONG and k not in AROUND: continue
+        pts = [HOME] + AROUND.get(k, []) + [points[k]]; a, b = by_osrm(pts), by_valhalla(pts); time.sleep(1.2)
+        out[k] = [round(v, 1) for v in ((b[0] + 10, b[1]) if k in GRAVEL else a if k in OSRM_ONLY else ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2))]; print(f'{k}: OSRM {a[0]:.0f} min {a[1]:.0f} mi, Valhalla {b[0]:.0f} min {b[1]:.0f} mi', flush=True)
     return out
 
 def make(C, only, again, lists, out, save):

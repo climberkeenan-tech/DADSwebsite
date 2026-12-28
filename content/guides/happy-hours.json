@@ -1,6 +1,6 @@
 {
  "slug": "happy-hours",
- "intro": "Happy hour is illegal in North Carolina. A bar may cut a drink price only if the deal lasts all day. So people here do this instead: octopus at half price from 4 to 5, a different $9 classic every day, free jazz in an old grocery, a terrace facing the sunset, dollar wings by a fire pit. Pick a driver first, then a door.",
+ "intro": "Happy hour is illegal in North Carolina. A bar may cut a drink price only if the deal lasts all day. So the good hours look different here: half-price octopus from 4 to 5, a new $9 classic every day, free jazz in an old grocery, a terrace aimed at the sunset, dollar wings by a fire pit. Pick a driver first, then a door.",
  "places": [
   {
    "id": "tall-johns",
@@ -9,8 +9,8 @@
    "area": "Montford, Asheville",
    "hook": "At 4 pm, grilled octopus and steak tartare drop to half price in an old church.",
    "story": [
-    "For exactly 1 hour a day, the whole Medium list at a MICHELIN Recommended restaurant costs half. Steak tartare with saltines, normally $23, is $11.50. So is the grilled octopus with white beans and aioli. Order the Caesar, the tartare, the octopus, the maple squash and the pumpkin gnocchi for the table and all 5 come to $54.50. The freezer-cold martini beside them stays at $15, because state rules let a restaurant discount the octopus by the hour but never the gin.",
-    "The church sits on a high point of Montford Avenue, and its tall roof gave the restaurant half its name. The other half is John Payne, the Asheville artist whose son cooks here. Trevor Payne spent 13 years in Portland, Oregon, working up from line cook to head chef, then moved home and opened in October 2022, down the street from the house where his wife grew up. Part of his cookbook collection is shelved above the kitchen bar, and those counter seats are kept for walk-ins."
+    "For exactly 1 hour a day, a MICHELIN Recommended kitchen sells its whole Medium list at half price. Steak tartare with saltines falls from $23 to $11.50, and so does the grilled octopus with white beans and aioli. Be greedy. All 7 plates, clams and pumpkin gnocchi included, come to $79.50, which is $13.25 a head for a table of 6 before tax and tip. The freezer-cold martini beside them stays at $15, because state rules let a restaurant discount the octopus by the hour but never the gin.",
+    "The old church sits on a high point of Montford Avenue, and its tall roof gave the restaurant half its name. The other half is John Payne, the Asheville artist whose son cooks here. Trevor Payne spent 13 years in Portland, Oregon, working up from line cook to head chef, then moved home and opened in October 2022, down the street from the house where his wife grew up. Part of his cookbook collection is shelved above the kitchen bar, and those counter seats are kept for walk-ins."
    ],
    "picks_label": "Order this",
    "picks": [
@@ -20,11 +20,11 @@
     },
     {
      "name": "Pumpkin gnocchi",
-     "why": "Sage, pecans and brown butter. At half price it is $14, about what a cocktail costs here."
+     "why": "Sage, pecans and brown butter. It costs $28 at dinner and $14 in the first hour, a dollar less than the martini."
     },
     {
      "name": "Classic Freezer-Cold Martini",
-     "why": "Gin and vodka in the same glass, Italian and French vermouth, and your choice of lemon twist or blue cheese olive."
+     "why": "Gin and vodka in the same glass, Italian and French vermouth, and your choice of a twist, an olive or a blue cheese olive."
     }
    ],
    "tip": "Read the Medium list in the car and order from it the minute you sit down, because the discount covers nothing else. Anyone still hungry at 5 can have the cheeseburger with fries for $19. Without a booking, call from the road and ask for the wait list.",
@@ -35,7 +35,7 @@
    ],
    "whole_house": {
     "answer": "Split up",
-    "how": "No table seats more than 6, high chairs included. Book 2 to 4 separate tables on Resy for 4 pm, or email about renting the restaurant for up to 40."
+    "how": "Tables stop at 6, high chairs included. Book 2 to 4 of them on Resy for 4 pm, or rent the restaurant for up to 40 through hello@talljohns.com."
    },
    "facts": {
     "price": "Half-price Medium plates $8.50 to $15.50, 4 to 5 pm. Cocktails $15, boozeless drinks $9 to $12. Wine bottles 25% off on Sundays. A 5% charge goes to the kitchen staff.",
@@ -49,11 +49,11 @@
    "url": "https://www.talljohns.com",
    "book": {
     "label": "Reserve on Resy",
-    "url": "https://resy.com/cities/avl/tall-johns"
+    "url": "https://resy.com/cities/asheville-nc/venues/tall-johns"
    },
    "parking": {
-    "name": "Street parking on Montford Avenue",
-    "text": "Park on Montford Avenue itself. Diners report free street parking on both sides but disagree on how fast you find a spot. Arrive 10 minutes early and expect to walk a block. The only space the restaurant lists is the accessible one behind the building, with a path to the front ramp. Leave that one free.",
+    "name": "Street parking on and around Montford Avenue",
+    "text": "The restaurant names no guest lot. Park along Montford Avenue or a side street, and come 10 minutes early. A local guide also names the Chamber of Commerce lot at 36 Montford Avenue, 5 minutes away on foot. Read the sign there first. The 1 space behind the restaurant is the accessible one, so leave it free.",
     "address": "152 Montford Avenue, Asheville, NC 28801",
     "near": "Tall John's, Montford Avenue"
    },
@@ -86,12 +86,14 @@
     "https://www.exploreasheville.com/asheville/tall-johns",
     "https://wheninavl.com/tall-johns/",
     "https://lazytigerhostel.com/asheville_food_drink_specials/",
-    "https://www.law.cornell.edu/regulations/north-carolina/14B-N-C-Admin-Code-15B-0223"
+    "https://www.law.cornell.edu/regulations/north-carolina/14B-N-C-Admin-Code-15B-0223",
+    "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina",
+    "https://www.ashevillechamber.org/about-us/contact-us/"
    ],
    "unsure": [
-    "Which plates are half price: The Infatuation (May 2026) says small and medium plates plus some large ones, the restaurant's own site says Medium plates only. The entry follows the restaurant.",
-    "Dishes and prices come from the dinner menu dated December 18, 2026. The kitchen changes it often, so the $54.50 example will drift.",
-    "Free street parking on Montford Avenue comes from diners' reviews seen in search results. No city page for this block was found.",
+    "Which plates are half price: The Infatuation (May 2026) says small and medium plates, the restaurant's own site and menu say Medium plates only. The entry follows the restaurant. (828) 782-5514 settles it.",
+    "Dishes and prices come from the dinner menu dated December 18, 2026. The kitchen changes it often, so the $79.50 total will drift.",
+    "Parking: no city page for this block was found, and nobody prints how fast the street fills. Whether the Chamber of Commerce lot may be used in the evening is not stated either. The Chamber answers at (828) 258-6129 on weekdays until 5 pm.",
     "The price of a full buyout is not printed. Ask at hello@talljohns.com or (828) 782-5514."
    ]
   },
@@ -102,8 +104,8 @@
    "area": "South Slope, Asheville",
    "hook": "There is frankincense and myrrh in the cocktail. The voters supplied the gold.",
    "story": [
-    "The Confessional starts with barrel-rested gin, tequila and mezcal, picks up rose water and palo santo on the way, and is finished with frankincense and myrrh. It shares the list with a hot chocolate full of single malt and mezcal, and with a martini called Sesame Street, made with garlic, toasted sesame and dill oil. You drink it in 3 stories of early 1900s apothecary style, or you carry it up the stairs to the roof.",
-    "The chemist is real. Her name is Danielle, and her mother, Debbie Word, founded the distillery after the 2 of them had spent many hours moonshining on a family still. Most cocktails here are built on its gin, vodka or whiskey. At 8 am it opens as a coffee bar. All fall, Sundays have come with a live band and no cover, from 4 pm or from 6. Mondays belong to vinyl, 6 to 9 pm, with soul 45s one week and another DJ the next. The public voted it gold for cocktails in 2026."
+    "The Confessional starts with barrel-rested gin, tequila and mezcal, picks up rose water and palo santo on the way, and is finished with frankincense and myrrh. It shares the list with a hot chocolate full of single malt and mezcal, and with a martini called Sesame Street, made with garlic, toasted sesame and dill oil. You drink it on 3 floors dressed as an old apothecary, which a local tour company calls \"part Hogwarts,\" or you carry your glass up the stairs to the roof.",
+    "The chemist is real. Her name is Danielle, and her mother, Debbie Word, founded the distillery after the 2 of them had spent many hours moonshining on a family still. Most cocktails here are built on its gin, vodka or whiskey, and in 2026 the public voted them gold. In November and December a band played for free nearly every Friday and every Sunday, with vinyl on Mondays. For a second act, the distillery runs Penny Black, a speakeasy with a secret door, inside Biltmore Village's original post office."
    ],
    "picks_label": "Drink this",
    "picks": [
@@ -113,7 +115,7 @@
     },
     {
      "name": "Winter Warmth",
-     "why": "$16. Hot chocolate with cinnamon, ginger and allspice, single malt, mezcal, whipped cream and fresh nutmeg."
+     "why": "$16. Hot chocolate for people with a driver: single malt, mezcal, cinnamon, ginger and allspice under whipped cream and fresh nutmeg."
     },
     {
      "name": "Mountain Berry Blast",
@@ -132,13 +134,13 @@
     "how": "The indoor mezzanine seats 15 to 20 above the main lounge, all year, with its own cocktail service. Send the private event form, because walk-in tables stop at 6."
    },
    "facts": {
-    "price": "Cocktails $13 to $16, zero-proof drinks $6 to $10. No cover for the Sunday bands or Monday vinyl. A 20% gratuity is added for 5 or more.",
+    "price": "Cocktails $13 to $16, zero-proof drinks $6 to $10. No cover for this fall's Friday and Sunday bands or Monday vinyl. A 20% gratuity is added for 5 or more.",
     "hours": "Daily 8 am to 11 pm, Friday and Saturday until midnight.",
     "booking": "Parties of 6 or fewer walk in, first come, and everyone needs a seat. Bigger groups use the private event form.",
     "limits": "21 and up after 3 pm. The mezzanine and roof are reached by stairs only.",
     "dogs": "Leashed dogs may join you on the garden patio when the weather allows.",
     "weather": "The roof is partly covered and closes in bad weather.",
-    "food": "There is a food menu. For a private event, order the house grazing table or bring your own caterer."
+    "food": "Small plates such as deviled eggs at $12, a hummus board at $16 and charcuterie at $25. Private events can add a grazing table or bring a caterer."
    },
    "address": "151 Coxe Avenue, Asheville, NC 28801",
    "phone": "(828) 505-2882",
@@ -148,10 +150,10 @@
     "url": "https://www.antidote.bar/private-events"
    },
    "parking": {
-    "name": "Biltmore Avenue Garage",
-    "text": "Park at 61 South Lexington Avenue, in the city garage, about 7 minutes away on foot. It is open around the clock and costs $2 an hour, at most $15 a day, and nothing if you leave within the first hour. Clearance is 7 feet. Measure your van. City street meters are free after 6 pm and all day Sunday.",
-    "address": "61 South Lexington Avenue, Asheville, NC 28801",
-    "near": "Biltmore Avenue Garage"
+    "name": "Sears Alley deck, 11 Sears Alley",
+    "text": "Use the county deck next to the Health and Human Services building on Coxe Avenue, then walk straight down Coxe for about 8 minutes. The first hour is $2, each one after $1, a full day $12 at most. It never closes, so the car can spend the night if nobody should drive it home.",
+    "address": "11 Sears Alley, Asheville, NC 28801",
+    "near": "Sears Alley Parking Deck"
    },
    "proof": [
     {
@@ -159,8 +161,12 @@
      "url": "https://bestofavl.com/listings/specialty-cocktails/?cat=1519&listings_campaign=7nbHg8"
     },
     {
-     "text": "On Explore Asheville's list of best rooftop bars, updated November 2026",
-     "url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc"
+     "text": "The roof is a local favorite, says an Asheville writer for Islands, January 2026",
+     "url": "https://www.islands.com/2080897/asheville-five-best-rooftop-bars-north-carolina-blue-ridge-mountain-drinks/"
+    },
+    {
+     "text": "Its sister speakeasy made Explore Asheville's 2027 bucket list in December 2026",
+     "url": "https://www.exploreasheville.com/article/annual-asheville-bucket-list"
     }
    ],
    "open": {
@@ -180,18 +186,25 @@
     "https://www.exploreasheville.com/asheville/listing/food-drink/antidote-chemist-spirits",
     "https://bestofavl.com/listings/specialty-cocktails/?cat=1519&listings_campaign=7nbHg8",
     "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc",
-    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
     "https://www.ashevillenc.gov/service/park-on-the-street/",
     "https://lazytigerhostel.com/asheville_food_drink_specials/",
-    "https://wlos.com/news/local/asheville-coxe-avenue-construction-small-business-grants-streetscape-project-2027"
+    "https://wlos.com/news/local/asheville-coxe-avenue-construction-small-business-grants-streetscape-project-2027",
+    "https://www.exploreasheville.com/article/annual-asheville-bucket-list",
+    "https://www.antidote.bar/coffee-bar-menu",
+    "https://www.chemistspirits.com/pennyblack",
+    "https://www.ashevillerooftopbartours.com/rooftop-partners",
+    "https://www.islands.com/2080897/asheville-five-best-rooftop-bars-north-carolina-blue-ridge-mountain-drinks/",
+    "https://www.exploreasheville.com/plan-your-trip/parking-information"
    ],
    "unsure": [
-    "Age rule: the FAQ says 21 and up after 3 pm, but the Sunday music posts say all ages. The entry follows the FAQ. Phone (828) 505-2882 before bringing anyone under 21 to hear the band.",
-    "A specials list updated December 8, 2026 shows 25% off beer, wine and food on Mondays. The bar's own site does not mention it, so it is left out.",
-    "Rental price of the mezzanine is not printed.",
-    "The city plans to rebuild the Coxe Avenue sidewalks and road from mid-2027 (WLOS, November 2026). Recheck the walk from the garage then.",
-    "Whether the Sunday bands continue after December 2026 is not posted yet. The events page is the place to look.",
-    "A lead for later: the same distillery runs Penny Black, a cocktail lounge behind a hidden door in the old Biltmore Village post office, 2 Brook Street, from 5 pm Wednesday to Monday, 18 and over, (828) 222-0257. Only its own undated page was found, so it is not in the entry."
+    "Age rule: the FAQ says 21 and up after 3 pm, the Monday posts say 21 and up, but the Friday and Sunday music posts say all ages. The entry follows the FAQ. Phone (828) 505-2882 before bringing anyone under 21 to hear the band.",
+    "Music after December 2026: on December 27 the events page ended with the New Year's Eve party. Look there, or ask at (828) 505-2882, before you plan a night around a band.",
+    "Drink deals on Mondays: the vinyl posts mention cheaper cocktails and shots without saying if the price holds all day, and a specials list of December 8, 2026 shows 25% off beer, wine and food that the bar's site does not mention. Both are left out. Ask at (828) 505-2882.",
+    "Rental price of the mezzanine is not printed. Ask through the event form or at (828) 505-2882.",
+    "The food prices come from the coffee bar menu, the only page with dishes on it. How late the kitchen serves them is not printed. Ask at (828) 505-2882.",
+    "Penny Black, 2 Brook Street, prints its own hours on an undated page: from 5 pm Wednesday to Monday, 18 and over. Confirm at (828) 222-0257.",
+    "The height limit of the Sears Alley deck was not on any page read. With a tall van, read the sign at the entrance.",
+    "The city plans to rebuild the Coxe Avenue sidewalks and road from mid-2027 (WLOS, November 2026). Recheck the walk from the deck then."
    ]
   },
   {
@@ -201,8 +214,8 @@
    "area": "Downtown Asheville",
    "hook": "Point your chair west, order the short rib pie, and let the sun do the rest.",
    "story": [
-    "Sunset is at 5:25 pm in the last week of December, and from this 8th-floor terrace you see all of it. The place faces west, straight at the Blue Ridge. In the middle of June you get to wait until 8:49. If it is cold, sit inside. The glass runs from floor to ceiling, so the show is the same, and there is a short rib fry pie to go with it: smoked beef, caramelized mushrooms, cheddar fondue and a sunny side up egg.",
-    "The bar calls itself the longest-running rooftop bar in Asheville, and in 2026 it won twice: Bar With a View from Mountain Xpress readers, Rooftop Bar from the Best of Asheville voters. Much of the menu has a local address, with pretzel baguettes from West End Bakery, country ham from Goodnight Brothers and chorizo from Hickory Nut Gap Farm. You park at the DoubleTree and ride the bar's private elevator from the hotel entrance to floor 8."
+    "Sunset keeps a timetable: about 5:25 pm in the last week of December, 8:50 in the last week of June. This 8th-floor terrace faces west, straight at the Blue Ridge, so you get all of it. Too cold? Sit inside. The glass runs from floor to ceiling, which leaves you the same show, and there is a short rib fry pie to go with it: smoked beef, caramelized mushrooms, cheddar fondue and a sunny side up egg.",
+    "In 2026 it won twice: Bar With a View from Mountain Xpress readers, a title the bar says it has held 8 years running, and Rooftop Bar from the Best of Asheville voters. Much of the menu has a local address, with pretzel baguettes from West End Bakery, country ham from Goodnight Brothers and chorizo from Hickory Nut Gap Farm. The way up to floor 8 is a private elevator at the hotel entrance."
    ],
    "picks_label": "Order this",
    "picks": [
@@ -216,7 +229,7 @@
     },
     {
      "name": "Brown Butter Old Fashioned",
-     "why": "Bourbon washed with brown butter, sweetened with a syrup made from Highland Brewing's oatmeal porter. It costs $15."
+     "why": "$15 buys bourbon washed in brown butter and sweetened with a syrup made from Highland Brewing's oatmeal porter."
     }
    ],
    "tip": "From Thanksgiving to mid January the sun is down by 5:40 and the doors open at 4. Take the earliest slot on Resy. Saturday is the easy day, with the bar open from noon. Skip January 10 to 18, 2027, when it closes for renovations.",
@@ -245,7 +258,7 @@
    },
    "parking": {
     "name": "DoubleTree by Hilton, 199 Haywood Street",
-    "text": "Drive to the hotel entrance. The bar promises free parking to all its guests. Say you are going up to the Montford and ask how the charge is cleared, because the hotel has its own parking fee. Full? The city's Wall Street Garage, 45 Wall Street, is 8 minutes away on foot at $2 an hour.",
+    "text": "Pull up at the hotel entrance and say you are going up to the Montford. The bar's site promises free parking to all its guests, so ask how that works before you hand over a key. Full? The city's Wall Street Garage, 45 Wall Street, is 8 minutes away on foot, $2 an hour, $15 at most.",
     "address": "199 Haywood Street, Asheville, NC 28801",
     "near": "DoubleTree by Hilton Asheville Downtown"
    },
@@ -276,11 +289,13 @@
     "https://smokymountains.com/asheville/restaurants/montford-rooftop-bar",
     "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc",
     "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
-    "https://aa.usno.navy.mil/api/rstt/oneday"
+    "https://www.ashevillerooftopbartours.com/rooftop-partners",
+    "https://aa.usno.navy.mil/data/RS_OneYear"
    ],
    "unsure": [
     "Group size: the Resy listing stops at 6 and asks larger parties to write, while 2 local guides say parties over 6 are not seated at all. Phone (828) 505-8750 before you promise the house a table.",
-    "Parking: the bar's site says complimentary parking for all patrons, local guides say valet, and an older hotel listing says $25 self-parking and no valet. Ask at (828) 505-8750 how the charge is cleared.",
+    "Parking: the bar's site says complimentary parking for all patrons, local guides say valet, and an older hotel listing says $25 self-parking and no valet. The hotel's own page did not open for an automated visit. Ask at (828) 505-8750 how the charge is cleared.",
+    "The title of longest-running rooftop bar and the 8 wins in a row are the bar's own words. Only the 2026 win was seen on another page.",
     "Yelp shows 3.8 to 3.9 stars from about 345 reviews in search results. The view is what people come for."
    ]
   },
@@ -292,7 +307,7 @@
    "hook": "The corner grocery now sells old fashioneds, and on Mondays it gives away the jazz.",
    "story": [
     "At 7 pm on Mondays and Tuesdays a jazz band starts up in what used to be the neighborhood grocery, and nobody asks you for money. No cover. No drink minimum. The room is small and lit like a parlor, with pressed tin overhead and the name Jenkins still spelled out in the entry tile. Order the Manhattan Service for Two, $26, and it comes out on a silver platter with its own bowl of cherries.",
-    "Architect T.E. Davis drew the building in the 1920s, and for most of a century people bought their groceries here. The bar opened in 2017, named after the New York saloon of Harry Johnson, who wrote a Bartenders' Manual in 1882. Behind the counter is a database of nearly 1,000 recipes. Start with the Spicy Dead Lady, smoky with mezcal and habanero bitters, then ask for something that is not on the menu. USA TODAY named it a Bar of the Year in 2025. Every February the whole room turns into a tiki club."
+    "Architect T.E. Davis drew the store in the 1920s. After the grocer it was a punk venue, then an office, says Chowhound. In 2017 the bar moved in and took its name from the New York saloon of Harry Johnson, who wrote a Bartenders' Manual in 1882. A homemade program called Ophelia's Cocktail Companion holds nearly 1,000 recipes, so start with the Spicy Dead Lady, smoky with mezcal and habanero bitters, then ask for something that is not on the menu. Every February the whole room turns into a tiki club."
    ],
    "picks_label": "Drink this",
    "picks": [
@@ -309,7 +324,7 @@
      "why": "Bourbon, amaro, honey and the house tea blend, poured hot for 2 cold people to share. $24."
     }
    ],
-   "tip": "Be in your seats by 6 on a jazz night. Nothing can be reserved, and the band plays until 10. If you can only come on another day, make it Sunday for trivia from 6 to 8 pm, or Wednesday for game night.",
+   "tip": "Be in your seats by 6 on a jazz night, because nothing can be reserved. Other good evenings: Sunday trivia from 6 to 8 pm, and the first Wednesday of the month, which lately belongs to Casey Driessen, a Grammy-nominated fiddler, free from 7 pm.",
    "best_for": [
     "Live music",
     "Couples",
@@ -318,23 +333,25 @@
    ],
    "whole_house": {
     "answer": "Split up",
-    "how": "Arrive as 2 or 3 small groups soon after 4 pm. Renting it before 4 pm, Wednesday to Sunday, costs $400 an hour, 2 hours at least, with a $1,000 minimum tab."
+    "how": "Arrive as small groups soon after 4 pm. Before 4, Wednesday to Sunday, the room rents for $400 an hour, 2 hours minimum, plus a $1,000 tab and $500 deposit."
    },
    "facts": {
     "price": "Most cocktails $10 to $14, with 2-person services at $24 and $26. The music is free, with no minimum.",
     "hours": "Daily 4 to 11 pm. Jazz Monday and Tuesday 7 to 10 pm, trivia Sunday 6 to 8 pm, game night Wednesday.",
     "booking": "Walk-in only, first come, first served.",
-    "season": "The tiki club, called Tropilachia, is announced for February 2027. Check the bar's site for the dates."
+    "season": "The tiki club, called Tropilachia, is announced for February 2027. Check the bar's site for the dates.",
+    "food": "Nothing bigger than a snack: pistachios $4.50, olives $6.50, chocolate chip cookies $7, red pepper hummus $10. Eat dinner first.",
+    "limits": "The bar prints no age rule. With teenagers in the car, call (828) 417-4783 before you go."
    },
    "address": "241 Broadway Street, Asheville, NC 28801",
    "phone": "(828) 417-4783",
    "url": "https://www.littlejumbobar.com/",
    "book": null,
    "parking": {
-    "name": "5-Points Diner lot, after 4 pm",
-    "text": "From 4 pm on, the bar's guests park free in the diner's lot, a 30-second walk up Broadway from the door. Do not use it before 4. If it is full, there is street parking all through the neighborhood, and no meters by the bar. A downtown garage would only add a walk and a bill.",
-    "address": null,
-    "near": "Little Jumbo, 241 Broadway Street"
+    "name": "5 Points Restaurant lot, after 4 pm",
+    "text": "The diner up the street, 258 Broadway, lends its lot to the bar's guests from 4 pm on, free. The bar calls it a 30-second walk. Give it 2 minutes. Do not use it before 4. Full? Use any neighborhood street. There are no meters by the bar. A downtown garage would only add a walk and a bill.",
+    "address": "258 Broadway Street, Asheville, NC 28801",
+    "near": "5 Points Restaurant, Broadway Street"
    },
    "proof": [
     {
@@ -352,7 +369,7 @@
    ],
    "open": {
     "what": "The events page lists the Jacob Rodriguez Quartet on December 28 and jazz every Monday and Tuesday in January 2027.",
-    "date": "2026-12-28",
+    "date": "2026-12-27",
     "url": "https://www.littlejumbobar.com/events"
    },
    "sources": [
@@ -367,13 +384,20 @@
     "https://www.littlejumbobar.com/Little-Jumbo-Room-Rental-Rates.pdf",
     "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/",
     "https://www.chowhound.com/2020086/best-cocktail-bar-in-every-us-state/",
-    "https://www.exploreasheville.com/article/where-to-go-cocktails-rooftop-drinks-and-wine-asheville"
+    "https://www.exploreasheville.com/article/where-to-go-cocktails-rooftop-drinks-and-wine-asheville",
+    "https://www.littlejumbobar.com/contact",
+    "https://www.littlejumbobar.com/events/past",
+    "https://www.littlejumbobar.com/events/2340/casey-driessen-wednesday-bazaar/01-06-2027",
+    "https://www.openstreetmap.org/way/1082722171"
    ],
    "unsure": [
-    "Exact dates of the February 2027 tiki club are not posted yet.",
-    "The diner's own street address was not confirmed, so the lot is described from the bar's directions only.",
+    "Exact dates of the February 2027 tiki club are not posted yet. Ask at (828) 417-4783.",
+    "The street number of the diner's lot, 258 Broadway, comes from OpenStreetMap. The bar's site shows the lot on a map without a number.",
     "The menu lists the Manhattan Service for Two twice, once without a price and once at $26. The entry uses $26.",
-    "Rental rates come from a PDF on the bar's site that carries no date. Confirm with the bar before promising anyone a price."
+    "Rental rates come from a PDF on the bar's site that carries no date. It also adds a 25% gratuity to the drinks. Confirm at (828) 417-4783 before promising anyone a price.",
+    "The punk venue and office years come from Chowhound. The bar's own page mentions only the grocery.",
+    "No page read says whether anyone under 21 may come in for the jazz or the trivia. Ask at (828) 417-4783.",
+    "Casey Driessen played on November 4 and December 2, 2026 and is booked for January 6, 2027. No later Wednesday is posted. Ask at (828) 417-4783."
    ]
   },
   {
@@ -383,8 +407,8 @@
    "area": "Downtown Asheville",
    "hook": "$10 martinis on Monday, 9 floors up, with the Blue Ridge where the wall should be.",
    "story": [
-    "Choose the night by the drink: $10 martinis on Monday, $10 margaritas on Tuesday, a $12 spritz on Thursday. Then carry it out to 1 of the 2 terraces and look at the mountains and the downtown skyline. Sunday may be the best night of the lot: $15 for a burger and a beer, on a roof where the regular menu charges $22 for the burger alone. By law a drink price here has to hold all day, so the only clock to beat is the sun.",
-    "Bring a jacket. A Citizen-Times writer warned that it is windy up there, even with the fire pits going. Chef Rakim Gaines is from Asheville and cooks plates made for passing: patatas bravas, tuna poke over jalapeño squash, shrimp agua chile. Your driver gets the best name on the drinks list: the Appalachian Squatch, root beer made in house and poured from the tap for $12. On Friday and Saturday a band or a DJ plays from 8 to 11 pm, and that is when the crowd comes."
+    "Choose the night by the drink: $10 martinis on Monday, $10 margaritas on Tuesday, a $12 glass of wine on Wednesday, a $12 spritz on Thursday. By law those prices hold all day, so the only clock to beat is the sun. Carry your glass out to the big terrace and find City Hall, the Jackson Building and the Grove Park Inn with the mountains behind them. Sunday is industry night, $15 for a burger and a beer when the burger alone is normally $22. Ask by phone if that one is for everybody.",
+    "Bring a jacket. A Citizen-Times writer warned in 2019 that it is windy up there even with the fire pits going. If the wind wins, the lounge inside has the same sunset in its windows. Chef Rakim Gaines is from Asheville and cooks plates made for passing: patatas bravas, tuna poke over jalapeño squash, shrimp agua chile. The driver gets the best name on the drinks list: the Appalachian Squatch, house root beer from the tap for $12. On Friday and Saturday a DJ usually plays from 8 to 11 pm."
    ],
    "picks_label": "Order this",
    "picks": [
@@ -416,7 +440,7 @@
     "price": "Regular cocktails mostly $14 to $18, tapas $13 to $23, main plates $22 to $46.",
     "hours": "Evenings daily from 4 pm, until about 10 pm, or 11 pm on Friday and Saturday. The hours are seasonal. Check by phone.",
     "booking": "OpenTable for small tables, phone for 12 or more.",
-    "wear": "Smart casual, says a rooftop guide, plus a jacket for the wind."
+    "wear": "Smart casual, says a rooftop guide, plus a jacket for the wind. The terrace has heaters and fire pits in winter."
    },
    "address": "10 Broadway Street, Asheville, NC 28801",
    "phone": "(828) 378-0118",
@@ -433,8 +457,12 @@
    },
    "proof": [
     {
-     "text": "On Explore Asheville's list of best rooftop bars, updated November 2026",
-     "url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc"
+     "text": "1 of U.S. News' 50 best rooftop bars in the world, reports Explore Asheville, 2026",
+     "url": "https://www.exploreasheville.com/article/top-sunset-spots-asheville-nc"
+    },
+    {
+     "text": "In Islands' list of Asheville's 5 best rooftop bars, January 2026",
+     "url": "https://www.islands.com/2080897/asheville-five-best-rooftop-bars-north-carolina-blue-ridge-mountain-drinks/"
     },
     {
      "text": "The Rooftop Guide, 2025, praises 2 terraces with mountain and skyline views",
@@ -460,13 +488,17 @@
     "https://www.therooftopguide.com/rooftop-bars-in-asheville/capella-on-9.html",
     "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc",
     "https://www.law.cornell.edu/regulations/north-carolina/14B-N-C-Admin-Code-15B-0223",
-    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/"
+    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
+    "https://www.exploreasheville.com/article/top-sunset-spots-asheville-nc",
+    "https://www.islands.com/2080897/asheville-five-best-rooftop-bars-north-carolina-blue-ridge-mountain-drinks/"
    ],
    "unsure": [
     "Opening time: the home page and FAQ say evenings start at 3 pm, the contact page and footer say 4 pm. The entry uses 4 pm. Phone (828) 378-0118.",
+    "Sunday's $15 burger and beer is called industry night, and the page does not say if it is only for people who work in restaurants and hotels. Ask at (828) 378-0118.",
     "The specials page prints no hours and no date. A state rule makes a drink price last the whole business day, but ask about the burger and beer when you call.",
-    "The Citizen-Times and Rooftop Guide lines are quoted on the bar's own news page, and the newspaper piece is several years old.",
-    "Whether Friday and Saturday have a cover outside New Year's Eve is not stated."
+    "The Citizen-Times line is from April 2019 and is quoted on the bar's own news page. Explore Asheville gives no year for the U.S. News list.",
+    "Music in January 2027 is not posted yet. The weekend DJs are listed through December 26, 2026, and most of them were DJs, not bands. Whether there is a cover outside New Year's Eve is not stated. Ask at (828) 378-0118.",
+    "Explore Asheville and the Rooftop Guide print the AC Hotel's number, (828) 258-2522. The entry uses the one on the bar's own site."
    ]
   },
   {
@@ -476,7 +508,7 @@
    "area": "Downtown Black Mountain",
    "hook": "Here the tater tots come as a waffle, on the roof of a 1930s ice house.",
    "story": [
-    "Crisp potato in the shape of a waffle, with ham, cheddar and charred jalapeño crema on top. It is called the tater-tot waffle, it costs $14, and you eat it on a rooftop terrace that looks straight at the mountains, about 10 minutes from the middle of Swannanoa. This winter the glass next to it holds bourbon, spiced pear and hot apple cider. When the wind picks up, the upstairs bar is right behind you, all exposed brick and oak trim.",
+    "Crisp potato in the shape of a waffle, with ham, cheddar and charred jalapeño crema on top. The tater-tot waffle costs $14, and you eat it on a rooftop terrace that looks straight at the mountains. It is about 10 minutes from the middle of Swannanoa, the easiest night on this list for your driver. This winter the glass next to the waffle holds bourbon, spiced pear and hot apple cider. When the wind picks up, the upstairs bar is right behind you, all exposed brick and oak trim.",
     "Cyril Huffman lost both hands working for a railroad. In the 1930s he and his wife Ginnie opened the Black Mountain Ice & Coal Company in this building, and nearly the whole town came through for cold and for heat. It stood empty from 2017 until Casey and Amanda McKissick of Foothills Meats bought it in 2023. Then Hurricane Helene damaged their own farm and home. They opened anyway, 2 months after the storm, with a $35 comfort food supper, and gave the restaurant a name to match."
    ],
    "picks_label": "Order this",
@@ -503,7 +535,7 @@
    ],
    "whole_house": {
     "answer": "Call first",
-    "how": "No phone number is published. Use the event form, which offers part of the shared space, or rooms seating 45 and 56. The rooftop patio holds 80."
+    "how": "Use the event form, because no phone number is published. It offers part of the shared space, rooms for 45 or 56, or the rooftop patio for up to 80."
    },
    "facts": {
     "price": "Small plates $8 to $16, pasta and mains $20 to $32, cocktails $13 to $18, mocktails $7 to $8.",
@@ -521,18 +553,18 @@
    },
    "parking": {
     "name": "Gravel public lot, 152 NC 9 (Broadway)",
-    "text": "Come up NC 9 from I-40 and turn into the gravel lot just before the train tracks. The restaurant is a short walk along the same street, at number 128. The town's visitor site lists the lot as public. The backup is the free Town Square lot on East State Street, or a free space on the street.",
+    "text": "Coming from I-40 on NC 9, turn into the gravel public lot just before the train tracks. Then walk north over the crossing to number 128, about 2 minutes. The backup is the free Town Square lot on East State Street. Street parking downtown is free too, but a few spaces belong to a single business, so read the signs.",
     "address": "152 NC 9, Black Mountain, NC 28711",
     "near": "Downtown Black Mountain, NC 9 at the train tracks"
    },
    "proof": [
     {
-     "text": "On Explore Asheville's list of best rooftop bars, updated November 2026",
+     "text": "The only Black Mountain bar in Explore Asheville's rooftop guide, November 2026",
      "url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc"
     },
     {
-     "text": "Sister of Foothills Grange, which Diners, Drive-Ins and Dives featured in February 2026",
-     "url": "https://bonniecathey.com/blog/why-so-many-black-mountain-dinners-start-at-the-same-butcher-shop"
+     "text": "Same owners as Foothills Grange, on Diners, Drive-Ins and Dives in February 2026",
+     "url": "https://foothillslocalmeats.com/press-media"
     }
    ],
    "open": {
@@ -549,12 +581,16 @@
     "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc",
     "https://visitblackmountainnc.org/directions-and-parking/",
     "https://avlwatchdog.org/answer-man-apartments-brewpub-coming-to-former-duke-property-black-mountain-parking-confusion/",
-    "https://www.opentable.com/r/hell-or-high-water-reservations-black-mountain"
+    "https://www.opentable.com/r/hell-or-high-water-reservations-black-mountain",
+    "https://foothillslocalmeats.com/press-media",
+    "https://foothillslocalmeats.com/foothills-grange",
+    "https://www.exploreasheville.com/black-mountain/listing/food-drink/hell-or-high-water"
    ],
    "unsure": [
-    "No phone number for the restaurant was found on its own pages or in listings.",
-    "The OpenTable page did not load for an automated visit, so the largest table it takes online is unknown.",
+    "No phone number for the restaurant is published. Its sister next door, Foothills Grange, answers at (828) 415-5977, and the company's email is info@foothillslocalmeats.com.",
+    "The OpenTable page did not load for an automated visit, so the largest table it takes online is unknown. Ask at (828) 415-5977.",
     "Whether the rooftop stays open on cold or wet days is not stated. The upstairs bar is indoors.",
+    "The posted menu is headed Dinner. Whether all of it is served from 11 am is not stated. Ask at (828) 415-5977 before you drive over for lunch.",
     "The visitor site lists the gravel lot without a price or a number of spaces. The website writes Broadway Avenue, the menu writes Broadway Street."
    ]
   },
@@ -566,24 +602,24 @@
    "hook": "The grilled cheese costs $15, or $95 if you say yes to the caviar.",
    "story": [
     "You can add bacon jam to the grilled cheese for $4, kimchi for another $4, or caviar for $80. The menu prints them on the same line, as if that were normal. Smoked honey goes on the deviled eggs, and the beets come with wasabi yogurt. Fridays start at noon. If it is warm, carry a glass of Slovenian orange wine out to the courtyard and forget the afternoon plan. On weekends you can do that from 10 am.",
-    "For years Drew Wallace, founder of The Admiral and The Bull and Beggar, had his eye on a 900-square-foot cinderblock box behind a giant tree. Stripping it to the bones and building it back up took 2 more. Now the house menu gives most evenings a job: red sauce Italian on Monday, wine on tap on Tuesday, 25% off bottles on Wednesday, mussels on Thursday, a $35 pasta dinner on Sunday. The MICHELIN Guide recommends it. The owners go further and call it a supernatural wine bar."
+    "Drew Wallace, who also started The Bull and Beggar and The Admiral, spent years eyeing a 900-square-foot cinderblock box behind a giant tree. Gutting and rebuilding it took 2 more. Now most evenings have a job: red sauce Italian on Monday, wine on tap on Tuesday, 25% off bottles on Wednesday, mussels on Thursday, a $35 pasta dinner on Sunday. MICHELIN recommends it, and in 2025 the wine program was a James Beard semifinalist. The owners go further and call it a supernatural wine bar."
    ],
    "picks_label": "Order this",
    "picks": [
     {
      "name": "Deviled eggs",
-     "why": "Smoked honey, bacon and chives, $12 a plate. The Infatuation singles them out in its 2026 guide to the city."
+     "why": "Smoked honey, bacon and chives, $12 a plate. The Infatuation counts them among the hits in its 2026 guide to the city."
     },
     {
      "name": "Spaghetti and meatballs, Monday only",
-     "why": "$22 on the sample menu. On Mondays the place renames itself Leoni's and cooks red sauce Italian from 4 pm."
+     "why": "$22 on the sample menu. Monday is Leoni's night here, all red sauce, until Leoni's gets its own address, planned for 2027."
     },
     {
      "name": "A half bottle of tap wine",
      "why": "Red, white or orange from France or California, $22. The right size for 2 people and 1 plate."
     }
    ],
-   "tip": "Only the dining room and the covered back porch take reservations. On a warm day send 2 people ahead for a courtyard table, because those go to whoever walks in first. A local list updated in December 2026 has draft wine at $25 a bottle on Tuesdays.",
+   "tip": "Only the dining room and the covered back porch take reservations. On a warm day send 2 people ahead for a courtyard table, because those go to whoever walks in first. Tuesday is draft wine night. Local lists put a bottle at $25 or $30, down from $40.",
    "best_for": [
     "Couples",
     "Outdoor seating",
@@ -619,14 +655,18 @@
      "url": "https://www.exploreasheville.com/article/ashevilles-culinary-stars-shine-michelin-guide-american-south"
     },
     {
+     "text": "2025 James Beard semifinalist for its wine and beverage program",
+     "url": "https://www.exploreasheville.com/article/asheville-chefs-restaurants-earn-2025-james-beard-nod"
+    },
+    {
      "text": "In The Infatuation's guide to Asheville's best restaurants, May 2026",
      "url": "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina"
     }
    ],
    "open": {
-    "what": "A local specials list updated on December 8, 2026 still shows its Tuesday deal on draft wine.",
-    "date": "2026-12-08",
-    "url": "https://lazytigerhostel.com/asheville_food_drink_specials/"
+    "what": "Explore Asheville's 2027 bucket list, updated December 21, 2026, sends readers here for Monday pasta.",
+    "date": "2026-12-21",
+    "url": "https://www.exploreasheville.com/article/annual-asheville-bucket-list"
    },
    "sources": [
     "https://www.leosavl.com",
@@ -640,13 +680,17 @@
     "https://www.theinfatuation.com/asheville/guides/best-restaurants-asheville-north-carolina",
     "https://www.exploreasheville.com/article/where-to-go-cocktails-rooftop-drinks-and-wine-asheville",
     "https://lazytigerhostel.com/asheville_food_drink_specials/",
-    "https://geocoding.geo.census.gov/geocoder/"
+    "https://geocoding.geo.census.gov/geocoder/",
+    "https://www.exploreasheville.com/article/annual-asheville-bucket-list",
+    "https://www.exploreasheville.com/article/asheville-chefs-restaurants-earn-2025-james-beard-nod",
+    "https://www.exploreasheville.com/article/ashevilles-top-wine-experiences-tours-tastings-wine-bars"
    ],
    "unsure": [
-    "The food menu on the site is marked as a sample, carries no date and still has summer dishes on it. Dishes, prices and the weekly nights (25% off bottles on Wednesday, mussels on Thursday, $35 pasta dinner on Sunday) should be checked at (828) 505-8017.",
-    "The $25 Tuesday bottles appear on the specials list of December 8, 2026. The bar's own menu only says Tap Tuesday.",
+    "The food menu on the site is a sample, titled October 2026. Dishes, prices and the weekly nights (25% off bottles on Wednesday, mussels on Thursday, $35 pasta dinner on Sunday) should be checked at (828) 505-8017.",
+    "Monday nights: Explore Asheville wrote in December 2026 that Leoni's is set to move into its own space on Patton Avenue in 2027. No date is given. From January on, ask at (828) 505-8017 whether the Monday menu is still served here.",
+    "Tuesday's price for a bottle of draft wine is $25 on a specials list of December 8, 2026 and $30 in an Explore Asheville article of July 2026. The bar's own menu only says Tap Tuesday.",
     "The Monday menu runs 4 to 9:30 pm on one page of the site and until 9 pm on another.",
-    "The website asks parties of 7 or more to write, and on another page says it cannot take them. The entry says to split up.",
+    "The website asks parties of 7 or more to write, and on another page says it cannot take them. The entry says to split up. Email info@leosavl.com.",
     "Size of the back lot is not stated."
    ]
   },
@@ -658,7 +702,7 @@
    "hook": "A s'mores martini on tap, and a real fire pit to drink it next to.",
    "story": [
     "Vanilla vodka, chocolate, graham cracker syrup and cold brew go into the S'Mores Tini, and it comes off a nitro tap like a stout. Take it to a fire pit on top of the Moxy hotel, with the city lights below and the Blue Ridge behind them. Better still, do it on a Monday. That whole evening, $20 buys a Wagyu burger with changing toppings and a glass of house wine or a beer. On any other night the house burger alone is $28.",
-    "More than 150 whiskeys and bourbons stand behind the bar. If that sounds like homework, tell the bartender what you drink at home and hand over the decision. The kitchen belongs to Austin Tisdale, who has cooked in Asheville since 1996 and once spent 5 summers guiding rafts on the French Broad River. He trained the French way, but the menu leans toward Asia: duck confit in bao buns, gyoza in firecracker sauce, Korean cucumber salad with the salmon."
+    "A big bonsai stands in the middle of the dining room, a giant 2-sided fireplace keeps it warm, and in good weather the walls open on 3 sides toward the Blue Ridge. More than 150 whiskeys and bourbons stand behind the bar. If that sounds like homework, tell the bartender what you like and hand over the decision. Chef Austin Tisdale has cooked in Asheville since 1996 and once spent 5 summers guiding rafts. He trained the French way, but the menu leans toward Asia: duck confit in bao buns, gyoza in firecracker sauce."
    ],
    "picks_label": "Order this",
    "picks": [
@@ -675,11 +719,11 @@
      "why": "The most expensive cocktail on the list, $22. Barrel-picked bourbon, barrel-aged maple syrup, allspice and black walnut bitters."
     }
    ],
-   "tip": "The kitchen closes an hour before the bar, so on a Monday the last burger leaves at 9 pm. In December and January book 4 pm. You get the mountains in daylight and the city lights by the end of the meal.",
+   "tip": "The kitchen closes an hour before the bar, so on a Monday the last burger leaves at 9 pm. In December and January book 4 or 4:30. You get mountains in daylight with the first drink, the sunset with dinner and the city lights with dessert.",
    "best_for": [
     "Big view",
+    "Sunset",
     "Couples",
-    "Celebration",
     "Winter"
    ],
    "whole_house": {
@@ -706,7 +750,11 @@
    },
    "proof": [
     {
-     "text": "On Explore Asheville's list of best rooftop bars, updated November 2026",
+     "text": "Opens the Islands guide to 5 Asheville rooftops with mountain views, January 2026",
+     "url": "https://www.islands.com/2080897/asheville-five-best-rooftop-bars-north-carolina-blue-ridge-mountain-drinks/"
+    },
+    {
+     "text": "Explore Asheville's November 2026 rooftop guide points to its whiskey list and fire pits",
      "url": "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc"
     },
     {
@@ -730,12 +778,13 @@
     "https://www.wildwoodstill.com/private-events",
     "https://www.wildwoodstill.com/contact",
     "https://www.exploreasheville.com/article/best-rooftop-bars-asheville-nc",
-    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/"
+    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
+    "https://www.islands.com/2080897/asheville-five-best-rooftop-bars-north-carolina-blue-ridge-mountain-drinks/"
    ],
    "unsure": [
-    "The largest table OpenTable accepts could not be read, because the page did not load for an automated visit.",
+    "The largest table OpenTable accepts could not be read, because the page did not load for an automated visit. Ask at (828) 949-0191.",
     "The Monday page also lists $8 liquor pours for the evening. They are left out of the entry.",
-    "Which way the terrace faces is not stated, so the entry promises city and mountain views and no sunset.",
+    "The view to the west, the fireplace and the bonsai come from an Islands article of January 26, 2026. The bar's own pages only promise mountains and skyline.",
     "Whether the fire pits run every night is not stated. Ask at (828) 949-0191 on a windy day."
    ]
   },
@@ -779,7 +828,8 @@
     "price": "$9 for the classic of the day, $10 for most others, $11 to $14 for house cocktails, beer from $3, books $8.",
     "hours": "Daily 4 to 11 pm.",
     "booking": "Walk in, or call for the front table or the parlor.",
-    "food": "Snacks only, $4 to $7, such as spicy cheese rounds and rosemary garlic chips. Eat dinner first."
+    "food": "Snacks at $4 to $7, such as spicy cheese rounds and rosemary garlic chips, plus weekend bites from neighboring Finest Deli. It is not dinner, so eat first.",
+    "limits": "No age rule on the bar's site. Call (828) 348-7040 after 4 pm before bringing anyone under 21."
    },
    "address": "797 Haywood Road, Suite 100, Asheville, NC 28806",
    "phone": "(828) 348-7040",
@@ -787,7 +837,7 @@
    "book": null,
    "parking": {
     "name": "Haywood Lot, 714 Haywood Road",
-    "text": "Use the paved lot at 714 Haywood Road, 5 minutes down the street on foot, with a second way in from Fairfax Avenue. Day and night you pay by card or phone: $3 for 1 hour, $5 for 2, $7 for 3, $10 beyond that, plus tax. Skip the spaces marked Reserved.",
+    "text": "Use the paved lot at 714 Haywood Road, 5 minutes down the street on foot, with a second way in from Fairfax Avenue. Day and night you pay by card or phone: $3 for 1 hour, $5 for 2, $7 for 3, $10 beyond that, plus tax and fees. Skip the spaces marked Reserved.",
     "address": "714 Haywood Road, Asheville, NC 28806",
     "near": "Haywood Parking Lot, West Asheville"
    },
@@ -807,7 +857,7 @@
    ],
    "open": {
     "what": "Its site lists a reading party on December 28, 2026, and a December 8 specials list shows all 7 daily drinks.",
-    "date": "2026-12-28",
+    "date": "2026-12-27",
     "url": "https://characterstudybar.com/"
    },
    "sources": [
@@ -820,13 +870,16 @@
     "https://www.littlejumbobar.com/private-events",
     "https://www.littlejumbobar.com/Little-Jumbo-Room-Rental-Rates.pdf",
     "https://secureparkingusa.com/north-carolina/asheville/haywood-parking-lot/",
-    "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/"
+    "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/",
+    "https://characterstudybar.com/reading-party/",
+    "https://www.littlejumbobar.com/"
    ],
    "unsure": [
-    "The bar's own site promises a $9 special every day but does not say which drink falls on which day. The order comes from a local list updated December 8, 2026.",
-    "Closing time: 1 magazine page gives midnight on Friday and Saturday, the bar's site says 11 pm daily. The entry follows the bar.",
+    "The bar's own site promises a $9 special every day but does not say which drink falls on which day. The order comes from a local list updated December 8, 2026. Ask at (828) 348-7040, daily from 4 pm.",
     "Dates of the 2027 reading parties are not posted. The pattern is the 2nd and 4th Monday.",
-    "Number of seats in the parlor is not printed. Ask at (828) 348-7040, daily from 4 pm."
+    "Bites from Finest Deli: Little Jumbo's site says weekends, other pages do not limit the days. Ask at (828) 348-7040.",
+    "Number of seats in the parlor is not printed. Ask at (828) 348-7040, daily from 4 pm.",
+    "No page read says whether anyone under 21 may come in. The same number answers that."
    ]
   },
   {
@@ -836,18 +889,18 @@
    "area": "South Slope, Asheville",
    "hook": "The wings are a dollar each, if you can get 14 people out the door by 3.",
    "story": [
-    "Put 50 wings in the middle of the table and you have spent $50. That is the deal from Monday to Friday between 3 and 6 pm: wings at $1 each, and a plate of barbecue bites for $5. The beer costs what it always costs, because this is North Carolina. Let the food do the saving. Outside there are fire pits, yard games and room for a crowd, and the dog can come along.",
-    "Thursday is the day to pick. Eat until 6, then stay put, because at 7 pm the Back Alley Bar starts its Jeopardy Bar League, with prizes for whoever has been shouting answers at the TV for years. In fall the same bar shows college and NFL games on big screens. After Hurricane Helene in 2024 the restaurant became a field kitchen for World Central Kitchen. USA TODAY put it on its 2026 Restaurants of the Year list for the barbecue, the courtyard and the way it looks after people."
+    "Put 50 wings in the middle of the table and you have spent $50. The regular menu wants $12 for 6, so that is half price, and it lasts from 3 to 6 pm, Monday to Friday, with barbecue bites at $5 on the side. The beer costs what it always costs, because this is North Carolina. Let the food do the saving. Outside there are fire pits, yard games and room for a crowd, and the dog can come along.",
+    "Thursday is the day to pick. Eat until 6, then stay put, because at 7 pm the Back Alley Bar starts its Jeopardy Bar League, with prizes for whoever has been shouting answers at the TV for years. In fall the same bar shows college and NFL games on big screens. After Hurricane Helene in 2024 the restaurant became a field kitchen for World Central Kitchen. USA TODAY made it 1 of its 39 Restaurants of the Year for 2026, for the barbecue, the courtyard and the way it looks after people."
    ],
    "picks_label": "Do this",
    "picks": [
     {
      "name": "Wings before 6 pm",
-     "why": "$1 each on weekdays from 3 pm. Get those in first, then look at the rest of the menu."
+     "why": "The menu has them plain, Buffalo, sweet chili BBQ or garlic parm. At $1 each you can order all 4 kinds and vote."
     },
     {
      "name": "Jeopardy Bar League",
-     "why": "Thursdays at 7 pm in the Back Alley Bar. Split the house into teams and settle some old arguments."
+     "why": "Thursdays at 7 pm in the Back Alley Bar, listed through February 4, 2027. Split the house into teams and settle some old arguments."
     },
     {
      "name": "Yard games by the fire pit",
@@ -862,32 +915,32 @@
     "Outdoor seating"
    ],
    "whole_house": {
-    "answer": "Yes",
-    "how": "Ask for the small side patio at (828) 505-7088. It seats 24 with no rental fee, you order at the counter, and you can cancel until 1 pm the day before."
+    "answer": "Call first",
+    "how": "Walk in at 3 and spread out in the yard, or call (828) 505-7088 to hold space. An older page on the site offers a side patio for 24, rent-free."
    },
    "facts": {
-    "price": "Wings $1 and barbecue bites $5, Monday to Friday 3 to 6 pm.",
+    "price": "Wings $1 and barbecue bites $5, Monday to Friday 3 to 6 pm. After that, 6 wings are $12 and half a pound of meat runs $12 to $19.",
     "hours": "Sunday to Thursday 11 am to 9 pm, Friday and Saturday 11 am to 10 pm.",
-    "booking": "Walk in and order at the counter. For the patios or the front room, send the event form on the website or call.",
+    "booking": "Walk in and order at the counter. To hold space for a group, call, or use the event button on the restaurant's page.",
     "dogs": "Dog-friendly, with plenty of outdoor seating.",
-    "food": "Every rub and sauce is gluten free, says the restaurant."
+    "food": "Every rub and sauce is gluten free, says the restaurant's Explore Asheville listing."
    },
    "address": "135 Coxe Avenue, Asheville, NC 28801",
    "phone": "(828) 505-7088",
    "url": "https://bearsbbq.com/asheville",
    "book": {
-    "label": "Request the side patio",
+    "label": "Ask about a group event",
     "url": "https://bearsbbq.com/asheville"
    },
    "parking": {
-    "name": "Biltmore Avenue Garage",
-    "text": "Leave the cars in the city garage at 61 South Lexington Avenue and walk 7 minutes. At $2 an hour a 3-hour afternoon costs $6, and Antidote is 1 minute from Bear's on the same street. Park once for both. The city plans to rebuild Coxe Avenue from mid-2027. Expect cones after that.",
-    "address": "61 South Lexington Avenue, Asheville, NC 28801",
-    "near": "Biltmore Avenue Garage"
+    "name": "Sears Alley deck, 11 Sears Alley",
+    "text": "Leave the cars in the county's Sears Alley deck, next to the Health and Human Services building on Coxe Avenue. It never closes, and a 3-hour afternoon costs $4: $2 for the first hour, then $1 an hour. Bear's is about 7 minutes down Coxe on foot. Antidote is 1 minute past it, so you park once for both.",
+    "address": "11 Sears Alley, Asheville, NC 28801",
+    "near": "Sears Alley Parking Deck"
    },
    "proof": [
     {
-     "text": "On USA TODAY's Restaurants of the Year list for 2026",
+     "text": "1 of 39 USA TODAY Restaurants of the Year for 2026",
      "url": "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/"
     },
     {
@@ -910,15 +963,18 @@
     "https://cardinalpine.com/local/usa-today-best-asheville-restaurants-bars/",
     "https://www.ashevilledowntown.org/news/supporting-our-small-businesses-meet-the-coxe-avenue-mini-grant-recipients",
     "https://bestofavl.com/listings/bbq/?cat=1470&listings_campaign=7nbHg8",
-    "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
-    "https://wlos.com/news/local/asheville-coxe-avenue-construction-small-business-grants-streetscape-project-2027"
+    "https://wlos.com/news/local/asheville-coxe-avenue-construction-small-business-grants-streetscape-project-2027",
+    "https://bearsbbq.com/avlmenu",
+    "https://bearsbbq.com/s/2026-FWNHA-Print-Menus.pdf",
+    "https://www.exploreasheville.com/plan-your-trip/parking-information"
    ],
    "unsure": [
     "The deal itself ($1 wings, $5 barbecue bites, Monday to Friday 3 to 6 pm) appears only on a local specials list updated December 8, 2026. The restaurant's site says happy hour without prices. Phone (828) 505-7088.",
-    "The dining list on this site sends people to closer county lots at 94 and 52 Coxe Avenue. The county's parking page refused an automated visit here, so this entry uses the city garage. Use the same lot in both once somebody has looked.",
-    "The side patio terms (24 seats, no rental fee, cancel by 1 pm the day before) stand on a page the site's own menus do not link to, so confirm them at (828) 505-7088. The site's Book An In House Event button opens a request form that could not be opened by an automated visit.",
-    "Whether the Jeopardy league pauses for the holidays is not stated.",
-    "The Jeopardy page also lists drink specials for that night. They are left out."
+    "The side patio terms (24 seats, no rental fee, cancel by 1 pm the day before) stand on a page last changed in January 2023 that the site's own menus no longer link to. The dining list on this site uses them too. Confirm at (828) 505-7088.",
+    "The Jeopardy listing on Eventbrite skips December 31, 2026 and picks up again on January 7, 2027. It ends on February 4. Ask at (828) 505-7088 after that.",
+    "The Jeopardy page also lists drink specials for that night. They are left out.",
+    "The regular prices come from the menu PDF of January 2026, so a price may have moved.",
+    "The city plans to rebuild Coxe Avenue from mid-2027 (WLOS, November 2026). Recheck the walk from the deck then."
    ]
   }
  ],
@@ -932,7 +988,7 @@
   {
    "name": "Pillar Rooftop Bar",
    "area": "Downtown Asheville",
-   "why": "Fire pits, garden cocktails and live music every Friday and Saturday, 6 floors up on the Hilton Garden Inn.",
+   "why": "Fire pits, garden cocktails and a live band every Friday and Saturday, 6 floors up on the Hilton Garden Inn.",
    "url": "https://pillaravl.com"
   },
   {
@@ -949,11 +1005,11 @@
   },
   {
    "q": "Which night of the week is best for a night out in Asheville?",
-   "a": "Monday. Little Jumbo has free jazz from 7 to 10 pm, Capella on 9 pours $10 martinis on top of the AC Hotel, and Wildwood Still sells a $20 Wagyu burger with a glass of wine or a beer. Leo's House of Thirst cooks red sauce Italian. Agree on a driver first. Hell or High Water in Black Mountain is closed on Mondays."
+   "a": "Monday. Little Jumbo has free jazz from 7 to 10 pm, Capella on 9 pours $10 martinis on top of the AC Hotel, and Wildwood Still sells a $20 Wagyu burger with wine or a beer. Leo's House of Thirst cooks red sauce Italian as Leoni's, which plans to move out in 2027. Pick a driver first. Hell or High Water in Black Mountain is closed on Mondays."
   },
   {
    "q": "Where can 12 to 19 people have drinks together in Asheville?",
-   "a": "Reserve the side patio at Bear's Smokehouse BBQ, which seats 24 with no rental fee. Or ask Antidote, a distillery lounge on the South Slope, for its indoor mezzanine, which seats 15 to 20. For rooftops, Asheville Rooftop Bar Tours walks private groups of up to 20 adults to 3 bars with seats held. Capella on 9 takes parties of 12 or more by phone at (828) 378-0118."
+   "a": "Antidote, a distillery lounge on the South Slope, has an indoor mezzanine for 15 to 20. Capella on 9, atop the AC Hotel, takes parties of 12 or more by phone at (828) 378-0118. Bear's Smokehouse BBQ has a yard with fire pits. Call (828) 505-7088 to hold part of it. Asheville Rooftop Bar Tours walks private groups of up to 20 adults to 3 bars with seats reserved."
   },
   {
    "q": "Is there a rooftop bar near Swannanoa or Black Mountain?",

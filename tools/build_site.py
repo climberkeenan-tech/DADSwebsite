@@ -111,46 +111,9 @@ def fill(page, name, body):
     return pat.sub(lambda m: m.group(1) + body + m.group(3), page)
 
 
-# ---------------------------------------------------------------- local guides: the data
-GUIDES_DIR = REPO / 'content' / 'guides'
+# ---------------------------------------------------------------- the Top 10 lists: data and page code
+import guide_pages as G      # noqa: E402  (tools/guide_pages.py reads content/guides/)
 GUIDES_URL = SITE + 'guides/'
-gindex = json.loads((GUIDES_DIR / 'index.json').read_text(encoding='utf-8')) if (GUIDES_DIR / 'index.json').exists() else None
-guides = [json.loads((GUIDES_DIR / f'{slug}.json').read_text(encoding='utf-8')) for slug in gindex['order']] if gindex else []
-for g in guides:
-    g['places'] = g['places'][:10]          # a guide prints ten places; spares kept in the data file are not printed
-
-
-def slug_of(name):
-    return re.sub(r'[^a-z0-9]+', '-', name.lower().replace('&', ' and ')).strip('-')
-
-
-def drive_from_house(minutes_from_center):
-    """Driving time from the house in words. Routes are measured from the centre of Swannanoa, a public point.
-    The house is a few minutes beyond it (index.json: house_extra_minutes), and the sum is rounded to five minutes."""
-    n = max(5, int(round((minutes_from_center + gindex['house_extra_minutes']) / 5.0)) * 5)
-    if n < 60:
-        return f'about {n} minutes'
-    hours, rest = divmod(n, 60)
-    return f"about {hours} hour{'s' if hours > 1 else ''}" + (f' {rest} minutes' if rest else '')
-
-
-def host_of(url):
-    return re.sub(r'^www\.', '', re.sub(r'^https?://', '', url).split('/')[0])
-
-
-def tel_of(phone):
-    """The number to dial. An extension ('ext. 826') stays in the visible text and is left out of the link."""
-    digits = re.sub(r'\D', '', re.split(r'\b(?:ext|x)\b', phone, flags=re.I)[0])
-    return '+1' + digits[-10:] if len(digits) >= 10 else ''
-
-
-def guide_cards(folder, skip=None, pad='          '):
-    """One card per guide. 'folder' leads from the page to the guides folder."""
-    return '\n'.join(f'''{pad}<li><a class="guide-card" href="{folder}{g['slug']}/">
-{pad}  <span class="guide-card__count">{len(g['places'])} places</span>
-{pad}  <span class="guide-card__title">{esc(g['nav_label'])}</span>
-{pad}  <span class="guide-card__text">{esc(g['card'])}</span>
-{pad}</a></li>''' for g in guides if g is not skip)
 
 
 # ---------------------------------------------------------------- structured data
@@ -243,18 +206,8 @@ home = fill(home, 'rating', esc(rating_line) + ', where it is a Guest favorite.'
 home = fill(home, 'ratingdate', f"Rating as of {esc(RATING['as_of'])}.")
 home = fill(home, 'allreviews', f"Read all {RATING['count']} reviews on Airbnb")
 home = fill(home, 'listed', esc(prop['also_listed_as']['sentence']).replace('“', '&ldquo;').replace('”', '&rdquo;'))
-guides_home = '' if not guides else f'''
-      <div class="wrap guides-teaser reveal">
-        <h3 class="guides-teaser__title">Local guides</h3>
-        <p class="guides-teaser__lead">{esc(gindex['teaser'])}</p>
-        <ul class="guide-cards">
-{guide_cards('guides/')}
-        </ul>
-        <p class="guides-teaser__all"><a class="text-link" href="guides/">All local guides</a></p>
-      </div>
-      '''
-home = fill(home, 'guides', guides_home)
-home = fill(home, 'footguides', '<li><a href="guides/">Local guides</a></li>' if guides else '')
+home = fill(home, 'guides', G.home_block())
+home = fill(home, 'footguides', '<li><a href="guides/">Top 10 lists</a></li>')
 home_path.write_text(home, encoding='utf-8')
 (REPO / 'content' / 'faq-jsonld.json').write_text(json.dumps(faq_ld, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
 
@@ -317,17 +270,16 @@ OG_IMAGE = f'''  <meta property="og:image" content="{SITE}assets/img/photos/fron
   <meta property="og:locale" content="en_US">'''
 
 
-guides_line = '' if not guides else ' Local guides: ' + ', '.join(
-    f'<a href="../guides/{g["slug"]}/">{esc(g["nav_label"].lower())}</a>' for g in guides) + '.'
+guides_line = ' Top 10 lists: ' + ', '.join(f'<a href="../guides/{g["slug"]}/">{esc(g["name"].lower())}</a>' for g in G.LISTS) + '.'
 
 
 def plain_footer(up, here):
-    """The short footer of the plain pages. The fact sheet keeps one link when there are no guides."""
+    """The short footer of the plain pages."""
     links = [('Back to the house', up)]
     if here != 'facts':
         links.append(('Fact sheet', up + 'facts/'))
-    if guides and here != 'guides':
-        links.append(('Local guides', up + 'guides/'))
+    if here != 'guides':
+        links.append(('Top 10 lists', up + 'guides/'))
     row = ''.join(f'<a href="{href}">{esc(label)}</a>' for label, href in links)
     return f'''  <footer class="site-footer on-dark">
     <div class="wrap">
@@ -353,8 +305,14 @@ def header(home_href, root):
   </header>'''
 
 
-def page_top(title, description, url, up, ld_obj):
-    """Everything from the doctype to the site header, the same on every plain page. 'up' leads to the site root."""
+def page_top(title, description, url, up, ld_obj, head='', share=None, body=''):
+    """Everything from the doctype to the site header, the same on every plain page. 'up' leads to the site root.
+    head: more lines for the head. share: (address, alt text) of the picture shown when the page is shared. body: a class for the body."""
+    og, card = (OG_IMAGE, SITE + 'assets/img/photos/front-twilight-1600.jpg') if not share else (f'''  <meta property="og:image" content="{share[0]}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{esc(share[1])}">
+  <meta property="og:locale" content="en_US">''', share[0])
     return f'''<!doctype html>
 <html lang="en-US" class="plain">
 <head>
@@ -367,18 +325,18 @@ def page_top(title, description, url, up, ld_obj):
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:url" content="{url}">
-{OG_IMAGE}
+{og}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{esc(title)}">
   <meta name="twitter:description" content="{esc(description)}">
-  <meta name="twitter:image" content="{SITE}assets/img/photos/front-twilight-1600.jpg">
+  <meta name="twitter:image" content="{card}">
   <link rel="icon" href="{up}favicon.svg" type="image/svg+xml">
   <link rel="preload" href="{up}fonts/libre-caslon-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{up}fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{up}css/site.css">
-{ld(ld_obj)}
+{head}{ld(ld_obj) if ld_obj else ''}
 </head>
-<body>
+<body{f' class="{body}"' if body else ''}>
 {header(up, up)}
 '''
 
@@ -544,188 +502,61 @@ def crumbs_ld(url, trail):
         {'@type': 'ListItem', 'position': n, 'name': label, 'item': item} for n, (label, item) in enumerate(trail, 1)]}
 
 
-def page_ld(url, title, description, modified, trail):
-    return {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': title, 'description': description,
-         'isPartOf': {'@id': SITE + '#website'}, 'breadcrumb': {'@id': url + '#breadcrumb'},
-         'dateModified': modified, 'inLanguage': 'en-US'},
-        crumbs_ld(url, trail)]}
-
-
-def paras(items, cls=''):
-    attr = f' class="{cls}"' if cls else ''
-    return '\n'.join(f'        <p{attr}>{text(i)}</p>' for i in items)
-
-
-def house_panel(up):
-    """The same short account of the house on every guide page, taken from the fact file."""
-    return f'''      <aside class="house-panel on-dark" aria-labelledby="house-panel-title">
-        <h2 class="house-panel__title" id="house-panel-title">About {esc(NAME)}</h2>
-        <p>{text(summ['text'])} {text(summ['amenities_sentence'])}</p>
-        <p>{esc(prop['official']['sentence'])} These guides are written for its guests.</p>
-        <p class="house-panel__links">
-          <a class="btn btn--gold" href="{up}">See the house</a>
-          <a class="text-link" href="{up}facts/">Fact sheet</a>
-          <a class="text-link" href="{esc(links['book_direct'])}" target="_blank" rel="noopener">Book direct{NEW_TAB}</a>
-        </p>
-      </aside>'''
-
-
-def place_html(n, p, g):
-    pid = slug_of(p['name'])
-    pairs = [(f['label'], text(f['value'])) for f in p.get('facts', [])]
-    if p.get('helene'):
-        pairs.append(('After Helene', text(p['helene'])))
-    if p.get('address'):
-        pairs.append((p.get('address_label') or g.get('address_label') or 'Address', esc(p['address'])))
-    if p.get('phone'):
-        tel = tel_of(p['phone'])
-        pairs.append(('Phone', f'<a href="tel:{tel}">{esc(p["phone"])}</a>' if tel else esc(p['phone'])))
-    if p.get('url'):
-        pairs.append(('Website', ext(p['url'], esc(host_of(p['url'])))))
-    kind = p['kind'][0].upper() + p['kind'][1:]
-    drive = drive_from_house(p['minutes_from_swannanoa_center'])
-    tags = '\n              '.join(f'<li>{text(t)}</li>' for t in p.get('good_for', []))
-    good = '' if not tags else f'''
-          <div class="place__for">
-            <p class="place__label">Good for</p>
-            <ul class="place__tags">
-              {tags}
-            </ul>
-          </div>'''
-    return f'''        <article class="place" id="{pid}" aria-labelledby="{pid}-name">
-          <header class="place__head">
-            <h2 class="place__name" id="{pid}-name"><span class="place__num">{n}.</span> {esc(p['name'])}</h2>
-            <p class="place__meta"><strong>{esc(kind)}</strong>, {esc(p['area'])}. {drive[0].upper() + drive[1:]} from the house by car.</p>
-          </header>
-          <p class="place__summary">{text(p['summary'])}</p>{good}
-          <dl class="fact-list place__facts">
-{rows(pairs)}
-          </dl>
-        </article>'''
+def page_ld(url, title, description, modified, trail, more=(), image=None):
+    page = {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': title, 'description': description,
+            'isPartOf': {'@id': SITE + '#website'}, 'breadcrumb': {'@id': url + '#breadcrumb'}, 'dateModified': modified, 'inLanguage': 'en-US'}
+    if image:
+        page['primaryImageOfPage'] = {'@type': 'ImageObject', 'url': image}
+    if more:
+        page['mainEntity'] = [{'@id': m['@id']} for m in more if m['@type'] == 'ItemList']
+    return {'@context': 'https://schema.org', '@graph': [page, crumbs_ld(url, trail), *more]}
 
 
 def status_block(up):
-    st = gindex.get('status') or {}
+    st = G.X.get('status') or {}
     if not st.get('items'):
         return ''
     pairs = [(i['topic'], text(i['text']) + ' <span class="sources">Sources: '
               + ', '.join(ext(x['url'], esc(x['label'])) for x in i['sources']) + '.</span>') for i in st['items']]
-    return f'''
-      <section class="facts__block" id="status" aria-labelledby="g-status">
-        <h2 class="h2" id="g-status">{esc(st['title'])}</h2>
+    return f'''    <section class="wrap roads" id="status" aria-labelledby="g-status">
+      <h2 class="h2" id="g-status">{esc(st['title'])}</h2>
+      <div class="roads__text">
         <dl class="fact-list">
 {rows(pairs)}
         </dl>
         <p class="facts__note">Checked <time datetime="{st['as_of']['date']}">{esc(st['as_of']['shown'])}</time>. Conditions change, so follow the links before you drive.</p>
-      </section>
-'''
+      </div>
+    </section>'''
 
 
 guide_pages = []      # (path inside the site, address, time its text last changed)
 gdir = REPO / 'guides'
-if gdir.exists():     # everything in guides/ is written by this script, so a guide taken off the list leaves no page behind
+if gdir.exists():     # everything in guides/ is written by this script, so a list taken off leaves no page behind
     shutil.rmtree(gdir)
-if guides:
-    gdir.mkdir()
-    checked = gindex['checked']
-    trail_index = [('Home', SITE), ('Local guides', GUIDES_URL)]
-    index_page = page_top(gindex['title'], gindex['description'], GUIDES_URL, '../',
-                          page_ld(GUIDES_URL, gindex['title'], gindex['description'], checked['time'], trail_index)) + f'''
-  <main class="page-main" id="main">
-    <div class="wrap factsheet guide">
-      <header class="page-head">
-{crumbs([('Home', '../'), ('Local guides', '')])}
-        <h1 class="page-title">{esc(gindex['h1'])}</h1>
-        <span class="gold-rule" aria-hidden="true"></span>
-{paras(gindex['intro'] + [summ['drive_sentence']], 'lead')}
-        <p class="facts__updated">Checked <time datetime="{checked['date']}">{esc(checked['shown'])}</time>. {esc(gindex['drive_note'])}</p>
-      </header>
+gdir.mkdir()
+shared = dict(crumbs=crumbs, prop=prop, summ=summ, links=links, new_tab=NEW_TAB)
+GUIDE_FILES = '  <link rel="stylesheet" href="{up}css/guides.css">\n  <script>document.documentElement.classList.add("tj")</script>\n  <script src="{up}js/guides.js" defer></script>\n'
 
-      <ul class="guide-cards guide-cards--index">
-{guide_cards('')}
-      </ul>
-{status_block('../')}
-      <section class="facts__block" id="method" aria-labelledby="g-method">
-        <h2 class="h2" id="g-method">How these guides are made</h2>
-        <div class="facts__text">
-{paras(gindex['method'])}
-        </div>
-      </section>
 
-{house_panel('../')}
-    </div>
-  </main>
+def write_guide(path, url, title, description, up, trail, body, end, more, share):
+    """One Top 10 page. The structured data and the icons come after the text, so a reader that stops early has read the words."""
+    when = G.X['checked']['time']
+    top = page_top(title, description, url, up, None, GUIDE_FILES.format(up=up), share, 'tt-page')
+    page = top + body + '\n' + plain_footer(up, 'guides' if up == '../' else 'guide') + '\n' + end + ld(page_ld(url, title, description, when, trail, more, share[0])) + '\n</body>\n</html>\n'
+    (REPO / path).parent.mkdir(exist_ok=True)
+    (REPO / path).write_text(page, encoding='utf-8')
+    guide_pages.append((path, url, when))
 
-{plain_footer('../', 'guides')}
-</body>
-</html>
-'''
-    (gdir / 'index.html').write_text(index_page, encoding='utf-8')
-    guide_pages.append(('guides/index.html', GUIDES_URL, checked['time']))
 
-    for g in guides:
-        url = f"{GUIDES_URL}{g['slug']}/"
-        trail = trail_index + [(g['nav_label'], url)]
-        jump = '\n'.join(f'          <li><a href="#{slug_of(p["name"])}">{esc(p["name"])}</a></li>' for p in g['places'])
-        places = '\n\n'.join(place_html(n, p, g) for n, p in enumerate(g['places'], 1))
-        more = '' if not g.get('also_consider') else f'''
-      <section class="facts__block" id="more" aria-labelledby="g-more">
-        <h2 class="h2" id="g-more">Also worth a look</h2>
-        <p class="facts__note">{esc(gindex['also_note'])}</p>
-        <ul class="also-list">
-''' + '\n'.join(
-            f"          <li><strong>{ext(a['url'], esc(a['name'])) if a.get('url') else esc(a['name'])}</strong>, {esc(a['kind'])}, {esc(a['area'])}. {text(a['why'])}</li>"
-            for a in g['also_consider']) + '''
-        </ul>
-      </section>
-'''
-        others = '' if len(guides) < 2 else f'''
-      <section class="facts__block" id="guides" aria-labelledby="g-guides">
-        <h2 class="h2" id="g-guides">More local guides</h2>
-        <ul class="guide-cards">
-{guide_cards('../', skip=g)}
-        </ul>
-      </section>
-'''
-        page = page_top(g['title'], g['description'], url, '../../',
-                        page_ld(url, g['title'], g['description'], g['checked']['time'], trail)) + f'''
-  <main class="page-main" id="main">
-    <div class="wrap factsheet guide">
-      <header class="page-head">
-{crumbs([('Home', '../../'), ('Local guides', '../'), (g['nav_label'], '')])}
-        <h1 class="page-title">{esc(g['h1'])}</h1>
-        <span class="gold-rule" aria-hidden="true"></span>
-{paras(g['intro'], 'lead')}
-        <p class="facts__updated">Checked <time datetime="{g['checked']['date']}">{esc(g['checked']['shown'])}</time>. Listed from nearest to farthest from the house. The order is not a ranking.</p>
-        <ol class="guide__jump" aria-label="Places on this page">
-{jump}
-        </ol>
-      </header>
-
-      <div class="places">
-{places}
-      </div>
-{more}
-      <section class="facts__block" id="method" aria-labelledby="g-method">
-        <h2 class="h2" id="g-method">How this list was made</h2>
-        <div class="facts__text">
-{paras(g['method'])}
-        <p>{esc(gindex['drive_note'])}</p>
-        </div>
-      </section>
-{others}
-{house_panel('../../')}
-    </div>
-  </main>
-
-{plain_footer('../../', 'guide')}
-</body>
-</html>
-'''
-        (gdir / g['slug']).mkdir(exist_ok=True)
-        (gdir / g['slug'] / 'index.html').write_text(page, encoding='utf-8')
-        guide_pages.append((f"guides/{g['slug']}/index.html", url, g['checked']['time']))
+trail_index = [('Home', SITE), ('Top 10 lists', GUIDES_URL)]
+share_of = lambda name, alt: (f'{SITE}assets/img/guides/share-{name}.jpg', alt)      # noqa: E731
+body, end = G.index_body(shared, status_block('../'))
+write_guide('guides/index.html', GUIDES_URL, G.X['title'], G.X['description'], '../', trail_index, body, end, (), share_of('index', 'Top 10 lists for Asheville, Swannanoa and Black Mountain'))
+for g in G.LISTS:
+    url = f"{GUIDES_URL}{g['slug']}/"
+    body, end = G.list_page(g, shared)
+    write_guide(f"guides/{g['slug']}/index.html", url, g['title'], g['description'], '../../', trail_index + [(g['name'], url)], body, end, G.list_ld(g, url),
+                share_of(g['slug'], f"Top 10 {g['name'].lower()} {g['where']}"))
 
 # ---------------------------------------------------------------- sitemap
 sitemap = f'''<?xml version="1.0" encoding="UTF-8"?>

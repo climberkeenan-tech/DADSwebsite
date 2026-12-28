@@ -1,6 +1,6 @@
 {
  "slug": "family-fun",
- "intro": "These are the days the kids retell on the drive home. They slide down a mountain creek, meet a snot otter named Meatball, brake their own coaster and help turn a steam engine around. The list mixes July with January and easy with wild. Ages, heights and prices are all here, because every house has one kid who is 37 inches tall.",
+ "intro": "These are the days the kids retell on the drive home. They slide down a mountain creek, stare at a snot otter, brake their own coaster and help turn a steam engine around. 6 of the 10 run in January and 4 wait for warm weather. Ages, heights and prices are all here, because every house has one kid who is 37 inches tall.",
  "places": [
   {
    "id": "adventure-center-asheville",
@@ -9,8 +9,8 @@
    "area": "Just west of downtown Asheville",
    "hook": "The 5-year-old gets a zipline. The teenagers get a kayak hanging in the trees.",
    "story": [
-    "The kid who needed help with a zipper this morning steps off a platform and flies. KidZip was built for ages 4 to 10: 9 ziplines, 50 to 250 feet long, none higher than 25 feet. You get 2 hours and as many rounds as you like. By round 3, the son of a Kidding Around Greenville writer was zipping with his hands behind his head. A nervous kid can leave by the exit halfway, before the longer lines begin.",
-    "The center says KidZip was the first zipline course in America made for small kids. Everybody else looks up. Right beside it, Treetops hangs 77 challenges on more than 30 trees and poles, and some of them are jokes: a sky kayak, a snowboard in midair, bumper boats, swinging hula hoops. The Purple Trail starts on the ground for ages 4 to 6. From age 15 you may pick Red or Black, 40 to 50 feet up. A smart belay keeps every climber attached until they touch the ground again."
+    "The kid who needed help with a zipper this morning steps off a platform and flies. KidZip was built for ages 4 to 10, the first course of its kind in America by its own account: 9 ziplines, 50 to 250 feet long, none higher than 25 feet. You get 2 hours and as many rounds as you like. By round 3, the son of a Kidding Around Greenville writer was zipping with his hands behind his head. A nervous kid can leave by the exit halfway, before the longer lines begin.",
+    "Everybody else looks up. Right beside KidZip, Treetops hangs 77 challenges on more than 30 trees and poles, and some of them are jokes: a sky kayak, a snowboard in midair, bumper boats, swinging hula hoops. The same Greenville writer admits she gulped at the sight, then put on a harness. The Purple Trail starts on the ground for ages 4 to 6. From age 15 you may pick Red or Black, 40 to 50 feet up. A smart belay keeps every climber attached until they touch the ground again."
    ],
    "picks_label": "Do this",
    "picks": [
@@ -24,7 +24,7 @@
     },
     {
      "name": "Twilight in the Treetops",
-     "why": "Climb among 15,000 colored lights and lasers, Saturdays at 7:30 pm from June 5 to August 7, 2027. $64."
+     "why": "Climb among 15,000 colored lights and lasers. Saturdays at 7:30 pm, June 5 to August 7 and September 4, 2027. $64."
     }
    ],
    "tip": "Everyone under 18 needs a waiver signed by their own parent or legal guardian. An aunt's signature does not count. For cousins and friends, have their parents sign online before you leave the house.",
@@ -36,12 +36,12 @@
    ],
    "whole_house": {
     "answer": "Call first",
-    "how": "Groups of 10 or more get a discount. Call or email groups@adventurecenterofasheville.com with each person's age and weight, and start KidZip and Treetops at the same hour."
+    "how": "Groups of 10 or more get a discount. Email groups@adventurecenterofasheville.com each person's age and weight, start KidZip and Treetops at the same hour, and ask about the party tent."
    },
    "facts": {
     "price": "KidZip or Treetops $61 each in 2027, both for $108, Treetops plus the 9-line zipline tour $136. A 7.5% booking fee comes on top.",
     "hours": "January 2 to March 14, 2027: Fridays to Sundays, 10 am to 5 pm. Spring and fall: Wednesdays to Sundays. June 7 to August 15: every day. Check the contact page calendar.",
-    "booking": "Book online or by phone, groups always ahead. Arrive 20 minutes early or you may lose the trip. Cancel 72 hours ahead for a refund minus the booking fee.",
+    "booking": "Book online or by phone. Arrive 20 minutes early or you may lose the trip. Cancel 72 hours ahead, or 24 with the $2 guarantee, for a refund minus the fee.",
     "kids": "KidZip: ages 4 to 6 zip with an adult, one to one. Ages 7 to 10 need an adult watching. Older siblings may zip along.",
     "limits": "KidZip adults up to 225 pounds and 6 ft 2 in. Treetops up to 265 pounds. Big ziplines from age 8, 70 to 250 pounds.",
     "time_needed": "About 2 hours for each park, safety training included. The drive from Swannanoa is 13 miles, about 20 minutes.",
@@ -58,7 +58,7 @@
    },
    "parking": {
     "name": "Adventure Center lot at the Welcome Center, 85 Expo Drive",
-    "text": "Free lot at the Welcome Center. From I-240 West take Exit 3A onto Patton Avenue, turn right at the second light onto Regent Park Boulevard, then left at the end of the road at the Adventure Center sign. Follow the white signs. The center warns that GPS does not always lead you to the right lot.",
+    "text": "Free lot by the office. Take I-240 West over the French Broad River to Exit 3A, straight onto Patton Avenue. At the second light go right on Regent Park Boulevard, then left at its end by the Crowne Plaza sign. The lot is up the hill on your left. U-turns at that light are banned, and police write tickets.",
     "address": "85 Expo Drive, Asheville, NC 28806",
     "near": "Adventure Center of Asheville",
     "lat": 35.59308,
@@ -94,7 +94,6 @@
     "https://ashevilletreetopsadventurepark.com/asheville-treetops-adventure-park/",
     "https://ashevilletreetopsadventurepark.com/groups/",
     "https://ashevilletreetopsadventurepark.com/contact-us/",
-    "https://ashevilletreetopsadventurepark.com/wp-content/uploads/2021/03/directions.pdf",
     "https://www.exploreasheville.com/article/family-friendly-activities-to-enjoy-winter-asheville",
     "https://www.romanticasheville.com/adventure_center.htm",
     "https://asheville.macaronikid.com/articles/64274b98a226ba37d17119f7/a-zipping-good-time-at-the-adventure-center-of-asheville",
@@ -102,14 +101,21 @@
     "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
     "https://ashevilletreetopsadventurepark.com/faqs/",
     "https://ashevilletreetopsadventurepark.com/about-us/",
-    "https://www.openstreetmap.org/way/1303299097"
+    "https://www.openstreetmap.org/way/1303299097",
+    "https://ashevilletreetopsadventurepark.com/groups/girls-guys-weekend/",
+    "https://ashevilletreetopsadventurepark.com/groups/private-party-tent-rentals/",
+    "https://828newsnow.com/news/228822-crashes-spike-at-patton-avenue-intersection-after-u-turn-removal/",
+    "https://828newsnow.com/news/228822-citations-surpass-15-at-former-patton-avenue-u-turn/",
+    "https://828newsnow.com/news/228822-i-26-connector-reshapes-ashevilles-patton-avenue/"
    ],
    "unsure": [
     "The calendar on its contact page prints \"Wednesdays to Fridays\" for March 17 to June 6, 2027. The FAQ page says Wednesdays to Sundays in spring and fall, which was followed. Phone (828) 225-2921 before a spring weekend.",
     "The header of its site says Wednesday to Sunday from 9:30 am and the footer says Friday to Sunday from 10 am. The dated calendar on the contact page was followed.",
     "The size of the group discount for 10 or more is not printed anywhere.",
     "Both parent reviews were written on free or sponsored visits.",
-    "KidZip's height limit: its own page says 6 ft 2 in, the FAQ page says 6 ft 4 in. The lower one was followed."
+    "KidZip's height limit: its own page says 6 ft 2 in, the FAQ page says 6 ft 4 in. The lower one was followed.",
+    "The I-26 Connector is being built around Exit 3A and Patton Avenue until late 2031, so lanes and turns may change. Phone (828) 225-2921 on the morning of the trip.",
+    "OpenStreetMap draws the lot straight across the end of Regent Park Boulevard, while the center's own directions say left at the end. The center was followed."
    ]
   },
   {
@@ -119,8 +125,8 @@
    "area": "Pisgah National Forest, near Brevard",
    "hook": "Sit down in a creek, let go, and land in a 55-degree pool 60 feet later.",
    "story": [
-    "The creek does the work. About 11,000 gallons a minute run over one long, bare rock, and you sit down in the middle of it. A few seconds later the rock ends, the pool closes over your head and the cold knocks the air out of you. The water stays around 55 degrees, even in July. Strangers on the viewing deck cheer. Swim a few strokes to the side, climb out and walk back up to the line. One $6 ticket lasts all day.",
-    "People were already swimming here in the late 1800s. Students of America's first forestry school, 4 miles up the road, knew it as Slippery Shoals. A 73-year-old reader told NC Tripping that mothers used to sew patches on the kids' jeans, because a bathing suit lasted 1 or 2 rides. Now a company runs it for the Forest Service, with water safety staff, restrooms and changing rooms from Memorial Day to Labor Day. Slide only then. Small children get slower lines and teens get faster ones. Ask the staff which is which."
+    "The creek does the work. About 11,000 gallons a minute run over one long, bare rock, and you sit down in the middle of it. A few seconds later the rock ends, the pool closes over your head and the cold takes your breath. The water stays around 55 degrees, even in July. Strangers on the viewing deck cheer. Swim a few strokes to the side, climb out and get back in line, because one $6 ticket lasts all day.",
+    "The first forestry school in America stood 4 miles up the road, and its students had a better name for this place: Slippery Shoals. Decades later, says a 73-year-old reader of NC Tripping, mothers sewed patches on the kids' jeans, because a bathing suit lasted 1 or 2 rides. Today lifeguards watch the rock from Memorial Day to Labor Day. Slide only while they are there, and ask them which line is yours. The slow ones are for small children, the fast ones for teens. Anyone who cannot swim stays on the platform."
    ],
    "picks_label": "Do this",
    "picks": [
@@ -133,8 +139,8 @@
      "why": "Grandparents get the whole show with dry feet. The platform and the restrooms are wheelchair accessible."
     },
     {
-     "name": "Pink Beds picnic area",
-     "why": "No picnics are allowed at the rock. Drive 4 miles to Pink Beds and spread out the lunch there."
+     "name": "Cradle of Forestry",
+     "why": "Climb aboard a 100-year-old logging locomotive where the forestry school stood, 4 miles up the road. $12, ages 4 to 12 $6."
     }
    ],
    "tip": "Go on a weekday at 9 am, when the staff start, or after 4 pm. On summer weekends the lot is jammed from noon to 4 pm. Open sliding.rocks before you drive. It shows whether the lot or the rock is closed right now.",
@@ -149,7 +155,7 @@
     "how": "Nothing to reserve. Squeeze into as few cars as you can, because the lot closes when it is full and one late car may not get in."
    },
    "facts": {
-    "price": "$6 per person, free for ages 5 and under, cash or card. The ticket is good all day.",
+    "price": "$6 per person, $3 with a Senior or Access Pass, free for ages 5 and under. Cash or card. The ticket is good all day.",
     "hours": "Staffed daily 9 am to 6 pm, Memorial Day to Labor Day. Check sliding.rocks the same morning for closures.",
     "limits": "Everyone who slides must swim. Under 7 slides with an adult, one to one. No tubes, floats or boards. Life vests must be Coast Guard approved.",
     "season": "Late May to Labor Day. The rest of the year there is no staff, and the visitor bureau says sliding is not permitted.",
@@ -157,7 +163,9 @@
     "wear": "Water shoes and tough shorts over the swimsuit. You are sliding on rock.",
     "dogs": "Leave the dog at the house. The visitor bureau says no pets in the staffed season.",
     "signal": "Weak. Agree on a meeting time before you leave.",
-    "time_needed": "1 to 3 hours with the line. The drive from Swannanoa is 41 miles, a little over 1 hour each way."
+    "time_needed": "1 to 3 hours with the line. The drive from Swannanoa is 41 miles, a little over 1 hour each way.",
+    "food": "No picnics, glass or alcohol at the rock, and no drinking water on site. Bring bottles. Riverside tables stand along US 276.",
+    "toilets": "Restrooms and changing rooms, open only in the staffed season."
    },
    "address": "7851 Pisgah Highway, Pisgah Forest, NC 28768",
    "phone": null,
@@ -165,7 +173,7 @@
    "book": null,
    "parking": {
     "name": "Sliding Rock lot on US 276",
-    "text": "From NC 280 near Brevard turn onto US 276 North and drive 7.6 miles. The lot is on the left, beside the rock. It fills and closes on summer weekends and reopens as cars leave. Never stop or wait on the highway. GPS is often wrong here, so save the directions before you lose signal.",
+    "text": "Take I-26 East to Exit 40, then NC 280 West for 16 miles to Brevard. Just past the Walmart center turn right onto US 276 North and drive 7.6 miles. The lot is on the left, beside the rock. When it fills it closes, then reopens as cars leave. Never stop or wait on the highway.",
     "address": "7851 Pisgah Highway, Pisgah Forest, NC 28768",
     "near": "Sliding Rock Parking Area",
     "lat": 35.31208,
@@ -174,16 +182,16 @@
    },
    "proof": [
     {
-     "text": "Fodor's Choice pick in the Fodor's guide to the North Carolina Mountains, seen December 2026",
-     "url": "https://fodors.fodors.com/world/north-america/usa/north-carolina/the-north-carolina-mountains/things-to-do/sights/reviews/sliding-rock-166632"
-    },
-    {
-     "text": "First of 13 natural water slides in the US, OnlyInYourState list, seen December 2026",
-     "url": "https://www.onlyinyourstate.com/nature/usa/natural-water-slides-in-the-us"
-    },
-    {
      "text": "First of the water spots in the Mountain Xpress Field Guide to Asheville 2026-27",
      "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    },
+    {
+     "text": "Among the most popular natural swimming spots around, says 828newsNOW's guide for summer 2026",
+     "url": "https://828newsnow.com/waterfall-hikes-swimming-holes-tubing-asheville-wnc/"
+    },
+    {
+     "text": "Has its own guide on Explore Asheville, updated February 2026",
+     "url": "https://www.exploreasheville.com/article/sliding-rock-natural-waterslide-near-asheville-nc"
     }
    ],
    "open": {
@@ -193,7 +201,6 @@
    },
    "sources": [
     "https://sliding.rocks/",
-    "https://www.fs.usda.gov/r08/northcarolina/recreation/sliding-rock-recreation-area",
     "https://www.exploreasheville.com/article/sliding-rock-natural-waterslide-near-asheville-nc",
     "https://www.romanticasheville.com/sliding_rock_north_carolina.htm",
     "https://ashevilletoursandexcursions.com/sliding-rock-nc/",
@@ -204,18 +211,19 @@
     "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
     "https://waterfallsguide.com/falls/sliding-rock/",
     "https://www.openstreetmap.org/way/267310952",
-    "https://fodors.fodors.com/world/north-america/usa/north-carolina/the-north-carolina-mountains/things-to-do/sights/reviews/sliding-rock-166632",
-    "https://www.onlyinyourstate.com/nature/usa/natural-water-slides-in-the-us"
+    "https://explorebrevard.com/listings/sliding-rock/",
+    "https://gofindoutdoors.org/sites/cradle-of-forestry/"
    ],
    "unsure": [
     "The exact 2027 opening day is not posted. Memorial Day is May 31 and Labor Day is September 6, 2027. Older years opened on the Friday before Memorial Day.",
-    "Fee: the operator and the Forest Service say $6 and free for ages 5 and under. Explore Asheville and RomanticAsheville still say $5. The operator was followed.",
-    "Swimming rule: the operator lets non-swimmers slide in a fitted Coast Guard-approved vest, the Forest Service says no exceptions. The stricter rule was followed.",
+    "Fee: the operator and Explore Brevard say $6, and the operator lets ages 5 and under in free. Explore Asheville and RomanticAsheville still say $5. The operator was followed.",
+    "Swimming rule: the operator lets non-swimmers slide in a fitted Coast Guard-approved vest. The Forest Service line, as Asheville Tours and Excursions quotes it, makes no exception. The stricter rule was followed.",
     "Sliding outside the season: Explore Asheville says it is not permitted, at least one older guide calls it free and at your own risk. The stricter rule was followed.",
     "Pets: Explore Asheville says none in the staffed season, RomanticAsheville says leashed pets may come but not slide.",
-    "Phone: the Pisgah Ranger District is listed with 2 numbers, (828) 877-3265 on its own page and (828) 866-3437 in the office directory. The operator prints none.",
+    "Phone: the Pisgah Ranger District is listed with 2 numbers, (828) 877-3265 and (828) 866-3437. The operator prints none.",
     "The number of parking spaces is not published.",
-    "The Fodor's and OnlyInYourState lines come from search results seen on December 27, 2026. Both sites refuse automated visits."
+    "The Cradle of Forestry ran daily from April 11 to November 13 in 2026 and has not posted 2027 dates. One of its pages dates the locomotive to 1914 and another to 1915. Phone (828) 877-3130.",
+    "Never link to cradleofforestry.com. That old address now shows a foreign gambling site. The real one is gofindoutdoors.org."
    ]
   },
   {
@@ -223,10 +231,10 @@
    "name": "WNC Nature Center",
    "kind": "Mountain wildlife park",
    "area": "East Asheville",
-   "hook": "Meet Meatball, a 16-year-old snot otter from the National Zoo, then go find the red wolves.",
+   "hook": "Meet a snot otter named Meatball, a red panda who works for raisins, and real red wolves.",
    "story": [
-    "Look under the rocks. Somewhere in there is Meatball, 1.5 pounds, sent over by the Smithsonian's National Zoo in the fall of 2026. He is a hellbender, the largest salamander in the country, and yes, people call them snot otters. Outside, one paved loop takes you past river otters, black bears, cougars, a red panda and red wolves, the most endangered canine in the world. 3 or 4 decades ago fewer than 25 were left on Earth. Now there are more than 300, and this place helped.",
-    "An elephant named Henrietta used to live here. The place opened in 1925 as a city zoo with elephants, lions and monkeys, gave most of them away in the Depression, and in the 1970s turned to the animals that belong in these mountains. Hurricane Helene took the bridge and the lower parking lot in 2024. Every animal made it. When visitors came back in March 2025, Willy the donkey brayed at them. The farmyard and barn have been rebuilt since, and kids have corners for building forts."
+    "Look under the rocks. Somewhere in there is Meatball, 16 years old and 1.5 pounds, who moved here from the Smithsonian's National Zoo in the fall of 2026. He is a hellbender, the largest salamander in the country, and yes, people call them snot otters. Lasagna lizards, too. Outside, one hilly paved loop takes you past river otters, black bears, cougars and red wolves. A few decades ago fewer than 25 red wolves were left on Earth. Now there are more than 300, and this place helped.",
+    "An elephant named Henrietta lived out her life here. The city zoo of 1925 had lions and monkeys too, and when the Depression took most of the animals, she stayed. In the 1970s it turned to animals that belong in these mountains. One resident seems to break that rule: BB the red panda, who trains for raisins. But an ancient cousin of hers once lived in this region. Hurricane Helene took the bridge and the lower parking lot in 2024. Every animal made it, and Willy the donkey brayed at the first visitors back."
    ],
    "picks_label": "See this",
    "picks": [
@@ -243,7 +251,7 @@
      "why": "Watch Obi-Wan and Anakin swim, then send the kids down the slide built beside the otter habitat."
     }
    ],
-   "tip": "Belong to a zoo, aquarium or science museum at home? Bring the card. Members of more than 450 of them get in free or at half price, which adds up fast for a house full of cousins.",
+   "tip": "Ask at the admissions desk which animal program is on today. Most days there is a free one, sometimes an otter feeding. Keep your receipt, because it lets you drive off for lunch and come back the same day. Active and retired military get in free with ID.",
    "best_for": [
     "Kids",
     "Whole house",
@@ -252,14 +260,16 @@
    ],
    "whole_house": {
     "answer": "Yes",
-    "how": "No reservation needed. For something extra, ask about the private guided tour, 60 to 90 minutes with admission included, or rent the birthday room for up to 20."
+    "how": "No reservation needed. For a private guide, ask 2 weeks ahead. $120 covers the first 4 people and $30 each extra one, admission included, up to 10 on a tour."
    },
    "facts": {
     "price": "$16.95 from age 13, $15.95 from age 65, $12.95 for ages 3 to 12, free at 2 and under, plus tax. No cash.",
-    "hours": "Daily 10 am to 4:30 pm, last entry 3:30 pm. Closed Thanksgiving, Christmas Eve, Christmas Day and New Year's Day.",
-    "booking": "Buy tickets on its website or at the gate. No reservation needed.",
-    "kids": "Strollers roll on the paved loop. Anyone under 16 needs an adult along.",
-    "time_needed": "2 to 4 hours for most families. Swannanoa is only 6 miles away, but allow 15 minutes because of the bridge work."
+    "hours": "Daily 10 am to 4:30 pm, last entry 3:30 pm. Closed New Year's Day, Thanksgiving, Christmas Eve and Christmas Day.",
+    "booking": "Buy online or at the gate, by card. Tickets stay good for 90 days. No refunds and no rain checks.",
+    "kids": "Strollers roll on the paved, hilly loop, and wagons rent for $10. Anyone under 16 needs an adult along. The wind machine blows up to 80 miles an hour for $3.",
+    "dogs": "No pets. Leave the dog at the house.",
+    "food": "Snacks at the gift shop and picnic tables around the park.",
+    "time_needed": "A guided tour runs 60 to 90 minutes, so allow at least that. Swannanoa is 7 miles away by the open route, but count on 15 to 20 minutes because of the bridge work."
    },
    "address": "75 Gashes Creek Road, Asheville, NC 28805",
    "phone": "(828) 259-8080",
@@ -270,9 +280,12 @@
    },
    "parking": {
     "name": "WNC Nature Center lots on Gashes Creek Road",
-    "text": "Free lots at the entrance. From US 70 (Tunnel Road) turn onto Azalea Road East beside Xpertech Car Care and drive 2 miles. Take the second exit at the roundabout, cross the one-lane metal bridge on your green light, then turn left. On packed days the overflow is at the John B. Lewis soccer fields.",
+    "text": "Free lots at the entrance. From US 70 (Tunnel Road) turn onto Azalea Road East beside Xpertech Car Care and drive 2 miles. Take the second exit at the roundabout, cross the one-lane metal bridge on your green light, then turn left onto Gashes Creek Road. On packed days, signs send you to the John B. Lewis soccer fields.",
     "address": "75 Gashes Creek Road, Asheville, NC 28805",
-    "near": "WNC Nature Center"
+    "near": "WNC Nature Center",
+    "lat": 35.57986,
+    "lng": -82.49373,
+    "coords_from": "https://www.openstreetmap.org/way/265696787"
    },
    "proof": [
     {
@@ -284,7 +297,7 @@
      "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
     },
     {
-     "text": "Accredited by the Association of Zoos and Aquariums for the sixth time, October 2026",
+     "text": "Accredited for the sixth time by the Association of Zoos and Aquariums, October 2026",
      "url": "https://www.asheville.com/news/2026/10/wnc-nature-center-earns-sixth-aza-accreditation/"
     }
    ],
@@ -310,25 +323,29 @@
     "https://www.asheville.com/news/2026/12/buncombe-fourth-graders-will-study-wildlife-with-the-wnc-nature-center/",
     "https://www.exploreasheville.com/article/family-friendly-activities-to-enjoy-winter-asheville",
     "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
-    "https://www.exploreasheville.com/article/top-things-see-wnc-nature-center-asheville-nc"
+    "https://www.exploreasheville.com/article/top-things-see-wnc-nature-center-asheville-nc",
+    "https://wildwnc.org/activities/",
+    "https://wildwnc.org/accessibility/",
+    "https://wildwnc.org/about/",
+    "https://docs.google.com/forms/d/e/1FAIpQLSdzKss3ZY4C6l4xf8SvffasHs93KaPmiLJAJ6ppg2N0N6JXaw/viewform",
+    "https://www.openstreetmap.org/way/265696787"
    ],
    "unsure": [
-    "wildwnc.org refused automated visits. Its hours, prices and rules come from search results that quote its pages, seen December 27, 2026.",
-    "Which animals are out on a given day. The older hellbender, Meatloaf, was off exhibit under a vet's care in October 2026.",
+    "Which animals are out on a given day. The older hellbender, Meatloaf, was off exhibit under a vet's care in October 2026. Phone (828) 259-8080.",
     "The rate for a group that is not a school. Phone (828) 259-8080.",
     "The one-lane bridge is temporary. The new bridge is planned for about May 2027, and the way in may change then.",
-    "One older city page describes the roundabout exit as the first right. That fits the other direction of travel."
+    "How long most families stay is not stated by the center. The entry gives the length of its guided tour instead."
    ]
   },
   {
    "id": "elijah-mountain-gem-mine",
    "name": "Elijah Mountain Gem Mine",
-   "kind": "Gem flumes, goats and dinosaurs",
+   "kind": "Gemstone flumes, goats and dinosaurs",
    "area": "West of downtown Hendersonville",
    "hook": "Buy a bucket of dirt, leave with a bag of gemstones, feed a goat in between.",
    "story": [
-    "You scoop dirt into a screen, lower it into running water and shake. The mud lets go, and there is an amethyst in your hand. The staff fill the buckets, which makes this a treasure hunt with a guaranteed ending, not a mine shaft. You keep every stone. The smallest bucket holds 1.5 gallons and costs $16.99. The largest is a 50-gallon tub for $500. Any of them can be shared, and the group should settle who keeps the ruby before the first shake.",
-    "One wall is left of what the mine calls the world's largest gem mine bucket. It went up in 2009, 7 feet tall and 8 feet across, and held 30,000 pounds of dirt. Walk past the flumes and you find goats to feed, peacocks, an obstacle course and a pond guarded by dinosaurs. When a stone is too good for the jar at home, the shop cuts it, polishes it, hangs it on a necklace and mails it to you, usually for about $50."
+    "You scoop dirt into a screen, lower it into running water and shake. The mud lets go, and there is an amethyst in your hand. The staff fill the buckets, which makes this a treasure hunt with a guaranteed ending. You keep every stone. One Google reviewer came for her birthday in June 2026, drove back the next day for buckets to take to her grandkids in Florida, and ended up washing another one herself. The smallest bucket, the Little Miner, is $16.99. The largest, the Claim Jumper, holds 50 gallons and costs $500.",
+    "One wall is left of what the owners call the largest mining bucket in the world. It went up in 2009, stood over 7 feet tall, measured 8 feet across and held 30,000 pounds of dirt. Walk past the flumes and you find goats to feed, peacocks, an obstacle course and a pond guarded by dinosaurs. When a stone is too good for the jar at home, the shop cuts it, polishes it, hangs it on a necklace and mails it to you, usually for about $50."
    ],
    "picks_label": "Do this",
    "picks": [
@@ -345,7 +362,7 @@
      "why": "Free with or without a bucket. Pet and feed the goats, then look for the pheasants."
     }
    ],
-   "tip": "Find a rival gem mine's coupon first. This one says it takes any competitor's coupon, doubles it and buys you a Coke. Pay cash and you also skip the card fee.",
+   "tip": "Find a rival mine's coupon first. This one says it takes any competitor's coupon, doubles it and buys you a Coke. Pay cash and you also skip the card fee.",
    "best_for": [
     "Kids",
     "Rainy day",
@@ -358,7 +375,7 @@
    },
    "facts": {
     "price": "Free to enter. Buckets from $16.99 to $500, plus tax. Cash is cheaper than a card.",
-    "hours": "Daily 10 am to 5 pm. Closed Thanksgiving and Christmas Day. Check by phone, because Yelp and Apple Maps list 6 pm.",
+    "hours": "Daily 10 am to 5 pm. Closed Thanksgiving and Christmas Day.",
     "booking": "Walk in. Groups and birthday parties reserve by phone or email.",
     "kids": "Birthday parties cost $16.99 a child with a bucket, a helmet and coins for the rock shop. A $50 deposit holds the date.",
     "weather": "The flumes are covered and some are indoors, so rain does not matter.",
@@ -370,8 +387,8 @@
    "url": "http://www.elijahmountain.com/",
    "book": null,
    "parking": {
-    "name": "At the gem mine, 2120 Brevard Road (US 64)",
-    "text": "Take I-26 East to Exit 49B and follow US 64 West for 5 miles, through Hendersonville. The gem mine is on the left, 2.5 miles past downtown, behind a colorful sign. Park on its own grounds. The mine, the store and the creek are wheelchair accessible.",
+    "name": "On the mine's own grounds, 2120 Brevard Road (US 64)",
+    "text": "Take I-26 East to Exit 49B and follow US 64 West for 5 miles, through Hendersonville. The mine is on the left, 2.5 miles past downtown, behind a colorful sign. Park on its own grounds. The mine, the store and the creek are wheelchair accessible.",
     "address": "2120 Brevard Road, Hendersonville, NC 28739",
     "near": "Elijah Mountain Gem Mine"
    },
@@ -390,9 +407,9 @@
     }
    ],
    "open": {
-    "what": "Yelp's December 2026 listing shows it open every day, and its own site posts hours for all 7 days.",
-    "date": "2026-12",
-    "url": "https://www.yelp.com/biz/elijah-mountain-gem-mine-hendersonville"
+    "what": "Its site posts hours for all 7 days, and Google reviews shown on Wanderlog run to October 22, 2026.",
+    "date": "2026-10-22",
+    "url": "https://wanderlog.com/place/details/214400/elijah-mountain-gem-mine-and-crystal-store"
    },
    "sources": [
     "http://www.elijahmountain.com/",
@@ -405,14 +422,15 @@
     "https://www.islands.com/1723253/elijah-mountain-gem-mine-goat-farm-america-best-family-friendly-fun-filled-adventure-accroding-trip-advisor/",
     "https://www.romanticasheville.com/gem_mining.htm",
     "https://www.nctripping.com/things-to-do-in-hendersonville-nc/",
-    "https://www.yelp.com/biz/elijah-mountain-gem-mine-hendersonville"
+    "https://visithendersonvillenc.org/listing/elijah-mountain-gem-mine/"
    ],
    "unsure": [
-    "Closing time: its own site and Tripadvisor say 5 pm, Yelp and Apple Maps say 6 pm. The site was followed. Phone (828) 692-6560.",
-    "Its site is undated, so the bucket prices may have moved. Older guides quote lower ones.",
-    "Older articles mention a brewery outpost on the grounds. Its site and the brewery's site no longer do, so it was left out.",
+    "Closing time: its own site and its Google listing say 5 pm. The first draft had seen 6 pm on Yelp and Apple Maps, and neither could be opened for this check. Phone (828) 692-6560.",
+    "Its site is undated, so the bucket prices may have moved. Older guides quote lower ones. Phone (828) 692-6560.",
+    "The county tourism office still lists a taproom and a food truck on the grounds. The mine's own site mentions neither, so they were left out. Ask on the same call.",
     "No source describes the parking lot itself. Its address, side of the road and exit come from its own directions.",
-    "ZIP code: its site says 28739, Google says 28791."
+    "ZIP code: its site says 28739, Google says 28791.",
+    "Its website has no secure version, so phones may show a warning before they open it."
    ]
   },
   {
@@ -422,8 +440,8 @@
    "area": "East of Hendersonville",
    "hook": "600 feet of snow, and a cable that drags you back up in your tube.",
    "story": [
-    "Ask the staff at the top to spin you. Then you go, backward and sideways, down more than 600 feet of slope with an 80-foot drop, up to 4 tubes abreast. And no climbing back up: the staff hook your tube to a cable, you keep your seat, and it tugs you to the top. One mother who reviewed it for Kidding Around Greenville lost count at around 10 runs with her kids, ages 8 and 11.",
-    "The hill has been in the same family for generations, and they make their own snow. When winter turns too warm, you slide on a German speed mat instead, and missing snow is no reason for a refund. Read the banner on the home page that morning. Whoever stays off the hill has it good too: a wood stove, rocking chairs on a covered porch above the slope, apple cider donuts, and a playground for anyone under 4."
+    "Tell the crew at the top you want to spin. Then you go, backward and sideways, down more than 600 feet of slope with an 80-foot drop, up to 4 tubes abreast. And no climbing back up: the staff hook your tube to a cable, you keep your seat, and it tugs you to the top. One mother who reviewed it for Kidding Around Greenville lost count at around 10 runs with her kids, ages 8 and 11.",
+    "One family has owned the land under the slope for generations, and they make their own snow. When winter turns too warm, you slide on a German speed mat instead, and missing snow is no reason for a refund. Read the banner on the home page that morning. Got a teenager who rolls his eyes? One reviewer's 14-year-old thought he was too old for tubing, and he left glad he came. Whoever stays off the hill gets a wood stove, a fire pit, rocking chairs above the slope and apple cider donuts."
    ],
    "picks_label": "Do this",
    "picks": [
@@ -437,7 +455,7 @@
     },
     {
      "name": "Bear Scat Track",
-     "why": "Drive a remote control crawler over 13 obstacles, one of them a floating bridge. Rentals start at $5."
+     "why": "Drive a remote control truck over 13 obstacles, one of them a floating bridge. $15 for 30 minutes, 4 rental trucks at a time."
     }
    ],
    "tip": "Groups of 20 pay $35 instead of $40. So 20 tickets cost $700 while 18 cost $720 and 19 cost $760. If you are 18 or 19, call and ask to buy 20 in one purchase.",
@@ -456,11 +474,14 @@
     "hours": "Winter 2026-27: Saturdays 10 am to 8 pm, Sundays 12 to 6 pm, and most days through January 3. Check the home page, because rain closes the hill.",
     "season": "Mid-December to late February. The dry mat also runs on October Saturdays.",
     "limits": "Age 4 and up, under 300 pounds, one person per tube. Ages 4 to 6 need an adult with them. Not while pregnant.",
-    "booking": "Book online. Walk-ups are not guaranteed a spot. Cancel by email 24 hours ahead or you lose the money.",
+    "booking": "Book online, because weekends and Christmas week fill first and walk-ups are not guaranteed a spot. Cancel by email 24 hours ahead or you lose the money.",
     "wear": "Waterproof shoes and gloves, and dry clothes for the drive home.",
     "food": "Hot chocolate, hot dogs and apple cider donuts in the lodge. No alcohol on the property.",
     "dogs": "Leashed dogs may come along, but not onto the hill or into the lodge.",
-    "time_needed": "2 hours on the hill. The drive from Swannanoa is 31 miles, about 1 hour."
+    "time_needed": "2 hours on the hill. Come early for the short safety film and the waivers in the video shed. The drive from Swannanoa is 31 miles, about 1 hour.",
+    "kids": "Under 4 stays off the hill and gets the playground beside it.",
+    "weather": "Rain, ice or heavy snow can close the hill. Then you choose a new date or a refund.",
+    "toilets": "Porta potties, one of them accessible, and a changing room."
    },
    "address": "373 Kerr Road, Hendersonville, NC 28792",
    "phone": "(828) 685-1155",
@@ -471,7 +492,7 @@
    },
    "parking": {
     "name": "Black Bear's own lot, 373 Kerr Road",
-    "text": "Follow the parking signs when you arrive at 373 Kerr Road. The accessible spots are the ones closest to the lodge. Walk to the video shed first, watch the short safety film and sign the waivers there, then pay in the lodge. Weekends and the days between Christmas and New Year fill up first.",
+    "text": "From I-26 take Exit 49A and US 64 East, turn right on Sugarloaf Road and after 4.7 miles left on Ridge Road. Stay on it for nearly 6 miles, through 2 name changes, and turn right on Kerr Road. Follow the parking signs. The accessible spots are the ones closest to the lodge.",
     "address": "373 Kerr Road, Hendersonville, NC 28792",
     "near": "Black Bear Snow Tubing"
    },
@@ -483,6 +504,10 @@
     {
      "text": "Says its speed mat is the only one of its kind in the US, 2026",
      "url": "https://blackbearsnowtubing.com/2026/06/20/group-activities-near-asheville-nc-for-all-ages/"
+    },
+    {
+     "text": "Says it is the closest real snow tubing to Asheville, June 2026",
+     "url": "https://blackbearsnowtubing.com/2026/06/12/best-family-winter-activities-near-asheville-nc/"
     }
    ],
    "open": {
@@ -500,14 +525,18 @@
     "https://blackbearsnowtubing.com/2026/06/20/group-activities-near-asheville-nc-for-all-ages/",
     "https://blackbearsnowtubing.com/2026/06/12/best-family-winter-activities-near-asheville-nc/",
     "https://kiddingaroundgreenville.com/black-bear-snow-tubing-winter",
-    "https://kiddingaroundgreenville.com/black-bear-snow-tubing"
+    "https://kiddingaroundgreenville.com/black-bear-snow-tubing",
+    "https://blackbearsnowtubing.com/bear-scat-track-rc-crawler-course/",
+    "https://www.openstreetmap.org/way/16616122"
    ],
    "unsure": [
     "Whether a party of 18 or 19 may buy 20 tickets to get the group price. Phone (828) 685-1155.",
     "Exact closing day in late February 2027, and hours for January 1 to 3. The booking calendar decides.",
     "A 1-hour ticket for $30 is named on its blog and by Kidding Around Greenville, but its winter page lists only the 2-hour ticket for $40.",
     "The Kidding Around Greenville visits used free media tickets.",
-    "Whether parking is free is not stated anywhere."
+    "Whether parking is free is not stated anywhere.",
+    "Its site gives an address and no directions. The turns in the entry come from OpenStreetMap. Phone (828) 685-1155 if snow or ice is on the road.",
+    "Truck rental: the track's own page says $15 for 30 minutes and $20 an hour, a June 2026 blog post says from $5. The track's page was followed."
    ]
   },
   {
@@ -517,7 +546,7 @@
    "area": "Banner Elk, across from Sugar Mountain",
    "hook": "2 handbrakes, 27 miles an hour, and a 100-year-old bomber pilot who rode it before you.",
    "story": [
-    "Strapped into a sled, you climb the mountain at 45 degrees. At the top the cable lets go, and the only person in charge is you, with a brake for each hand and 3,160 feet of track below, one turn of 540 degrees included. NC Tripping's writers say you will cling to the brakes on ride 1 and forget them by ride 3. Buy the 3-ride ticket. When it rains, the staff snap a shield onto the sled and keep going.",
+    "Strapped into a sled, you climb the mountain at 45 degrees. At the top the cable lets go, and the only person in charge is you, with a brake for each hand and 3,160 feet of track below, one turn of 540 degrees included. NC Tripping's writers say you will lean on the brakes on ride 1 and have your hands in the air by ride 3. Buy the 3-ride ticket. When it rains, the staff snap a shield onto the sled and keep going.",
     "It was the first alpine coaster in North Carolina when Eric Bechard and his family opened it in 2020, and the guest list is hard to beat: a World War II bomber pilot who took his ride at 100, and Dee Snider of Twisted Sister in October 2026. Snow does not close it, and the ski slopes of Sugar Mountain are almost across the road. Expect a wait, and spend it next door over a New Zealand-style meat pie."
    ],
    "picks_label": "Do this",
@@ -564,7 +593,7 @@
    },
    "parking": {
     "name": "The coaster's own lot on NC 184",
-    "text": "The lot is at 3265 Tynecastle Highway, which is NC 184, almost across from Sugar Mountain Resort. Space is limited, and that is the reason for the check-in times. Arrive at yours, not an hour before it. Campers and trailers are not allowed in.",
+    "text": "The lot is at 3265 Tynecastle Highway, which is NC 184, on the right 1.3 miles up from NC 105 and almost across from Sugar Mountain Resort. Space is limited, and that is the reason for the check-in times. Arrive at yours, not an hour before it. Campers and trailers are not allowed in.",
     "address": "3265 Tynecastle Highway, Banner Elk, NC 28604",
     "near": "Wilderness Run Alpine Coaster"
    },
@@ -597,10 +626,9 @@
     "https://rcdb.com/17258.htm"
    ],
    "unsure": [
-    "Sunday closing time: its price page says 6 pm, another table on its site says 7 pm. The earlier one was followed.",
+    "Sunday closing time: its price page says 6 pm, another table on its site says 7 pm. The earlier one was followed. Phone (828) 898-7866.",
     "Track length: its own site says 3,160 feet, RomanticAsheville says 2,390 feet of descent. Its own site was followed.",
-    "The Roller Coaster DataBase still lists it as closed after Hurricane Helene. Its own dated posts from October to December 2026 show it running.",
-    "The ropes course next door was closed for 2026 and is due back in May 2027, so it was left out of the entry.",
+    "The ropes course next door was closed for 2026 and is due back in May 2027, so it was left out of the entry. The pie shop downstairs in that building posts no winter hours on a page that could be opened. Phone (828) 898-7866 before you count on lunch there.",
     "The number of parking spaces is not published."
    ]
   },
@@ -618,7 +646,7 @@
    "picks": [
     {
      "name": "The 2-hour float",
-     "why": "$30 to $32.50 in 2026, with tube, life jacket, shuttle and parking. From age 6 and 35 pounds."
+     "why": "From $30 in 2026, with tube, life jacket, shuttle and parking. Riders start at age 6 and 35 pounds."
     },
     {
      "name": "The cooler carrier",
@@ -641,12 +669,12 @@
     "how": "Put everybody on one reservation. From 20 tickets on, the price drops to $25 each. Count your adults first, because every child floats clipped to a parent or guardian."
    },
    "facts": {
-    "price": "$30 to $32.50 each in 2026, $25 each for 20 or more. Cards only.",
+    "price": "From $30 each in 2026, $25 each for 20 or more. Cards only.",
     "hours": "In 2026: Tuesday to Sunday, first shuttle 10 am, last 2 pm, off the river by 4:30 pm. Check its website for 2027 days.",
     "season": "May 23 to September 7 in 2026. The 2027 dates were not on sale in December.",
     "booking": "Book online or call. Sign the waiver in the confirmation email and come 30 minutes early. The time on your reservation is when the shuttle leaves.",
     "limits": "Age 6 and up, 35 pounds and up, one person per tube. Kids wear life jackets. Anyone under 18 stays clipped to a parent or guardian.",
-    "weather": "Goes out rain or shine.",
+    "weather": "Goes out rain or shine. In thunder the company wants you on the bank, waiting, because it cannot fetch you. A bad forecast is what the trip protection is for.",
     "wear": "Shoes that stay on. No bare feet, and no changing rooms on site.",
     "dogs": "No dogs on the river.",
     "time_needed": "2 hours on the river plus 30 minutes for check-in. The drive from Swannanoa is 18 miles, about 25 minutes."
@@ -660,7 +688,7 @@
    },
    "parking": {
     "name": "Zen Tubing lot, 1648 Brevard Road, Arden",
-    "text": "Free on site, and the float ends where you parked. Hand your car keys to the staff, who keep them until you are back. The gates close at 5 pm. Ignore older pages that point to a launch in the River Arts District, because that one is closed.",
+    "text": "Free on site, and the float ends where you parked. From I-26 take the NC 191 exit and drive 2.9 miles south on Brevard Road. The entrance is on the left. Staff keep your keys until you are back. The gates close at 5 pm. Ignore older pages that name a launch in the River Arts District, now closed.",
     "address": "1648 Brevard Road, Arden, NC 28704",
     "near": "Zen Tubing South Asheville"
    },
@@ -670,8 +698,8 @@
      "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
     },
     {
-     "text": "Calls itself Asheville's top-voted tubing company, on its own site, 2026",
-     "url": "https://zentubing.com/"
+     "text": "Bookings ran ahead of 2025 and prices stayed put, 828newsNOW reported in May 2026",
+     "url": "https://828newsnow.com/news/228822-tubing-season-returns-but-recovery-from-helene-still-shapes-the-flow/"
     }
    ],
    "open": {
@@ -690,13 +718,15 @@
     "https://zentubing.com/water-quality-river-stewardship/",
     "https://zentubing.com/reservations/south-asheville/",
     "https://828newsnow.com/news/228822-zen-tubing-camp/",
-    "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+    "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
+    "https://zentubing.com/weather-policy/",
+    "https://828newsnow.com/news/228822-tubing-season-returns-but-recovery-from-helene-still-shapes-the-flow/"
    ],
    "unsure": [
     "2027 opening day, days of the week and prices. The booking calendar showed no dates for May to July 2027 on December 27, 2026. Phone (855) 936-8823.",
-    "Which days cost $32.50 instead of $30.",
     "Its own pages disagree on the age up to which a life jacket is required, 13 or 14.",
-    "River water after heavy rain: its water quality page says this stretch is not tested every day, and E. coli readings are no reason for a refund."
+    "River water after heavy rain: its water quality page says this stretch is not tested every day, and E. coli readings are no reason for a refund.",
+    "The story of the founders comes from a sponsored 828newsNOW article of March 2025."
    ]
   },
   {
@@ -721,10 +751,10 @@
     },
     {
      "name": "KidZip Train",
-     "why": "Ages 4 to 12 ride into the gorge and then zipline. $120.06 a child, and under 7 an adult comes along."
+     "why": "Ages 4 to 12 ride into the gorge and then zipline. From $120.06 a child, and under 7 an adult comes along."
     }
    ],
-   "tip": "For the Nantahala trip, ask for a car near the front when you book. One travel writer got stuck in the lunch line at the 1-hour stop and barely made it back aboard. Or order boxed lunches with your tickets.",
+   "tip": "For the Nantahala trip, book a seat near the front. One travel writer met the lunch line at the 1-hour stop, ran for the train and barely made it. If you order boxed lunches instead, confirm them at the depot, because the same writers never got theirs.",
    "best_for": [
     "Full day",
     "Kids",
@@ -736,8 +766,8 @@
     "how": "Coach Plus has tables for 4, so 16 people fill 4 tables. Phone to seat the group together. Groups of 20 or more get a discount on most trips."
    },
    "facts": {
-    "price": "Tuckasegee coach on the diesel: $63.13 from age 13, $37.45 for ages 2 to 12, free under 2. Steam costs more.",
-    "hours": "In 2027: noon trains on January 16, 17, 23 and 30, February 6, 12 to 14, 19, 20 and 27, then most days from March 5. Check the online schedule.",
+    "price": "Diesel coach: about $64 from age 13. Ages 2 to 12 pay $37.45 to Dillsboro or $47.52 to the gorge, free under 2. October, steam and better classes cost more.",
+    "hours": "2027, noon: Nantahala trip January 16, 17, 23, 30 and February 6. Tuckasegee trip February 12 to 14, 19, 20, 27, then most days from March 5. Check the online schedule.",
     "booking": "Buy tickets online and choose seats on the chart, or phone. You can cancel for a fee up to 5 days before.",
     "time_needed": "A full day. The drive is about 1 hour 35 minutes each way, and you should be there 60 minutes early.",
     "food": "No coolers or picnic baskets on board. Snacks are for sale, and boxed lunches can be ordered ahead.",
@@ -753,7 +783,7 @@
    },
    "parking": {
     "name": "Railroad parking lot, 45 Mitchell Street",
-    "text": "The railroad's own paid all-day lot is across the street from the depot. From US 74 take Exit 67, turn right on Main Street at the first light, left on Everett Street, then left on Mitchell Street. The lot is on your right. Street parking ends after 2 hours, and your train will be gone longer than that.",
+    "text": "The railroad's own paid all-day lot is across the street from the depot, $6 a car in 2026. From US 74 take Exit 67, turn right on Main Street at the first light, left on Everett Street, then left on Mitchell Street. The lot is on your right. Street parking ends after 2 hours, too short for either train.",
     "address": "45 Mitchell Street, Bryson City, NC 28713",
     "near": "Great Smoky Mountains Railroad Depot",
     "lat": 35.42937,
@@ -766,7 +796,7 @@
      "url": "https://www.visitsmokies.org/voted-best-in-the-smokies-2026/"
     },
     {
-     "text": "9th best scenic train ride in the US, USA TODAY 10BEST readers, 2025",
+     "text": "Runner-up for best scenic train ride, USA TODAY 10BEST readers, 2026",
      "url": "https://10best.usatoday.com/awards/great-smoky-mountains-railroad-bryson-city-north-carolina/"
     }
    ],
@@ -789,12 +819,16 @@
     "https://www.romanticasheville.com/great_smoky_mountain_railroad.htm",
     "https://www.visitsmokies.org/voted-best-in-the-smokies-2026/",
     "https://10best.usatoday.com/awards/great-smoky-mountains-railroad-bryson-city-north-carolina/",
-    "https://www.openstreetmap.org/way/272607902"
+    "https://www.openstreetmap.org/way/272607902",
+    "https://www.explorebrysoncity.com/things-to-do/trains-railroad/",
+    "https://www.openstreetmap.org/way/272604850"
    ],
    "unsure": [
-    "The schedule after March 31, 2027 was not posted yet, and neither were the steam days for 2027.",
+    "The schedule after March 31, 2027 was not posted yet, and neither were the steam days for 2027. Phone (800) 872-4681.",
     "Which days the turntable demonstration happens. Phone (800) 872-4681.",
-    "The price of the all-day lot is not on the railroad's site.",
+    "An adult coach seat on the diesel is $63.13 on the Tuckasegee page and $63.72 on the ticket page.",
+    "The parking price of $6 comes from NC Tripping, updated in August 2026. The railroad's site only says that the lot is paid.",
+    "The railroad prints only the address of the lot, 45 Mitchell Street. The depot's own address comes from Explore Bryson City and OpenStreetMap.",
     "An offer that lets kids ride free in summer still stands on its site with a 2024 date. Ask by phone.",
     "The group line is option 2 on the home page and option 3 in the FAQ.",
     "NC Tripping describes coach class as open seating. The railroad says coach seats are assigned and chosen on a chart when you book. The railroad was followed."
@@ -807,8 +841,8 @@
    "area": "Just south of downtown Asheville",
    "hook": "The right-field fence is so close that the wall had to be 36 feet high.",
    "story": [
-    "Scores get silly here. The right-field pole is only 297 feet from home plate, and one Sunday afternoon in 2026 the Tourists trailed 12 to 3 in the seventh inning and still won 16 to 14, on a home run in the tenth. The scoreboard reads Visitors and Tourists, and your group is both. On 11 Fridays in 2027 there are fireworks after the last out. Last season hot dogs cost $1 on Fridays, kids ran the bases after Sunday games, and one evening the team played as the Snot Otters.",
-    "Ty Cobb's Tigers opened this ballpark in 1924. Babe Ruth found it a \"damned delightful place\", Cal Ripken Jr. was a batboy on this field, and Bull Durham filmed its last scene here. Goats used to keep the steep hills around it trimmed. During the $38.5 million rebuild, finished for Opening Day 2026, workers counted 13 black bears on the site. If a game is sold out, climb the hill along the first-base side. Memorial Stadium up there looks down into the park, and that view needs no ticket."
+    "Scores get silly here. The right-field pole is only 297 feet from home plate, and on August 16, 2026 the Tourists trailed 12 to 3 in the seventh inning and still won 16 to 14, on a home run in the tenth. The scoreboard reads Visitors and Tourists, and your group is both. On 11 Fridays in 2027 there are fireworks after the last out. Last season hot dogs cost $1 on Fridays, kids ran the bases after Sunday games, and one evening the team played as the Snot Otters.",
+    "Ty Cobb's Tigers opened this ballpark in 1924. Babe Ruth found it a \"damned delightful place\", Cal Ripken Jr. was a batboy, and in Bull Durham, partly filmed here, Crash Davis joins the Tourists and breaks the home run record. Goats used to trim the steep hills around it. During the $38.5 million rebuild, finished for Opening Day 2026, workers counted 13 black bears on the site. If a game is sold out, climb the hill along the first-base side. Memorial Stadium up there looks down into the park, and that view needs no ticket."
    ],
    "picks_label": "Do this",
    "picks": [
@@ -818,7 +852,7 @@
     },
     {
      "name": "Sunday at 1:05 pm",
-     "why": "The early game for small children. In 2026 they got to run the bases once the players were done."
+     "why": "The early game for small children, who ran the bases afterward in 2026. April 14 and 28 start even earlier, at 11:05 am."
     },
     {
      "name": "Deep-Fried Moon Pie",
@@ -837,8 +871,8 @@
     "how": "Ask for one block in the Reserves. 20 group tickets at $11.50 cost less than 18 adult seats, and the announcer reads your group's name out loud during the game."
    },
    "facts": {
-    "price": "2026 prices: Reserves $13 for adults and $11 for kids, Premium Box $17 and $15. Ages 5 and under free on a lap.",
-    "hours": "66 home games from April 2 to August 29, 2027. Tuesday to Friday 6:35 pm, Saturday 6:05 pm, Sunday 1:05 pm. Check the schedule, because half the weeks they are away.",
+    "price": "2026 prices: Reserves $13 for adults and $11 for kids, Premium Box $17 and $15. Ages 5 and under free on a lap. 16 or more get the Dugout Suite for $38 each.",
+    "hours": "66 home games, April 2 to August 29, 2027. Tuesday to Friday 6:35 pm, Saturday 6:05 pm, Sunday 1:05 pm. 4 games in April start earlier. Half the weeks they travel.",
     "booking": "Phone or website. Gates open 60 minutes before the first pitch.",
     "limits": "No backpacks, and no bags bigger than 8.5 by 11 inches. Diaper bags are fine.",
     "food": "No outside food or drinks. Stands sell cheesesteaks, taco bowls, chicken tenders, corn dogs and vegan dogs.",
@@ -892,7 +926,9 @@
     "https://www.exploreasheville.com/article/top-2026-family-friendly-summer-activities-asheville",
     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Amphibians/Hellbender",
     "https://www.wncchs.org/contact",
-    "https://www.openstreetmap.org/way/1258399745"
+    "https://www.openstreetmap.org/way/1258399745",
+    "https://en.wikipedia.org/wiki/Bull_Durham",
+    "https://en.wikipedia.org/wiki/HomeTrust_Park"
    ],
    "unsure": [
     "The 2027 promotions calendar was still marked as coming soon. $1 hot dog Fridays and Sunday base running are from the 2026 calendar. The Firework Fridays are printed on the 2027 schedule.",
@@ -923,7 +959,7 @@
     },
     {
      "name": "Covered boat tour",
-     "why": "$24 for adults, $10 for children, 1 hour, every 90 minutes from 11 am. It takes 6 passengers to go, and you have them."
+     "why": "1 hour, from Washburn Marina up the road at 2930 Memorial Highway. $24, children $10. With 10 or more, ask for the $20 rate."
     }
    ],
    "tip": "Do 2 things at the house: fill in the Aqua Park waiver online, with every child's date of birth, and pack a card, because the beach takes no cash. Coolers may come along. Glass and alcohol may not.",
@@ -941,11 +977,11 @@
     "price": "2026: adults $12, seniors $9, ages 4 to 12 $8, under 4 free with an adult. No refunds for bad weather.",
     "hours": "10 am to 6 pm in season. In 2026 every day from May 23 into August, then weekends through Labor Day. Check its website for 2027 dates.",
     "kids": "Ages 16 and under need an adult along.",
-    "limits": "Life jackets stay on for the whole obstacle course. Not while pregnant.",
+    "limits": "Life jackets stay on for the whole obstacle course. Not while pregnant. No oversized floats or snorkels at the beach.",
     "food": "Bring a cooler and use the picnic tables. No grills. A food truck has parked there on weekends, 11 am to 5 pm.",
     "season": "Late May to Labor Day. Until March 31, 2027 the lake is drawn down for sewer repairs and dredging.",
     "dogs": "No pets on the beach.",
-    "time_needed": "A full day with the drive, about 45 miles and 1 hour 15 minutes each way."
+    "time_needed": "A full day with the drive, about 50 miles and 1 hour 25 minutes each way by US 64."
    },
    "address": "2724 Memorial Highway, Lake Lure, NC 28746",
    "phone": "(828) 625-1373",
@@ -953,7 +989,7 @@
    "book": null,
    "parking": {
     "name": "Lake Lure Beach lot, 2724 Memorial Highway",
-    "text": "70 marked spaces at the beach, across the road from the 1927 Lake Lure Inn. Take I-26 East to Exit 49A in Hendersonville, then US 64 East through Bat Cave. Do not cut through Gerton on US 74A, which is being rebuilt with lane closures and some full closures.",
+    "text": "70 marked spaces at the beach, across the road from the 1927 Lake Lure Inn. Leave I-26 East at Exit 49A in Hendersonville and follow US 64 East through Bat Cave. Do not follow your phone over US 74A through Gerton or NC 9 from Black Mountain. Storm repairs there bring lane closures, night closures and local traffic only.",
     "address": "2724 Memorial Highway, Lake Lure, NC 28746",
     "near": "Lake Lure Beach and Water Park"
    },
@@ -986,14 +1022,17 @@
     "https://www.wunc.org/2026-07-31/more-than-99-of-roads-damaged-by-helene-have-reopened-ncdot-says",
     "https://www.publicinput.com/US74AGerton",
     "https://www.nctripping.com/best-of-north-carolina-2025-winners/",
-    "https://www.chimneyrockpark.com/plan-your-visit/"
+    "https://www.chimneyrockpark.com/plan-your-visit/",
+    "https://www.ncdot.gov/news/press-releases/Pages/2026/2026-03-24-us-64-opens-to-bat-cave.aspx",
+    "https://www.carolinajournal.com/18-months-after-helene-crucial-access-road-to-bat-cave-reopens/",
+    "https://828newsnow.com/news/228822-ncdot-bat-cave-roadwork-to-stretch-into-2026-27/"
    ],
    "unsure": [
     "The 2027 opening day and prices were not posted in December 2026. Phone (828) 625-1373.",
     "The day in August when daily opening ends: the town's June 2026 page says August 11 and calls it a Sunday, which it was not.",
+    "The town's price line for ages 4 to 12 adds a height of 45 inches without saying what it is for. Phone (828) 625-1373.",
     "Whether the 70 spaces at the beach cost anything. No page mentions a fee.",
-    "NC 9 from Black Mountain to Bat Cave would be the short way from Swannanoa. Whether it is open to visitors could not be confirmed, so the entry sends people by US 64, the way the state transportation secretary recommended in July 2026.",
-    "Whether boat tours leave from the beach or from Washburn Marina, 0.3 miles away, in 2027."
+    "NC 9 from Black Mountain to Bat Cave would be the short way from Swannanoa. In March 2026 part of it was limited to local traffic, with repairs planned to go on, and no newer word was found. The entry sends people by US 64, the way the state transportation secretary recommended in July 2026. Dial 511 for the roads."
    ]
   }
  ],
@@ -1007,7 +1046,7 @@
   {
    "name": "LaZoom's Lil Boogers Kids Comedy Tour",
    "area": "Downtown Asheville",
-   "why": "60 minutes of goofy comedy on a purple bus, made for ages 5 to 12, from $29. On the calendar all through 2027.",
+   "why": "60 minutes of comedy on a purple bus, Candy Pirate included, made for ages 5 to 12. $32.86 with fees. Runs in winter too.",
    "url": "https://www.lazoomtours.com/lil-boogers"
   },
   {
@@ -1032,7 +1071,7 @@
   },
   {
    "q": "Which family attractions near Asheville give group discounts?",
-   "a": "The Adventure Center of Asheville starts at 10 people. The Wilderness Run Alpine Coaster takes $3 off each ticket from 15. From 20 people, Black Bear Snow Tubing takes off $5, Zen Tubing drops to $25, Asheville Tourists seats drop to $11.50, and the Great Smoky Mountains Railroad discounts most trips. One person usually has to pay for everybody."
+   "a": "The Adventure Center of Asheville starts at 10 people. The Wilderness Run Alpine Coaster takes $3 off each ticket from 15. From 20 people, Black Bear Snow Tubing takes off $5, Zen Tubing drops to $25, Lake Lure Beach takes off $1, Asheville Tourists seats drop to $11.50, and the Great Smoky Mountains Railroad discounts most trips. One person usually has to pay for everybody."
   }
  ]
 }

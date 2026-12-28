@@ -1,30 +1,314 @@
 {
-  "title": "Local Guides to Swannanoa, Black Mountain and Asheville, NC | Swannanoa Sanctuary at Hope Views",
-  "h1": "Local guides: Swannanoa, Black Mountain and Asheville",
-  "description": "Guides to restaurants, hikes, things to do, and breweries and bars near Swannanoa, NC, between Asheville and Black Mountain. Each place was checked against its own website, with drive times from the house.",
-  "teaser": "Four lists of places near the house, each place checked against its own website: where to eat, where to walk, what to do and where to drink. Drive times are from the house.",
+  "_about": "The 13 Top 10 lists: the words on each cover, the photos, and what every list page shares. Read by tools/guide_pages.py. The lists themselves are in the files named by slug (hikes: one file per level).",
+  "title": "Top 10 Lists for Asheville, Swannanoa and Black Mountain, NC | Swannanoa Sanctuary at Hope Views",
+  "h1": "Top 10 lists",
+  "where": "for Asheville, Swannanoa and Black Mountain",
+  "description": "Thirteen Top 10 lists for a stay near Asheville, NC: restaurants, breakfast, hikes in three levels, breweries, family fun, rainy days and more, with maps, parking and booking for every place.",
+  "photo": "parkway-sunset",
   "intro": [
-    "These guides cover the area around Swannanoa Sanctuary at Hope Views, a vacation rental house in Swannanoa, North Carolina, between Asheville and Black Mountain.",
-    "Each guide lists places in order of distance from the house and says what each place states about reservations, large groups, dogs and children, where it states anything."
+    "Where should 19 people eat tonight? Which hike ends at a waterfall? What do you do when it pours? Pick a list. Every place gets a full write-up: why it is worth the drive, what to order or see, where to park, how to book, and whether the whole house can come."
   ],
-  "order": [
-    "restaurants",
-    "hikes",
-    "things-to-do",
-    "breweries"
+  "teaser": "Where to eat, hike, drink and play, picked for excitement and not for being close. Every place gets a full write-up with a map to the parking.",
+  "how": [
+    "We compared more than 200 places: awards, food critics, local news, AllTrails ratings and what each place says about itself. The 10 most exciting made each list, near or far. Nobody paid to be here.",
+    "We checked every place in December 2026. Hours, menus and roads change, so call before you load the cars."
   ],
+  "how_hikes": [
+    "The numbers come from AllTrails: difficulty, length, climb, rating and reviews. The parking comes from the parks and the Forest Service, and each lot is on the map.",
+    "Trails and roads close for storms and winter. Open the AllTrails page on the morning you go and read the newest reviews."
+  ],
+  "drive_note": "Drive times start at the house, without traffic, rounded to 5 minutes.",
   "house_extra_minutes": 5,
-  "drive_note": "Drive times are estimates from the house by car without traffic, rounded to five minutes.",
-  "also_note": "The places in this section were checked more briefly than the numbered list above. Follow the link to each one for current details.",
-  "method": [
-    "Every place on these lists was checked against its own website and, where that was not enough, against other public sources such as official park pages and local news, on the date shown on each guide. A place is listed only if a source showed it open to the public at that time.",
-    "The lists are in order of distance and are not rankings. No place paid or asked to be listed. Hours, menus and rules change, so confirm with the place before you go."
-  ],
   "checked": {
-    "date": "2026-12-13",
-    "time": "2026-12-13T02:53:00+00:00",
-    "shown": "December 13, 2026"
+    "date": "2026-12-27",
+    "time": "2026-12-27T23:50:00+00:00",
+    "shown": "December 27, 2026"
   },
+  "house": {
+    "photo": "exterior-twilight-1",
+    "title": "Come back to this",
+    "text": "A movie theater, an arcade, a cedar sauna, a hot tub and 2 full kitchens, for up to 19 guests.",
+    "alt": "The back of the house lit up at night under a starry sky, with both decks glowing."
+  },
+  "no_map": {
+    "girls-weekend/asheville-wine-tours": "The van picks you up",
+    "guys-weekend/damn-good-beer-bus": "The bus picks you up",
+    "guys-weekend/southern-appalachian-anglers": "Your guide picks the river"
+  },
+  "parkway": [
+    "hikes-easy/craggy-pinnacle",
+    "hikes-easy/graveyard-fields",
+    "hikes-easy/mount-mitchell-balsam-trail",
+    "hikes-easy/linville-falls",
+    "hikes-medium/black-balsam-tennent",
+    "hikes-medium/crabtree-falls",
+    "hikes-hard/mount-craig-big-tom",
+    "hikes-hard/lane-pinnacle"
+  ],
+  "short_names": {
+    "Cúrate Bar de Tapas": "Cúrate",
+    "The Dining Room at The Inn on Biltmore Estate": "The Dining Room at The Inn",
+    "Balsam Nature Trail to the Mount Mitchell Summit": "Mount Mitchell Summit",
+    "Bridal Veil Falls via High Falls": "Bridal Veil Falls",
+    "Black Balsam Knob and Tennent Mountain": "Black Balsam and Tennent",
+    "Grassy Ridge Bald from Carvers Gap": "Grassy Ridge Bald",
+    "Rainbow Falls and Turtleback Falls": "Rainbow and Turtleback Falls",
+    "Cold Mountain via the Art Loeb Trail": "Cold Mountain",
+    "Lane Pinnacle on the Mountains-to-Sea Trail": "Lane Pinnacle",
+    "Black Mountain College Museum + Arts Center": "Black Mountain College Museum",
+    "The Adventure Center of Asheville": "Adventure Center of Asheville",
+    "Sliding Rock Recreation Area": "Sliding Rock",
+    "Asheville Tourists at HomeTrust Park": "Asheville Tourists baseball",
+    "Lake Lure Beach and Water Park": "Lake Lure Beach",
+    "Sierra Nevada Brewing Co., Mills River": "Sierra Nevada",
+    "Burial Beer Co., Forestry Camp": "Burial Forestry Camp",
+    "Highland Brewing Company and Oscar's Pizza": "Highland Brewing",
+    "Pisgah Brewing Company": "Pisgah Brewing",
+    "Riverside Rhapsody Beer Company and Iron & Oak Brisket Co.": "Riverside Rhapsody",
+    "French Broad Chocolate Factory Tour": "French Broad Chocolate Factory",
+    "Titanic: The Human Story at Biltmore": "Titanic at Biltmore",
+    "Breakout Games Asheville": "Breakout Games",
+    "Cultivate Climbing, Foundy Street": "Cultivate Climbing",
+    "Asheville Pizza & Brewing Co.": "Asheville Pizza & Brewing",
+    "Battery Park Book Exchange & Champagne Bar": "Battery Park Book Exchange",
+    "Fleetwood's and the Haywood Road Vintage Crawl": "Haywood Road Vintage Crawl",
+    "Malaprop's Bookstore/Cafe": "Malaprop's Bookstore",
+    "Antidote at Chemist Spirits": "Antidote",
+    "Biltmore House and Titanic: The Human Story": "Biltmore House",
+    "Blue Ridge Parkway to Craggy Gardens": "Blue Ridge Parkway",
+    "Chimney Rock at Chimney Rock State Park": "Chimney Rock",
+    "Mile High Swinging Bridge, Grandfather Mountain": "Mile High Swinging Bridge",
+    "Asheville Drum Circle, Pritchard Park": "Asheville Drum Circle",
+    "DuPont State Recreational Forest": "DuPont Forest waterfalls",
+    "Mount Mitchell State Park": "Mount Mitchell",
+    "Goat Yoga with Asheville Wellness Tours": "Goat Yoga",
+    "Blue Ghost Firefly Night Tour": "Blue Ghost Firefly Tour",
+    "Whitewater rafting with French Broad Adventures": "Whitewater rafting",
+    "BMW Performance Driving School, South Carolina": "BMW Driving School",
+    "Canyoneering with French Broad Adventures": "Canyoneering",
+    "The Sassy Rose Tea Parlor": "Sassy Rose Tea Parlor",
+    "Vinnie's Neighborhood Italian": "Vinnie's"
+  },
+  "lists": [
+    {
+      "slug": "casual-family-dining",
+      "name": "Casual and family dining",
+      "where": "near Asheville and Black Mountain",
+      "title": "Top 10 Casual and Family Restaurants near Asheville, NC",
+      "description": "Ten casual restaurants around Asheville, Swannanoa and Black Mountain, each one reviewed: what to order, what it costs, where to park and which ones can seat a big group.",
+      "icon": "hamburger",
+      "photo": "soda-fountain",
+      "house": {
+        "photo": "downstairs-kitchen-1",
+        "title": "Nobody wants to drive again?",
+        "text": "The house has 2 full kitchens. This one is on the lower level, a few steps from the pool table.",
+        "alt": "The lower-level kitchen with navy cabinets, stainless steel appliances and red stools at the counter."
+      }
+    },
+    {
+      "slug": "fine-dining",
+      "name": "Fine dining",
+      "where": "near Asheville and Black Mountain",
+      "title": "Top 10 Fine Dining Restaurants in Asheville, NC",
+      "description": "Ten dinners worth dressing up for around Asheville, from Spanish tapas to a steakhouse in a basement: what to order, how to reserve, where to park and how to bring a big group.",
+      "icon": "wine",
+      "photo": "banquet-hall",
+      "house": {
+        "photo": "main-level-dining-room-4",
+        "title": "Dress up at home for one night",
+        "text": "The dining room seats 10 beside a hand-painted wall of evergreens.",
+        "alt": "The dining table set for a meal in front of a hand-painted mural of evergreen trees above navy paneling."
+      }
+    },
+    {
+      "slug": "coffee-breakfast",
+      "name": "Coffee and breakfast spots",
+      "where": "near Asheville and Black Mountain",
+      "title": "Top 10 Coffee and Breakfast Spots near Asheville, NC",
+      "description": "Ten places for coffee, biscuits, doughnuts and brunch around Asheville, Swannanoa and Black Mountain: what to order, when the line is short and where to park.",
+      "icon": "coffee",
+      "photo": "rocking-chairs",
+      "house": {
+        "photo": "main-level-kitchen-closeups-19",
+        "title": "The first cup is already here",
+        "text": "The house has its own coffee bar, for the ones who are up before the bakeries.",
+        "alt": "The coffee bar: coffee makers, jars of coffee beans, syrup bottles and shelves of white mugs."
+      }
+    },
+    {
+      "slug": "hikes",
+      "name": "Hikes",
+      "where": "near Asheville, in 3 levels",
+      "title": "Best Hikes near Asheville, NC: Top 10 Easy, Medium and Hard",
+      "description": "Thirty hikes near Asheville in three levels, with AllTrails ratings, a map of each trail, the exact parking lot, what you see on the way and a tip for each one.",
+      "intro": [
+        "Pick how hard, then pick a hike. Every one has a trail map, the climb drawn out, the exact parking lot, what you see on the way and a tip. The ratings and numbers come from AllTrails."
+      ],
+      "icon": "mountains",
+      "photo": "looking-glass-rock",
+      "house": {
+        "photo": "downstairs-sauna-1",
+        "title": "For the legs, afterward",
+        "text": "A cedar sauna is waiting on the lower level, and an 8-person hot tub on the covered deck.",
+        "alt": "The cedar sauna behind a glass door, lit from inside, with two curved mirrors on the wall beside it."
+      },
+      "levels": [
+        {
+          "id": "easy",
+          "file": "hikes-easy",
+          "label": "Easy",
+          "name": "Easy hikes"
+        },
+        {
+          "id": "medium",
+          "file": "hikes-medium",
+          "label": "Medium",
+          "name": "Medium hikes"
+        },
+        {
+          "id": "hard",
+          "file": "hikes-hard",
+          "label": "Hard",
+          "name": "Hard hikes"
+        }
+      ]
+    },
+    {
+      "slug": "arts-culture",
+      "name": "Arts and culture",
+      "where": "in and around Asheville",
+      "title": "Top 10 Arts and Culture Spots in Asheville, NC",
+      "description": "Ten places for art, music and mountain craft around Asheville: blow your own glass, play a Moog, hear a jam session. What to do, how to book and where to park.",
+      "icon": "palette",
+      "photo": "basilica",
+      "house": {
+        "photo": "downstairs-mural",
+        "title": "The house has its own art",
+        "text": "A hand-painted wall spells Swannanoa, with black bears hiding inside the letters.",
+        "alt": "A hallway with a large hand-painted mural that spells Swannanoa in blues and greens, with mountains, trees and black bears inside the letters."
+      }
+    },
+    {
+      "slug": "family-fun",
+      "name": "Family fun",
+      "where": "around Asheville",
+      "title": "Top 10 Family Fun near Asheville, NC",
+      "description": "Ten days out for kids, teens and grandparents around Asheville: a natural water slide, treetop trails, a mountain coaster, red pandas and more, with prices, ages and parking.",
+      "icon": "smiley",
+      "photo": "summit-viewers",
+      "house": {
+        "photo": "upstairs-bedroom-game-room-2",
+        "title": "They still have energy?",
+        "text": "Send them upstairs to the arcade room.",
+        "alt": "The arcade room in blue neon light, with arcade cabinets, yellow stools and a ball-roll game."
+      }
+    },
+    {
+      "slug": "breweries-wineries",
+      "name": "Breweries and wineries",
+      "where": "near Asheville and Black Mountain",
+      "title": "Top 10 Breweries and Wineries near Asheville, NC",
+      "description": "Ten breweries and vineyards around Asheville worth the drive: what to drink, what to eat, room for big groups, and how to get everyone there with a hired driver.",
+      "icon": "beer-stein",
+      "photo": "downtown",
+      "house": {
+        "photo": "downstairs-game-room-6",
+        "title": "Last stop",
+        "text": "Red stools at the bar, green chairs, and a wall painted with records. This one is all yours.",
+        "alt": "The lower-level game room with game tables, green chairs, red stools and a wall mural of records and musical notes."
+      }
+    },
+    {
+      "slug": "rainy-day",
+      "name": "Rainy day activities",
+      "where": "in and around Asheville",
+      "title": "Top 10 Rainy Day Activities in Asheville, NC",
+      "description": "Ten good things to do when it rains in Asheville: pinball, escape rooms, a cave, a chocolate factory and a cooking class for the whole group. Prices, booking and parking.",
+      "icon": "umbrella",
+      "photo": "winter-garden",
+      "house": {
+        "photo": "main-level-movie-theater-1",
+        "title": "Or let it rain",
+        "text": "The house has a movie theater with tiered red recliners and a popcorn machine.",
+        "alt": "The movie theater: tiered rows of red reclining seats facing the screen, lit movie posters on dark walls, a shuffleboard table on one side and an air hockey table on the other."
+      }
+    },
+    {
+      "slug": "shopping",
+      "name": "Shopping",
+      "where": "near Asheville and Black Mountain",
+      "title": "Top 10 Places to Shop in Asheville and Black Mountain, NC",
+      "description": "Ten places to shop around Asheville and Black Mountain: antiques in a tobacco warehouse, a 1929 arcade, Asheville-made stoneware and used books with champagne.",
+      "icon": "shopping-bag-open",
+      "photo": "grove-arcade",
+      "house": {
+        "photo": "main-level-living-area-1",
+        "title": "Unpack the bags by the fire",
+        "text": "The great room has a stone fireplace and a wall of windows.",
+        "alt": "The great room with a stone fireplace, built-in shelves, a round iron chandelier and a navy vaulted ceiling."
+      }
+    },
+    {
+      "slug": "happy-hours",
+      "name": "Happy hours",
+      "where": "in and around Asheville",
+      "title": "Top 10 Happy Hours in Asheville, NC",
+      "description": "Ten bars and rooftops around Asheville for the hours before dinner: which food deals run when, what to drink, the best seats and where to park.",
+      "icon": "martini",
+      "photo": "neon-sign",
+      "house": {
+        "photo": "exterior-twilight-5",
+        "title": "Then the hours after",
+        "text": "String lights on the deck, and an 8-person hot tub under it.",
+        "alt": "The back of the house at dusk: three levels with red and gray siding, white railings on two decks and every window lit, set among trees."
+      }
+    },
+    {
+      "slug": "must-do",
+      "name": "Must do activities",
+      "where": "around Asheville",
+      "title": "Top 10 Must Do Things in Asheville, NC",
+      "description": "The ten things to do around Asheville if you only come once: Biltmore, the Blue Ridge Parkway, the highest peak in the East, waterfalls and a bus full of comedians.",
+      "icon": "star",
+      "photo": "biltmore",
+      "house": {
+        "photo": "exterior-twilight-1",
+        "title": "And one night to do nothing",
+        "text": "Every window lit, both decks glowing, and nowhere to be.",
+        "alt": "The back of the house lit up at night under a starry sky, with both decks glowing."
+      }
+    },
+    {
+      "slug": "girls-weekend",
+      "name": "Girls weekend",
+      "where": "in and around Asheville",
+      "title": "Girls Weekend in Asheville, NC: Top 10 Things to Do",
+      "description": "Ten ideas for a girls weekend in Asheville: rooftop cocktails, hot tubs on a mountainside, afternoon tea, a drag brunch and goats. Prices, group size and how to book.",
+      "icon": "sparkle",
+      "photo": "loggia",
+      "house": {
+        "photo": "downstairs-sauna-2",
+        "title": "Your own spa night",
+        "text": "A cedar sauna, an 8-person hot tub, and nobody else on the booking sheet.",
+        "alt": "Inside the cedar sauna: wood benches along two walls, a wooden bucket and ladle, and the heater behind a wooden guard."
+      }
+    },
+    {
+      "slug": "guys-weekend",
+      "name": "Guys weekend",
+      "where": "around Asheville",
+      "title": "Guys Weekend in Asheville, NC: Top 10 Things to Do",
+      "description": "Ten ideas for a guys weekend near Asheville: whitewater, off-road tours, a race track, fly fishing, a zipline and a barbecue crawl. Prices, group size and how to book.",
+      "icon": "flag-checkered",
+      "photo": "linn-cove-viaduct",
+      "house": {
+        "photo": "downstairs-game-room-13",
+        "title": "Rack them up",
+        "text": "Pool, foosball, shuffleboard and air hockey are all inside the house.",
+        "alt": "The pool table with the balls racked on red felt, with the lounge and the lower-level kitchen behind."
+      }
+    }
+  ],
   "status": {
     "title": "Roads and the area after Hurricane Helene",
     "as_of": {

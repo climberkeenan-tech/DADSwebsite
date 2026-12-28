@@ -709,4 +709,28 @@
     on(window, 'resize', check);
     on(window, 'load', check);
   })();
+
+  /* ------------------------------------------------------------------
+     8. The row of Top 10 lists: arrow buttons for a mouse. The row also scrolls by finger, trackpad and arrow keys
+     ------------------------------------------------------------------ */
+  (function rail() {
+    var row = doc.querySelector('[data-rail-row]');
+    var arrows = doc.querySelector('.tt-arrows');
+    if (!row || !arrows) return;
+    var buttons = [].slice.call(arrows.querySelectorAll('[data-rail]'));
+    function ends() {
+      var last = row.scrollWidth - row.clientWidth - 8;
+      buttons.forEach(function (b) { b.disabled = b.getAttribute('data-rail') < 0 ? row.scrollLeft < 8 : row.scrollLeft > last; });
+    }
+    buttons.forEach(function (b) {
+      on(b, 'click', function () {
+        var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        row.scrollBy({ left: b.getAttribute('data-rail') * row.clientWidth * .75, behavior: still ? 'auto' : 'smooth' });
+      });
+    });
+    on(row, 'scroll', ends, { passive: true });
+    on(window, 'resize', ends);
+    arrows.hidden = false;
+    ends();
+  })();
 })();

@@ -1,0 +1,357 @@
+{
+ "_about": "Written by tools/guides/photos.py. Every photo is free to use and is credited on the page that shows it.",
+ "photos": {
+  "soda-fountain": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1067,
+   "color": "#735c4e",
+   "focus": "60% 50%",
+   "alt": "An old-fashioned soda fountain with red bar stools, a long metal counter and chalkboard menus on the wall.",
+   "caption": "The soda fountain at Woolworth Walk, downtown Asheville",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2017880639/"
+  },
+  "banquet-hall": {
+   "sizes": [
+    800,
+    1484
+   ],
+   "w": 1484,
+   "h": 1650,
+   "color": "#594c49",
+   "focus": "50% 45%",
+   "alt": "A long banquet table with red chairs under a wide ring chandelier, with an organ loft and tapestries behind it.",
+   "caption": "The Banquet Hall at Biltmore House",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2011634938/"
+  },
+  "rocking-chairs": {
+   "sizes": [
+    800,
+    1448
+   ],
+   "w": 1448,
+   "h": 2078,
+   "color": "#999089",
+   "focus": "70% 62%",
+   "alt": "A row of red rocking chairs on a white porch with a ceiling fan.",
+   "caption": "The porch of the Red Rocker Inn, Black Mountain",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2017880274/"
+  },
+  "looking-glass-rock": {
+   "sizes": [
+    800,
+    1600,
+    2400
+   ],
+   "w": 2400,
+   "h": 1600,
+   "color": "#3c404d",
+   "focus": "50% 40%",
+   "alt": "Looking Glass Rock, a broad dome of bare granite, rising above ridges covered in orange and red fall trees.",
+   "caption": "Looking Glass Rock, seen from the Blue Ridge Parkway",
+   "credit": "A. Armstrong, National Park Service",
+   "url": "https://npgallery.nps.gov/AssetDetail/d917609a-0f2f-40d7-a3e0-fe981c373404"
+  },
+  "basilica": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1920,
+   "color": "#797c92",
+   "focus": "50% 30%",
+   "alt": "A red brick church with two domed towers against a blue sky.",
+   "caption": "The Basilica of Saint Lawrence, downtown Asheville",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2017880313/"
+  },
+  "summit-viewers": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1067,
+   "color": "#6e767c",
+   "focus": "55% 40%",
+   "alt": "Two coin viewers standing on bare summit rock between spruce trees, with blue ridges in the distance.",
+   "caption": "On top of Grandfather Mountain",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2017880309/"
+  },
+  "downtown": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1067,
+   "color": "#5e636d",
+   "focus": "60% 45%",
+   "alt": "The county courthouse and the domed City Hall of Asheville above the trees, with a crowd at an outdoor stage in the park.",
+   "caption": "Pack Square Park, downtown Asheville",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2017880640/"
+  },
+  "winter-garden": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1854,
+   "color": "#5a5141",
+   "focus": "50% 45%",
+   "alt": "An indoor garden under a glass ceiling with palms, wicker chairs, lanterns and a fountain with a statue.",
+   "caption": "The Winter Garden at Biltmore House",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2011631232/"
+  },
+  "grove-arcade": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1209,
+   "color": "#686562",
+   "focus": "50% 45%",
+   "alt": "A long shopping arcade under a glass roof, with sun stripes on the floor, hanging plants and shop fronts on both sides.",
+   "caption": "Inside the Grove Arcade, downtown Asheville",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2017880324/"
+  },
+  "neon-sign": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1210,
+   "color": "#142245",
+   "focus": "55% 40%",
+   "alt": "A tall neon sign of a mountaineer in a green hat glowing against a dark blue evening sky.",
+   "caption": "The Mountaineer Inn sign on Tunnel Road, Asheville",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2017880347/"
+  },
+  "biltmore": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1053,
+   "color": "#757978",
+   "focus": "50% 45%",
+   "alt": "Biltmore House, a huge French-style mansion with steep roofs and towers, across a wide green lawn at dusk.",
+   "caption": "Biltmore House",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2011633308/"
+  },
+  "loggia": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1245,
+   "color": "#898d74",
+   "focus": "55% 50%",
+   "alt": "A long stone terrace with arches, columns, potted plants and white wicker chairs, open to the mountains on one side.",
+   "caption": "A terrace at Biltmore House",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2011633366/"
+  },
+  "linn-cove-viaduct": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1120,
+   "color": "#848fa0",
+   "focus": "75% 60%",
+   "alt": "A road on tall pillars curving around a mountainside covered in fall color, with long blue ridges behind.",
+   "caption": "The Linn Cove Viaduct on the Blue Ridge Parkway",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2017883509/"
+  },
+  "parkway-sunset": {
+   "sizes": [
+    800,
+    1600,
+    2400
+   ],
+   "w": 2400,
+   "h": 1602,
+   "color": "#544e5e",
+   "focus": "50% 70%",
+   "alt": "Sunset over row after row of blue mountain ridges, with dark clouds lit orange at the edges.",
+   "caption": "Sunset from the Cowee Mountain Overlook, Blue Ridge Parkway",
+   "credit": "A. Armstrong, National Park Service",
+   "url": "https://npgallery.nps.gov/AssetDetail/fc79f696-f4f5-41f1-aef8-279b38a19672"
+  },
+  "craggy-pinnacle": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1067,
+   "color": "#909ea7",
+   "focus": "50% 60%",
+   "alt": "Eight people at a stone wall on the summit, looking over brown fall ridges to a far blue horizon.",
+   "caption": "The upper lookout on Craggy Pinnacle",
+   "credit": "National Park Service",
+   "url": "https://npgallery.nps.gov/AssetDetail/e34b22e4-c224-45f1-9905-2a57459e768b"
+  },
+  "linville-falls": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1067,
+   "color": "#6e6f66",
+   "focus": "60% 50%",
+   "alt": "A white waterfall pouring through a narrow gap between high rock walls.",
+   "caption": "Linville Falls",
+   "credit": "Wiley Aker, National Park Service",
+   "url": "https://npgallery.nps.gov/AssetDetail/38915fd1-f7aa-45d9-892f-a80c8a75d410"
+  },
+  "graveyard-fields": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1068,
+   "color": "#615c54",
+   "focus": "50% 60%",
+   "alt": "A high mountain valley full of red and orange fall shrubs under heavy clouds.",
+   "caption": "Graveyard Fields in October",
+   "credit": "A. Armstrong, National Park Service",
+   "url": "https://npgallery.nps.gov/AssetDetail/dc96b0bd-9278-4ebb-a4f5-9d6778c83cbf"
+  },
+  "looking-glass-dusk": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1067,
+   "color": "#3f4a47",
+   "focus": "60% 40%",
+   "alt": "Looking Glass Rock, a pale cliff-sided dome, standing alone among dark green ridges in evening light.",
+   "caption": "Looking Glass Rock from the Parkway in May",
+   "credit": "A. Armstrong, National Park Service",
+   "url": "https://npgallery.nps.gov/AssetDetail/4ac149d1-07bc-40ea-9edf-d572bbb9072b"
+  },
+  "crabtree-falls": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 2088,
+   "color": "#4d543d",
+   "focus": "50% 45%",
+   "alt": "A tall waterfall spreading in white threads over dark rock ledges between green trees.",
+   "caption": "Crabtree Falls in June",
+   "credit": "A. Armstrong, National Park Service",
+   "url": "https://npgallery.nps.gov/AssetDetail/953448e8-bbf2-4850-834d-2ec7c03f027d"
+  },
+  "grandfather-mountain": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1200,
+   "color": "#627065",
+   "focus": "50% 50%",
+   "alt": "The rocky top of Grandfather Mountain above pink rhododendron and a gray rail fence.",
+   "caption": "Grandfather Mountain, with rhododendron in bloom",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2017880339/"
+  },
+  "linville-gorge": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1067,
+   "color": "#59674e",
+   "focus": "60% 40%",
+   "alt": "Evergreen trees standing on rocky ledges above a steep forested gorge.",
+   "caption": "Linville Gorge, seen from the falls",
+   "credit": "Wiley Aker, National Park Service",
+   "url": "https://npgallery.nps.gov/AssetDetail/872c195c-96e1-4712-85e7-c9658f7374ad"
+  },
+  "craggy-road": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1067,
+   "color": "#8798b2",
+   "focus": "70% 60%",
+   "alt": "The Blue Ridge Parkway running along a brown fall ridge, with the Craggy Gardens visitor center small beside it.",
+   "caption": "The Parkway at Craggy Gardens in October",
+   "credit": "National Park Service",
+   "url": "https://npgallery.nps.gov/AssetDetail/03a40b38-bc22-4170-bb64-ebc7b7496a9a"
+  },
+  "swinging-bridge": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1200,
+   "color": "#717b8b",
+   "focus": "50% 60%",
+   "alt": "The metal deck of a suspension footbridge running straight ahead to a rocky peak.",
+   "caption": "On the Mile High Swinging Bridge",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2017880345/"
+  },
+  "grove-arcade-inside": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1234,
+   "color": "#504f40",
+   "focus": "50% 45%",
+   "alt": "The glass-roofed hall of the Grove Arcade with iron balconies, ferns and cafe chairs.",
+   "caption": "Under the glass roof of the Grove Arcade",
+   "credit": "Carol M. Highsmith, Library of Congress",
+   "url": "https://www.loc.gov/item/2017880326/"
+  }
+ },
+ "places": {
+  "hikes-easy/craggy-pinnacle": "craggy-pinnacle",
+  "hikes-easy/linville-falls": "linville-falls",
+  "hikes-easy/graveyard-fields": "graveyard-fields",
+  "hikes-medium/looking-glass-rock": "looking-glass-dusk",
+  "hikes-medium/crabtree-falls": "crabtree-falls",
+  "hikes-hard/grandfather-trail": "grandfather-mountain",
+  "hikes-hard/babel-tower": "linville-gorge",
+  "must-do/biltmore-house-titanic": "biltmore",
+  "must-do/blue-ridge-parkway-craggy-gardens": "craggy-road",
+  "must-do/mile-high-swinging-bridge": "swinging-bridge",
+  "shopping/woolworth-walk": "soda-fountain",
+  "shopping/grove-arcade": "grove-arcade-inside"
+ }
+}

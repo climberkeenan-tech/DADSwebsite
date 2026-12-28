@@ -1,30 +1,30 @@
 {
   "slug": "rainy-day",
-  "intro": "The radar is green, the hike is off, and 14 people are looking at you. Here are 10 answers with a roof on them: pinball from 1971, mini golf in the dark, trout inside a mountain, wings in front of a new movie. Some take the whole house at once, some want it split in 2, and each one tells you which.",
+  "intro": "The radar is green, the hike is off, and 14 people are looking at you. Here are 10 answers with a roof on them: pinball from 1971, mini golf in the dark, a cave where the last lantern goes out, wings in front of a new movie. Some take the whole house at once, some split it in 2, and each entry says which.",
   "places": [
     {
       "id": "asheville-pinball-museum",
       "name": "Asheville Pinball Museum",
       "kind": "Play-all-day arcade museum",
       "area": "Downtown Asheville",
-      "hook": "One $17 wristband, 80 games, and all day to settle who is best.",
+      "hook": "Pay $17 at the door, then play 80 machines until they lock it.",
       "story": [
-        "Two of you stand at opposite ends of the same machine, 1 ball between you, 8 flippers in all, each trying to score on the other. It's called Challenger, it dates from 1971, and only about 100 were built. Around it wait 40 pinball machines and 40 classic video games, from a 1975 Captain Fantastic to a 2021 Godzilla, with Ms. Pac-Man and Donkey Kong in between. You pay at the door, then play nearly everything as often as you like.",
-        "T.C. Di Bella taught middle school for 22 years. Then his wife gave him a Buccaneer pinball machine for his birthday, and before long he had 17 in the basement and a fence cut open to get them in. In 2013 he moved the collection to the ground floor of the old Battery Park Hotel, across from the Grove Arcade. Info cards tell you what you're playing. \"It's a game. It's meant to be played,\" he told Our State magazine."
+        "Two of you stand at opposite ends of 1 machine, with 8 flippers, 1 ball and a playfield that tips one way or the other depending on who served. It's called Challenger. Gottlieb built about 110 of them in 1971, and you can't play it alone. It's 1 of 40 pinball machines in here, with a 1975 Captain Fantastic and a 2021 Godzilla among the rest, and 40 classic video games beep away in the back room. Once you've paid, nearly everything is on free play, so no kid comes back asking for quarters.",
+        "A middle school teacher had 2 machines in his basement, until a friend passed on a link to Seattle's pinball museum. T.C. Di Bella opened here in 2013 with 27 machines, $20,000 for the lot, and for a while the school day ended at 3:30 and the pinball day began at 4. Is it really a museum? It's technology and art, he told The Washington Post. \"So what if you get to play it?\" He says grown men have raised their arms to machines they hadn't met in 30 years."
       ],
       "picks_label": "Play this",
       "picks": [
         {
           "name": "Challenger, 1971",
-          "why": "Head-to-head pinball that plays like soccer. Run it as a house tournament, winner stays on."
+          "why": "Head-to-head pinball that plays like a soccer match. Ask at the door if it's switched on today, then run a house tournament."
         },
         {
           "name": "Black Hole, 1981",
-          "why": "A second playfield lies under the first, seen through a window, and it slopes away from you."
+          "why": "A second playfield hides under the first. You see it through a window, and down there the ball rolls away from you."
         },
         {
           "name": "Medieval Madness",
-          "why": "Hammer the castle until the drawbridge drops, and watch for the trolls that pop up out of the floor."
+          "why": "Hammer the castle until the drawbridge drops, then keep hitting until the gate lifts. Two trolls hide under the floor and pop up."
         }
       ],
       "tip": "The museum says rainy days are always very busy, and it holds 70 players at a time. Be there when the doors open. If it's full, leave your name and number, and they call or text while you wait across the street at the Grove Arcade.",
@@ -36,14 +36,15 @@
       ],
       "whole_house": {
         "answer": "Yes",
-        "how": "They take no reservations for any size. Arrive together at opening, pay only for the people who play, and let the rest walk around free."
+        "how": "No reservations, for 2 people or for 19. Arrive together when the doors open, pay only for those who play, and let the others look around free."
       },
       "facts": {
-        "price": "$17 a player, good for the whole day. Reviewers say the wristband lets you leave and come back. Free if you don't play.",
+        "price": "$17 a player for as long as you like that day. Free if you only watch.",
         "hours": "Mon and Sun 1 pm to 6 pm, Wed to Fri 2 pm to 9 pm, Sat noon to 9 pm, closed Tue. Check the website for holiday hours.",
         "booking": "Walk-in only, first come, first served. When it's full, they put your name on a list.",
         "dogs": "Not allowed inside.",
-        "weather": "Busiest when it rains."
+        "weather": "Busiest when it rains.",
+        "food": "Local beer, soda and snacks at the bar."
       },
       "address": "1 Battle Square, Suite 1B, Asheville, NC 28801",
       "phone": "(828) 776-5671",
@@ -51,7 +52,7 @@
       "book": null,
       "parking": {
         "name": "Wall Street Garage",
-        "text": "City garage at 45 Wall Street, 232 spaces, about a 4 minute walk. Leave within the first hour and it's free, otherwise $2 an hour, $15 at most, cards only. Big arena nights cost a flat $12 on the way in. Clearance is 7 ft 4 in. The museum has no lot, and street meters stop you at 2 hours.",
+        "text": "The museum has no lot. Use the city's Wall Street Garage, 45 Wall Street, 232 spaces and a 4 minute walk. It's free if you're out within the first hour, otherwise $2 an hour, $15 at most, cards only. Big arena nights cost a flat $12. Clearance is 7 ft 4 in. Street meters cut you off after 2 hours.",
         "address": "45 Wall Street, Asheville, NC 28801",
         "near": "Wall Street Garage",
         "lat": 35.59471,
@@ -66,6 +67,10 @@
         {
           "text": "4.8 stars from 3,185 Google reviews, seen on Wanderlog in December 2026",
           "url": "https://wanderlog.com/place/details/12839/asheville-pinball-museum"
+        },
+        {
+          "text": "A full Washington Post story, reprinted by The Philadelphia Inquirer in December 2018",
+          "url": "https://www.inquirer.com/news/pinball-museum-there-has-be-twist-20181213.html"
         }
       ],
       "open": {
@@ -76,25 +81,28 @@
       "sources": [
         "https://ashevillepinball.com/",
         "https://pinballmap.com/map/?by_location_id=5170",
+        "https://pinrepair.com/arcade/gchall.htm",
+        "https://silverballmuseum.com/product/challenger/",
+        "https://pinpedia.com/machine/155",
+        "https://www.inquirer.com/news/pinball-museum-there-has-be-twist-20181213.html",
+        "https://www.performancepinball.com/news/pinball-museum-opens-in-asheville",
         "https://wlos.com/news/local/asheville-pinball-museum-finalist-newsweek-magazine-best-arcade-contest-country-machines-retro-tourism",
         "https://wanderlog.com/place/details/12839/asheville-pinball-museum",
-        "https://thebluebanner.net/pinball-museum-bridges-age-gap/",
-        "https://www.ourstate.com/asheville-pinball-museum/",
-        "https://www.performancepinball.com/news/pinball-museum-opens-in-asheville",
-        "https://columbian.com/news/2018/oct/21/pinball-museum-revives-american-arcades",
-        "https://www.islands.com/1714869/asheville-pinball-museum-arcade-north-carolina-unique-let-your-inner-child-out-play",
+        "https://www.islands.com/1714869/asheville-pinball-museum-arcade-north-carolina-unique-let-your-inner-child-out-play/",
         "https://en.wikipedia.org/wiki/Black_Hole_(pinball)",
         "https://en.wikipedia.org/wiki/Medieval_Madness",
         "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
-        "https://www.ashevillenc.gov/department/parking-services/metered-parking/",
+        "https://www.ashevillenc.gov/service/park-on-the-street/",
         "https://www.openstreetmap.org/way/202110619"
       ],
       "unsure": [
-        "Machines rotate. The three picks were on the Pinball Map list for the museum, updated November 25, 2026.",
-        "Two machines on that list, The Munsters and Deadpool, take money, and a 2024 writer found a coin-op Star Wars. That is why the entry says nearly everything.",
-        "WLOS says 100 Challengers were made, pinball sites say 110. The entry says about 100.",
-        "Older pages give $15, $12 for kids and other opening days. The museum's own website was followed. It names no separate kids price.",
-        "The wristband and coming back the same day come from 2026 Google reviews, not from the museum's website."
+        "Machines rotate, and a few of the oldest are for looking only. The 3 picks were on the museum's Pinball Map list, updated November 25, 2026. Whether Challenger is running on a given day only the museum knows, (828) 776-5671.",
+        "Challenger: the Silverball Museum and Pinpedia say 110 were made, WLOS says 100. The entry says about 110.",
+        "Pinball Map says The Munsters and Deadpool take money, and a travel writer found a coin-op Star Wars. That is why the entry says nearly everything.",
+        "The museum's website does not say whether your $17 still counts after a trip out for lunch. Ask at the door.",
+        "Newsweek's own result page, updated July 24, 2025, ranks the museum 5th in the country (https://www.newsweek.com/readerschoice/best-arcade-2025). The entry quotes WLOS, which was written before the vote ended. Open the Newsweek page once yourself, then the proof line can say 5th.",
+        "Older pages give $15, $12 for kids, 35 machines and other opening days. The museum's own website was followed. It names no separate kids price.",
+        "The bar with local beer, soda and snacks comes from a travel article. The museum's website does not mention food."
       ]
     },
     {
@@ -104,22 +112,22 @@
       "area": "River Ridge, East Asheville",
       "hook": "Mini golf that goes dark at hole 4, with a giant moth waiting inside.",
       "story": [
-        "The first 3 holes are bright. Putt through Craggy Tunnel and daylight ends. You come out in a forest at night, painted wall to wall and glowing under blacklight, with a moon and a huge luna moth. Sensors catch you walking by and set off lights and sounds. All 9 holes copy the Blue Ridge Parkway, so you climb stairs to putt off Mount Mitchell and finish at Grandfather Clock Mountain, where a pendulum swings in your way.",
-        "COVID had emptied Black Bear BBQ, in this same building, when co-owner Autmn Pittman told AJ Gregson they should \"turn our dining room into indoor mini golf.\" The idea went on a shelf. In the second week after Helene they took it down again, to show off the mountains the storm had just hit. Gavin Gerundo painted the murals, and 2 men from Space Cadets Lighting wired the tricks. It opened December 2, 2026. There's no windmill and no pirate ship, on purpose."
+        "Hole 3 is bright. Hole 4 is not. You putt into Craggy Tunnel and come out in the Blue Ridge at night, under blacklight, with a glowing moon, painted forest on every wall and a luna moth bigger than you'd like. Sensors catch you walking past and answer with sounds and lights. The course copies stops on the Blue Ridge Parkway, so you bank a shot up onto the Linn Cove Viaduct, climb stairs to putt from the top of Mount Mitchell, and time a ball past a water wheel that really turns.",
+        "COVID had emptied Black Bear BBQ, in this same building, when co-owner Autmn Pittman told AJ Gregson it was time to \"turn our dining room into indoor mini golf.\" The idea went on a shelf. In the second week after Helene they took it down again, because the mountains they love had just been battered and they wanted to show them off. Gavin Gerundo painted the murals, and the 2 founders of Space Cadets Lighting wired the tricks. Opening day was December 2, 2026. There's no windmill and no pirate ship, on purpose."
       ],
       "picks_label": "Play this",
       "picks": [
         {
-          "name": "Hole 3, Mount Mitchell",
-          "why": "Climb the stairs to the observation tower and putt into a tunnel that runs downhill."
+          "name": "Hole 2, Linn Cove Viaduct",
+          "why": "The bank is steep. Hit it right and your ball climbs between the pillars and rolls along the bridge to the hole."
         },
         {
-          "name": "Hole 6, Hellbender Trail",
-          "why": "Aim behind the hellbender's tail, and the ball follows the path along the wall."
+          "name": "Hole 8, The Waterwheel",
+          "why": "A working mill wheel turns between you and the cup. Watch it go around twice before you putt."
         },
         {
           "name": "Hole 9, Grandfather Clock Mountain",
-          "why": "Hit the pendulum for a 2. Hit the button and it counts as a hole-in-one."
+          "why": "Bottom tunnel, 4 strokes. Pendulum, 2. Hit the button and it counts as a hole-in-one."
         }
       ],
       "tip": "The barbecue stops at 6 pm and the golf runs to 9. Eat at Black Bear first, and book your tee times for right after dinner. Keep score on your phone, and the 10 best rounds go up on a live leaderboard.",
@@ -131,7 +139,7 @@
       ],
       "whole_house": {
         "answer": "Call first",
-        "how": "Online booking stops at 4 players. Call, or send your date and head count through the Groups page. Foursomes can start 6 minutes apart, or you can rent the whole course."
+        "how": "Online booking stops at 4 players. 19 of you need 5 tee times, 6 minutes apart. Phone, or use the Groups page, which also rents out the whole course."
       },
       "facts": {
         "price": "$10 a player at any age, $11.02 online with tax and booking fee.",
@@ -139,7 +147,8 @@
         "booking": "Online for up to 4 players, by phone or the Groups page for more. Walk-ins are welcome.",
         "kids": "All ages. Under 10 plays with an adult, and a parent signs the waiver for every minor.",
         "time_needed": "About 45 minutes for 9 holes.",
-        "wear": "Proper footwear is required on the course.",
+        "limits": "Cancel 24 hours ahead for a full refund. A missed tee time is not refunded.",
+        "wear": "Proper shoes. The course insists on them.",
         "food": "Black Bear BBQ, same building, Wed to Sat 11 am to 6 pm."
       },
       "address": "75 River Ridge Drive #180, Asheville, NC 28803",
@@ -151,7 +160,7 @@
       },
       "parking": {
         "name": "River Ridge Marketplace lot",
-        "text": "Free lot right out front, shared with the shopping center. Turn in at River Ridge Marketplace, off US 74A at exit 8, about 10 minutes from downtown Asheville. Arrive on time, because more than 10 minutes late can cost you the tee time.",
+        "text": "The lot is right out front, free, and shared with the shopping center. From Swannanoa take I-40 West to I-240, leave at exit 8 for US 74A, and go straight off the ramp onto River Ridge Drive. Don't cut it close. If you're more than 10 minutes late, you can lose the tee time.",
         "address": "75 River Ridge Drive, Asheville, NC 28803",
         "near": "River Ridge Marketplace"
       },
@@ -166,7 +175,7 @@
         },
         {
           "text": "828newsNOW toured the course before opening day, November 2026",
-          "url": "https://rewindasheville.com/news/228822-blue-ridge-putt-way-9-holes-of-an-immersive-blue-ridge-parkway-experience/"
+          "url": "https://828newsnow.com/news/228822-blue-ridge-putt-way-9-holes-of-an-immersive-blue-ridge-parkway-experience/"
         }
       ],
       "open": {
@@ -183,15 +192,17 @@
         "https://blueridgeputtway.com/groups-events/",
         "https://blueridgeputtway.com/ai-instructions/",
         "https://play.blueridgeputtway.com/",
-        "https://rewindasheville.com/news/228822-blue-ridge-putt-way-9-holes-of-an-immersive-blue-ridge-parkway-experience/",
+        "https://828newsnow.com/news/228822-blue-ridge-putt-way-9-holes-of-an-immersive-blue-ridge-parkway-experience/",
         "https://www.exploreasheville.com/article/annual-asheville-bucket-list",
         "https://www.exploreasheville.com/article/press-release-log-tune-asheville-areas-2027-openings-offer-visitors-real-connection",
         "https://blackbearbbqavl.com/"
       ],
       "unsure": [
         "The winter break, January 10 to February 2, 2027, is only on the Company Info page of the website. The booking calendar agrees: no tee times on any day checked in that stretch, 90 on February 3.",
-        "The website says closed on Sundays, but the calendar shows a few tee times on Sunday, January 3 and many on Sunday, February 7. Phone before a Sunday trip.",
-        "It has been open for less than a month, so there is no rating with enough reviews to quote yet."
+        "The website says closed on Sundays, but the calendar shows a few tee times on Sunday, January 3 and many on Sunday, February 7. Phone (828) 220-0149 before a Sunday trip.",
+        "The price for renting the whole course is not published. Phone.",
+        "It has been open for less than a month, so there is no rating with enough reviews to quote yet.",
+        "The way from Swannanoa comes from a route planner and the map, about 7 miles and 10 minutes."
       ]
     },
     {
@@ -201,22 +212,22 @@
       "area": "Riverside Drive, Asheville",
       "hook": "A chocolate factory that feeds you first, then shows you the machines.",
       "story": [
-        "Before you see a single machine you're eating: bean-to-bar chocolate first, then a bonbon made by hand in the same building. Once the guide takes you in, you follow the cacao as it gets roasted, cracked, freed of its papery husk and rolled through a granite mill. Thousands of steel balls the size of peas grind it smooth. At the far end, caramels ride a small conveyor under a curtain of liquid chocolate and come out wearing it.",
-        "Dan Rattigan and Jael Skeffington met at a wedding in 2003, quit graduate school and drove a 40-foot school bus that ran on vegetable oil to Costa Rica, where they bought an abandoned cacao plantation. Asheville got them next. Their first shop drew such crowds that the Fire Marshal kept scolding them. In 2024 Helene put 8 inches of water in this factory and wrecked the cafe, but spared the machines. By late October they were making chocolate again, with drinking water trucked in from South Carolina."
+        "Before you see a single machine, you're eating. First comes a guided tasting, bean-to-bar chocolate and then a handmade bonbon, and only after that do you go in to see how it's done. This is where cacao gets roasted, cracked and freed of its papery husk, then ground smooth by thousands of steel balls the size of peas. Caramels ride a small conveyor through a curtain of liquid chocolate and come out wearing it. Ask your guide which machines are running today.",
+        "It began at a wedding in 2003, where Dan Rattigan met Jael Skeffington. They quit graduate school and drove to Costa Rica in a 40-foot school bus that ran on vegetable oil. Asheville got them next, and their first shop was so packed that the Fire Marshal kept scolding them. When Helene came in 2024, the water stood 39 inches up this factory's front door. Sandbags held it to 8 inches inside, enough to wreck the cafe but not the machines. A month later they were making chocolate with water trucked in from South Carolina."
       ],
       "picks_label": "Order this",
       "picks": [
         {
           "name": "Liquid Truffle",
-          "why": "Four ounces of warm melted chocolate, thick enough that the menu calls it velvety. Get it in the cafe after the tour."
+          "why": "4 ounces of warm melted chocolate, $5, thick enough that the menu calls it velvety. Sip it in the cafe after the tour."
         },
         {
           "name": "Affogato with Liquid Truffle",
-          "why": "A mini scoop of house ice cream with that same melted chocolate poured over it, where others get espresso."
+          "why": "Most places pour espresso over the ice cream. Here you can have that same melted chocolate instead, for $6.75."
         },
         {
           "name": "Mocha Stout Cake Cup",
-          "why": "Layers of cake made with Burial Beer's stout, coffee buttercream and the factory's own dark chocolate."
+          "why": "Cake baked with Burial Beer's stout, stacked with coffee buttercream, topped with the factory's own dark chocolate. $8."
         }
       ],
       "tip": "Everyone on the tour gets a 10% coupon, good that day and the next at all their shops. Use it for dessert at the Chocolate Lounge on Pack Square, open until 10 pm, and until 11 pm on Friday and Saturday.",
@@ -228,7 +239,7 @@
       ],
       "whole_house": {
         "answer": "Call first",
-        "how": "A tour holds 18, and one order takes 16 adults, so place 2 orders for the same time. If you're 19, email tours@frenchbroadchocolates.com or split over 2 tours."
+        "how": "A tour has 18 seats and 1 order stops at 16 adults. Book 2 orders for the same time and say you belong together. With 19, email tours@frenchbroadchocolates.com first."
       },
       "facts": {
         "price": "$12 for adults, $8 for ages 7 to 12, free for 6 and under.",
@@ -248,22 +259,18 @@
       },
       "parking": {
         "name": "RAMP Studios lot, 821 Riverside Drive",
-        "text": "Park free between the two RAMP Studios buildings or along Broadway, says the ginger beer brewery that shares the complex. Put 821 Riverside Drive in the map. Don't go to the company's Chocolate Lounge on Pack Square downtown. No tours run there.",
+        "text": "Park between the 2 RAMP Studios buildings or along Broadway. It's free, according to Ginger's Revenge, the ginger beer taproom in the same complex. Put 821 Riverside Drive in the map, and don't follow a pin to the Chocolate Lounge on Pack Square downtown. That's the company's other shop, and no tours leave from there.",
         "address": "821 Riverside Drive, Asheville, NC 28801",
         "near": "French Broad Chocolate Factory & Cafe"
       },
       "proof": [
-        {
-          "text": "Mountain Xpress readers put it 1st for Chocolate, Best of WNC 2025-26",
-          "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
-        },
         {
           "text": "4.8 stars from 1,643 Google reviews, seen on Wanderlog in December 2026",
           "url": "https://wanderlog.com/place/details/25856/french-broad-chocolate-factory--cafe"
         },
         {
           "text": "On Explore Asheville's rainy day list, updated December 14, 2026",
-          "url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc"
+          "url": "https://www.exploreasheville.com/article/top-things-to-do-rainy-day-asheville-nc"
         }
       ],
       "open": {
@@ -281,13 +288,13 @@
         "https://frenchbroadchocolates.com/pages/the-great-flood",
         "https://gingersrevenge.com/faqs/",
         "https://wanderlog.com/place/details/25856/french-broad-chocolate-factory--cafe",
-        "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc",
-        "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+        "https://www.exploreasheville.com/article/top-things-to-do-rainy-day-asheville-nc"
       ],
       "unsure": [
         "The chocolate company says nothing about parking. The free spaces come from the FAQ of Ginger's Revenge in the same complex, and a Google reviewer also mentions plenty of free parking in a private lot.",
+        "The machines in the story come from the factory's own description of how it makes chocolate. The tour page does not promise that you see every one of them, or that they run on Saturdays. Phone (828) 348-5187.",
         "Another page of the site says daily tours. The tour page and the booking calendar show none on Sunday, and the entry follows them.",
-        "No page says whether the machines run on Saturdays, or what a private tour costs. Phone (828) 348-5187.",
+        "No page gives the price of a private tour for a group. Email tours@frenchbroadchocolates.com.",
         "The cafe items are from the factory menu on the website, which carries no date.",
         "In the week after Christmas most tours were sold out when checked on December 27, 2026."
       ]
@@ -297,10 +304,10 @@
       "name": "Titanic: The Human Story at Biltmore",
       "kind": "Titanic exhibition with real artifacts",
       "area": "Biltmore Estate, Asheville",
-      "hook": "The Vanderbilts nearly sailed on the Titanic. Now the ship has come to them.",
+      "hook": "The Vanderbilts switched ships days before the Titanic sailed. Their footman didn't.",
       "story": [
-        "You walk down a first-class corridor at full size, look into a suite, then stand in a third-class cabin and see what the cheaper ticket bought. Farther on there's a full-size watertight door and an iceberg you can lay your hand on. The objects along the way are real, more than 200 of them, and they belonged to passengers and crew: letters, photographs, ship's china, a life jacket. The audio guide reads you the words of people who were there.",
-        "The couple in the big house, George and Edith Vanderbilt, had booked that first voyage. At the last minute they switched to the sister ship Olympic, but a member of their household staff was lost on the Titanic. Their side of it hangs in a second exhibit in Antler Hill Village, and your ticket covers both. The main show was made by Musealia of Spain with historian Claes-Goran Wetterholm. It opened December 26, 2026 and stays until January 9, 2028."
+        "You walk down a first-class corridor, built at full size, and look into a suite. A few steps on you're standing in a third-class cabin, and you see what the cheaper ticket bought. There's a watertight door as big as the real one, and an iceberg you can lay your hand on. About 200 of the objects are originals. The letters, photographs and keepsakes belonged to passengers and crew, and in your ear the audio guide plays the words of people who were on board.",
+        "Early in 1912 George Vanderbilt, who built the big house on this estate, wrote from Paris that he had \"practically decided\" to take the Titanic's first trip home. Days before, he moved his wife and their 11-year-old daughter to the Olympic instead. The reason is still a mystery. Edwin Wheeler had come to Europe as his footman, an orphan who'd spent part of his childhood in a Bath workhouse. He sailed on the Titanic in second class and died. The exhibition opened here on December 26, 2026 and stays until January 9, 2028."
       ],
       "picks_label": "See this",
       "picks": [
@@ -309,12 +316,12 @@
           "why": "Biltmore put it there to be touched, so the kids get to do what museums usually forbid."
         },
         {
-          "name": "First class, then third",
-          "why": "Go straight from the suite to the small cabin. The gap between them is the whole story."
+          "name": "The movie costumes",
+          "why": "2 originals from the 1997 film, the one with 11 Academy Awards. Somebody in your group knows every scene, so let them narrate."
         },
         {
           "name": "The Vanderbilts at Home and Abroad",
-          "why": "The exhibit in Antler Hill Village that tells how the family missed the ship. Open daily, included."
+          "why": "A second exhibit, in Antler Hill Village, shows how the family missed the ship. It's open daily and your ticket covers it."
         }
       ],
       "tip": "Biltmore House and the exhibition each have a timed entry, and you drive yourself between them. Biltmore says to allow 45 minutes for that. Buy online at least a week ahead, because prices climb closer to the date and online saves $10 a ticket.",
@@ -334,7 +341,7 @@
         "booking": "Online or by phone. You pick entry times for both the house and the exhibition when you buy.",
         "kids": "Under 16 with an adult. Strollers are fine. Food, drinks and large backpacks stay outside.",
         "time_needed": "1.5 to 2 hours for the exhibition, a full day with the house.",
-        "limits": "Few benches. No flash, and group photos only outside."
+        "limits": "Few benches. No flash, and group photos only outside. Whoever drives skips the wine tasting."
       },
       "address": "Amherst at Deerpark, 1 Lodge Street, Asheville, NC 28803",
       "phone": "(800) 411-3812",
@@ -354,8 +361,8 @@
       },
       "proof": [
         {
-          "text": "WLOS reported 200 artifacts coming to the estate, September 2026",
-          "url": "https://wlos.com/news/local/titanic-exhibition-200-artifacts-biltmore-estate-late-december-2026-human-story-amherst-history-passengers-crew-ship-display"
+          "text": "More than 6 million visitors in 25 cities and institutions, says its maker Musealia, October 2026",
+          "url": "https://blooloop.com/musealia-titanic-exhibition-biltmore-estate/"
         },
         {
           "text": "Biltmore won silver for Tourist Destination, Best of Asheville 2026",
@@ -375,16 +382,23 @@
         "https://www.biltmore.com/help-center/tickets/",
         "https://www.biltmore.com/help-center/directions-and-parking/",
         "https://www.biltmore.com/hours/hours-of-operation/",
+        "https://blooloop.com/musealia-biltmore-estate-titanic-connection/",
+        "https://blooloop.com/musealia-titanic-exhibition-biltmore-estate/",
+        "https://luxurylinerrow.com/titanic-mystery-eric-sauder-brian-hawley/",
+        "https://blueridgecountry.com/features/cornelia-vanderbilts-many-brushes-with-death/",
         "https://www.exploreasheville.com/article/titanic-exhibit-comes-to-biltmore-estate",
         "https://wlos.com/news/local/titanic-exhibition-200-artifacts-biltmore-estate-late-december-2026-human-story-amherst-history-passengers-crew-ship-display",
         "https://bestofavl.com/listings/things-to-do/?cat=428&listings_campaign=7nbHg8",
         "https://www.openstreetmap.org/way/435580892"
       ],
       "unsure": [
-        "Biltmore gives a discount for ages 16 and under on this ticket but does not print the amount, or whether the youngest are free. Phone (800) 411-3812.",
+        "Biltmore gives a discount for ages 16 and under on this ticket but does not print the amount. Its other day tickets say ages 9 and under are free, this one does not. Phone (800) 411-3812.",
         "Biltmore does not say how many people count as a group, or whether a party of 19 gets a group rate. Phone.",
+        "Edwin Wheeler: Musealia calls him George Vanderbilt's footman on the trip to Europe, and says it is uncertain whether the family still employed him when he boarded the Titanic.",
+        "The life jacket and the ship's china on show were used on liners like the Titanic, Biltmore says. The entry does not call them passengers' belongings.",
+        "Biltmore counts the original objects as nearly 200, 200 and over 200 on different pages. The entry says about 200.",
         "The estate gives both 2 and 3 miles between Biltmore House and Deerpark.",
-        "The ticket shop refused an automated visit, so prices by date come from Biltmore's ticket page and not from the calendar."
+        "The ticket shop refused an automated visit, so prices come from Biltmore's ticket page and not from the calendar."
       ]
     },
     {
@@ -392,24 +406,24 @@
       "name": "Linville Caverns",
       "kind": "Guided cave tour",
       "area": "US 221, north of Marion",
-      "hook": "A mountain with trout inside, and a guide who turns out the lights.",
+      "hook": "The guide puts out the last lantern, and you can't see your own hand.",
       "story": [
-        "Trout swim in the stream beside you, inside the mountain. A fisherman watched them slip into the rock in 1822, and that's how the cave was found. Your guide walks you in for about 35 minutes. At the Bottomless Pool you stand on a steel grate over dark water where a weighted line went down 250 feet and never touched bottom. Late in the tour the lights go off, all of them, and you find out what total darkness is.",
-        "Civil War deserters hid in here, and one of them seems to have been a cobbler. The cave opened to visitors in 1937, flooded, and came back in 1941 under Spencer Collins, whose family still runs it. High-water marks from the 1940s and 2004 are on the walls. Helene closed it again, the Army Corps of Engineers cleared the debris, and tours restarted in 2025. It's 52 degrees inside in January, and 52 degrees in July."
+        "Near the end of the walk the guide switches off every light but a small lantern and tells you about 2 teenage boys. In 1915 they came in here with 1 lantern, and the one carrying it tripped. Then the guide puts yours out too. It's so black that a writer for the Smoky Mountain News couldn't see his hand 6 inches from his face. The boys found the stream and crawled out along it on hands and knees. The story says those 800 feet took them 2 days.",
+        "Trout gave the cave away. In 1822 anglers saw them swim in and out of the mountain, looked closer and found a gap. Deserters hid in here during the Civil War, until smoke from their fire leaked out of the mountaintop and gave them away too, or so the story goes. High-water marks on the walls date from the 1940s and 2004. Helene shut the place in 2024, the Army Corps of Engineers helped clear the debris, and tours came back in 2025. Inside it's 52 degrees in January and 52 degrees in July."
       ],
       "picks_label": "See this",
       "picks": [
         {
           "name": "The Bottomless Pool",
-          "why": "Look straight down between your shoes, through the steel grate, at water nobody has measured to the floor."
+          "why": "You squeeze onto a metal grate, and lights come on in the water below. Explorers who went down got about 15 feet."
         },
         {
-          "name": "The cave trout",
-          "why": "Still in the stream after 200 years. Bats, salamanders and cave crickets show up too."
+          "name": "The deserters' fire pit",
+          "why": "Look up at the ceiling their smoke damaged. Leather tools turned up too, so they may have mended shoes for food."
         },
         {
-          "name": "Lights out",
-          "why": "The guide switches everything off inside the mountain. Take the small kids by the hand first."
+          "name": "Sleeping bats",
+          "why": "In winter a few may be asleep on the ceiling. If there's a mat by the exit, wipe your soles. It protects them."
         }
       ],
       "tip": "After heavy rain the ceiling drips a lot, and the caverns say so themselves. Bring rain jackets, or buy a poncho in the gift shop. Leave thick soles and heels at the house, because you walk on open grate.",
@@ -421,17 +435,20 @@
       ],
       "whole_house": {
         "answer": "Split up",
-        "how": "15 people is the limit per tour, children included. A bigger party goes in as 2 groups, and a tour leaves every 10 minutes."
+        "how": "15 people is the limit per tour, children included. They divide a bigger party into 2 groups that go in just after each other."
       },
       "facts": {
         "price": "$15 adults, $14 age 62 and up, $13 ages 4 to 12, free under 4.",
-        "hours": "December to March 1 Sat and Sun only, March to November Thu to Mon, 9 am to 4:30 pm. Last tour 40 minutes before closing.",
+        "hours": "December to March 1 Sat and Sun only, March to November Thu to Mon, 9 am to 4:30 pm. Last tour 40 minutes before closing. Check the website first.",
         "booking": "Online until midnight the day before. Same-day tickets are walk-in, first come, first served.",
-        "kids": "No strollers or child backpacks. Front carriers are fine. No restrooms inside the cave.",
+        "kids": "No strollers or child backpacks. Front carriers are fine. No restrooms inside, and the ones outside lock at closing time.",
         "time_needed": "35 minutes inside, plus about 65 minutes' drive each way from Swannanoa.",
         "wear": "A jacket for 52 degrees and flat shoes with thin soles.",
         "weather": "Runs in the rain, and drips after a lot of it.",
-        "dogs": "No pets in the cave."
+        "winter": "Snow in the forecast? Look up US 221 on drivenc.gov before you leave.",
+        "limits": "Hate tight spots? You can wait outside the narrow passage to the pool.",
+        "safety": "Stay out of the creek beside the entrance. Signs there warn of rockslides.",
+        "dogs": "No pets, not even carried. Service animals only."
       },
       "address": "19929 US 221 North, Marion, NC 28752",
       "phone": "(828) 756-4171",
@@ -442,7 +459,7 @@
       },
       "parking": {
         "name": "Linville Caverns lot",
-        "text": "The caverns' own paved lot in front of the building on US 221. They ask you not to trust GPS. Take I-40 East to exit 72 at Old Fort, stay on US 70 East for 10 to 12 miles, then turn left on US 221 North. The entrance is on the left after 18 miles.",
+        "text": "The caverns' own lot, by the gift shop on US 221. They ask you not to trust GPS. Take I-40 East to exit 72 at Old Fort, stay on US 70 East for 10 to 12 miles, then turn left on US 221 North. The entrance is on the left after 18 miles.",
         "address": "19929 US 221 North, Marion, NC 28752",
         "near": "Linville Caverns",
         "lat": 35.91913,
@@ -455,29 +472,36 @@
           "url": "https://www.exploreasheville.com/marion/listing/attractions/linville-caverns"
         },
         {
-          "text": "Our State magazine gave the cave a full feature in 2013",
-          "url": "https://www.ourstate.com/linville-caverns/"
+          "text": "\"Totally worth the price of admission,\" wrote the Smoky Mountain News in 2012",
+          "url": "https://smokymountainnews.com/archived/archived-outdoors/from-the-darkness-to-the-light-literally/"
         }
       ],
       "open": {
-        "what": "The booking calendar sells weekend tours through January 2027.",
+        "what": "The booking calendar sells weekend tours from January 2 through February 2027.",
         "date": "2026-12-27",
         "url": "https://www.linvillecaverns.com/"
       },
       "sources": [
         "https://www.linvillecaverns.com/",
         "https://fareharbor.com/embeds/book/linvillecaverns/?full-items=yes",
-        "https://www.ourstate.com/linville-caverns/",
+        "https://smokymountainnews.com/archived/archived-outdoors/from-the-darkness-to-the-light-literally/",
+        "https://blueridgemountainlife.com/linville-caverns-nc/",
+        "https://www.showcaves.com/english/usa/showcaves/Linville.html",
         "https://www.exploreasheville.com/marion/listing/attractions/linville-caverns",
         "https://www.dvidshub.net/video/967269/linville-caverns-reopens-with-help-usace",
         "https://www.romanticasheville.com/linville_caverns.htm",
         "https://www.openstreetmap.org/way/284118842"
       ],
       "unsure": [
+        "The 1915 boys and the deserters are stories the guides tell. A cave website says the lore and the facts can no longer be told apart.",
+        "The Bottomless Pool: a 2018 tour report says it has never been measured and that explorers got about 15 feet down. A cave website gives 75 meters.",
+        "The caverns say trout live in the stream, but visitors in June 2018 saw none. The entry does not promise any.",
+        "The shoe mat for the bats is described in 2012 and 2018 and not on the caverns' website today.",
         "Pets: the caverns' website says no, the booking page still says a pet may be carried. The entry follows the website. Phone (828) 756-4171.",
         "The Group Information page only says Coming Soon, so there is no published group rate.",
         "No page states a parking fee, and none says the lot is free in so many words.",
-        "Drive time from Swannanoa is a routing estimate, 44 miles and about 65 minutes."
+        "US 221: a web search on December 27, 2026 turned up no closure near the caverns, but the state's road site, drivenc.gov, could not be read. Look there before you leave, above all after snow.",
+        "Drive time from Swannanoa is a routing estimate, 44 miles and about 65 minutes. The caverns say 75 minutes from Asheville."
       ]
     },
     {
@@ -487,25 +511,25 @@
       "area": "Downtown Asheville",
       "hook": "Split the house in 2, lock up both halves, and see who escapes faster.",
       "story": [
-        "Kidnapping 2 starts in total darkness, with a blindfold on. When the lights come up they stay dim, and you make out padded walls, ink-blot posters and pill bottles. You have 60 minutes before somebody comes back. Meanwhile the other half of your house is in the Wild West, freeing handcuffed friends and stealing its gold back from the Outhouse Kid. No strangers get added to a room, so if you scream, it's in front of people who already know you.",
-        "There are 11 rooms behind the door at 60 Patton Avenue. CLUE has you find the murderer, the weapon and the room, with Hasbro's blessing, and in MONOPOLY you go directly to jail and have to get out. Breakout is a chain with rooms from Boston to South Africa, and Asheville still voted this one Gold for Escape Room in 2026. You can ask for as many hints as you like. First games start around 10 am, and the last ones go off after 11 pm most nights, long after the museums close."
+        "Your friends are handcuffed in the Outhouse Kid's saloon. You have until dusk, which is 60 minutes, to get in, free them and steal your gold back. Meanwhile the other half of the house sits blindfolded in Kidnapping 2. When a light finally comes on it stays dim, and they make out padded walls, ink-blot posters and pill bottles. Nobody you don't know gets added to a room. If somebody screams, it's in front of people who already have stories about them.",
+        "There are 11 rooms behind the door at 60 Patton Avenue. In CLUE, licensed by Hasbro, you work out who's planning a murder, with what and in which room. MONOPOLY sends you directly to jail and leaves you there to find the way out. Hints are unlimited. Breakout is a chain with rooms from Boston to South Africa, and Asheville still voted this one Gold for Escape Room in 2026. It also keeps late hours: Monday to Saturday the last game goes off at 11:50 pm, when every museum in town is dark."
       ],
       "picks_label": "Play this",
       "picks": [
         {
           "name": "Kidnapping 2: Afraid of the Dark",
-          "why": "You start blindfolded, and part of the room has to be solved with every sense except sight."
+          "why": "The scary one. You start blindfolded, and part of the room has to be solved without using your eyes."
         },
         {
           "name": "Museum Heist",
-          "why": "You're retired art thieves, hired to break into another thief's house for the stolen art. The one Breakout calls all-ages."
+          "why": "You're former art thieves breaking into another thief's house. Breakout calls it an all-ages room, so give this one to the kids."
         },
         {
-          "name": "Wild West",
-          "why": "The Outhouse Kid has rigged his saloon with traps. Free your friends, grab the gold and be gone by dusk."
+          "name": "CLUE",
+          "why": "Who, with what, and in which room. It's the only game here that takes 10 players. The rest stop at 8."
         }
       ],
-      "tip": "Fill the rooms. 4 players pay $37.99 each, 7 or 8 pay $30.99. Join the email list before you book and Monday to Thursday drops another 10%.",
+      "tip": "Fill the rooms, because every extra player makes it cheaper: $37.99 each with 4 of you, $30.99 with 7 or 8. Join the email list before you book, and Monday to Thursday you save another 10%.",
       "best_for": [
         "Rainy day",
         "Teens",
@@ -514,15 +538,15 @@
       ],
       "whole_house": {
         "answer": "Split up",
-        "how": "A room takes 2 to 8 players. 16 people fill 2 rooms and 19 need 3, with start times about 10 minutes apart."
+        "how": "Rooms take 2 to 8 players, CLUE up to 10. That's 2 rooms for up to 18 of you and 3 for 19, with start times about 10 minutes apart."
       },
       "facts": {
-        "price": "$30.99 a player with 7 or 8 in the room, $37.99 with 4, $66.99 with 2. More at peak times.",
-        "hours": "Daily. Mon to Sat about 10 am to past 11 pm, Sun from noon. Check the booking calendar, because busy days sell out.",
+        "price": "$30.99 a player with 7 or 8 in the room, $37.99 with 4, $66.99 with 2, plus 7% tax. More at peak times.",
+        "hours": "Mon to Sat first game 9:45 am, last 11:50 pm. Sun noon to 11:30 pm. Check the booking calendar, because busy days sell out.",
         "booking": "Online, by room and start time. Call for the same day. Everyone signs the waiver online first.",
         "kids": "PG-themed, and best for kids who can read on their own.",
         "time_needed": "60 minutes, and be there 15 minutes early.",
-        "limits": "No refunds, but you can move your game up to 24 hours ahead. CLUE, Wild West and Museum Heist involve stairs."
+        "limits": "No refunds, but you can move your game up to 24 hours ahead. 5 of the 11 rooms need stairs, CLUE and Museum Heist among them."
       },
       "address": "60 Patton Avenue, Asheville, NC 28801",
       "phone": "(828) 201-2600",
@@ -532,13 +556,13 @@
         "url": "https://breakoutgames.com/asheville/bookings"
       },
       "parking": {
-        "name": "Wall Street Garage",
-        "text": "The city garage at 45 Wall Street is 5 minutes away on foot. $2 an hour, $15 a day at most, and free only if you leave within the first hour, which no game allows. Leave the cars there and walk 7 minutes to the Pinball Museum before or after.",
-        "address": "45 Wall Street, Asheville, NC 28801",
-        "near": "Wall Street Garage",
-        "lat": 35.59471,
-        "lng": -82.55633,
-        "coords_from": "https://www.openstreetmap.org/way/202110619"
+        "name": "Sears Alley deck, 11 Sears Alley",
+        "text": "Use the county's Sears Alley deck, next to 40 Coxe Avenue, a 3 minute walk. It never closes and costs $2 for the first hour, then $1 an hour, $12 at most. After 5 pm and on weekends the city lot at 17 Marjorie Street is free, if you don't mind walking 7 minutes.",
+        "address": "11 Sears Alley, Asheville, NC 28801",
+        "near": "Sears Alley Parking Deck",
+        "lat": 35.59365,
+        "lng": -82.55474,
+        "coords_from": "https://s3.amazonaws.com/avl-parking-decks/all-spaces.json"
       },
       "proof": [
         {
@@ -547,7 +571,7 @@
         },
         {
           "text": "On Explore Asheville's rainy day list, updated December 14, 2026",
-          "url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc"
+          "url": "https://www.exploreasheville.com/article/top-things-to-do-rainy-day-asheville-nc"
         }
       ],
       "open": {
@@ -563,10 +587,11 @@
         "https://breakoutgames.com/asheville/team-building",
         "https://breakoutgames.com/company/faq",
         "https://bestofavl.com/listings/things-to-do/?cat=428&listings_campaign=7nbHg8",
-        "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc",
+        "https://www.exploreasheville.com/article/top-things-to-do-rainy-day-asheville-nc",
         "https://www.exploreasheville.com/asheville/listing/attractions/breakout-asheville",
-        "https://www.ashevillenc.gov/service/park-in-a-parking-garage/",
-        "https://www.openstreetmap.org/way/202110619"
+        "https://www.exploreasheville.com/plan-your-trip/parking-information",
+        "https://s3.amazonaws.com/avl-parking-decks/all-spaces.json",
+        "https://www.ashevillenc.gov/service/park-in-a-parking-garage/"
       ],
       "unsure": [
         "Explore Asheville's listing still says 6 rooms. Breakout's own page lists 11, and the entry follows it. Christmas Caper is one of them and may be seasonal.",
@@ -582,8 +607,8 @@
       "area": "South Slope, Asheville",
       "hook": "700 board games, and a bar that prints your face on a Guinness.",
       "story": [
-        "Scan the code on the drinks menu, pick a photo, and it arrives printed on your Guinness, your cappuccino or your London Fog. One couple chose their dog. Now the hard part. The games fill 2 walls. A green mark on the box means easy to learn. A red one means difficult rules and a long night. The staff go by Gamemasters, and they'll match a game to your group and teach it. Look for the game of Operation on the wall. It's giant, and it works.",
-        "Everything on the food menu is designed for 1 hand, because the other one is holding cards. That covers Dino Nuggets, listed under Kids of All Ages, and a grilled cheese with white cheddar mac melted inside. Your pass is good all day. Leave for dinner, come back and finish the war. The cafe calls itself North Carolina's first of its kind, and along the bottom of the menu it has rebuilt downtown Asheville out of game pieces, with the Jackson Building as a chessboard."
+        "Scan the code on the drinks menu, pick the worst photo you have of your brother, and it arrives printed on his Guinness. A cappuccino or a London Fog works too. Now the hard part, 1 game out of 700. The easy ones start at the left end of the shelves, and the further right you go, the deeper you're in. A green mark on the box means quick to learn. Red means difficult rules and a long night. The staff go by Gamemasters, and they'll match a game to your group and teach it.",
+        "Everything on the food menu is designed for 1 hand, because the other one is holding cards. That covers Dino Nuggets, listed under Kids of All Ages, and a grilled cheese with white cheddar mac melted inside. Look closely at the menu itself. Somebody rebuilt downtown Asheville out of game pieces there, with the Jackson Building as a chessboard and a red dragon on the basilica. Your pass is good all day, so leave for dinner, come back and finish the war. The cafe calls itself North Carolina's first of its kind."
       ],
       "picks_label": "Play this",
       "picks": [
@@ -597,10 +622,10 @@
         },
         {
           "name": "King of Tokyo",
-          "why": "Roll dice as a giant monster and flatten the rest. Up to 6 players, 30 minutes, ages 8 and up."
+          "why": "Everybody is a giant monster, and the dice decide who gets smashed. If your kids know Yahtzee, they'll catch on fast."
         }
       ],
-      "tip": "Go Monday to Thursday if you can. The game pass drops from $10 to $7 and the private room from $50 to $25. There's also a cart of classics, Guess Who and Jenga among them, that a reviewer played for free.",
+      "tip": "Go Monday to Thursday if you can. The game pass drops from $10 to $7 and the private room from $50 to $25. If Sunday is all you have, there's a trivia brunch from 10:30 am to 1 pm.",
       "best_for": [
         "Whole house",
         "Rainy day",
@@ -615,7 +640,7 @@
         "price": "All-day pass $7 on weekdays, $10 on weekends, $5 for ages 6 to 13, free under 6 with a paying adult. Private room $25 or $50 per 3 hours.",
         "hours": "Mon to Thu 11 am to 10 pm, Fri and Sat 10 am to 11 pm, Sun 10 am to 10 pm. Check Google for holiday hours.",
         "booking": "Walk in, or reserve a table or the private room online.",
-        "kids": "All ages.",
+        "kids": "All ages. There are no steps out front or inside.",
         "dogs": "Service dogs only.",
         "food": "Breakfast all day, sandwiches, flatbreads, milkshakes, about 20 beers and ciders on tap, cocktails."
       },
@@ -627,8 +652,8 @@
         "url": "https://tables.toasttab.com/restaurants/8070f5f1-1b6a-4ce8-8914-f8b0c3c277a4/findTime"
       },
       "parking": {
-        "name": "Ironwood Garage across the street, or Sears Alley deck",
-        "text": "The cafe points to a garage directly across the street, the Ironwood at 45 Federal Alley. Its price isn't online, so read the sign first. The county deck at 11 Sears Alley is 8 minutes up Coxe Avenue, $2 for the first hour, then $1 an hour, $12 at most. Street meters are free after 6 pm and on Sunday.",
+        "name": "Ironwood Parking Garage, 45 Federal Alley",
+        "text": "Try the curb on Coxe Avenue first, the cafe says. If it's full, use the Ironwood garage across the street, behind Swannanoa Cleaners, 2 minutes on foot. The ballpark's guide quotes $2 an hour, but read the sign before you pull in. The county's Sears Alley deck, 9 minutes up Coxe Avenue, never closes and stops at $12 a day.",
         "address": "45 Federal Alley, Asheville, NC 28801",
         "near": "Ironwood Parking Garage",
         "lat": 35.58875,
@@ -637,12 +662,12 @@
       },
       "proof": [
         {
-          "text": "1st place, Bar With Games, in the Best of WNC 2025-26 reader vote",
-          "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
-        },
-        {
           "text": "4.7 stars from 1,082 Google reviews, seen on Wanderlog in December 2026",
           "url": "https://wanderlog.com/place/details/825668/well-played-board-game-caf"
+        },
+        {
+          "text": "In Explore Asheville's winter guide for families, updated November 20, 2026",
+          "url": "https://www.exploreasheville.com/article/family-friendly-activities-to-enjoy-winter-asheville"
         }
       ],
       "open": {
@@ -665,14 +690,12 @@
         "https://wanderlog.com/place/details/825668/well-played-board-game-caf",
         "https://www.exploreasheville.com/article/family-friendly-activities-to-enjoy-winter-asheville",
         "https://www.exploreasheville.com/plan-your-trip/parking-information",
-        "https://www.ashevillebrewing.com/",
-        "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
+        "https://www.milb.com/asheville/ballpark/az-guide",
         "https://www.openstreetmap.org/way/1258399745"
       ],
       "unsure": [
-        "The price of the Ironwood Garage is not published anywhere I could open. Its address comes from Asheville Brewing's home page, its place across the street from OpenStreetMap and the cafe's FAQ.",
+        "The $2 an hour for the Ironwood garage comes from the ballpark's visitor guide. The garage itself publishes nothing, and game days may cost more.",
         "One line on the home page says the cafe opens at 8 am daily. The hours table on the home and contact pages says 10 or 11 am, and the entry follows the table.",
-        "The free cart of classic games, the giant Operation and the 2 walls of games come from Google reviews.",
         "Table and room booking runs on Toast, which refuses automated visits. The link is the one on the cafe's own website. For a same-day room phone (828) 412-5788.",
         "The food and drinks menus are dated June 2026.",
         "MapQuest shows the cafe as closed and older listings give its former address on Wall Street. Both are out of date.",
@@ -686,8 +709,8 @@
       "area": "River Arts District, Asheville",
       "hook": "These climbing walls missed the flood because they were stuck on a ship at sea.",
       "story": [
-        "No ropes, no harness, no partner to find. You rent shoes, do a free safety briefing, and go straight at a wall 16 feet high inside an old indoor skate park. The 13,000 square foot gym is modeled on the boulders outdoors in Western North Carolina, with routes for people who have never climbed and routes that will humble your brother-in-law. Expect the 9-year-old to beat him to the top. Anybody who'd rather not can hold down the coffee bar.",
-        "The new walls were due just when a port strike hit, and co-owner Devin deHoll was \"beyond frustrated\" by the delay. Then Helene came. It filled his old gym by the river with 21 feet of water and wrecked this building too, while the walls sat safe on the ocean. Members showed up with gloves and cleaned out the mud. Both owners took other jobs so the staff could stay on the payroll. On November 8, 2025 the doors opened here, with a skate park still right outside."
+        "No ropes, no harness, no partner to find. You rent shoes, do a free safety briefing, and go straight at a wall 16 feet high inside an old indoor skate park. The 13,000 square foot gym takes after the boulders outdoors in Western North Carolina, with routes for people who have never climbed and routes that will humble your brother-in-law. Expect the 9-year-old to beat him to the top. Anybody who'd rather not can hold down the coffee bar.",
+        "In September 2024 a port strike had the new walls stuck on a ship, and co-owner Devin deHoll was \"beyond frustrated.\" Then Helene hit. The river put 21 feet of water in his old gym and wrecked this building too, so far from the bank that you can't see the water. The walls sat dry at sea. A crowd turned up with gloves to dig out mud, in a city with no running water to wash it off. Both owners took other jobs so the staff could be paid. This place opened November 8, 2025."
       ],
       "picks_label": "Do this",
       "picks": [
@@ -704,7 +727,7 @@
           "why": "A hall of art and antiques at 36 Foundy Street, open 11 am to 6 pm daily. Send the bad knees there."
         }
       ],
-      "tip": "Sign the waivers on your phones before you leave the house, 1 for every climber. Ask at the desk if your group can share a 10-day punch pass. That's $200, or $20 a climber and not $25.",
+      "tip": "Sign the waivers on your phones before you leave the house, 1 for every climber, and take your rings off there too. Ask at the desk if your group can share a 10-day punch pass. At $200 that's $20 a climber, not $25.",
       "best_for": [
         "Rainy day",
         "Teens",
@@ -721,6 +744,7 @@
         "booking": "Walk in and pay at the desk. No online tickets. Waiver online or on arrival.",
         "kids": "From age 3. One of you has to watch anybody under 15, because the staff don't.",
         "wear": "A T-shirt is required, plus clothes you can move in. You can't climb without climbing shoes.",
+        "safety": "Nobody sits or walks under a climber. No phones, keys or rings on the wall, and no climbing after drinks.",
         "food": "Coffee bar inside."
       },
       "address": "37 Foundy Street, Asheville, NC 28801",
@@ -731,42 +755,44 @@
         "url": "https://app.rockgympro.com/waiver/esign/cultivateclimbing/293157a0-1f83-4265-a181-1b1ebef5e481"
       },
       "parking": {
-        "name": "Free parking on and around Foundy Street",
-        "text": "Parking is free in the River Arts District, on the street and in the lots outside the studios, says the artists' association. Follow Lyman Street along the river and turn onto Foundy Street. The gym is number 37, with the outdoor skate park beside it. No page counts the spaces, so come in as few cars as you can.",
+        "name": "Foundy Street gravel lot, by the skate park",
+        "text": "Turn off Lyman Street onto Foundy Street and use the gravel lot by the outdoor skate park. The gym is number 37, right next to the park. Parking in the River Arts District is free, on the street and in the lots outside the studios, says the artists' association.",
         "address": "37 Foundy Street, Asheville, NC 28801",
         "near": "Foundation Skate Park"
       },
       "proof": [
         {
           "text": "Explore Asheville's climbing pick for a rainy day, December 2026",
-          "url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc"
+          "url": "https://www.exploreasheville.com/article/top-things-to-do-rainy-day-asheville-nc"
         },
         {
-          "text": "Recommended for first-time climbers in the Mountain Xpress Field Guide 2026-27",
-          "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+          "text": "In business since 1993, one of the East Coast's first climbing gyms, by its own account",
+          "url": "https://climbingbusinessjournal.com/community-coming-together-cultivate-climbing-reopens-after-hurricane-helene/"
         }
       ],
       "open": {
-        "what": "Reopened November 8, 2025 and listed among Asheville's rainy day picks in December 2026.",
+        "what": "Opened November 8, 2025 and listed among Asheville's rainy day picks in December 2026.",
         "date": "2026-12-14",
-        "url": "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc"
+        "url": "https://www.exploreasheville.com/article/top-things-to-do-rainy-day-asheville-nc"
       },
       "sources": [
         "https://cultivateclimbing.com/climbing/foundy-street/",
         "https://cultivateclimbing.com/climbing/first-time-visitors/",
         "https://cultivateclimbing.com/climbing/policies/",
-        "https://cultivateclimbing.com/faq/",
+        "https://cultivateclimbing.com/about-us/faq/",
         "https://cultivateclimbing.com/rates-specials/",
-        "https://cultivateclimbing.com/contact/",
+        "https://cultivateclimbing.com/contact-us/",
         "https://climbingbusinessjournal.com/community-coming-together-cultivate-climbing-reopens-after-hurricane-helene/",
         "https://marqueeasheville.com/contact-us/",
+        "https://www.yahoo.com/news/articles/marquee-reopens-renews-hope-ashevilles-090314108.html",
+        "https://www.openstreetmap.org/way/377683205",
         "https://www.riverartsdistrict.com/faqs/",
-        "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc",
-        "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+        "https://www.exploreasheville.com/article/top-things-to-do-rainy-day-asheville-nc"
       ],
       "unsure": [
         "Whether one 10-day punch pass can be shared by a group. The rates page calls it individual day passes that never expire. Phone (828) 412-3937.",
-        "There is no published group rate, and no page counts the parking spaces on Foundy Street.",
+        "There is no published group rate. Phone.",
+        "The gravel lot by the skate park comes from a Citizen Times story, on Yahoo News, about Marquee, the art hall next door to the gym. No page says how many cars it holds, and the gym says nothing about parking.",
         "The flood story comes from a sponsored article in Climbing Business Journal, told by the co-owner.",
         "The company's third gym at Highland Station still shows a target of December 2026 and its Bathhouse shows no opening date, so neither is mentioned.",
         "(828) 505-4446 is the number of the company's other gym, The Bunker. The Foundy Street page prints (828) 412-3937."
@@ -780,21 +806,21 @@
       "hook": "Dinner and a first-run movie at the same table, and the ticket is $9.",
       "story": [
         "The lights go down and the King Kong Wings are already in front of you. Every one of the 150 seats has a table, and the full bar is inside the theater, which means nobody misses the car chase for a refill. New films play here from the day they come out. What you don't get is a quarter hour of trailers. A 7 pm show starts right at 7:07. Tell the slow one in your house that it's 6:30.",
-        "This was a pizza joint, a movie house and a brewpub all at once when it opened in 1995, the third craft brewery in Asheville. The cooks never got over the movies. They serve a Royale with Cheese, Revenge of the Curds, Napoleon Dynamite Stix, and Cinna-minions for dessert. The other half of the building is a game room full of 1980s memorabilia. Kids' movies play there for free, and the arcade stays on during the film, for the child who lasts 12 minutes."
+        "Pizza joint, movie house and brewpub, all at once: that was the plan in 1995, when this became Asheville's third brewery. The cooks never got over the movies. They serve a Royale with Cheese, Revenge of the Curds, Napoleon Dynamite Stix, and Cinna-minions for dessert. The far side of the building is an arcade and party room hung with 1980s memorabilia. Kids' movies play there for free, and the games stay on for the child who lasts 12 minutes. On Sundays at 7:30 pm the mystery movie is free too."
       ],
       "picks_label": "Order this",
       "picks": [
         {
           "name": "King Kong Wings",
-          "why": "Jumbo wings in sauces from Hot Honey to Blowtorch. One reviewer who orders wings everywhere puts these in the top 5."
+          "why": "Jumbo wings, 10 for $18.99, in 6 sauces that climb from BBQ to Mango Habanero to one called Blowtorch."
         },
         {
           "name": "Magnum P.I.E.",
-          "why": "Ham, bacon and pineapple on a coconut crust. Save the edge for last. That's where the sweetness is."
+          "why": "Ham, bacon and pineapple on a coconut crust. Don't leave the edge on the plate. That's the sweet part."
         },
         {
           "name": "Ninja Porter",
-          "why": "The house dark beer, gold at the 2014 World Beer Cup. Around Christmas they add cinnamon, molasses and ginger and call it Ninjabread Man."
+          "why": "The dark house beer, World Beer Cup gold in 2014. At Christmas it becomes Ninjabread Man, with cinnamon and ginger. Pick a driver."
         }
       ],
       "tip": "Buy your tickets at the counter and you skip the online fee. Be in your seats 30 minutes early. You get to sit together, the food order goes in before the film starts, and a 50 minute pre-show of videos is already running.",
@@ -809,7 +835,7 @@
         "how": "150 seats and none reserved. The theater's own advice for sitting together is to be there at least 30 minutes before the show."
       },
       "facts": {
-        "price": "$9 for every first-run movie. Kids' movies in the game room are free.",
+        "price": "$9 for every first-run movie. Kids' movies and the Sunday mystery movie are free.",
         "hours": "Sun to Thu 11:30 am to 9 pm, Fri and Sat 11:30 am to 10 pm, according to Google. Check showtimes on the website.",
         "booking": "Tickets online or at the counter. Seats are first come, first served.",
         "kids": "Free movies in the game room, usually Mon and Thu. Start times change, so check the website.",
@@ -825,7 +851,7 @@
       },
       "parking": {
         "name": "Theater lot, 675 Merrimon Avenue",
-        "text": "There's parking on site, on both sides of the building. From I-240 drive about 1.5 miles north on Merrimon Avenue. The theater is on the right, just past the Autobell car wash. No page says how many cars it takes, so with a full house come early on Friday and Saturday nights.",
+        "text": "There's parking on site, in front and on both sides of the building. From I-240 drive about 1.5 miles north on Merrimon Avenue. The theater is on the right, just past the Autobell car wash. No page says how many cars fit, so fill yours, and come early on Friday and Saturday nights.",
         "address": "675 Merrimon Avenue, Asheville, NC 28804",
         "near": "Asheville Pizza & Brewing Co.",
         "lat": 35.62206,
@@ -834,16 +860,16 @@
       },
       "proof": [
         {
-          "text": "2nd place for Pizza in the Best of WNC 2025-26 reader vote",
-          "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
-        },
-        {
           "text": "4.5 stars from 3,336 Google reviews, seen on Wanderlog in December 2026",
           "url": "https://wanderlog.com/list/geoCategory/139633/best-things-to-do-with-kids-in-asheville"
         },
         {
-          "text": "The Mountain Xpress Field Guide 2026-27 suggests it for a family dinner and a movie",
-          "url": "https://mountainx.com/files/guides/FieldGuide-2026.pdf"
+          "text": "World Beer Cup gold in 2014 for Ninja Porter, by the brewery's own account",
+          "url": "https://www.ashevillebrewing.com/awards/"
+        },
+        {
+          "text": "On Explore Asheville's rainy day list, updated December 14, 2026",
+          "url": "https://www.exploreasheville.com/article/top-things-to-do-rainy-day-asheville-nc"
         }
       ],
       "open": {
@@ -858,20 +884,22 @@
         "https://www.ashevillebrewing.com/locations/",
         "https://www.ashevillebrewing.com/about-asheville-brewing-company/",
         "https://www.ashevillebrewing.com/awards/",
+        "https://www.ashevillebrewing.com/brews/",
         "https://www.ashevillebrewing.com/wp-content/uploads/2016/05/Merrimon_Menu_Oct_2026.pdf",
         "https://app.formovietickets.com/index.html?id=ashevillepizza",
         "https://wanderlog.com/place/details/793923/asheville-pizza--brewing-co",
         "https://wanderlog.com/list/geoCategory/139633/best-things-to-do-with-kids-in-asheville",
-        "https://www.exploreasheville.com/article/top-things-do-rainy-day-asheville-nc",
+        "https://www.exploreasheville.com/article/top-things-to-do-rainy-day-asheville-nc",
         "https://www.openstreetmap.org/#map=19/35.62214/-82.55386",
-        "https://mountainx.com/files/guides/FieldGuide-2026.pdf",
         "https://www.openstreetmap.org/way/705790195"
       ],
       "unsure": [
         "Explore Asheville still advertises a $3 movie. The theater's own home page says all first-run movies are $9, and the entry follows it.",
         "Opening hours are Google's, read on Wanderlog. The restaurant's own page only links to Google. Phone (828) 254-1281.",
         "Free kids' movies: the movies page and the October 2026 menu say Mondays and Thursdays at 3 pm and 6 pm, the home page says 5:30 pm for the week of December 28.",
-        "Parking on site comes from a Google review and from OpenStreetMap, which maps parking aisles on both sides of the building. The theater itself says nothing about it.",
+        "The Sunday mystery movie is on the home page. The October 2026 menu calls the same slot Free Cult Classics. Phone if you come only for that.",
+        "Parking on site comes from a Google review and from OpenStreetMap, which maps parking aisles around the building. The theater itself says nothing about it.",
+        "The menu quotes Vogue calling it the best theatre in North Carolina. The article could not be opened, so the entry leaves it out.",
         "No page offers a private screening or a reserved block of seats for a group.",
         "The company advertises classic 1980s video games. One Google reviewer found the arcade machines newer than that, so the entry only mentions the 1980s memorabilia."
       ]
@@ -883,7 +911,7 @@
       "area": "Haw Creek, East Asheville",
       "hook": "The teacher has a Harvard degree in urban design, and the homework is your dinner.",
       "story": [
-        "Somebody folds gyoza, somebody else glazes the Korean chicken, and the cousin who never cooks is suddenly in charge of the pad thai. This kitchen has no stations. Everybody works on every dish, 3 to 6 of them, and tastes along the way, until you all sit down and eat the lot. If your house is the competitive kind, ask for the cook-off. Two teams make a full meal against each other, and the judges get picked from your own group.",
+        "Somebody folds gyoza, somebody else minds the Korean chicken, and the cousin who never cooks is suddenly in charge of the pad thai. This kitchen has no stations. Everybody works on every dish, 3 to 6 of them, until the table is full and you all sit down to eat the lot. If your house is the competitive kind, ask for the cook-off. Two teams make a full meal against each other, against the clock, and the judges get picked from your own group.",
         "Class is in the teacher's own house in Haw Creek, 3,000 square feet with a deck and a mountain view. Ofri Gilan left Harvard with a master's degree in urban design and spent 10 years in design and architecture before the kitchen won. She picked up cooking secrets on the road in India, Thailand and China, and she has made potstickers on local TV. She also takes groups on short notice, which is what you want to hear when the forecast turns. \"Good cooks always have friends,\" she writes."
       ],
       "picks_label": "Do this",
@@ -894,14 +922,14 @@
         },
         {
           "name": "The Pan Asian menu",
-          "why": "Fresh spring rolls, handmade gyoza, Korean crispy chicken and pad thai. Plenty of rolling and folding for idle hands."
+          "why": "Fresh spring rolls, gyoza, Korean crispy chicken, pad thai, mango sticky rice. Plenty of rolling and folding for idle hands."
         },
         {
           "name": "One dish in 90 minutes",
           "why": "Fresh pasta and sauce, for example. $40 a person on the price sheet, for 15 people or more."
         }
       ],
-      "tip": "For an extra fee she teaches off-site too. If nobody wants to drive in the rain, ask your host whether a class in the rental kitchen is all right, then phone her with the date.",
+      "tip": "For an extra fee she teaches off-site too. If you want the wine, or nobody wants to drive in the rain, ask your host whether a class in the rental kitchen is all right, then phone her with the date.",
       "best_for": [
         "Whole house",
         "Hands-on",
@@ -913,7 +941,7 @@
         "how": "Phone or email your date, head count and allergies. Her kitchen takes up to 30, and the longer group events start at 10 people."
       },
       "facts": {
-        "price": "$120 a person for 3 hours and a full meal, $150 with beer and wine. $70 for up to 3 dishes, $40 for 1 dish in 90 minutes.",
+        "price": "$120 a person for 3 hours and a full meal, $150 with beer and wine. $70 for up to 3 dishes, $40 for 1 dish in 90 minutes. Ask for a fresh quote.",
         "hours": "By appointment, all year. Public classes on set dates, about $85 a person. Check the calendar on the website.",
         "booking": "Phone (917) 566-5238 or email ofriofri@gmail.com for a free quote.",
         "kids": "Kid-friendly, and she likes hosting families.",
@@ -941,6 +969,10 @@
         {
           "text": "In Explore Asheville's guide to hands-on experiences, updated November 13, 2026",
           "url": "https://www.exploreasheville.com/article/hands-experiences-asheville-pottery-glassblowing-cooking-classes-more"
+        },
+        {
+          "text": "On Explore Asheville's rainy day list too, updated December 14, 2026",
+          "url": "https://www.exploreasheville.com/article/top-things-to-do-rainy-day-asheville-nc"
         }
       ],
       "open": {
@@ -959,13 +991,15 @@
         "https://wlos.com/community/carolina-kitchen/carolina-kitchen-potstickers",
         "https://wanderlog.com/list/geoCategory/1855451/best-cooking-classes-in-asheville",
         "https://www.exploreasheville.com/asheville/listing/food-adventures/asheville-mountain-kitchen",
-        "https://www.exploreasheville.com/article/hands-experiences-asheville-pottery-glassblowing-cooking-classes-more"
+        "https://www.exploreasheville.com/article/hands-experiences-asheville-pottery-glassblowing-cooking-classes-more",
+        "https://www.exploreasheville.com/article/top-things-to-do-rainy-day-asheville-nc"
       ],
       "unsure": [
         "The group prices come from a sheet headed 2025 that the website still linked in December 2026. Get a fresh quote, (917) 566-5238.",
         "Group size: the website says private groups start at 6, the price sheet says 10 for the longer events and 15 for the short one. The upper limit is given as 30 for her kitchen, 50, and 100 for events.",
         "Parking at the house is not described anywhere. Ask when booking.",
         "Whether she would teach in a rental house kitchen: the site says she travels to your location and to hotels. The host has to agree too.",
+        "Two January classes, Indian and New Italian, are sold out. The Pan Asian class on February 13, 2027 had 11 tickets left on December 27, 2026.",
         "Drive distance from Swannanoa is a routing estimate, 9 miles and about 17 minutes."
       ]
     }
@@ -974,13 +1008,13 @@
     {
       "name": "Black Mountain Escape",
       "area": "Downtown Black Mountain",
-      "why": "One town over from Swannanoa, 4 escape rooms in the basement of Black Mountain's oldest building. 8 players pay from $28 each. Closed Sundays.",
+      "why": "4 escape rooms in the basement where the town held its first meeting in 1904. 8 players pay from $28 each. Closed Sundays.",
       "url": "https://blackmountainescape.com/"
     },
     {
       "name": "Sip & Brick",
       "area": "Broadway, downtown Asheville",
-      "why": "A cafe and tavern where you rent LEGO-style sets and build at the table, coffee or beer in hand. Closed Tuesday and Wednesday.",
+      "why": "Rent a set of toy bricks and build at your table, with coffee in the morning and beer at night. Closed Tuesday and Wednesday.",
       "url": "https://sipandbrick.com/"
     },
     {
