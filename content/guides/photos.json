@@ -338,6 +338,304 @@
    "caption": "Under the glass roof of the Grove Arcade",
    "credit": "Carol M. Highsmith, Library of Congress",
    "url": "https://www.loc.gov/item/2017880326/"
+  },
+  "max-patch": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1067,
+   "color": "#9e9f8c",
+   "focus": "50% 45%",
+   "alt": "A hiker with a backpack walking a thin dirt path across a wide grassy summit, with blue mountains along the horizon.",
+   "caption": "On top of Max Patch",
+   "credit": "Joshua Ness",
+   "url": "https://commons.wikimedia.org/wiki/File:Hiking_man_in_green_field_(Unsplash).jpg",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "wisemans-view": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1200,
+   "color": "#545c4f",
+   "focus": "50% 60%",
+   "alt": "Stone steps with log rails leading down to a small walled stone balcony over a hazy blue gorge, framed by red and green leaves.",
+   "caption": "One of the balconies at Wiseman's View",
+   "credit": "Ken Thomas",
+   "url": "https://commons.wikimedia.org/wiki/File:Wisemans_View-27527.jpg"
+  },
+  "hooker-falls": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 986,
+   "color": "#595e54",
+   "focus": "40% 55%",
+   "alt": "A wide low waterfall dropping evenly into a big dark pool ringed by green forest.",
+   "caption": "Hooker Falls and its swimming hole",
+   "credit": "P. Hughes",
+   "url": "https://commons.wikimedia.org/wiki/File:DuPont_State_Forest_-_Hooker_Falls.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "balsam-trail": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1067,
+   "color": "#635c55",
+   "focus": "50% 50%",
+   "alt": "Stone and log steps climbing through a dark forest of tall straight spruce trunks.",
+   "caption": "The Balsam Nature Trail in March",
+   "credit": "DiscoA340",
+   "url": "https://commons.wikimedia.org/wiki/File:Balsam_Nature_Trail_(March_2023)_16.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "black-balsam": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1195,
+   "color": "#7a7b4d",
+   "focus": "45% 55%",
+   "alt": "A dirt path winding through bright green grass to a bare rounded summit under a gray cloud.",
+   "caption": "The path over Black Balsam Knob in June",
+   "credit": "Tsimmons",
+   "url": "https://commons.wikimedia.org/wiki/File:Black_Balsam_Knob.JPG",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "triple-falls": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1621,
+   "color": "#757064",
+   "focus": "50% 45%",
+   "alt": "A waterfall stepping down a long rock slope in three drops, with fog in the trees behind.",
+   "caption": "Triple Falls on a foggy day",
+   "credit": "Spheroidite",
+   "url": "https://commons.wikimedia.org/wiki/File:Triple_Falls,_NC_on_a_foggy_day.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "hawksbill": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 889,
+   "color": "#4e504b",
+   "focus": "65% 40%",
+   "alt": "Early sun breaking over a dark ridge with a beak-shaped peak, above a gorge with red fall leaves in front.",
+   "caption": "Hawksbill, on the right, just after sunrise from Wiseman's View",
+   "credit": "Ken Thomas",
+   "url": "https://commons.wikimedia.org/wiki/File:Linville_Gorge-27527-2.jpg"
+  },
+  "roan-sunset": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1731,
+   "color": "#6d6d6d",
+   "focus": "60% 35%",
+   "alt": "The sun setting behind a snowy bald, with row after row of ridges glowing orange.",
+   "caption": "Sunset on Roan Mountain in December",
+   "credit": "BrianSWoods",
+   "url": "https://commons.wikimedia.org/wiki/File:Roan_Mountain_by_Briian_S_Woods.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "cold-mountain": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 960,
+   "color": "#82909a",
+   "focus": "50% 45%",
+   "alt": "A single pointed mountain streaked with red fall color under a clear blue sky.",
+   "caption": "Cold Mountain in October, from the Parkway",
+   "credit": "Thomson200",
+   "url": "https://commons.wikimedia.org/wiki/File:Cold_Mountain_from_Mount_Pisgah_Overlook,_Oct_2016.jpg",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "table-rock": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1200,
+   "color": "#758b7e",
+   "focus": "50% 45%",
+   "alt": "A cliff-sided summit with a flat top rising from green forest under a blue sky.",
+   "caption": "Table Rock, seen from the Chimneys",
+   "credit": "Omarcheeseboro",
+   "url": "https://commons.wikimedia.org/wiki/File:TableRockNC.JPG",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "mount-craig": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 900,
+   "color": "#8b908e",
+   "focus": "55% 40%",
+   "alt": "Two rounded summits in line, seen over the tips of spruce trees in low sun.",
+   "caption": "The ridge ahead, from the top of Mount Mitchell",
+   "credit": "Idawriter",
+   "url": "https://commons.wikimedia.org/wiki/File:Mount_Mitchell_Summit_View_-_panoramio_(1).jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "shortoff": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 737,
+   "color": "#80888b",
+   "focus": "55% 45%",
+   "alt": "A long flat-topped mountain ending in a sheer cliff above a hazy lowland.",
+   "caption": "The cliffs at the southern end of Linville Gorge",
+   "credit": "Tsimmons",
+   "url": "https://commons.wikimedia.org/wiki/File:Southern_End_of_Gorge.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "sliding-rock": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 918,
+   "color": "#424335",
+   "focus": "55% 45%",
+   "alt": "Two people with their arms up sliding down a long wet rock into a creek pool while a line of swimmers watches.",
+   "caption": "Sliding Rock in July",
+   "credit": "U.S. Department of Agriculture",
+   "url": "https://commons.wikimedia.org/wiki/File:170729-fs-pisgah-lsc-1235_23641697558_o_(25802740827).jpg"
+  },
+  "steam-engine": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 892,
+   "color": "#666b70",
+   "focus": "45% 50%",
+   "alt": "A black steam locomotive numbered 1702 letting off white steam at a small-town depot.",
+   "caption": "Engine 1702 in Bryson City, before the Nantahala trip",
+   "credit": "Trainsfan13",
+   "url": "https://commons.wikimedia.org/wiki/File:GSMR_1702_at_Bryson_City,_NC_-_June_18,_2022.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "chimney-rock": {
+   "sizes": [
+    800,
+    960
+   ],
+   "w": 960,
+   "h": 720,
+   "color": "#727e77",
+   "focus": "45% 55%",
+   "alt": "People standing on top of a huge rock column with an American flag, high above green forest and a long lake.",
+   "caption": "Chimney Rock, with Lake Lure behind it",
+   "credit": "Dallas Epperson",
+   "url": "https://commons.wikimedia.org/wiki/File:Chimney_Rock_-_panoramio.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "grove-park-inn": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1200,
+   "color": "#707a87",
+   "focus": "60% 50%",
+   "alt": "A long hotel built of rough boulders with a rolling red tile roof, above a wide stone staircase.",
+   "caption": "The Omni Grove Park Inn",
+   "credit": "w_lemay",
+   "url": "https://commons.wikimedia.org/wiki/File:Grove_Park_Inn,_Grove_Park-Sunset,_Asheville,_NC_-_51852218407.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "mount-mitchell-top": {
+   "sizes": [
+    800,
+    1229
+   ],
+   "w": 1229,
+   "h": 947,
+   "color": "#7e7978",
+   "focus": "50% 50%",
+   "alt": "A round stone lookout platform beside a red sign: Mount Mitchell, highest peak east of Mississippi River, elevation 6684 feet.",
+   "caption": "The summit of Mount Mitchell",
+   "credit": "DiscoA340",
+   "url": "https://commons.wikimedia.org/wiki/File:Mount_Mitchell_Observation_Deck_(March_2023).jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "lake-lure": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1069,
+   "color": "#627a78",
+   "focus": "50% 55%",
+   "alt": "A long narrow lake winding between green hills, seen from high above.",
+   "caption": "Lake Lure, seen from Chimney Rock State Park",
+   "credit": "David Dugan",
+   "url": "https://commons.wikimedia.org/wiki/File:15-18-174,_lake_lure_from_skyline_trail_-_panoramio.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "hooker-falls-side": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1205,
+   "color": "#484d4b",
+   "focus": "45% 45%",
+   "alt": "White water pouring over a rock ledge and down a dark slope, with a small red-leaved tree in front.",
+   "caption": "Hooker Falls, from the side",
+   "credit": "Will Thomas",
+   "url": "https://commons.wikimedia.org/wiki/File:Hooker_Falls_-_DuPont_State_Forest_-_panoramio.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
   }
  },
  "places": {
@@ -352,6 +650,25 @@
   "must-do/blue-ridge-parkway-craggy-gardens": "craggy-road",
   "must-do/mile-high-swinging-bridge": "swinging-bridge",
   "shopping/woolworth-walk": "soda-fountain",
-  "shopping/grove-arcade": "grove-arcade-inside"
+  "shopping/grove-arcade": "grove-arcade-inside",
+  "hikes-easy/max-patch": "max-patch",
+  "hikes-easy/wisemans-view": "wisemans-view",
+  "hikes-easy/hooker-falls": "hooker-falls",
+  "hikes-easy/mount-mitchell-balsam-trail": "balsam-trail",
+  "hikes-medium/black-balsam-tennent": "black-balsam",
+  "hikes-medium/triple-falls-high-falls": "triple-falls",
+  "hikes-medium/hawksbill-mountain": "hawksbill",
+  "hikes-medium/grassy-ridge-carvers-gap": "roan-sunset",
+  "hikes-hard/cold-mountain": "cold-mountain",
+  "hikes-hard/table-rock-chimneys": "table-rock",
+  "hikes-hard/mount-craig-big-tom": "mount-craig",
+  "hikes-hard/shortoff-mountain": "shortoff",
+  "family-fun/sliding-rock": "sliding-rock",
+  "family-fun/great-smoky-mountains-railroad": "steam-engine",
+  "family-fun/lake-lure-beach-water-park": "lake-lure",
+  "must-do/chimney-rock-hickory-nut-falls": "chimney-rock",
+  "must-do/omni-grove-park-inn-sunset": "grove-park-inn",
+  "must-do/mount-mitchell-summit": "mount-mitchell-top",
+  "must-do/dupont-forest-waterfalls": "hooker-falls-side"
  }
 }

@@ -44,9 +44,10 @@
       on(tab, 'click', function (e) {
         if (e.metaKey || e.ctrlKey || e.shiftKey) return;
         e.preventDefault();
-        show(panel, true);
+        show(panel, false);
         // Deep in a list, the new level starts at its top
         if (panel.getBoundingClientRect().top < 0) panel.scrollIntoView({ behavior: 'auto', block: 'start' });
+        show(panel, true);
         try { history.replaceState(null, '', '#' + panel.id); } catch (err) { /* some previews do not allow it */ }
       });
       on(tab, 'keydown', function (e) {

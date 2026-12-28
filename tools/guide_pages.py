@@ -51,7 +51,7 @@ def esc(s):
 def txt(s):
     """Running text: esc(), with phone numbers to tap and email addresses that Cloudflare leaves readable (its email_off marks)."""
     s = re.sub(r'\((\d{3})\) (\d{3})-(\d{4})', r'<a class="tel" href="tel:+1\1\2\3">\g<0></a>', esc(s))
-    return re.sub(r'[\w.+-]+@[\w-]+\.[\w.-]*\w', r'<!--email_off--><a class="tel" href="mailto:\g<0>">\g<0></a><!--/email_off-->', s)
+    return re.sub(r'[\w.+-]+@[\w-]+\.[\w.-]*\w', r'<!--email_off--><a class="tel mail" href="mailto:\g<0>">\g<0></a><!--/email_off-->', s)
 
 
 def out(href, label, cls=''):
@@ -170,6 +170,17 @@ def arc(a, b):
     return f'M{a[0]:.0f} {a[1]:.0f}Q{mx:.0f} {my:.0f} {b[0]:.0f} {b[1]:.0f}'
 
 
+def home_side(home, pins, scale, width, pin):
+    """Which side of the blue dot the word Swannanoa goes on: inside the map, and not under a bubble. Sizes in pixels on the smallest screen that shows this map."""
+    x, y = home[0] * scale, home[1] * scale; best = None
+    for side, b in (('r', (x + 12, y - 10, x + 80, y + 10)), ('l', (x - 80, y - 10, x - 12, y + 10)), ('b', (x - 34, y + 13, x + 34, y + 33)), ('t', (x - 34, y - 33, x + 34, y - 13))):
+        cost = 60 * (max(0, 6 - b[0]) + max(0, b[2] - width + 6))
+        for q in pins:
+            if q: cost += max(0, min(b[2], q[0] * scale + pin / 2) - max(b[0], q[0] * scale - pin / 2)) * max(0, min(b[3], q[1] * scale + pin / 2) - max(b[1], q[1] * scale - pin / 2))
+        if best is None or cost < best[0] - 1: best = (cost, side)
+    return best[1]
+
+
 def board_map(part, up, ic):
     """The overview map with ten bubbles. Links here repeat the list beside it, so this block is hidden from screen readers and from the Tab key."""
     r = MAPS['regions'][part['key']]; W = {'wide': (2000, 1200), 'narrow': (900, 1000)}; pins, lines = [], {'wide': [], 'narrow': []}
@@ -188,7 +199,7 @@ def board_map(part, up, ic):
     return f'''<div class="board__map" aria-hidden="true" data-ed-ignore>
           <picture><source media="(min-width: 78em)" srcset="{m}-wide.webp" width="2000" height="1200"><img src="{m}-narrow.webp" width="900" height="1000" alt="" loading="lazy" decoding="async"></picture>
           {layer}
-          <span class="home" style="{h}"><i></i><b>Swannanoa</b></span>
+          <span class="home home--w{home_side(r["wide"]["home"], r["wide"]["pins"], 1120 / 2000, 1120, 42)} home--n{home_side(r["narrow"]["home"], r["narrow"]["pins"], 280 / 900, 280, 26)}" style="{h}"><i></i><b>Swannanoa</b></span>
           {''.join(pins)}
         </div>'''
 
@@ -252,7 +263,7 @@ def place_labels(marks, start, W=1280, H=960):
     """Which side of its dot each name goes on, so names do not cover each other, the P or the edge. Two sizes: a phone and a wide screen.
     A name that has no free side on a phone is left out there. Its dot stays."""
     res = [{'wide': None, 'slim': None} for _ in marks]
-    for size, scale, fs in (('wide', 700 / W, 13.5), ('slim', 350 / W, 12)):
+    for size, scale, fs in (('wide', 420 / W, 13.5), ('slim', 318 / W, 12)):
         boxes = [(start[0] * scale - 15, start[1] * scale - 15, start[0] * scale + 15, start[1] * scale + 15)] + [(m['x'] * scale - 6, m['y'] * scale - 6, m['x'] * scale + 6, m['y'] * scale + 6) for m in marks]
         order = sorted(range(len(marks)), key=lambda i: (not marks[i].get('goal'), -marks[i]['ft']))
         for i in order:

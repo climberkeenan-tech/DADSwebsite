@@ -90,8 +90,10 @@ for page in pages:
 
     # which photos and films the page asks for
     base = Path(page).parent
-    refs = set(re.findall(r'(?:src|poster)="([^"]+)"', re.sub(r'<picture\b.*?</picture>', lambda m: re.sub(r'<img\b[^>]*>', '', m.group(0)) if 'image/avif' in m.group(0) else m.group(0), raw, flags=re.S)))
-    for srcset in re.findall(r'<source[^>]*srcset="([^"]+)"', raw):
+    # a <picture> with an AVIF version never asks for the JPEG in its <img>, so that one is not counted
+    shown = re.sub(r'<picture\b.*?</picture>', lambda m: re.sub(r'<img\b[^>]*>', '', m.group(0)) if 'image/avif' in m.group(0) else m.group(0), raw, flags=re.S)
+    refs = set(re.findall(r'\b(?:src|poster)="([^"]+)"', shown))
+    for srcset in re.findall(r'<(?:source|img)\b[^>]*?\bsrcset="([^"]+)"', shown):
         refs |= {part.strip().split(' ')[0] for part in srcset.split(',')}
     for stem in re.findall(r'data-stem="([^"]+)"', raw):
         refs |= {f'{stem}-{w}.avif' for w in (800, 1600, 2400)}

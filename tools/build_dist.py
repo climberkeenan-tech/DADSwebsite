@@ -9,6 +9,7 @@ dist/ is the folder to publish (the host's "build output directory").
 Usage: python3 tools/build_dist.py       (run tools/build_site.py first)
 """
 import json
+import posixpath
 import re
 import shutil
 import sys
@@ -20,13 +21,9 @@ LIMIT = 25 * 1024 * 1024          # Cloudflare Pages refuses any single file abo
 SITE = 'https://www.ashevilleviews.com/'
 PAGES = ['index.html', 'facts/index.html', '404.html']
 guides_index = REPO / 'content' / 'guides' / 'index.json'
-if guides_index.exists():          # the local guides: one page for the list of guides and one for each guide
-    listing = json.loads(guides_index.read_text(encoding='utf-8'))
-    drafts = [name for name, data in [('index', listing)] + [(slug, json.loads((guides_index.parent / f'{slug}.json').read_text(encoding='utf-8'))) for slug in listing['order']] if data.get('draft')]
-    if drafts:
-        sys.exit('Not building dist/: these guide files are still marked as drafts: ' + ', '.join(drafts))
-    PAGES += ['guides/index.html'] + [f'guides/{slug}/index.html' for slug in listing['order']]
-FIXED = ['css/site.css', 'js/site.js', 'favicon.svg', 'sitemap.xml',
+if guides_index.exists():          # the Top 10 lists: the page with all of them and one page for each list
+    PAGES += ['guides/index.html'] + [f'guides/{li["slug"]}/index.html' for li in json.loads(guides_index.read_text(encoding='utf-8'))['lists']]
+FIXED = ['css/site.css', 'css/guides.css', 'js/site.js', 'js/guides.js', 'favicon.svg', 'sitemap.xml',
          'fonts/figtree-latin-wght-normal.woff2', 'fonts/libre-caslon-display-latin-400-normal.woff2',
          'fonts/LICENSE-Figtree.txt', 'fonts/LICENSE-LibreCaslonDisplay.txt',
          '_headers',      # read by the host: keeps its free duplicate address out of search indexes
@@ -55,8 +52,7 @@ for page in PAGES:
         elif re.match(r'(https?:|mailto:|data:|tel:|/)', ref):
             continue
         else:
-            ref = str((base / ref)).replace('\\', '/')
-            ref = re.sub(r'(^|/)[^/]+/\.\./', r'\1', ref).lstrip('./')
+            ref = posixpath.normpath((base / ref).as_posix())
         if ref.startswith('assets/'):
             want.add(ref)
 
@@ -100,10 +96,10 @@ for page in PAGES:
             target = target / 'index.html'
         if not target.is_file():
             broken.append(f'{page} points at {ref}')
-css = (DIST / 'css' / 'site.css').read_text(encoding='utf-8') if (DIST / 'css' / 'site.css').is_file() else ''
-for ref in sorted(set(re.findall(r'url\(\s*["\']?([^"\')]+)', css))):
-    if not ref.startswith('data:') and not ((DIST / 'css') / ref).resolve().is_file():
-        broken.append(f'css/site.css points at {ref}')
+for sheet in sorted((DIST / 'css').glob('*.css')):
+    for ref in sorted(set(re.findall(r'url\(\s*["\']?([^"\')]+)', sheet.read_text(encoding='utf-8')))):
+        if not ref.startswith('data:') and not ((DIST / 'css') / ref).resolve().is_file():
+            broken.append(f'css/{sheet.name} points at {ref}')
 
 count = sum(1 for p in DIST.rglob('*') if p.is_file())
 print(f'dist/: {count} files, {total / 1e6:.1f} MB')

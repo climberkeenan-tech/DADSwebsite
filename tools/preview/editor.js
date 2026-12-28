@@ -547,6 +547,7 @@
     if (on) {
       folded = [].filter.call(doc.querySelectorAll('details'), function (d) { return !d.open; });
       folded.forEach(function (d) { d.open = true; });
+      [].forEach.call(doc.querySelectorAll('.facts__more:not([hidden])'), function (b) { b.click(); });
     } else {
       folded.forEach(function (d) { d.open = false; });
       folded = [];

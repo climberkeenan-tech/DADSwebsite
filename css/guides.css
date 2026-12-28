@@ -3,6 +3,7 @@
    Moonlit maps on night blue, gold bubbles, big Caslon numbers.
    ========================================================================== */
 .tt-page { background: var(--ivory); }
+html:root { scroll-padding-top: calc(var(--header-h) + .75rem); }      /* these pages keep the one-row header without scripts too */
 .tt { overflow: clip; }
 .i {
   flex: none;
@@ -27,6 +28,7 @@
 }
 .tt .h2 { text-wrap: balance; }
 .tt .tel { color: inherit; white-space: nowrap; text-decoration-color: var(--gold); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.tt .mail { white-space: normal; overflow-wrap: anywhere; }
 :root { --bubble: radial-gradient(circle at 34% 24%, #F6E6BF 0, #DDC28A 26%, #C8A45C 62%, #AD8940 100%); }
 
 /* ---------- The cover ---------- */
@@ -251,6 +253,16 @@
   white-space: nowrap;
   transform: translateY(-50%);
 }
+@media (max-width: 77.99em) {
+  .home--nl b { right: .8rem; left: auto; }
+  .home--nb b { top: .85rem; left: 0; transform: translateX(-50%); }
+  .home--nt b { bottom: .85rem; left: 0; transform: translateX(-50%); }
+}
+@media (min-width: 78em) {
+  .home--wl b { right: .8rem; left: auto; }
+  .home--wb b { top: .85rem; left: 0; transform: translateX(-50%); }
+  .home--wt b { bottom: .85rem; left: 0; transform: translateX(-50%); }
+}
 .board__list { position: relative; padding: .5rem 1.25rem 1.5rem; }
 .board__title {
   color: var(--ivory);
@@ -389,7 +401,7 @@
   flex-direction: column;
   gap: 1.5rem;
   color: var(--c-text);
-  scroll-margin-top: calc(var(--header-h) + 1rem);
+  scroll-margin-top: .5rem;      /* on top of the header, which html leaves free */
 }
 .entry + .entry { margin-top: clamp(4.5rem, 9vw, 8rem); }
 .entry .label { color: var(--c-gold); }
@@ -948,12 +960,13 @@
 .cover--hikes { padding-bottom: 9rem; }
 .cover--hikes .cover__credit { bottom: 6.75rem; }
 .level > .wrap--board { margin-top: 1.75rem; }
-main > .level[id] { scroll-margin-top: calc(var(--header-h) + 4.75rem); }
-.level .entry { scroll-margin-top: calc(var(--header-h) + 4.25rem); }
+/* where a link or the switch lands: clear of the header, and on smaller screens clear of the switch under it */
+html main > .level.level[id] { scroll-margin-top: 2.25rem; }
+.level .entry { scroll-margin-top: 3.25rem; }
 html:not(.tj) .level + .level { margin-top: 4rem; }
 @media (min-width: 62em) {
-  main > .level[id] { scroll-margin-top: calc(var(--header-h) + 1.25rem); }
-  .level .entry { scroll-margin-top: calc(var(--header-h) + 1rem); }
+  html main > .level.level[id] { scroll-margin-top: 0; }
+  .level .entry { scroll-margin-top: .5rem; }
 }
 
 /* ---------- After the ten ---------- */
