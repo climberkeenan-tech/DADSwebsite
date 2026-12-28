@@ -661,22 +661,6 @@
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "biscuit-head": {
-   "sizes": [
-    800,
-    1600
-   ],
-   "w": 1600,
-   "h": 1200,
-   "color": "#847573",
-   "focus": "50% 40%",
-   "alt": "A brick storefront with a white pediment over the door, picnic tables and a round Biscuit Head sign.",
-   "caption": "Biscuit Head on Biltmore Avenue",
-   "credit": "Stilfehler",
-   "url": "https://commons.wikimedia.org/wiki/File:Biscuit_Head_Asheville_1.jpg",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
-  },
   "asheville-brewing": {
    "sizes": [
     800,
@@ -1042,6 +1026,166 @@
    "url": "https://commons.wikimedia.org/wiki/File:French_Broad_Chocolate_Lounge_Asheville.jpg",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "mitchell-sign": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1200,
+   "color": "#847a75",
+   "focus": "40% 62%",
+   "alt": "A wooden signpost that says Mt. Mitchell 5.6 mi. in fallen leaves beside a trail, with two hikers walking up into the woods.",
+   "caption": "The sign at the bottom",
+   "credit": "Idawriter",
+   "url": "https://commons.wikimedia.org/wiki/File:Mount_Mitchell_Trail_-_panoramio.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "graybeard": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 960,
+   "color": "#7e8892",
+   "focus": "50% 35%",
+   "alt": "A long green mountain with steep folded ridges and one pointed summit under a clear sky.",
+   "caption": "Graybeard Mountain, seen from the Blue Ridge Parkway",
+   "credit": "Thomson200",
+   "url": "https://commons.wikimedia.org/wiki/File:Graybeard_Mountain,_NC,_October_2016.jpg",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "pink-dog": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1008,
+   "color": "#6a6854",
+   "focus": "45% 55%",
+   "alt": "A row of studios painted pink, yellow, red and turquoise under a wooded hill, with a band of pink dogs along the roof edge.",
+   "caption": "Pink Dog Creative on Depot Street, 2013",
+   "credit": "nschouterden",
+   "url": "https://commons.wikimedia.org/wiki/File:River_Arts_District,_Asheville_North_Carolina,_2013_-_15.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "wedge": {
+   "sizes": [
+    800,
+    1498
+   ],
+   "w": 1498,
+   "h": 1008,
+   "color": "#777470",
+   "focus": "60% 60%",
+   "alt": "A long three-story warehouse under an evening sky, with a food truck and people at tables along the front.",
+   "caption": "The Wedge building in 2012, with the beer tables out front",
+   "credit": "simspon86",
+   "url": "https://commons.wikimedia.org/wiki/File:Wedge_Brewery_in_Asheville_NC.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "book-exchange": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 900,
+   "color": "#5d5142",
+   "focus": "45% 50%",
+   "alt": "A long room of bookshelves and wine bottles with leather armchairs, Persian rugs, brass lamps and marble tables by tall windows.",
+   "caption": "Inside the Book Exchange, April 2025",
+   "credit": "Bill McMannis",
+   "url": "https://commons.wikimedia.org/wiki/File:Asheville_NC_2025_-_Another_of_Battery_Park_Book_Exchange.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "blue-ghosts": {
+   "sizes": [
+    800,
+    1280
+   ],
+   "w": 1280,
+   "h": 853,
+   "color": "#050504",
+   "focus": "40% 45%",
+   "alt": "Thin yellow-green ribbons of light weaving low over the floor of a dark forest.",
+   "caption": "Blue ghost fireflies. The camera turns them green",
+   "credit": "Evan M. Raskin",
+   "url": "https://commons.wikimedia.org/wiki/File:Phausis_reticulata_4088716.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "red-fox": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1062,
+   "color": "#6f484c",
+   "focus": "55% 45%",
+   "alt": "A red fox in profile with its eyes closed, its fur glowing gold where the sun comes from behind.",
+   "caption": "A red fox at the Nature Center",
+   "credit": "wes hill",
+   "url": "https://commons.wikimedia.org/wiki/File:Red_Fox_(4500627531).jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "bull-and-beggar": {
+   "sizes": [
+    800,
+    1280
+   ],
+   "w": 1280,
+   "h": 865,
+   "color": "#787065",
+   "focus": "40% 45%",
+   "alt": "A brick warehouse wall with a hand-painted sign, The Bull and Beggar, above an old covered loading dock with tables on it.",
+   "caption": "The loading dock entrance in March 2024",
+   "credit": "Steve and Kathy",
+   "url": "https://commons.wikimedia.org/wiki/File:Bull_and_Begger_Restaurant,_Asheville_-_exterior.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "gravy-flight": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1080,
+   "color": "#837b6a",
+   "focus": "50% 50%",
+   "alt": "Big torn biscuits on a white tray with little square dishes of sausage gravy and fried chicken gravy.",
+   "caption": "A gravy flight at Biscuit Head",
+   "credit": "Stilfehler",
+   "url": "https://commons.wikimedia.org/wiki/File:Biscuits_with_Gravy_Flight.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "haywood-road": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 984,
+   "color": "#8e877f",
+   "focus": "45% 50%",
+   "alt": "A long two-story row of brick storefronts on a wide street, in low gold light under a sky full of small clouds.",
+   "caption": "Haywood Road, West Asheville",
+   "credit": "Warren LeMay",
+   "url": "https://commons.wikimedia.org/wiki/File:Bledsoe_Building,_West_Asheville,_Asheville,_NC_-_31785430857.jpg",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
   }
  },
  "places": {
@@ -1068,6 +1212,8 @@
   "hikes-hard/cold-mountain": "cold-mountain",
   "hikes-hard/table-rock-chimneys": "table-rock",
   "hikes-hard/mount-craig-big-tom": "mount-craig",
+  "hikes-hard/mount-mitchell-trail": "mitchell-sign",
+  "hikes-hard/graybeard-trail": "graybeard",
   "hikes-hard/shortoff-mountain": "shortoff",
   "family-fun/sliding-rock": "sliding-rock",
   "family-fun/great-smoky-mountains-railroad": "steam-engine",
@@ -1080,11 +1226,15 @@
   "arts-culture/museum-of-the-cherokee-people": "cherokee-museum",
   "arts-culture/folk-art-center": "cloggers",
   "must-do/asheville-drum-circle": "drum-circle",
-  "coffee-breakfast/biscuit-head": "biscuit-head",
+  "coffee-breakfast/biscuit-head": "gravy-flight",
+  "family-fun/wnc-nature-center": "red-fox",
+  "fine-dining/the-bull-and-beggar": "bull-and-beggar",
+  "shopping/haywood-road-vintage-crawl": "haywood-road",
   "breweries-wineries/sierra-nevada-mills-river": "sierra-nevada",
   "rainy-day/asheville-pizza-brewing-movie-theater": "asheville-brewing",
   "guys-weekend/southern-appalachian-anglers": "fishing-two",
-  "shopping/battery-park-book-exchange": "grove-arcade-night",
+  "shopping/battery-park-book-exchange": "book-exchange",
+  "girls-weekend/blue-ghost-firefly-night-tour": "blue-ghosts",
   "arts-culture/white-horse-black-mountain": "white-horse",
   "arts-culture/the-orange-peel": "orange-peel",
   "fine-dining/curate-bar-de-tapas": "curate",
@@ -1093,6 +1243,8 @@
   "breweries-wineries/biltmore-winery": "winery-barrels",
   "rainy-day/asheville-pinball-museum": "pinball-museum",
   "arts-culture/moogseum": "moogseum",
+  "arts-culture/river-arts-district": "pink-dog",
+  "must-do/river-arts-district": "wedge",
   "rainy-day/french-broad-chocolate-factory-tour": "cake-case",
   "shopping/downtown-black-mountain": "state-street",
   "hikes-medium/lookout-trail-montreat": "montreat-lookout",
