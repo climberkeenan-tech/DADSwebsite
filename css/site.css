@@ -619,6 +619,17 @@ html:not(.js) .menu-toggle { display: none; }
   .site-nav a:focus-visible::after { transform: scaleX(1); }
   .site-nav__meta { display: none; }
 }
+/* The bar is full at this width: the link reads "Top 10", and a screen reader still says "Top 10 lists" */
+@media (min-width: 75em) and (max-width: 87.49em) {
+  .site-nav__more {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
 
 /* ---------- Hero ---------- */
 /* The opening is the tour film, full screen. The words sit low and small so the film has the frame:

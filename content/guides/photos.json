@@ -1186,6 +1186,36 @@
    "url": "https://commons.wikimedia.org/wiki/File:Bledsoe_Building,_West_Asheville,_Asheville,_NC_-_31785430857.jpg",
    "license": "CC0",
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "funkatorium": {
+   "sizes": [
+    800,
+    1280
+   ],
+   "w": 1280,
+   "h": 846,
+   "color": "#3b2f33",
+   "focus": "45% 55%",
+   "alt": "A string band with guitar, banjo, upright bass and fiddle playing in front of a wall-size mural in red and blue.",
+   "caption": "A band at the Funkatorium in 2019, before the 2025 makeover",
+   "credit": "anoldent",
+   "url": "https://commons.wikimedia.org/wiki/File:Swingin_at_the_Funkatorium,_Asheville_NC_May_2019_-_5.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "rainbow-falls": {
+   "sizes": [
+    800,
+    902
+   ],
+   "w": 902,
+   "h": 948,
+   "color": "#5c5c53",
+   "focus": "45% 60%",
+   "alt": "An old color print of a tall white waterfall pouring over layered rock into a green pool, with forest above.",
+   "caption": "A color print from 1902, sold as Horse Pasture Falls",
+   "credit": "Detroit Photographic Company",
+   "url": "https://commons.wikimedia.org/wiki/File:Detroit_Photographic_Company_(0718).jpg"
   }
  },
  "places": {
@@ -1243,6 +1273,8 @@
   "breweries-wineries/biltmore-winery": "winery-barrels",
   "rainy-day/asheville-pinball-museum": "pinball-museum",
   "arts-culture/moogseum": "moogseum",
+  "breweries-wineries/wicked-weed-funkatorium": "funkatorium",
+  "hikes-medium/rainbow-turtleback-falls": "rainbow-falls",
   "arts-culture/river-arts-district": "pink-dog",
   "must-do/river-arts-district": "wedge",
   "rainy-day/french-broad-chocolate-factory-tour": "cake-case",

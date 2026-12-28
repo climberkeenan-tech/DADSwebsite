@@ -109,7 +109,7 @@ def img(name, up, sizes, cls='', eager=False, alt=None):
 
 def credit(name):
     p = PHOTO['photos'][name]
-    lic = f', {out(p["license_url"], esc(p["license"]))}' if p.get('license') else ''
+    lic = '' if not p.get('license') else f', {out(p["license_url"], esc(p["license"]))}' if p.get('license_url') else f', {esc(p["license"])}'
     return f'{esc(p["caption"])}. Photo: {out(p["url"], esc(p["credit"]))}{lic}'
 
 
