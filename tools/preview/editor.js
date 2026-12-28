@@ -366,6 +366,7 @@
     'button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; border-radius: 999px; }',
     'button:focus-visible, a:focus-visible { outline: 2px solid #f2c572; outline-offset: 2px; }',
     '.dock { position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 2147483000; display: flex; flex-direction: column; align-items: center; gap: 10px; width: max-content; max-width: calc(100vw - 20px); }',
+    '@media (max-width: 84.99em) { .dock.up { bottom: calc(76px + env(safe-area-inset-bottom, 0px)); } }', // above the row of numbers on the Top 10 pages
     '.bar { display: flex; align-items: center; gap: 4px; padding: 5px; border-radius: 999px; background: #0b1626; color: #fff; box-shadow: 0 10px 34px rgba(4, 10, 22, .42), 0 0 0 1px rgba(242, 197, 114, .55); font-size: 15px; line-height: 1.2; }',
     '.main { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; font-weight: 650; }',
     '.main svg { width: 17px; height: 17px; }',
@@ -408,7 +409,7 @@
   var panel = h('div', { class: 'panel', role: 'dialog', 'aria-label': 'Your text changes', hidden: '' });
   var chip = h('button', { class: 'chip', type: 'button', hidden: '' });
   shadow.appendChild(css);
-  shadow.appendChild(h('div', { class: 'dock' }, [toastEl, panel, bar]));
+  shadow.appendChild(h('div', { class: doc.querySelector('nav.dock') ? 'dock up' : 'dock' }, [toastEl, panel, bar]));
   shadow.appendChild(chip);
 
   var pageCss = doc.createElement('style');

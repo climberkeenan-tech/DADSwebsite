@@ -4,6 +4,7 @@
    ========================================================================== */
 .tt-page { background: var(--ivory); }
 html:root { scroll-padding-top: calc(var(--header-h) + .75rem); }      /* these pages keep the one-row header without scripts too */
+@media (max-width: 84.99em) { html:root { scroll-padding-bottom: calc(4.75rem + env(safe-area-inset-bottom)); } }      /* nothing the Tab key reaches stops behind the number dock */
 .tt { overflow: clip; }
 .i {
   flex: none;
@@ -65,7 +66,7 @@ html:root { scroll-padding-top: calc(var(--header-h) + .75rem); }      /* these 
     linear-gradient(90deg, rgba(8, 17, 32, .42) 0, rgba(8, 17, 32, 0) 62%);
 }
 .cover .ten { margin-top: clamp(4.5rem, 21vw, 9rem); }
-.cover .crumbs { color: #D5DBE4; text-shadow: 0 0 .7rem rgba(8, 17, 32, .9); }
+.cover .crumbs { position: relative; z-index: 1; color: #D5DBE4; text-shadow: 0 0 .7rem rgba(8, 17, 32, .9); }
 .cover .crumbs li + li::before { color: var(--gold); }
 .cover .crumbs a { text-decoration-color: rgba(200, 164, 92, .7); text-underline-offset: .25em; }
 .ten {
@@ -364,10 +365,11 @@ html:root { scroll-padding-top: calc(var(--header-h) + .75rem); }      /* these 
   box-shadow: 0 0 0 1px rgba(200, 164, 92, .5), 0 14px 34px -10px rgba(8, 17, 32, .8);
   opacity: 0;
   transform: translateY(150%);
-  transition: transform .45s cubic-bezier(.2, 1.2, .4, 1), opacity .3s ease;
+  visibility: hidden; /* the numbers are no stops for the Tab key while the dock is out of sight */
+  transition: transform .45s cubic-bezier(.2, 1.2, .4, 1), opacity .3s ease, visibility 0s .45s;
   pointer-events: none;
 }
-.dock.is-up ol { opacity: 1; transform: none; pointer-events: auto; }
+.dock.is-up ol { opacity: 1; transform: none; visibility: visible; transition-delay: 0s; pointer-events: auto; }
 .dock a {
   display: grid;
   place-items: center;

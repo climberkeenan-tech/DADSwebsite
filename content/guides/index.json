@@ -186,7 +186,7 @@
    "title": "Top 10 Arts and Culture Spots in Asheville, NC",
    "description": "Ten places for art, music and mountain craft around Asheville: blow your own glass, play a Moog, hear a jam session. What to do, how to book and where to park.",
    "icon": "palette",
-   "photo": "basilica",
+   "photo": "street-musicians",
    "house": {
     "photo": "downstairs-mural",
     "title": "The house has its own art",
@@ -201,7 +201,7 @@
    "title": "Top 10 Family Fun near Asheville, NC",
    "description": "Ten days out for kids, teens and grandparents around Asheville: a natural water slide, treetop trails, a mountain coaster, red pandas and more, with prices, ages and parking.",
    "icon": "smiley",
-   "photo": "summit-viewers",
+   "photo": "sliding-rock-run",
    "house": {
     "photo": "upstairs-bedroom-game-room-2",
     "title": "They still have energy?",
@@ -216,7 +216,7 @@
    "title": "Top 10 Breweries and Wineries near Asheville, NC",
    "description": "Ten breweries and vineyards around Asheville worth the drive: what to drink, what to eat, room for big groups, and how to get everyone there with a hired driver.",
    "icon": "beer-stein",
-   "photo": "downtown",
+   "photo": "highland-tanks",
    "house": {
     "photo": "downstairs-game-room-6",
     "title": "Last stop",
@@ -261,7 +261,7 @@
    "title": "Top 10 Happy Hours in Asheville, NC",
    "description": "Ten bars and rooftops around Asheville for the hours before dinner: which food deals run when, what to drink, the best seats and where to park.",
    "icon": "martini",
-   "photo": "neon-sign",
+   "photo": "grove-arcade-night",
    "house": {
     "photo": "exterior-twilight-5",
     "title": "Then the hours after",
@@ -291,7 +291,7 @@
    "title": "Girls Weekend in Asheville, NC: Top 10 Things to Do",
    "description": "Ten ideas for a girls weekend in Asheville: rooftop cocktails, hot tubs on a mountainside, afternoon tea, a drag brunch and goats. Prices, group size and how to book.",
    "icon": "sparkle",
-   "photo": "loggia",
+   "photo": "asheville-dusk",
    "house": {
     "photo": "downstairs-sauna-2",
     "title": "Your own spa night",
@@ -306,7 +306,7 @@
    "title": "Guys Weekend in Asheville, NC: Top 10 Things to Do",
    "description": "Ten ideas for a guys weekend near Asheville: whitewater, off-road tours, a race track, fly fishing, a zipline and a barbecue crawl. Prices, group size and how to book.",
    "icon": "flag-checkered",
-   "photo": "linn-cove-viaduct",
+   "photo": "fishing",
    "house": {
     "photo": "downstairs-game-room-13",
     "title": "Rack them up",

@@ -636,6 +636,432 @@
    "url": "https://commons.wikimedia.org/wiki/File:Hooker_Falls_-_DuPont_State_Forest_-_panoramio.jpg",
    "license": "CC BY-SA 3.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "fishing": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1068,
+   "color": "#3b4037",
+   "focus": "54% 42%",
+   "alt": "A man casting a fly line, up to his thighs in a still green river, with mist and sun in the trees behind him.",
+   "caption": "Fly fishing in Pisgah National Forest, near Brevard",
+   "credit": "Lance Cheung, U.S. Department of Agriculture",
+   "url": "https://commons.wikimedia.org/wiki/File:170729-fs-pisgah-lsc-0308_36824811833_o_(26802345548).jpg"
+  },
+  "fishing-two": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1005,
+   "color": "#39443f",
+   "focus": "45% 70%",
+   "alt": "Two people fly fishing in a wide shallow river that shines silver under dark trees.",
+   "caption": "Two on the river in Pisgah National Forest",
+   "credit": "U.S. Department of Agriculture",
+   "url": "https://commons.wikimedia.org/wiki/File:170730-fs-pisgah-cmr-255_37348530936_o_(39963912314).jpg"
+  },
+  "asheville-dusk": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1024,
+   "color": "#78797b",
+   "focus": "50% 78%",
+   "alt": "Downtown Asheville lit up at dusk, with streaks of headlights on the highway and blue mountains under a pink sky.",
+   "caption": "Downtown Asheville at dusk",
+   "credit": "Michael Tracey",
+   "url": "https://commons.wikimedia.org/wiki/File:Asheville_at_dusk.jpg",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "catawba-falls": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 900,
+   "color": "#69655f",
+   "focus": "38% 45%",
+   "alt": "A waterfall spreading over dark mossy rock into a clear golden pool.",
+   "caption": "Catawba Falls in April 2025",
+   "credit": "bobistraveling",
+   "url": "https://commons.wikimedia.org/wiki/File:Catawba_Falls_Old_Fort_20250401_20250401_192116010.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "cloggers": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1128,
+   "color": "#717270",
+   "focus": "50% 45%",
+   "alt": "Dancers in bright full skirts and red suspenders holding hands in a circle on a stage.",
+   "caption": "Cloggers at the Folk Art Center in 2007",
+   "credit": "fo.ol",
+   "url": "https://commons.wikimedia.org/wiki/File:Apple_Chill_Cloggers_at_Folk_Art_Center_in_Asheville,_NC_-_Circle_left.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "art-museum": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 960,
+   "color": "#525965",
+   "focus": "48% 45%",
+   "alt": "A huge ball of blue glass on a boulder, behind a curved sign that says Asheville Art Museum, on a city square at dusk.",
+   "caption": "The glass ball at the museum door",
+   "credit": "DiscoA340",
+   "url": "https://commons.wikimedia.org/wiki/File:Asheville_Art_Museum_(March_2023)_3.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "cherokee-museum": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1056,
+   "color": "#592f40",
+   "focus": "50% 45%",
+   "alt": "Rows of wooden benches in red light, facing a stone hearth and a small screen in a dark room with a roof of branches.",
+   "caption": "The story theater at the museum in 2023",
+   "credit": "Sarah Stierch",
+   "url": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Cherokee_Indian_-_October_2023_-_Sarah_Stierch_02.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "biscuit-head": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1200,
+   "color": "#847573",
+   "focus": "50% 40%",
+   "alt": "A brick storefront with a white pediment over the door, picnic tables and a round Biscuit Head sign.",
+   "caption": "Biscuit Head on Biltmore Avenue",
+   "credit": "Stilfehler",
+   "url": "https://commons.wikimedia.org/wiki/File:Biscuit_Head_Asheville_1.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "asheville-brewing": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1600,
+   "color": "#706f6a",
+   "focus": "58% 45%",
+   "alt": "A full pint of amber beer on a dark wood table, in a glass with a red and yellow Asheville Brewing sun.",
+   "caption": "A pint from Asheville Brewing",
+   "credit": "The ed17",
+   "url": "https://commons.wikimedia.org/wiki/File:Beer_pint_at_Asheville_Brewing_Company.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sierra-nevada": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1140,
+   "color": "#596062",
+   "focus": "50% 55%",
+   "alt": "A tall gabled brewery hall with a wall of windows and a stone base.",
+   "caption": "The front doors at Sierra Nevada, Mills River",
+   "credit": "Seth Taylor",
+   "url": "https://commons.wikimedia.org/wiki/File:Sierra_Nevada_Brewery_in_NC.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "contra-dance": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1205,
+   "color": "#685341",
+   "focus": "60% 60%",
+   "alt": "Dancers blurred with speed on a wooden floor, in a brick hall with a timber ceiling and strings of lights.",
+   "caption": "A contra dance in Asheville",
+   "credit": "Sdkb",
+   "url": "https://commons.wikimedia.org/wiki/File:Contra_dance_in_Asheville,_North_Carolina_long_exposure.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sliding-rock-run": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1068,
+   "color": "#55523f",
+   "focus": "54% 42%",
+   "alt": "A swimmer with both arms up racing down a wet rock slide, with the forest and the crowd blurred by speed.",
+   "caption": "Halfway down Sliding Rock",
+   "credit": "Lance Cheung, U.S. Department of Agriculture",
+   "url": "https://commons.wikimedia.org/wiki/File:170729-fs-pisgah-lsc-1166_37462952032_o_(40631876502).jpg"
+  },
+  "grove-arcade-night": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1064,
+   "color": "#4c3a29",
+   "focus": "50% 45%",
+   "alt": "The Grove Arcade glowing gold at night, with red streaks of car lights curving past its corner.",
+   "caption": "The Grove Arcade, downtown Asheville, at night",
+   "credit": "Elizabeth H. Jones",
+   "url": "https://commons.wikimedia.org/wiki/File:Grove_Arcade_at_Night.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "looking-glass-falls": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 932,
+   "color": "#3f3323",
+   "focus": "35% 45%",
+   "alt": "A broad white waterfall dropping beside a high wall of golden rock into a dark pool, with fall leaves above.",
+   "caption": "Looking Glass Falls in the fall",
+   "credit": "LTreadwell",
+   "url": "https://commons.wikimedia.org/wiki/File:Looking_Glass_Falls_in_Autumn.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "moore-cove": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 867,
+   "color": "#413f25",
+   "focus": "52% 45%",
+   "alt": "A thin veil of water falling free of a wide dark rock wall, framed by bright green leaves.",
+   "caption": "Moore Cove Falls",
+   "credit": "Will Thomas",
+   "url": "https://commons.wikimedia.org/wiki/File:Moore_Cove_Falls_-_panoramio.jpg",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "drum-circle": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1008,
+   "color": "#6c7373",
+   "focus": "55% 50%",
+   "alt": "Drummers and dancers on a small brick square, with a crowd packed around them on the steps.",
+   "caption": "The Friday drum circle in Pritchard Park, August 2018",
+   "credit": "Seth Taylor",
+   "url": "https://commons.wikimedia.org/wiki/File:Active_Drum_Circle_Asheville,_NC.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "street-musicians": {
+   "sizes": [
+    800,
+    1280
+   ],
+   "w": 1280,
+   "h": 830,
+   "color": "#6c5959",
+   "focus": "45% 40%",
+   "alt": "A flute player in a black hat and an accordion player in a long red skirt, playing on brick steps.",
+   "caption": "Musicians in Pritchard Park, downtown Asheville",
+   "credit": "anoldent",
+   "url": "https://commons.wikimedia.org/wiki/File:Asheville_NC_2009_Afternoon_at_Pritchard_Park_3.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "jack-of-the-wood": {
+   "sizes": [
+    800,
+    1280
+   ],
+   "w": 1280,
+   "h": 853,
+   "color": "#3f3836",
+   "focus": "50% 55%",
+   "alt": "Musicians with a banjo, a fiddle and flutes playing in a circle by the window of a brick-walled pub.",
+   "caption": "A Sunday session at Jack of the Wood",
+   "credit": "anoldent",
+   "url": "https://commons.wikimedia.org/wiki/File:Music_at_Jack_of_the_Woods,_Asheville_NC_2009.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "highland-tanks": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1067,
+   "color": "#6f615f",
+   "focus": "0% 50%",
+   "alt": "A bright red steel staircase climbing between two huge shining brew tanks and a tangle of silver pipes.",
+   "caption": "Inside Highland Brewing, Asheville, in 2013",
+   "credit": "mdl70",
+   "url": "https://commons.wikimedia.org/wiki/File:Highland_Brewery_stairs,_Asheville.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "white-horse": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1200,
+   "color": "#3b3028",
+   "focus": "50% 42%",
+   "alt": "Four musicians on a black stage, with saxophone, trumpet, upright bass and drums, in warm light.",
+   "caption": "A June 2021 show at White Horse",
+   "credit": "Norton Gusky",
+   "url": "https://commons.wikimedia.org/wiki/File:White_Horse_Black_Mountain_-_Live_music.jpg",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "orange-peel": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1195,
+   "color": "#4c566e",
+   "focus": "60% 40%",
+   "alt": "The tall blue neon sign of The Orange Peel on a red brick wall, under a deep blue sky.",
+   "caption": "The sign on Biltmore Avenue",
+   "credit": "Warren LeMay",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Orange_Peel_Sign,_Asheville,_NC_(46019878064).jpg",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "curate": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1664,
+   "color": "#7f776d",
+   "focus": "45% 45%",
+   "alt": "A brick storefront with tall windows, green trees in planters and shade falling across the sidewalk.",
+   "caption": "Cúrate, seen from the sidewalk",
+   "credit": "Stilfehler",
+   "url": "https://commons.wikimedia.org/wiki/File:Curate_Restaurant_Asheville.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "mast": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 864,
+   "color": "#626870",
+   "focus": "48% 45%",
+   "alt": "A long pale storefront with green trim and wide show windows under a bright blue sky.",
+   "caption": "Mast General Store on Biltmore Avenue",
+   "credit": "Warren LeMay",
+   "url": "https://commons.wikimedia.org/wiki/File:Mast_General_Store,_Asheville,_NC_(46691724312).jpg",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "state-street": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1008,
+   "color": "#767c85",
+   "focus": "50% 60%",
+   "alt": "A main street of low brick shops with awnings, running straight at a line of green mountains under big white clouds.",
+   "caption": "State Street, Black Mountain",
+   "credit": "Mojo Hand",
+   "url": "https://commons.wikimedia.org/wiki/File:Black_Mountain_NC_downtown.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "montreat-lookout": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1200,
+   "color": "#898781",
+   "focus": "45% 45%",
+   "alt": "Bare rock at the top of a trail, with brown winter ridges rolling away under rippled clouds.",
+   "caption": "The top of Lookout Trail in December",
+   "credit": "PigeonsInATrenchCoat",
+   "url": "https://commons.wikimedia.org/wiki/File:Lookout_Mountain_Overlook,_North_Carolina.jpg",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "marquee": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1707,
+   "color": "#726c62",
+   "focus": "60% 45%",
+   "alt": "A bench held up by two big green carved seahorses, with paintings and iron pieces around it.",
+   "caption": "A seahorse bench at Marquee in 2023, before the flood",
+   "credit": "Mattmitchell45",
+   "url": "https://commons.wikimedia.org/wiki/File:Marquee_Asheville_Aug_19_2023.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "highland-sign": {
+   "sizes": [
+    800,
+    1600
+   ],
+   "w": 1600,
+   "h": 1067,
+   "color": "#6b5f62",
+   "focus": "62% 45%",
+   "alt": "The round Highland Brewing Company sign, a piper on a red ring, on a sunlit brick wall beside tall glass doors.",
+   "caption": "The front doors in 2013",
+   "credit": "mdl70",
+   "url": "https://commons.wikimedia.org/wiki/File:Highland_Brewery_-_sign.jpg",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
   }
  },
  "places": {
@@ -666,6 +1092,27 @@
   "family-fun/sliding-rock": "sliding-rock",
   "family-fun/great-smoky-mountains-railroad": "steam-engine",
   "family-fun/lake-lure-beach-water-park": "lake-lure",
+  "hikes-easy/looking-glass-falls": "looking-glass-falls",
+  "hikes-easy/moore-cove-falls": "moore-cove",
+  "hikes-medium/catawba-falls": "catawba-falls",
+  "arts-culture/jack-of-the-wood": "jack-of-the-wood",
+  "arts-culture/asheville-art-museum": "art-museum",
+  "arts-culture/museum-of-the-cherokee-people": "cherokee-museum",
+  "arts-culture/folk-art-center": "cloggers",
+  "must-do/asheville-drum-circle": "drum-circle",
+  "coffee-breakfast/biscuit-head": "biscuit-head",
+  "breweries-wineries/sierra-nevada-mills-river": "sierra-nevada",
+  "rainy-day/asheville-pizza-brewing-movie-theater": "asheville-brewing",
+  "guys-weekend/southern-appalachian-anglers": "fishing-two",
+  "shopping/battery-park-book-exchange": "grove-arcade-night",
+  "arts-culture/white-horse-black-mountain": "white-horse",
+  "arts-culture/the-orange-peel": "orange-peel",
+  "fine-dining/curate-bar-de-tapas": "curate",
+  "shopping/mast-general-store": "mast",
+  "shopping/downtown-black-mountain": "state-street",
+  "hikes-medium/lookout-trail-montreat": "montreat-lookout",
+  "shopping/marquee-asheville": "marquee",
+  "breweries-wineries/highland-brewing-oscars-pizza": "highland-sign",
   "must-do/chimney-rock-hickory-nut-falls": "chimney-rock",
   "must-do/omni-grove-park-inn-sunset": "grove-park-inn",
   "must-do/mount-mitchell-summit": "mount-mitchell-top",

@@ -415,7 +415,7 @@ def cover_html(up, photo, h1, lead, crumbs, extra='', cls=''):
 
 
 def big_title(name, where):
-    return f'<h1 class="ten"><span class="ten__top">Top</span> <span class="ten__num" data-count>10</span> <span class="ten__name">{esc(name)}</span> <span class="ten__where">{esc(where)}</span></h1>'
+    return f'<h1 class="ten"><span class="ten__top">Top</span> <span class="ten__num" data-count data-ed-ignore>10</span> <span class="ten__name">{esc(name)}</span> <span class="ten__where">{esc(where)}</span></h1>'
 
 
 def house(li, up, prop, summ, links, new_tab):
@@ -528,7 +528,7 @@ def list_page(li, H):
 
 def index_body(H, status):
     up = '../'; ic = Sprite()
-    top = cover_html(up, X['photo'], f'<h1 class="ten"><span class="ten__top">Top</span> <span class="ten__num" data-count>10</span> <span class="ten__name">lists</span> <span class="ten__where">{esc(X["where"])}</span></h1>', X['intro'], H['crumbs']([('Home', up), ('Top 10 lists', '')]), cls='cover--index')
+    top = cover_html(up, X['photo'], f'<h1 class="ten"><span class="ten__top">Top</span> <span class="ten__num" data-count data-ed-ignore>10</span> <span class="ten__name">lists</span> <span class="ten__where">{esc(X["where"])}</span></h1>', X['intro'], H['crumbs']([('Home', up), ('Top 10 lists', '')]), cls='cover--index')
     big = {'hikes': 'tt-card--big'}
     cards = '\n        '.join(card(li, '', up, ic, '(min-width: 62em) 38rem, 92vw' if li['slug'] in big else '(min-width: 62em) 20rem, 46vw', cls=big.get(li['slug'], '')) for li in LISTS)
     return f'''
