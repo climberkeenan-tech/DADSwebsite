@@ -528,7 +528,7 @@
   },
   "amenities_sources": "Airbnb amenity list read 2026-11-28 for: Refrigerator, Oven, Stove, Microwave, Dishwasher, 'Pack 'n play/Travel crib', 'Free parking on premises'. The 4-car figure is from the listings.",
   "_changes_1212": [
-    "pricing: new block. The owner says the house uses flex pricing and guests get a quote. The site states how pricing works and never an amount.",
+    "pricing: new block. It says where to get a quote, and never an amount. (Reworded 2026-12-30, see _changes_1230.)",
     "summary: new block with the plain answer-first sentences used at the top of the homepage and the fact sheet.",
     "faq: 19 questions (was 8), each answer written to stand on its own, all from facts already in this file.",
     "amenities: 'Refrigerator, oven, stove, microwave and dishwasher', 'Pack-n-Play travel crib' and 'Free parking for 4 cars' are now stated in words, because the structured data already claimed them (Airbnb amenity list, read 2026-11-28).",

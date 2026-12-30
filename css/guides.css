@@ -1124,8 +1124,24 @@ html:not(.tj) .level + .level { margin-top: 4rem; }
   .switch { position: relative; top: auto; }
   .tt-page .site-header { position: absolute; }
 }
+@media (max-width: 34em) {      /* the photo credit takes its own lines under the words, so the two never print over each other */
+  .cover { padding-bottom: 5.35rem; }
+  .cover--hikes { padding-bottom: 6.75rem; }
+  .cover .cover__credit { position: relative; bottom: auto; margin-top: .9rem; }
+}
 @media (max-width: 18em) {      /* 200 percent text on a phone */
   main .chip, .tags li, .tt .tel { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+  .row__min, .row__min--none { grid-row: auto; grid-column: 2; max-width: none; text-align: left; white-space: normal; }      /* the drive time goes under the text */
+  .row__num { grid-row: 1 / span 3; }
+  .row__kind .nowrap { white-space: normal; }
+  .row__by { display: inline; }
+  .bento { grid-template-columns: minmax(0, 1fr); }      /* one card per line */
+  .bento .tt-card { grid-column: auto; }
+  .bento .tt-card--big .tt-card__levels { gap: .35rem; }
+  .bento .tt-card--big .tt-card__levels svg { height: 1.1rem; }
+  .switch__sub, .switch__tab .peaks { display: none; }      /* only the three words */
+  .switch__name, .switch.is-stuck .switch__name { font-size: 1rem; }
+  .home b { font-size: .5625rem; }      /* the word Swannanoa stays on the map */
 }
 @media (max-width: 61.99em) {      /* the Tab key stops clear of the Easy, Medium, Hard bar */
   html:has(.switch) { scroll-padding-top: calc(var(--header-h) + 4rem); }

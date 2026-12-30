@@ -1,7 +1,7 @@
 {
  "slug": "hikes-medium",
  "level": "medium",
- "intro": "AllTrails calls all 10 of these Moderate. Around here that means real climbing, something big at the end, and home by dinner. Eat lunch on a granite dome, stand with a foot in each of two states, climb 580 steps beside a waterfall, or share a summit with cows. The closest trailhead is about 25 minutes away. The farthest deserves an alarm clock.",
+ "intro": "AllTrails calls all 10 of these Moderate. Around here that means real climbing, something big at the end, and home by dinner. Eat lunch on a granite dome, stand with a foot in each of two states, climb 580 steps beside a waterfall, or share a summit with cows. The closest trailhead is about 25 minutes away by car. The farthest deserves an alarm clock.",
  "places": [
   {
    "id": "looking-glass-rock",
@@ -45,7 +45,7 @@
     "kids": "Better with teens than with small children. It is 6 miles, and the top ends at a cliff.",
     "dogs": "Allowed on a leash. Hold them close on the summit rock.",
     "best_time": "A dry weekday morning. The lot fills on fall weekends and for sunrise.",
-    "winter": "Open all year, and you never touch the Parkway to get here. Ice forms on the summit rock, so stay off the granite after a freeze.",
+    "winter": "Open all year, no Parkway needed. In December and January start by 10 am to be down before dark. Ice forms on the summit rock, so stay off the granite after a freeze.",
     "weather": "Skip it when thunderstorms are in the forecast. The top is bare, open rock.",
     "wear": "Shoes with sticky rubber soles. The last stretch is smooth granite.",
     "toilets": "None, and no water on the trail. Coontree Picnic Area on US 276, just before your turn, has restrooms. So does the Pisgah Visitor Center, Tuesday to Saturday, 9 am to 4:30 pm."
@@ -165,7 +165,7 @@
     },
     {
      "name": "Turn it into a loop",
-     "why": "About 5 miles: go on past Tennent, then left on Ivestor Gap Trail, an old road that runs nearly level to the end lot."
+     "why": "5 miles, 4 to 5 hours: past Tennent, left on Ivestor Gap Trail to the end lot, then half a mile back by road."
     }
    ],
    "tip": "Drive to the end of Black Balsam Road first, because the only toilets are there. Then go back half a mile and park on the shoulder by the Art Loeb Trail. The path up from the end lot is the hard way.",
@@ -468,7 +468,7 @@
    },
    "facts": {
     "fee": "Free to hike. Montreat suggests a $5 donation per day for trailhead parking, payable online.",
-    "time_needed": "1 to 1.5 hours up and back, plus time on the rocks.",
+    "time_needed": "1 to 1.5 hours from the trailhead lot, plus time on the rocks. From Anderson Auditorium add about 40 minutes in all, for 0.6 mile of road each way.",
     "kids": "Short but steep, with big steps and small rock scrambles near the top. Hold hands on the ledges.",
     "dogs": "Leashed at all times, by county ordinance.",
     "best_time": "Early on a weekday. The lot fills on weekends and in leaf season.",
@@ -605,7 +605,7 @@
    ],
    "whole_house": {
     "answer": "Yes",
-    "how": "Everyone walks to Round Bald, then the strong hikers go on while the rest picnic on the grass. Share rides, since one small lot serves hikers from two states."
+    "how": "Everyone walks to Round Bald and picnics. The strong hikers then need at least 3 more hours, so leave the rest a car. Otherwise share rides, because the lot is small."
    },
    "facts": {
     "fee": "No fee is listed for the Carvers Gap lot. The gardens road beside it charges $3 to $5 per car in season.",
@@ -715,7 +715,7 @@
    "hook": "A mile in, the ground stops and the gorge drops nearly 2,000 feet.",
    "story": [
     "Plenty of hikers reach the top of Hawksbill and turn the wrong way. The obvious path bends left at the big boulder on the ridge. Go right instead, on the narrow one through the woods, and you come out on a broad rock face with all of Linville Gorge in front of you and the river at the bottom of it. Table Rock stands up to the south with Lake James behind it. On the clearest days you can see the Charlotte skyline, 90 miles off. Now hush everybody and listen for Linville Falls.",
-    "This canyon beat the loggers. While forests across the East were being cut down, the walls here were too rugged to bother with, so old trees still stand in the deep coves. Today it is 12,000 acres of wilderness, with few signs and open cliffs on top. The climb is over quickly: a gradual start through young hardwoods, then a steep, rocky last stretch of short switchbacks. The slow part comes before you even park. The final 2.5 miles of road are bumpy gravel."
+    "This canyon beat the loggers. While forests across the East were being cut down, the walls here were too rugged to bother with, so old trees still stand in the deep coves. Today it is 12,000 acres of wilderness, with few signs and open cliffs on top. The climb is about a mile: a gradual start through young hardwoods, then a steep, rocky last stretch of short switchbacks. The road in is slow too, with 2.5 miles of bumpy gravel at the end."
    ],
    "picks_label": "See this",
    "picks": [
@@ -1421,11 +1421,11 @@
  "qa": [
   {
    "q": "What is a good moderate hike near Asheville for a group of 10 to 20 people?",
-   "a": "Black Balsam Knob and Tennent Mountain, at Blue Ridge Parkway milepost 420, is 3.8 miles along an open ridge with room for everyone. If the Parkway is closed, go to DuPont State Recreational Forest for Triple Falls and High Falls: 2.3 miles, free parking, restrooms and a picnic shelter that rents for $40, though not in January. Skip Hawksbill Mountain, because Linville Gorge caps groups at 10."
+   "a": "Black Balsam Knob and Tennent Mountain, at Blue Ridge Parkway milepost 420, is 3.8 miles along an open ridge with room for everyone. If the Parkway is closed, go to DuPont State Recreational Forest for Triple Falls and High Falls: 2.3 miles, free parking, restrooms and a picnic shelter that rents for $40 on set days, never in January. Skip Hawksbill Mountain, because Linville Gorge caps groups at 10."
   },
   {
    "q": "Which moderate hikes are closest to Swannanoa and Black Mountain?",
-   "a": "Lookout Trail in Montreat is about 25 minutes from Swannanoa: 1.1 miles round trip, 610 feet of climbing and a view across to the Seven Sisters. Montreat suggests a $5 parking donation and wants groups larger than 10 to get approval first, at (828) 669-2911. Catawba Falls in Old Fort is about 30 minutes away, a free 3.6-mile loop with 580 steps beside the water."
+   "a": "Lookout Trail in Montreat is about 25 minutes by car from Swannanoa: 1.1 miles round trip, 610 feet of climbing and a view across to the Seven Sisters. Montreat suggests a $5 parking donation and wants groups larger than 10 to get approval first, at (828) 669-2911. Catawba Falls in Old Fort is about 30 minutes away by car, a free 3.6-mile loop with 580 steps beside the water."
   },
   {
    "q": "Which hikes near Asheville can you still do in winter when the Blue Ridge Parkway is closed?",

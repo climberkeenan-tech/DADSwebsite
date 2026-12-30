@@ -2530,7 +2530,12 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   .room__cover { display: grid; overflow: clip; max-height: none; text-decoration: none; }
   .gcard { position: relative; align-self: end; }
 }
+@media (max-width: 22.4em) {      /* small phones: 4,869 stays inside its column */
+  .stat dd { font-size: 1.75rem; }
+}
 @media (max-width: 18em) {
   :root { --gutter: .75rem; }
+  .glance__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }      /* two numbers per line */
+  .stat, .stat:nth-child(3n + 1) { padding-left: 0; border-left: 0; }
   main .btn { white-space: normal; flex-wrap: wrap; max-width: 100%; padding: .5rem .75rem; letter-spacing: .04em; line-height: 1.2; }
 }

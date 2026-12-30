@@ -84,7 +84,7 @@
   if ('IntersectionObserver' in window && !calm.matches) {
     var seen = new IntersectionObserver(function (list) {
       list.forEach(function (x) { if (x.isIntersecting) { start(x.target); seen.unobserve(x.target); } });
-    }, { rootMargin: '0px 0px -12% 0px', threshold: .15 });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: .05 });
     movers.forEach(function (el) { seen.observe(el); });
   } else {
     movers.forEach(start);

@@ -259,7 +259,7 @@
    },
    "parking": {
     "name": "Biltmore Avenue Garage (city garage)",
-    "text": "The LaZoom Room has no parking. Use the city garage at 61 South Lexington Avenue, a block away: $2 an hour, $15 a day at most, or a flat $10 for events, 7 feet of clearance. Repairs from early 2027 can close it. Then use 11 Sears Alley. Street meters are free after 6 pm and on Sunday.",
+    "text": "The LaZoom Room has no parking. Use the city garage at 61 South Lexington Avenue, a block away: $2 an hour, $15 a day at most, or $10 flat for events, 7 feet of clearance. Repairs from early 2027 can close it. Then use the county deck, 11 Sears Alley. Street meters are free after 6 pm and on Sunday.",
     "address": "61 South Lexington Avenue, Asheville, NC 28801",
     "near": "Biltmore Avenue Parking Garage"
    },
@@ -777,7 +777,7 @@
     "booking": "Timed tickets at grandfather.com/tickets. Arrive within 1 hour of your slot, then stay as long as you like.",
     "season": "The bridge turns 75 in 2027 with 2 sunset evenings, February 13 and October 1: $52, children $33, and only 150 people.",
     "kids": "Yonni's Clubhouse, new in April 2026, is made for ages 5 to 12, with live snakes and gray treefrogs.",
-    "time_needed": "3 hours on the mountain. It is 70 miles from Asheville, about 90 minutes.",
+    "time_needed": "3 hours on the mountain. The drive is 70 miles from Asheville, about 90 minutes each way.",
     "wear": "One layer more than you think. The bridge is 10 to 20 degrees colder than the lowlands.",
     "dogs": "On a leash, even across the bridge. Not in the buildings or at the animal habitats.",
     "food": "Mildred's Grill, 10 am to 4 pm: burgers, wraps, soup, homemade fudge. Or bring lunch, there are more than 100 picnic tables.",

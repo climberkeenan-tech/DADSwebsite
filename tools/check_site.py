@@ -528,6 +528,8 @@ if gindex:
                 key_ = f"{part['_file']}/{p['id']}"
                 check(p.get('phone') or p.get('url') or p.get('book'), f'{where}: no way to reach the place')
                 check('google.com/maps/dir/' in block or key_ in gindex['no_map'] or coords[key_]['mode'] in ('home', 'area'), f'{where}: no directions to the parking')
+                line = re.search(r'<p class="entry__where">.*?</p>', block, re.S)
+                check(line and (' drive from the house<' in line[0] or gindex['no_map'].get(key_, '?') in html.unescape(line[0])), f'{where}: the time under the name does not say that it is a drive')
                 if level:
                     h = p['hike']
                     check(h['alltrails_url'].startswith('https://www.alltrails.com/') and h['alltrails_label'] in LEVEL[level], f'{where}: AllTrails calls it {h["alltrails_label"]}, and it is on the {level} list')

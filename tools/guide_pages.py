@@ -96,11 +96,6 @@ def short(n):
     return f'{m} min' if not h else f'{h} hr' + (f' {m} min' if m else '')
 
 
-def words(n):
-    h, m = divmod(n, 60)
-    return f'about {m} minutes' if not h else f"about {h} hour{'s' if h > 1 else ''}" + (f' {m} minutes' if m else '')
-
-
 # ---------------------------------------------------------------- photos
 def img(name, up, sizes, cls='', eager=False, alt=None):
     p = PHOTO['photos'][name]; base = f'{up}assets/img/guides/photo-{name}-'
@@ -221,11 +216,6 @@ def icon_of(part, p):
     return 'mountains' if part['level'] else ICON['places'][part['key']][p['id']]
 
 
-def where_from(key):
-    n = minutes(key)
-    return X['no_map'][key] if key in X['no_map'] else f'{words(n)[0].upper() + words(n)[1:]} from the house'
-
-
 def board(part, up, ic, title, intro=''):
     rows = []
     for n, p in enumerate(part['places'], 1):
@@ -329,7 +319,7 @@ GROUP = {'Yes': ('Yes', 'yes'), 'Call first': ('Call first', 'call'), 'Split up'
 
 def entry(part, p, n, up, ic):
     key = f'{part["key"]}/{p["id"]}'; pid = p['id']; hike = p.get('hike'); photo = PHOTO['places'].get(key); level = part['level']
-    m = minutes(key); drive = f'{words(m)[0].upper() + words(m)[1:]} from the house' if m else X['no_map'][key]
+    m = minutes(key); drive = f'{short(m)} drive from the house' if m else X['no_map'][key]
     head = f'''<header class="entry__head">
             <span class="entry__num" data-ed-fixed>{n}</span>
             <h{3 if level else 2} class="entry__name" id="{pid}-name">{esc(p['name'])}</h{3 if level else 2}>

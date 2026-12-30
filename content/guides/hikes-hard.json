@@ -44,7 +44,7 @@
     "fee": "The hikers' lot is free, by one trail guide's account, and so is the state park on top for day use.",
     "hours": "The gate on top opens at 7 am and closes at 6 pm November to February, 8 to 10 pm otherwise. Cars left up there must be out by then.",
     "best_time": "April to September, when the days are long enough. Look at the summit webcams, nchighpeaks.org/webcams, and start at sunrise, because afternoon thunderstorms are common up high.",
-    "winter": "The Forest Service list shuts South Toe River Road from January 1 until the first weekend in April. Yet a trail club planned a February 2026 hike from the campground lot. Call (828) 689-9694.",
+    "winter": "A winter day is too short for this walk. The Forest Service list also shuts South Toe River Road from January 1 until the first weekend in April. Questions: (828) 689-9694.",
     "dogs": "Allowed on a leash of 6 feet or less.",
     "wear": "Boots, a rain jacket and layers. The summit runs 10 to 30 degrees colder than Asheville.",
     "safety": "Bears live here, so pack food away. Stay off the open summit in a thunderstorm. Unmarked side trails sent one AllTrails reviewer the wrong way in February 2026, so keep to the blue blazes.",
@@ -171,7 +171,7 @@
     },
     {
      "name": "The Underwood loop",
-     "why": "Up MacRae by ladder, back on the yellow Underwood Trail, just over 2 miles. It skips nine ladders and has one of its own."
+     "why": "Up MacRae by ladder, back on the yellow Underwood Trail. Just over 2 miles, 3 hours. It skips nine ladders and adds one."
     }
    ],
    "tip": "The booking page shows a price for every day, so look before you pick one. Adults pay $35 on peak days, $30 on most weekdays from March to September and $25 on quiet winter days. Book the first entry. You want 6 hours before the trails close.",
@@ -716,12 +716,12 @@
    ],
    "whole_house": {
     "answer": "Split up",
-    "how": "Shining Rock Wilderness stops groups at 10. The lot takes 25 to 30 cars, so send two groups an hour apart and plan another day out for the rest."
+    "how": "Shining Rock Wilderness stops groups at 10. The lot takes 25 to 30 cars, so send two groups 20 minutes apart from sunrise, and plan another day out for the rest."
    },
    "facts": {
     "time_needed": "8.5 to 10 hours with breaks. Explore Asheville says 7 to 10.",
     "fee": "Free. No permit, and no need to check in with the camp.",
-    "best_time": "March to May, or October. Summer hikers in 2025 and 2026 called the stretch above Deep Gap overgrown and buggy. From November to January it gets dark before a slow group is down.",
+    "best_time": "March to May, or October. Start at sunrise. Summer hikers call the stretch above Deep Gap overgrown and buggy. From November to January it gets dark before a slow group is down.",
     "winter": "You get here on ordinary roads. The summit stands 2,750 feet above your car, so expect snow and ice up there even when the lot is clear.",
     "dogs": "Allowed on a leash.",
     "limits": "10 people per group in the Shining Rock Wilderness.",
@@ -837,7 +837,7 @@
      "why": "Look past the town and you get the Plott Balsam range up close and the Smokies behind it."
     }
    ],
-   "tip": "Do the permit in the kitchen. It is free at sylvapolice.org/form, and it asks for a driver's license, a license plate, an emergency contact, your group size and when you expect to be back. Then save your appetite. Downtown Sylva is 10 minutes from the trailhead.",
+   "tip": "Do the permit in the kitchen. It is free at sylvapolice.org/form, and it asks for a driver's license, a license plate, an emergency contact, your group size and when you expect to be back. Then save your appetite. Downtown Sylva is 10 minutes from the trailhead by car.",
    "best_for": [
     "Whole house",
     "Full day",
@@ -852,7 +852,7 @@
     "time_needed": "6 to 7.5 hours for about 7 miles, up and back on the West Fork. AllTrails maps a 7.8 mile version.",
     "fee": "Free, donations welcome. Hiking takes a free permit, on paper at the lot or online. Keep it on you.",
     "best_time": "March to November, says the county's tourism office. In summer start early, before the heat and the afternoon storms.",
-    "winter": "Open all year, with an ordinary road to the lot. Ice forms on the rocky stretches higher up, so bring traction for your shoes.",
+    "winter": "Open all year, with an ordinary road to the lot. In December the sun sets around 5:20, so start by 9 am. Ice forms higher up, so bring traction for your shoes.",
     "kids": "Short legs get the Forest Therapy Trail by the lot, about half a mile with 4 small footbridges. The town calls it the only certified one in North Carolina.",
     "dogs": "Allowed on a leash.",
     "safety": "Steep, sudden edges on the summit rock. Anybody uneasy with heights can wait at the campsite just before it.",
@@ -1116,7 +1116,7 @@
     "how": "The lot is tiny and groups stop at 10, so send your strongest 8 in two cars. Everybody else drives on to Wiseman's View, a short paved walk to the rim."
    },
    "facts": {
-    "time_needed": "2.5 to 3.5 hours. A hiker who stopped at the tower and the river took 3.5.",
+    "time_needed": "3.5 to 4.5 hours with the river, breaks included. That is about 3 miles and up to 1,300 feet of climb, more than AllTrails counts. Tower only: 2.5 to 3 hours.",
     "fee": "Free. No permit for a day hike.",
     "best_time": "A dry day. Wet rock is what puts people on the ground here.",
     "winter": "Often no. Ice closed Old NC 105 in January 2026, and the county expected it might stay shut until March. Phone (828) 652-2144 first.",
@@ -1185,7 +1185,7 @@
     "alltrails_label": "Hard",
     "miles": 2.5,
     "gain_ft": 872,
-    "time": "2.5 to 3.5 hr",
+    "time": "3.5 to 4.5 hr",
     "route": "Out and back",
     "rating": 4.7,
     "reviews": 1306
@@ -1249,7 +1249,7 @@
     "how": "Both lots are small, so share rides. Strong legs do 14 miles. The rest do three, from Ox Creek Road to the same ruins and back."
    },
    "facts": {
-    "time_needed": "10 to 12 hours for all 14 miles, breaks included. Start at sunrise. A winter day is too short for it.",
+    "time_needed": "10 to 12 hours for all 14 miles, breaks included. Start at sunrise. A winter day is too short for it. In December even the 9.5 mile version needs an 8 am start.",
     "fee": "Free. There is no charge to use the Parkway.",
     "best_time": "April, May or September for all 14 miles, when the days are long. Fall to spring for the shorter versions. Summer reviews complain of bugs and brush, though crews have cleared a lot.",
     "winter": "Snow shuts the Parkway, not this lot, which lies on the Town Mountain Road side of the gate. The Parkway at Craven Gap, milepost 377.4, was closed on December 30, 2026.",
@@ -1263,7 +1263,7 @@
    "book": null,
    "parking": {
     "name": "Craven Gap gravel lot, Town Mountain Road at Parkway milepost 377.4",
-    "text": "From downtown Asheville take College Street and turn left on Town Mountain Road just before the tunnel. After about 15 minutes, in the last bend before the Parkway, the small, free gravel lot is on the left. Look for wooden steps, and never block a gate. When the Parkway is open, come up from US 70, about 20 minutes.",
+    "text": "From downtown Asheville take College Street, then left on Town Mountain Road before the tunnel. After about 15 minutes, in the last bend before the Parkway, the gravel lot is on the left. Look for wooden steps. Never block a gate. If the Parkway is open, drive it 5 miles up from US 70, about 20 minutes from the house.",
     "address": null,
     "near": "Craven Gap, Blue Ridge Parkway",
     "lat": 35.64801,
@@ -1358,7 +1358,7 @@
   {
    "name": "Calloway Peak via the Profile Trail",
    "area": "Grandfather Mountain State Park, Banner Elk",
-   "why": "The free back way up Grandfather Mountain, 3.6 miles to the ridge. The lower streamside part is still closed. Park before 10 am.",
+   "why": "The free back way up Grandfather Mountain: about 8 miles round trip, 6.5 to 8 hours. Streamside part still closed. Park before 10 am.",
    "url": "https://www.ncparks.gov/state-parks/grandfather-mountain-state-park"
   },
   {
@@ -1370,7 +1370,7 @@
   {
    "name": "Blackrock Mountain",
    "area": "Pinnacle Park, Sylva",
-   "why": "Same lot as the Pinnacle, but turn right. Nearly 2,700 feet of climb to a top just under 6,000, with views all around.",
+   "why": "Same lot as the Pinnacle, but turn right. 7.1 miles round trip, 6.5 to 7.5 hours, nearly 2,700 feet up to open views.",
    "url": "https://ashevilletrails.com/nantahala-national-forest/blackrock-mountain/"
   }
  ],
@@ -1389,7 +1389,7 @@
   },
   {
    "q": "Which hard hikes near Asheville work in winter when the Blue Ridge Parkway is closed?",
-   "a": "Shortoff Mountain above Lake James is the sunny choice, 4 to 4.5 hours. Graybeard in Montreat and the Pinnacle in Sylva start from ordinary roads too. So do Cold Mountain and Lane Pinnacle, but a winter day is too short for most people to finish them. Expect ice near every top. The road to the Mount Mitchell Trail may be gated from January 1 to early April."
+   "a": "Shortoff Mountain above Lake James is the sunny choice, 4 to 4.5 hours. Graybeard in Montreat and the Pinnacle in Sylva start from ordinary roads too, but leave early. Cold Mountain, Lane Pinnacle and the Mount Mitchell Trail are too long for most people on a winter day. Expect ice near every top. The road to the Mount Mitchell Trail may be gated from January 1 to early April."
   }
  ]
 }
