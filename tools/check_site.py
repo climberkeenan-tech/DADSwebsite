@@ -330,11 +330,26 @@ for rule in rules:
     check(page is not None, f'_redirects: forwards to a page that does not exist: {line}')
     if page and frag:
         check(frag in ids[page], f'_redirects: no section "{frag}" on {page}: {line}')
-headers = (REPO / '_headers').read_text(encoding='utf-8')
-for host in ('https://:project.pages.dev/*', 'https://:version.:project.pages.dev/*'):
-    check(re.search(re.escape(host) + r'\n[ \t]+X-Robots-Tag: noindex', headers), f'_headers: no noindex rule for {host}')
-check(not re.search(r'^(/|https://(www\.)?ashevilleviews)', headers, re.M), '_headers: a rule would touch the real address')
-check(len(re.findall(r'X-Robots-Tag', headers, re.I)) == 2 and not re.search(r'ai-grounding|ai-training|nosnippet|noarchive', headers, re.I), '_headers: an extra robots or AI limit')
+# _headers: the host's free copies of the site stay out of search, and no rule limits search or AI on the real address
+blocks = {}
+for line in (REPO / '_headers').read_text(encoding='utf-8').splitlines():
+    if not line.strip() or line.startswith('#'):
+        continue
+    if line[0] in ' \t':
+        blocks[pattern].append(line.strip())
+    else:
+        pattern = line.strip()
+        check(pattern not in blocks, f'_headers: {pattern} is there twice')
+        blocks[pattern] = []
+FREE = ('https://:worker.:account.workers.dev/*', 'https://:project.pages.dev/*', 'https://:version.:project.pages.dev/*')
+for pattern in FREE:
+    check(blocks.get(pattern) == ['X-Robots-Tag: noindex'], f'_headers: no noindex rule for {pattern}')
+for pattern, lines in blocks.items():
+    if pattern in FREE:
+        continue
+    check(pattern.startswith('/'), f'_headers: an unexpected address: {pattern}')
+    check(lines and all(re.fullmatch(r'[A-Za-z-]+: \S.*', x) for x in lines), f'_headers: a line under {pattern} is not "Name: value"')
+    check(not re.search(r'x-robots-tag|noindex|nosnippet|noarchive|content-signal|ai-grounding|ai-training', ' '.join(lines), re.I), f'_headers: a search or AI limit on the real address under {pattern}')
 
 # ---- 8. The contact address stays readable where the host hides email addresses
 # Cloudflare swaps an address in the page text, or in a link, for a code that only script can read.
