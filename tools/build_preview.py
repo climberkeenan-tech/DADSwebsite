@@ -71,7 +71,7 @@ for page in pages:
     # for search engines and link cards only
     raw = re.sub(r'[ \t]*<!-- build:jsonld.*?<!-- /build:jsonld -->\n?', '', raw, flags=re.S)
     raw = re.sub(r'[ \t]*<script type="application/ld\+json">.*?</script>\n?', '', raw, flags=re.S)
-    raw = re.sub(r'[ \t]*<link rel="(?:canonical|preload|icon|alternate)"[^>]*>\n?', '', raw)
+    raw = re.sub(r'[ \t]*<link rel="(?:canonical|preload|icon|apple-touch-icon|alternate)"[^>]*>\n?', '', raw)
     raw = re.sub(r'[ \t]*<meta (?:property="og:|name="(?:twitter:|google-site-verification|description))[^>]*>\n?', '', raw)
     # the Claude app draws a page with viewport-fit=cover under its own top bar
     raw = raw.replace(', viewport-fit=cover', '')

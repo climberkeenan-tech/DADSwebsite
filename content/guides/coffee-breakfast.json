@@ -361,7 +361,7 @@
     "how": "Order at the counter in small groups and take tables as they open up, inside or out front. For breakfast at the house, ask about catering at (828) 505-3449."
    },
    "facts": {
-    "price": "An undated traveler tip for the Haywood Road shop puts 3 gravies at $7. The menu board has the rest.",
+    "price": "About $7 for 3 gravies, by a traveler's tip. The menu board has the rest.",
     "hours": "Daily, 8 am to 2 pm, on Biltmore Avenue and at 733 Haywood Road in West Asheville.",
     "booking": "No table booking. Order at the counter, or try the Toast page for the Biltmore Avenue shop.",
     "kids": "The jam bar keeps small hands busy. In August 2026 a child declared the Haywood Road shop the best breakfast place.",
@@ -470,7 +470,7 @@
     "how": "Send two people for the box. Two dozen gives 19 people one each, with five left for whoever did the driving. For four dozen or more, email the shop two days ahead."
    },
    "facts": {
-    "price": "$2.75 for 1, $15 for 6 and $30 for 12 in a March 2024 write-up. Today's price is on the order page.",
+    "price": "$2.75 for 1, $15 for 6 and $30 for 12 in March 2024. Today's price is on the order page.",
     "hours": "Wednesday to Monday, 8 am to 1 pm. Closed Tuesday.",
     "booking": "Walk in, order online, or phone (828) 774-5667 during opening hours for pickup.",
     "time_needed": "About 20 minutes. A guest in May 2026 waited 10 to 15 minutes in a packed shop. There are a few tables inside and picnic tables outside.",
@@ -564,8 +564,7 @@
    "tip": "Doors open at 8 am. Get your morning bun, then sit with a coffee until the quiche comes out at 9. Do not leave it for lunch: a guest who came around 1 pm found little left to choose from.",
    "best_for": [
     "Couples",
-    "Quick stop",
-    "Whole house"
+    "Quick stop"
    ],
    "whole_house": {
     "answer": "Call first",
@@ -665,7 +664,6 @@
    ],
    "tip": "Order first, sit second: you pay at the counter and get your table there. Coming as a crowd? Ask for the patio, because a reviewer says the inside gets loud once a few larger groups start talking.",
    "best_for": [
-    "Whole house",
     "Kids",
     "Close to the house",
     "Outdoor seating"
@@ -788,7 +786,7 @@
    "book": null,
    "parking": {
     "name": "Short Coxe Avenue, or the Ironwood garage",
-    "text": "Cars park along both curbs of Short Coxe Avenue, and the city's metered zones end a few blocks north of here. Read the signs anyway. Curb full? The Ironwood Parking Garage, 45 Federal Alley, is about 7 minutes away on foot, behind Swannanoa Cleaners on Coxe Avenue. It charges $2 an hour.",
+    "text": "Cars park along both curbs of Short Coxe Avenue, and the city's metered zones end a few blocks north of here. Read the signs anyway. Curb full? The Ironwood Parking Garage, 45 Federal Alley, is about 7 minutes away on foot, behind Swannanoa Cleaners on Coxe Avenue. The ballpark's guide quotes $2 an hour, but read the sign.",
     "address": "45 Federal Alley, Asheville, NC 28801",
     "near": "Ironwood Parking Garage",
     "lat": 35.5887,

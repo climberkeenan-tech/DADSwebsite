@@ -2477,6 +2477,10 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 .tt-home__lead { max-width: 38em; }
 .tt-arrows { display: none; }
 .tt-home__all { margin-top: .25rem; }
+.credits { margin-top: 1.25rem; color: var(--ink-soft); font-size: var(--fs-small); }
+.credits summary { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; text-decoration: underline; text-decoration-color: var(--gold-deep); text-underline-offset: .35em; cursor: pointer; }
+.credits li { padding: .2rem 0; }
+.credits a { text-underline-offset: .2em; }
 .tt-home .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 @media (min-width: 62em) {
   .tt-home__head { grid-template-columns: minmax(0, 1fr) auto; }

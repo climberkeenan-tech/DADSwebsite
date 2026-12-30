@@ -45,7 +45,7 @@
     "kids": "Sandbox with toys, garden, nature trail and a fire pit. Guided tours are 12 and over, with no exception for babies.",
     "dogs": "Back patio and outdoor areas only.",
     "time_needed": "A tour runs 60 to 180 minutes. Add a meal and that is half a day.",
-    "season": "Free amphitheater shows on Saturdays and Sundays, 2 to 5 pm, in the warm months. More than 4,500 vintage Santas on show through January 3, 2027.",
+    "season": "Free amphitheater shows on Saturdays and Sundays, 2 to 5 pm, in the warm months. At Christmas 2026 more than 4,500 vintage Santas were on show.",
     "wear": "Long pants and closed-toe shoes for the Beer Geek Tour, which is 21 and over."
    },
    "address": "100 Sierra Nevada Way, Mills River, NC 28732",
@@ -256,7 +256,7 @@
    },
    "facts": {
     "price": "The winery posts none. A visitor's July 2025 report lists glasses at $9 to $10, bottles at about $23 to $27 and a cheese tray at $20.",
-    "hours": "Sunday to Thursday noon to 6 pm, Friday and Saturday noon to 8 pm. New Year's Day 2027 is a $25 ticketed lunch, noon to 4 pm. Check the website.",
+    "hours": "Sunday to Thursday noon to 6 pm, Friday and Saturday noon to 8 pm. Check the website.",
     "booking": "Walk in and order at the register. Concerts and dinners are ticketed on the website.",
     "kids": "Families with children are welcome.",
     "dogs": "Dogs are welcome.",
@@ -354,12 +354,12 @@
    },
    "facts": {
     "price": "A meal at Oscar's usually runs under $20 a person.",
-    "hours": "Taproom in December 2026: Monday to Friday noon to 9 pm, Saturday 11 am to 10 pm, Sunday 11 am to 7 pm. Oscar's keeps shorter hours. Check the website.",
+    "hours": "Monday to Friday noon to 9 pm, Saturday 11 am to 10 pm, Sunday 11 am to 7 pm in December 2026. January may differ. Oscar's keeps shorter hours. Check the website.",
     "booking": "Only the Silo Cabanas, made from old grain silos, can be reserved. Brewery tours, 50 minutes with 5 samples, are booked ahead online.",
     "kids": "A natural playground called Crafted for Kids and a meadow to run in. Snacks from home are allowed for children only.",
     "dogs": "On a leash on the patio, the meadow and the disc golf course. No pets inside the taproom since November 6, 2026.",
     "time_needed": "2 to 3 hours, by AshevilleLoop's guide.",
-    "season": "Meadow music 4 nights a week in the warm months. A free weekly series runs 6 to 8 pm, next on Wednesday, December 30, 2026, indoors when it rains.",
+    "season": "Meadow music 4 nights a week in the warm months. A free music series runs one evening a week, 6 to 8 pm, indoors when it rains. Call (828) 299-3370 for the day.",
     "wear": "No open-toed shoes on the brewery tour."
    },
    "address": "12 Old Charlotte Highway, Suite 200, Asheville, NC 28803",
@@ -462,7 +462,7 @@
     "kids": "Children sit in the Watershed building, where a snack pack is $9. The Skyward building and the tours are 21 and over.",
     "dogs": "On a leash in the marked outdoor areas, and not on event days.",
     "food": "Cheese boards, trout, pimento cheese and hummus. No outside food or alcohol.",
-    "season": "Winter Winederland, with more than 60,000 lights, stays open until 7 pm through January 3, 2027. Walk-ins welcome."
+    "season": "At Christmas 2026 Winter Winederland had more than 60,000 lights and stayed open until 7 pm."
    },
    "address": "623 Deep Gap Road, Flat Rock, NC 28731",
    "phone": "(828) 513-3773",
@@ -523,20 +523,20 @@
    "name": "Pisgah Brewing Company",
    "kind": "Brewery and live music venue",
    "area": "Black Mountain",
-   "hook": "Bring the banjo. Tuesday is an open bluegrass jam, and beginners can sit in too.",
+   "hook": "Bring the banjo. On Sunday at 6:30 pm the stage opens to anybody who wants to sit in.",
    "story": [
-    "Any age, any skill level, as long as it is acoustic. On Tuesday evenings at 6 pm the taproom turns into an open bluegrass jam, and listening costs nothing. Sunday has its own jam at 6:30 pm, with a featured artist and an open invitation to sit in. The January 2027 calendar holds 15 shows on the indoor stage, and all 15 are free. In summer and fall the music moves out to an 8-acre meadow with a big stage, and the tickets start.",
+    "A featured artist starts the Sunday jam, and then the invitation goes out to the room. Sit in or just listen, it costs nothing either way. The brewery also lists an unplugged bluegrass jam for all ages and skill levels, Tuesdays at 6 pm. It had no January 2027 dates in late December, so call (828) 669-0190 before you load the banjo. The January calendar holds 15 shows on the indoor stage, and all 15 are free. In summer and fall the music moves out to an 8-acre meadow with a big stage, and the tickets start.",
     "The bank said no. Dave Quinn was a music major whose home-brewed pale ale had won gold in a national contest with 3,148 entries, so he cut off his ponytail, shaved his beard and asked for a loan. The banker asked for his ID, doubting he was old enough to drink. Quinn bought old tanks for $15,000 instead, hauled them from Myrtle Beach on a neighbor's flatbed for gas money and beer, and sold his first keg in April 2005. The bar came after a band played for tips and somebody sold grilled cheese outside."
    ],
    "picks_label": "Do this",
    "picks": [
     {
-     "name": "Tuesday bluegrass jam",
-     "why": "Send your beginner into the jam and make the rest of the house the audience. Free, 6 pm. Check the calendar for dates."
-    },
-    {
      "name": "Sunday Jam",
      "why": "The brewery calls it a Sunday tradition. Featured players open the stage to any musician who wants in, 6:30 pm, free."
+    },
+    {
+     "name": "Tuesday bluegrass jam",
+     "why": "Send your beginner into the jam and make the rest of the house the audience. Free, 6 pm, when it is on the calendar. Call first."
     },
     {
      "name": "Pisgah Pale Ale",
@@ -851,8 +851,8 @@
     "price": "Barbecue plates $15 to $20, ribs $14 to $32, brisket $32 a pound, pulled pork $18 a pound.",
     "hours": "Closed Monday and Tuesday. Beer Wednesday and Thursday 3 to 9 pm, Friday from 2, Saturday noon to 9, Sunday noon to 8. Barbecue stops at 7:30, Saturday 7, Sunday 6.",
     "booking": "By phone. The Book button on the brewery's website dials (828) 575-2370.",
-    "kids": "Kid friendly, according to a Google review on the brewery's own site.",
-    "dogs": "Leashed dogs are welcome outdoors, says a Google review on the brewery's own site.",
+    "kids": "Kid friendly, by one guest's account.",
+    "dogs": "Leashed dogs are welcome outdoors, by one guest's account. Call to be sure.",
     "food": "Brisket Thursday to Saturday, ribs Saturday and Sunday, pulled pork, a ground brisket burger, and a shorter menu on Wednesday.",
     "season": "Bluegrass Wednesday, live music Saturday, trivia Sunday."
    },
@@ -865,7 +865,7 @@
    },
    "parking": {
     "name": "At the brewery, 995 Riverside Drive",
-    "text": "Park at the building, 995 Riverside Drive, about 0.8 mile north of Broadway Street. You pass Zillicoah Beer Company first, and this is just past it. A customer review from 2021 calls the parking ample, but no page describes the lot. With a van, settle the space in the same call as the tables.",
+    "text": "Park at the building, 995 Riverside Drive, about 0.8 mile north of Broadway Street. You pass Zillicoah Beer Company first, and this is just past it. One guest called the parking ample in 2021. With a van, settle the space in the same call as the tables.",
     "address": "995 Riverside Drive, Asheville, NC 28804",
     "near": "Riverside Rhapsody Beer Company"
    },
@@ -1048,7 +1048,7 @@
   },
   {
    "q": "Where can you hear free live music at a brewery near Swannanoa or Black Mountain?",
-   "a": "Pisgah Brewing, on US 70 in Black Mountain. All 15 taproom shows on its January 2027 calendar are free, and musicians can join the Sunday jam at 6:30 pm. It also hosts a Tuesday evening bluegrass jam at 6 pm. Check its calendar for dates. It closes on Mondays. Highland Brewing in East Asheville runs a free weekly music series from 6 to 8 pm."
+   "a": "Pisgah Brewing, on US 70 in Black Mountain. All 15 taproom shows on its January 2027 calendar are free, and musicians can join the Sunday jam at 6:30 pm. Its weekly list also has a Tuesday bluegrass jam at 6 pm. Call (828) 669-0190 for the dates. It closes on Mondays. Highland Brewing in East Asheville runs a free weekly music series from 6 to 8 pm."
   },
   {
    "q": "Do you need a ticket for the Biltmore winery, and what does it cost?",

@@ -17,13 +17,13 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 DIST = REPO / 'dist'
-LIMIT = 25 * 1024 * 1024          # Cloudflare Pages refuses any single file above 25 MiB
+LIMIT = 25 * 1024 * 1024          # the host (Cloudflare) refuses any single file above 25 MiB
 SITE = 'https://www.ashevilleviews.com/'
 PAGES = ['index.html', 'facts/index.html', '404.html']
 guides_index = REPO / 'content' / 'guides' / 'index.json'
 if guides_index.exists():          # the Top 10 lists: the page with all of them and one page for each list
     PAGES += ['guides/index.html'] + [f'guides/{li["slug"]}/index.html' for li in json.loads(guides_index.read_text(encoding='utf-8'))['lists']]
-FIXED = ['css/site.css', 'css/guides.css', 'js/site.js', 'js/guides.js', 'favicon.svg', 'sitemap.xml',
+FIXED = ['css/site.css', 'css/guides.css', 'js/site.js', 'js/guides.js', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png', 'sitemap.xml',
          'fonts/figtree-latin-wght-normal.woff2', 'fonts/libre-caslon-display-latin-400-normal.woff2',
          'fonts/LICENSE-Figtree.txt', 'fonts/LICENSE-LibreCaslonDisplay.txt',
          '_headers',      # read by the host: keeps its free duplicate address out of search indexes
@@ -117,7 +117,7 @@ print(f'dist/: {count} files, {total / 1e6:.1f} MB')
 for rel in missing:
     print('  MISSING', rel)
 for rel, size in big:
-    print(f'  TOO BIG for Cloudflare Pages (over 25 MiB): {rel} is {size / 1048576:.1f} MiB')
+    print(f'  TOO BIG for the host (over 25 MiB): {rel} is {size / 1048576:.1f} MiB')
 for line in broken:
     print('  NOT IN dist/:', line)
 sys.exit(1 if missing or big or broken else 0)

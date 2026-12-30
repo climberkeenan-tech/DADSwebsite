@@ -4,6 +4,7 @@
 Reads full-size JPEGs from source/photos and source/stills and writes
 assets/img/photos/<name>-<width>.avif and .jpg at a few widths, plus
 assets/img/photos/manifest.json listing what exists and each photo's shape.
+Last it cuts share-home.jpg, the picture for shared links.
 
 Usage:
     python3 tools/build_photos.py [--only name1,name2] [--widths 800,1600,2400]
@@ -59,6 +60,25 @@ def jpeg_from_avif(job):
     return made
 
 
+def share_picture():
+    """share-home.jpg: what a chat or a social site shows for a link to the house. 1200 x 630, and under 300 KB, because
+    WhatsApp is reported to drop bigger pictures. Cut from the dusk photo of the front, with the pink sky and the whole porch."""
+    wide = [f for f in ("front-twilight-2400.avif", "front-twilight-2400.jpg", "front-twilight-1600.jpg") if os.path.exists(os.path.join(OUT, f))]
+    if not wide:
+        return
+    im = Image.open(os.path.join(OUT, wide[0])).convert("RGB")
+    w, h = im.size
+    tall = round(w * 630 / 1200)
+    top = round((h - tall) * 0.3)
+    im = im.crop((0, top, w, top + tall)).resize((1200, 630), Image.LANCZOS)
+    out = os.path.join(OUT, "share-home.jpg")
+    for quality in range(86, 40, -2):
+        im.save(out, quality=quality, optimize=True, progressive=True)
+        if os.path.getsize(out) < 290_000:
+            break
+    print("share-home.jpg:", os.path.getsize(out) // 1024, "KB at quality", quality)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", default="")
@@ -74,6 +94,7 @@ def main():
                 found.setdefault(m[1], []).append(int(m[2]))
         with ProcessPoolExecutor(max_workers=3) as ex:
             print(sum(ex.map(jpeg_from_avif, sorted(found.items()))), "JPEG copies made from", len(found), "photos")
+        share_picture()
         return
     widths = [int(w) for w in a.widths.split(",")]
     only = set(filter(None, a.only.split(",")))
@@ -95,6 +116,7 @@ def main():
             manifest[name] = info
     json.dump(manifest, open(manifest_path, "w"), indent=1, sort_keys=True)
     print(f"{len(jobs)} photos processed, manifest has {len(manifest)} entries")
+    share_picture()
 
 
 if __name__ == "__main__":

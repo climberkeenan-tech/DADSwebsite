@@ -64,6 +64,7 @@
     var revealAt = FADE;
     var seekTo = 0;         // where to pick the film up after a change of file
     var frameWatch = false;
+    var ran = false;        // this file has shown a picture
     var hd = '';            // the 1080p file this browser plays well, if any
     var hdKnown = false;    // the browser has answered (the film waits for this, briefly)
 
@@ -93,7 +94,7 @@
 
     function reveal() {
       if (live) return;
-      live = true;
+      live = ran = true;
       hero.classList.add('is-live');
     }
     function watchForReveal() {
@@ -121,7 +122,7 @@
       current = which;
       currentShape = shape();
       tried[which] = true;
-      live = false;
+      live = ran = false;
       hero.classList.remove('is-live');
       seekTo = at > FADE ? at : 0;
       revealAt = Math.max(FADE, seekTo + 0.05);
@@ -250,14 +251,8 @@
 
     on(video, 'timeupdate', watchForReveal);
     on(video, 'playing', function () { setState('playing'); watchForReveal(); });
-    on(video, 'ended', function () {
-      // "loop" normally prevents this. A player that stops at the end of the pieces is started again
-      if (!started || userPaused) return;
-      video.currentTime = 0;
-      sync();
-    });
     on(video, 'pause', function () {
-      if (!started || video.ended) return;
+      if (!started) return;
       // Paused by the browser itself while on screen (to save power, say): offer the button
       if (!userPaused && inView && !doc.hidden) userPaused = true;
       if (userPaused) setState(live ? 'paused' : 'waiting');
@@ -280,6 +275,28 @@
         setState('off');
       }
     });
+
+    // Safety net. The film is dark at its start and its end, and a player that stops there instead of starting over
+    // (some do with the pieces, although "loop" is set) would leave a dark opening. So the photo comes back within a
+    // second or two, and if the film still does not move, it is loaded again.
+    (function neverDark() {
+      var before = -1, still = 0;
+      setInterval(function () {
+        var t = video.currentTime;
+        var dark = t < FADE || video.duration - t < FADE;
+        still = ran && dark && t === before && inView && !userPaused && !doc.hidden ? still + 1 : 0;
+        before = t;
+        if (still === 1) {
+          live = false;
+          revealAt = FADE;
+          hero.classList.remove('is-live');
+        } else if (still === 4) {
+          still = 0;
+          load(current, 0);
+          play();
+        }
+      }, 1000);
+    })();
 
     // Pause when the hero is scrolled out of view, resume when it returns
     if (canWatch) {

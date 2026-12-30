@@ -11,7 +11,7 @@
    "hook": "Start at a river bridge. Stop when nothing east of the Mississippi is higher.",
    "story": [
     "A bridge, a left turn, and then five and a half miles of up. You leave oak and hickory at the river, walk through a belt of birch and finish in spruce and fir that smells like Christmas trees, even in midsummer. Then the forest spits you out onto a paved path at 6,684 feet. Everybody around you drove here. You came up from the river.",
-    "Dr. Elisha Mitchell died for this mountain. His former student Thomas Clingman, by then a senator, insisted that a peak in the Smokies was higher. So in 1857 Mitchell, 63 years old, came back to check his numbers and fell to his death at a waterfall. He had been right all along, by 41 feet. His tomb is on the summit, a few steps from the deck. Most hikers need 7 to 11 hours to get there and back. If your longest walk this year was through an airport, take the car."
+    "Dr. Elisha Mitchell died for this mountain. His former student Thomas Clingman, by then a congressman, insisted that a peak in the Smokies was higher. So in 1857 Mitchell, 63 years old, came back to check his numbers and fell to his death at a waterfall. He had been right all along, by 41 feet. His tomb is on the summit, a few steps from the deck. Most hikers need 7 to 11 hours to get there and back. If your longest walk this year was through an airport, take the car."
    ],
    "picks_label": "Do this",
    "picks": [
@@ -41,7 +41,7 @@
    },
    "facts": {
     "time_needed": "7 to 11 hours there and back, going by hikers' own reports. The Forest Service allows about 6 hours for the climb alone.",
-    "fee": "No trail fee turned up, and the state park on top is free for day use.",
+    "fee": "The hikers' lot is free, by one trail guide's account, and so is the state park on top for day use.",
     "hours": "The gate on top opens at 7 am and closes at 6 pm November to February, 8 to 10 pm otherwise. Cars left up there must be out by then.",
     "best_time": "April to December, when no winter gate is due on the road in. Look at the summit webcams, nchighpeaks.org/webcams, and start early, because afternoon thunderstorms are common up high.",
     "winter": "The Forest Service list shuts South Toe River Road from January 1 until the first weekend in April. Yet a trail club planned a February 2026 hike from the campground lot. Call (828) 689-9694.",
@@ -344,7 +344,7 @@
    "book": null,
    "parking": {
     "name": "Mount Mitchell summit parking lot",
-    "text": "Leave the Blue Ridge Parkway at milepost 355.3 and follow NC 128 about 4.8 miles to its end. The lot is large, paved and free, with restrooms and water. Walk to the picnic area at the north end and look for the Deep Gap Trail sign. On warm weekends the lot fills by mid-morning.",
+    "text": "Leave the Blue Ridge Parkway at milepost 355.4 and follow NC 128 about 4.5 miles to its end. The lot is large, paved and free, with restrooms and water. Walk to the picnic area at the north end and look for the Deep Gap Trail sign. On warm weekends the lot fills by mid-morning.",
     "address": "2388 NC 128, Burnsville, NC 28714",
     "near": "Mount Mitchell Summit Parking",
     "lat": 35.76735,
@@ -730,7 +730,7 @@
     "signal": "Little to none. In an emergency text 911, which can get through when a call does not."
    },
    "address": "Little East Fork Road, past Camp Daniel Boone (No. 3647), Canton, NC 28716",
-   "phone": "(828) 877-3265",
+   "phone": "(828) 866-3437",
    "url": "https://www.fs.usda.gov/r08/northcarolina/recreation/trails/art-loeb-trail-national-recreation-trail-section-3",
    "book": null,
    "parking": {
@@ -777,7 +777,8 @@
     "Length: AllTrails 10.4 miles, Explore Asheville 10.6, the Tennessee club 9.9. One reviewer's watch showed about 2 miles more.",
     "Winter state of Little East Fork Road was not confirmed. It was not on the Forest Service list of weather closures of December 23, 2026. Pisgah Ranger Station, (828) 877-3265.",
     "No toilet at the trailhead was mentioned anywhere.",
-    "3647 Little East Fork Road is the office of Camp Daniel Boone. The lot has no number of its own and lies past the last camp building."
+    "3647 Little East Fork Road is the office of Camp Daniel Boone. The lot has no number of its own and lies past the last camp building.",
+    "Phone: the Pisgah Ranger District's own page and the region's list of offices print (828) 866-3437. Older Forest Service pages print (828) 877-3265."
    ],
    "hike": {
     "alltrails_url": "https://www.alltrails.com/trail/us/north-carolina/cold-mountain-via-art-loeb-trail",
@@ -1242,19 +1243,18 @@
    "tip": "Cut it down without losing the lodge. From the Bull Gap lot on Ox Creek Road it is 9.5 miles round trip. When the Parkway is open, AllTrails has a 4.1 mile version that starts higher up and goes straight to the view.",
    "best_for": [
     "Full day",
-    "Close to the house",
     "Big view",
     "Free"
    ],
    "whole_house": {
     "answer": "Yes",
-    "how": "No group limit turned up, but both lots are small, so share rides. Strong legs do 14 miles. The rest do three, from Ox Creek Road to the same ruins and back."
+    "how": "Both lots are small, so share rides. Strong legs do 14 miles. The rest do three, from Ox Creek Road to the same ruins and back."
    },
    "facts": {
     "time_needed": "7.5 to 8.5 hours for all 14 miles. In winter leave at first light.",
     "fee": "Free. There is no charge to use the Parkway.",
     "best_time": "Fall to spring. Summer reviews complain of bugs and brush, though crews have cleared a lot since Helene.",
-    "winter": "Snow shuts the Parkway, not this lot. It lies on the Town Mountain Road side of the gates, and the Park Service had that way in open on December 20, 2026.",
+    "winter": "Snow shuts the Parkway, not this lot. It lies on the Town Mountain Road side of the gates. Look at the Park Service road page for Craven Gap anyway, milepost 377.4. It said open on December 20, 2026 and closed on December 30.",
     "dogs": "Allowed on a leash of 6 feet or less.",
     "safety": "Rattlesnakes, copperheads and poison ivy all live along this trail, and bears are often seen around Craven Gap. The Park Service still warns of hidden storm damage.",
     "toilets": "None at Craven Gap."
@@ -1265,7 +1265,7 @@
    "book": null,
    "parking": {
     "name": "Craven Gap gravel lot, Town Mountain Road at Parkway milepost 377.4",
-    "text": "From downtown Asheville take College Street and turn left on Town Mountain Road just before the tunnel. Drive it almost to the Parkway, about 15 minutes. The small, free gravel lot is on the left in the last bend, where unpaved Webb Cove Road comes in. No trail sign. Look for wooden steps. Never park in front of a gate.",
+    "text": "From downtown Asheville take College Street and turn left on Town Mountain Road just before the tunnel. Drive it almost to the Parkway, about 15 minutes. The small, free gravel lot is on the left in the last bend, where unpaved Webb Cove Road comes in. No trail sign. Look for wooden steps. Never park in front of a gate. When the Parkway is open, come up it from US 70 instead. That is 5 miles, and about 20 minutes from the house.",
     "address": null,
     "near": "Craven Gap, Blue Ridge Parkway",
     "lat": 35.64801,
@@ -1380,7 +1380,7 @@
   },
   {
    "q": "Can 15 people hike together in the mountains around Asheville?",
-   "a": "Not everywhere. Linville Gorge and the Shining Rock Wilderness stop a group at 10, which covers Shortoff Mountain, Table Rock, Babel Tower and Cold Mountain. Montreat wants a call for more than 10. No limit turned up for Mount Craig at Mount Mitchell, Pinnacle Park in Sylva or the Mountains-to-Sea Trail at Craven Gap. Share cars anyway, because the lot at Pinnacle Park fits only about 20."
+   "a": "Not everywhere. Linville Gorge and the Shining Rock Wilderness stop a group at 10, which covers Shortoff Mountain, Table Rock, Babel Tower and Cold Mountain. Montreat wants a call for more than 10. Mount Craig at Mount Mitchell, Pinnacle Park in Sylva and the Mountains-to-Sea Trail at Craven Gap post no limit that we know of. Share cars anyway, because the lot at Pinnacle Park fits only about 20."
   },
   {
    "q": "Which hard hikes near Asheville work in winter when the Blue Ridge Parkway is closed?",

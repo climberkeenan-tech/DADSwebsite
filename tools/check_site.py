@@ -121,6 +121,8 @@ for page in pages:
     a = kit['property']['address']
     check(a['street'] in text[page] and a['zip'] in text[page], f'{page}: the address is missing')
     check(f"{kit['rating']['score']} out of 5 from {kit['rating']['count']} reviews on Airbnb" in text[page] and f"Rating as of {kit['rating']['as_of']}" in text[page], f'{page}: the rating sentence or its date is missing')
+    check(kit['rating'].get('guest_favorite') is True or not re.search(r'guest favou?rite', pages[page], re.I), f'{page}: says Guest favorite, but the fact file does not say that the listing shows the badge')
+    check(not re.search(r'parking for 4 cars|hanging chair|&copy; \d{4}|around the fire\b', pages[page]), f'{page}: holds words that were corrected on 2026-12-30')
     check(not re.search(r'from (?!%d\b)\d+ reviews' % kit['rating']['count'], text[page]) and not re.search(r'all (?!%d\b)\d+ reviews' % kit['rating']['count'], text[page], re.I), f'{page}: a review count differs from the fact file')
     check(f'href="{kit["links"]["book_direct"]}"' in pages[page], f'{page}: no plain link to the booking page')
     check(f'href="{kit["links"]["quote"]}"' in pages[page], f'{page}: no plain link to the page that shows the quote')
@@ -247,6 +249,8 @@ check(form in kit['faq']['items'][0]['a'] and 'cost' in kit['faq']['items'][0]['
 check(form not in kit['pricing']['text'], 'pricing.text (the Book section) holds the address form: it belongs in the cost answer and on the fact sheet')
 for page, raw in every_page.items():
     check(not re.search(r'check-?(in|out)=\d', raw, re.I), f'{page}: prints a dated quote address with real dates (they go stale): only the form with placeholders is allowed')
+    bad = [v for v in re.findall(r'(?:href|src)="([^"]*)"', re.sub(r'<script\b.*?</script>', '', raw, flags=re.S)) if re.search(r'[<>\s]', v) or not v]
+    check(not bad, f'{page}: a broken address in a link: {bad[:2]}')
     check('checkin=YYYY-MM-DD' not in ''.join(re.findall(r'href="[^"]*"', raw)), f'{page}: the address form is a link (its placeholders lead nowhere)')
     check(raw.count(html.escape(form)) == raw.count('<span class="addr">' + html.escape(form) + '</span>'), f'{page}: the address form is printed outside the span that lets it wrap on a phone')
 for url in rental['sameAs'] + [rental['potentialAction']['target']]:
@@ -259,6 +263,14 @@ home = pages['index.html']
 check(f'<title>{html.escape(kit["seo"]["title"])}</title>' in home, 'index.html: title differs from the fact file')
 check(len(re.findall(r'<meta (?:name|property)="(?:description|og:description|twitter:description)" content="' + re.escape(html.escape(kit['seo']['description'], quote=True)) + '">', home)) == 3, 'index.html: description differs from the fact file')
 check('<link rel="canonical" href="https://www.ashevilleviews.com/">' in home, 'index.html: canonical')
+# the picture of a shared link: the size the tags give, and small enough for WhatsApp
+for page in ('index.html', 'facts/index.html'):
+    tags = dict(re.findall(r'<meta (?:property|name)="(og:image|og:image:width|og:image:height|twitter:image)" content="([^"]+)"', pages[page]))
+    at = 'https://www.ashevilleviews.com/assets/img/photos/share-home.jpg'
+    check(tags == {'og:image': at, 'og:image:width': '1200', 'og:image:height': '630', 'twitter:image': at}, f'{page}: the picture for shared links is {tags}')
+share_file = REPO / 'assets' / 'img' / 'photos' / 'share-home.jpg'
+if share_file.exists():
+    check(share_file.stat().st_size < 300_000, f'share-home.jpg is {share_file.stat().st_size:,} bytes: chats are reported to drop pictures over 300 KB')
 check(f'<meta name="google-site-verification" content="{kit["seo"]["google_site_verification"]["value"]}">' in home, 'index.html: the Search Console verification tag of the previous site is gone')
 check('<link rel="canonical" href="https://www.ashevilleviews.com/facts/">' in pages['facts/index.html'], 'facts: canonical')
 for page, raw in {**pages, **guide_pages}.items():
@@ -399,11 +411,29 @@ if gindex:
     gi = guide_pages.get('guides/index.html', '')
     gi_text = glue(visible(gi)) if gi else ''
     share = lambda name: f'{SITE}assets/img/guides/share-{name}.jpg'      # noqa: E731
+    for f, raw in guide_pages.items():
+        # People land here from a search. Reader views and text tools drop asides, headers and footers, so the name has to be in the text itself
+        kept = visible(re.sub(r'<(aside|footer|script)\b.*?</\1>', ' ', raw, flags=re.S))
+        check(kept.count(kit['property']['name']) >= 1 and 'vacation rental house' in kept, f'{f}: its own text does not say which house this is')
+        # With the tags taken out and nothing put in their place, a number must not run into the word or the number beside it
+        for row in re.findall(r'<a class="row".*?</a>|<h[34] class="park__title">.*?</h[34]>|<(?:li|article) class="tt-card.*?</(?:li|article)>', raw, re.S):
+            bare = html.unescape(re.sub(r'<svg.*?</svg>|<[^>]+>', '', row, flags=re.S))
+            parts = [html.unescape(x).strip() for x in re.findall(r'>([^<>]+)<', re.sub(r'<svg.*?</svg>', '', row, flags=re.S)) if x.strip()]
+            check(' '.join(bare.split()) == ' '.join(' '.join(parts).split()), f'{f}: words run together without the tags: {bare[:70]}')
     check('href="guides/"' in home, 'index.html: no link to the page with all the lists')
     check(len(lists) == 13, f'guides: {len(lists)} lists in the index, and the owner asked for 13')
     check(glue(gindex['teaser']) in glued['index.html'], 'index.html: the line about the Top 10 lists is missing')
     for page, raw, words in [('index.html', home, ''), ('facts/index.html', facts_page, '')] + [(f, r, '') for f, r in guide_pages.items()]:
         check(not re.search(r'\b(the|our) local guides?\b|local guides on this', visible(raw), re.I), f'{page}: still speaks of the local guides (they are Top 10 lists now)')
+
+    # Every photo a page shows is credited on that page, the ones on its cards too. A Creative Commons photo needs the name, the source and the license.
+    for page, raw in [('index.html', home)] + list(guide_pages.items()):
+        shown = set(re.findall(r'assets/img/guides/photo-([a-z0-9-]+?)-\d+\.webp', raw))
+        check(page == 'facts/index.html' or shown, f'{page}: no guide photo found')
+        for ph in sorted(shown):
+            p = photos['photos'][ph]
+            check(html.escape(p['url'], quote=True) in raw and html.escape(p['credit'], quote=False) in html.unescape(raw).replace('&', '&amp;'), f'{page}: the photo {ph} is shown without its credit')
+            check(not p.get('license') or (p['license'] in raw and (not p.get('license_url') or p['license_url'] in raw)), f'{page}: the photo {ph} is shown without its license')
 
     def head_of(f, raw, url, title, description, name):
         check(f'<link rel="canonical" href="{url}">' in raw, f'{f}: canonical')
@@ -415,11 +445,6 @@ if gindex:
         check(gindex['checked']['shown'] in visible(raw) and f'datetime="{gindex["checked"]["date"]}"' in raw, f'{f}: does not say when it was checked')
         for note in gindex['how'] + [gindex['drive_note']]:
             check(glue(note) in glue(visible(raw)), f'{f}: how we picked: text missing: {note[:60]}')
-        shown = set(re.findall(r'assets/img/guides/photo-([a-z0-9-]+?)-\d+\.webp', raw))
-        for ph in shown:
-            p = photos['photos'][ph]
-            check(p['url'] in raw or any(ph == li['photo'] for li in lists), f'{f}: the photo {ph} is shown without its credit')
-            check(not p.get('license_url') or f == 'guides/index.html' or ph not in photos['places'].values() or p['license_url'] in raw or any(ph == li['photo'] for li in lists), f'{f}: the photo {ph} is shown without its license')
         used, have = set(re.findall(r'<use href="#(i-[a-z0-9-]+)"', raw)), set(re.findall(r'<symbol id="(i-[a-z0-9-]+)"', raw))
         check(used <= have, f'{f}: icons without a drawing: {sorted(used - have)}')
         ids_here = re.findall(r'\bid="([^"]+)"', raw)
@@ -483,6 +508,8 @@ if gindex:
                 if not m:
                     continue
                 block, words = m.group(0), glue(re.sub(r'<[^>]+>', ' ', m.group(0)))
+                check('61 South Lexington' not in words or 'early 2027' in words, f'{where}: names the Biltmore Avenue Garage, but not the repairs that can close it in early 2027')
+                check('Whole house' not in p['best_for'] or p['whole_house']['answer'] == 'Yes', f'{where}: tagged "Whole house", but the entry does not say yes to 19 people')
                 for text_ in [p['name'], p['kind'], p['area'], p['hook'], p['tip'], p['whole_house']['how'], p['parking']['name'], p['parking']['text'], *p['story'], *p['best_for'], *p['facts'].values()] \
                         + [x for q in p['picks'] for x in (q['name'], q['why'])] + [q['text'] for q in p['proof']] + [s['what'] for s in p.get('steps', [])] + [x for x in (p.get('address'), p.get('phone')) if x]:
                     check(glue(text_) in words, f'{where}: text missing: {text_[:60]}')

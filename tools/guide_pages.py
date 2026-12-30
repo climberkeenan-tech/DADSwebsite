@@ -37,7 +37,9 @@ FACTS = {'hours': ('Hours', 'clock'), 'price': ('Price', 'currency-dollar'), 'fe
 TOP_FACTS = ('hours', 'price', 'fee', 'booking', 'time_needed')
 PICKS_ICON = {'Order this': 'fork-knife', 'Do this': 'flag', 'See this': 'star', 'Shop for': 'ticket', 'Drink this': 'fork-knife', 'Play this': 'flag'}
 KIND = {'casual-family-dining': 'Restaurant', 'fine-dining': 'Restaurant', 'coffee-breakfast': 'CafeOrCoffeeShop', 'shopping': 'Store', 'happy-hours': 'BarOrPub', 'breweries-wineries': 'Brewery'}
+TYPE = {'point-lookout-vineyards': 'Winery', 'marked-tree-vineyard': 'Winery', 'stone-ashe-vineyards': 'Winery', 'biltmore-winery': 'Winery', 'grove-arcade': 'ShoppingCenter', 'downtown-black-mountain': 'TouristAttraction', 'tall-johns': 'Restaurant', 'bears-smokehouse-bbq': 'Restaurant'}      # not what its list says
 OSM = 'https://www.openstreetmap.org/copyright'
+NAME = json.loads((REPO / 'content' / 'content.json').read_text(encoding='utf-8'))['property']['name']
 PARKWAY = 'https://www.nps.gov/blri/planyourvisit/roadclosures.htm'
 
 
@@ -131,7 +133,7 @@ def short_name(p):
 def card(li, folder, up, ic, sizes, tag='li', cls=''):
     levels = '' if 'levels' not in li else '<span class="tt-card__levels" aria-hidden="true">' + ''.join(f'<span>{peaks(n)}</span>' for n in (1, 2, 3)) + '</span>'
     return (f'<{tag} class="tt-card{" " + cls if cls else ""}"><a href="{folder}{li["slug"]}/">{img(cover(li), up, sizes, alt="")}'
-            f'<span class="tt-card__icon">{ic(li["icon"])}</span>{levels}<span class="tt-card__body"><span class="tt-card__title"><span class="tt-card__ten">Top 10</span> {esc(li["name"])}</span>'
+            f'<span class="tt-card__icon">{ic(li["icon"])}</span>{levels} <span class="tt-card__body"><span class="tt-card__title"><span class="tt-card__ten">Top 10</span> {esc(li["name"])}</span> '
             f'<span class="tt-card__text">{esc(top_names(li))}</span></span></a></{tag}>')
 
 
@@ -155,6 +157,7 @@ def home_block():
           {cards}
         </ul>
         <p class="wrap tt-home__all"><a class="text-link" href="guides/">All Top 10 lists</a></p>
+        <details class="wrap credits" data-ed-ignore><summary>Photo credits</summary> <ul>{shot_credits(cover(li) for li in LISTS)}</ul></details>
 {ic.html()}      </div>
       '''
 
@@ -227,8 +230,7 @@ def board(part, up, ic, title, intro=''):
             h = p['hike']; mid = f'<span class="row__kind">{h["miles"]:g} mi, {h["gain_ft"]:,} ft up</span>'; pic = spark(MAPS['hikes'][key]['ft'])
         else:
             mid = f'<span class="row__kind">{esc(p["kind"])}</span>'; pic = ''
-        rows.append(f'<li><a class="row" href="#{p["id"]}" data-for="{p["id"]}"><span class="row__num" data-ed-fixed>{n}</span><span class="row__name">{esc(short_name(p))}</span>{mid}{pic}{drive}</a></li>')
-    legend = 'Minutes are the drive from the house.'
+        rows.append(f'<li><a class="row" href="#{p["id"]}" data-for="{p["id"]}"><span class="row__num" data-ed-fixed>{n}</span> <span class="row__name">{esc(short_name(p))}</span> {mid}{pic} {drive}</a></li>')
     return f'''      <section class="board on-dark" aria-labelledby="{part['key']}-board">
         {board_map(part, up, ic)}
         <div class="board__list">
@@ -236,7 +238,7 @@ def board(part, up, ic, title, intro=''):
 {intro}          <ol class="rows">
             {(chr(10) + '            ').join(rows)}
           </ol>
-          <p class="board__note">{legend}</p>
+          <p class="board__note">Minutes are the drive from the house, {NAME}.</p>
         </div>
         <p class="board__osm" data-ed-ignore>{out(OSM, '&copy; OpenStreetMap')}</p>
       </section>'''
@@ -352,7 +354,7 @@ def entry(part, p, n, up, ic):
     site = '' if not p.get('url') else out(p['url'], f'{ic("globe-simple")}{esc(host(p["url"]))}', 'chip')
     proof = ''.join(f'<li>{ic("seal-check")}<span>{out(q["url"], esc(q["text"]))}</span></li>' for q in p['proof'])
     tags = ''.join(f'<li>{esc(t)}</li>' for t in p['best_for'])
-    return f'''        <section class="entry{' entry--hike' if hike else ''}{' entry--first' if n == 1 else ''}{' entry--photo' if photo else ''}" id="{pid}" aria-labelledby="{pid}-name">
+    return f'''        <section class="entry entry--{'hike' if hike else 'place'}{' entry--first' if n == 1 else ''}{' entry--photo' if photo else ''}" id="{pid}" aria-labelledby="{pid}-name">
           <div class="entry__a">
           <div class="entry__say">
           {head}{stats}
@@ -363,7 +365,7 @@ def entry(part, p, n, up, ic):
           <div class="entry__b">
           <div class="entry__map">{trail(part, p, up) if hike else tile(part, p, up, ic)}</div>
           {picture}{'' if photo else steps}
-          <div class="park"><h{H} class="park__title"><span class="park__p" aria-hidden="true">P</span><span class="label">Where to park</span> <span class="park__name">{esc(pk['name'])}</span></h{H}><p>{txt(pk['text'])}</p>{f'<p class="park__go">{out(go, ic("navigation-arrow") + "Directions to the parking" if SPOTS[key].get("lot") or hike else ic("navigation-arrow") + "Directions", "btn btn--gold btn--sm")}</p>' if go else ''}</div>
+          <div class="park"><h{H} class="park__title"><span class="label">Where to park</span> <span class="park__name">{esc(pk['name'])}</span></h{H}><p>{txt(pk['text'])}</p>{f'<p class="park__go">{out(go, ic("navigation-arrow") + "Directions to the parking" if SPOTS[key].get("lot") or hike else ic("navigation-arrow") + "Directions", "btn btn--gold btn--sm")}</p>' if go else ''}</div>
           <div class="tip">{ic('lightbulb-filament')}<p>{txt(p['tip'])}</p></div>
           <div class="group group--{tone}"><h{H} class="group__q">{ic('users-three')}Can all 19 of you come? <strong>{word}</strong></h{H}><p>{txt(p['whole_house']['how'])}</p></div>
           </div>
@@ -392,11 +394,13 @@ def bench(part, level):
       </section>'''
 
 
-def questions(part, level):
-    H = 4 if level else 3
+def questions(part, level, start=''):
+    """start: the summary of the house. The first block of a page says where its drive times start, because people land on a list
+    from a search, and reader views and text tools drop the panel about the house. It is not in the question data: it is the same on every list."""
+    H = 4 if level else 3; first = '' if not start else f'<div><h{H}>Where do the drive times start?</h{H}><p>At the house. {esc(start)}</p></div>'
     return f'''      <section class="asked" aria-labelledby="{part['key']}-asked">
         <h{3 if level else 2} class="h2" id="{part['key']}-asked">Good to know before you go</h{3 if level else 2}>
-        <div>{''.join(f'<div><h{H}>{esc(q["q"])}</h{H}><p>{txt(q["a"])}</p></div>' for q in part['qa'])}</div>
+        <div>{first}{''.join(f'<div><h{H}>{esc(q["q"])}</h{H}><p>{txt(q["a"])}</p></div>' for q in part['qa'])}</div>
       </section>'''
 
 
@@ -432,14 +436,17 @@ def house(li, up, prop, summ, links, new_tab):
     </aside>'''
 
 
+def shot_credits(names):
+    """One line for every photo a page shows, the ones on its cards too."""
+    seen = list(dict.fromkeys(names)); shots = ' '.join(f'<li>{credit(n)}</li>' for n in seen)
+    if any(PHOTO['photos'][n].get('license') for n in seen): shots += ' <li>Photos are cropped to fit. Our crops and share pictures of the BY-SA photos carry the same license.</li>'
+    return shots
+
+
 def credits(names):
-    seen = []
-    for n in names:
-        if n not in seen: seen.append(n)
-    shots = ''.join(f'<li>{credit(n)}</li>' for n in seen)
-    if any(PHOTO['photos'][n].get('license') for n in seen): shots += '<li>Photos are cropped to fit. Our crops of the BY-SA photos carry the same license.</li>'
+    shots = shot_credits(names)
     return f'''<details class="credits"><summary>Photo and map credits</summary>
-          <ul>{shots}<li>Maps: {out(OSM, '&copy; OpenStreetMap contributors')}. Roads across the state line: U.S. Census Bureau. Terrain: 3DEP, SRTM and GMTED2010 data courtesy of the U.S. Geological Survey, via Terrain Tiles on AWS.</li><li>Icons: {out('https://phosphoricons.com', 'Phosphor Icons')}, MIT License.</li></ul></details>'''
+          <ul>{shots} <li>Maps: {out(OSM, '&copy; OpenStreetMap contributors')}. Roads across the state line: U.S. Census Bureau. Terrain: 3DEP, SRTM and GMTED2010 data courtesy of the U.S. Geological Survey, via Terrain Tiles on AWS.</li> <li>Icons: {out('https://phosphoricons.com', 'Phosphor Icons')}, MIT License.</li></ul></details>'''
 
 
 def how(li, names):
@@ -459,9 +466,8 @@ def dock(part):
 
 # ---------------------------------------------------------------- structured data
 def item_ld(li, part, p):
-    kind = KIND.get(li['slug'], 'TouristAttraction')
-    if li['slug'] == 'breweries-wineries' and ICON['places'][part['key']][p['id']] in ('grapes', 'wine', 'wine-bottle', 'champagne'): kind = 'Winery'
-    d = {'@type': kind, 'name': p['name'], 'description': p['hook']}
+    kind = TYPE.get(p['id']) or KIND.get(li['slug'], 'TouristAttraction')
+    d = {'@type': kind, 'name': p['name'], 'description': f"{p['kind']}, {p['area']}"}
     if p.get('address') and re.search(r'NC \d{5}', p['address']): d['address'] = p['address']
     if p.get('phone'): d['telephone'] = '+1-' + re.sub(r'^\((\d{3})\) ', r'\1-', p['phone'].split(' ext')[0])
     if p.get('url'): d['url'] = p['url']
@@ -488,7 +494,7 @@ def list_page(li, H):
         top = cover_html(up, cover(li), big_title(li['name'], li['where']), part['intro'], H['crumbs'](trail_))
         body.append(f'    <div class="wrap wrap--board">\n{board(part, up, ic, "The ten at a glance")}\n    </div>')
         body.append(dock(part))
-        body.append('    <div class="wrap entries">\n' + '\n\n'.join(entry(part, p, n, up, ic) for n, p in enumerate(part['places'], 1)) + f'\n{bench(part, None)}\n{questions(part, None)}\n    </div>')
+        body.append('    <div class="wrap entries">\n' + '\n\n'.join(entry(part, p, n, up, ic) for n, p in enumerate(part['places'], 1)) + f'\n{bench(part, None)}\n{questions(part, None, H["summ"]["text"])}\n    </div>')
         photos += [PHOTO['places'][k] for k in (f'{part["key"]}/{p["id"]}' for p in part['places']) if k in PHOTO['places']]
     else:
         def span(part):
@@ -505,7 +511,7 @@ def list_page(li, H):
     </div>
 {dock(part)}
     <div class="wrap entries">
-''' + '\n\n'.join(entry(part, p, n, up, ic) for n, p in enumerate(part['places'], 1)) + f'\n{bench(part, lv)}\n{questions(part, lv)}\n    </div>\n    </section>')
+''' + '\n\n'.join(entry(part, p, n, up, ic) for n, p in enumerate(part['places'], 1)) + f'\n{bench(part, lv)}\n{questions(part, lv, H["summ"]["text"] if part is li["parts"][0] else "")}\n    </div>\n    </section>')
             photos += [PHOTO['places'][k] for k in (f'{part["key"]}/{p["id"]}' for p in part['places']) if k in PHOTO['places']]
     others = [o for o in LISTS if o is not li]
     data = ''
@@ -521,7 +527,7 @@ def list_page(li, H):
       <div class="wrap more-lists__head"><h2 class="h2" id="more-title">More Top 10 lists</h2>{arrows(ic)}</div>
       <ul class="tt-rail" data-rail-row tabindex="0" aria-label="More Top 10 lists">{''.join(card(o, '../', up, ic, '(min-width: 62em) 20rem, 70vw') for o in others)}</ul>
     </section>
-{how(li, photos)}
+{how(li, photos + [cover(o) for o in others])}
   </main>
 ''', ic.html() + data
 

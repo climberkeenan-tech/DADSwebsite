@@ -228,7 +228,7 @@
     },
     {
      "name": "The private bus",
-     "why": "Pick any of the shows and fill it with only your people, up to 40. Tips and taxes are in the price."
+     "why": "Pick any of the shows and fill it with only your people, up to 40."
     }
    ],
    "tip": "Rent the whole bus and LaZoom can pick you up at a rental house for an extra fee, which settles the driving and the parking in one go. Email admin@lazoomtours.com with the address. Half is due at booking, refundable until 30 days before.",
@@ -243,7 +243,7 @@
     "how": "Book the private bus: one flat rate for up to 40 people. Or buy Fender Bender seats together a few weeks ahead and board early to sit in one block."
    },
    "facts": {
-    "price": "Fender Bender from $57, Ghosted from $44. The site's banner offers 11% off Monday to Thursday rides with code GETONTHEBUS. The private bus is a flat rate, tip and taxes included, price not printed.",
+    "price": "Fender Bender from $57, Ghosted from $44. The site's banner offers 11% off Monday to Thursday rides with code GETONTHEBUS. The private bus was $858 to $1,365 for the Hey Asheville show in December 2026. Ask whether tax and a 20% tip come on top.",
     "hours": "On the tourism board's calendar, both run Fridays and Saturdays through March, Fender Bender between 4 and 8 pm, Ghosted between 7 and 9. From April 1 Ghosted is nightly. Check LaZoom's booking calendar.",
     "booking": "Online or by phone at (828) 225-6932. Full refund until 48 hours before a public tour. With fewer than 9 riders, Fender Bender may be canceled about 2 hours ahead.",
     "time_needed": "Fender Bender takes 3 hours, Ghosted 1. Be downtown 30 minutes early. Come late and they may sell your seat.",
@@ -261,7 +261,7 @@
    },
    "parking": {
     "name": "Biltmore Avenue Garage",
-    "text": "Every bus leaves from the LaZoom Room, which has no parking. Use the city's Biltmore Avenue Garage, 1 block up at 61 South Lexington: 351 spaces, $2 an hour, $15 a day at most. It never closes, so leave the car overnight if nobody is fit to drive. The garage at 26 Biltmore Avenue is not the city's.",
+    "text": "Every bus leaves from the LaZoom Room, which has no parking. Use the city's Biltmore Avenue Garage, 1 block up at 61 South Lexington: 351 spaces, $2 an hour, $15 a day at most. Leave the car overnight if nobody is fit to drive. Repairs start here in early 2027 and can close it at times. Then use the county deck at 11 Sears Alley. The garage at 26 Biltmore Avenue is not the city's.",
     "address": "61 South Lexington Avenue, Asheville, NC 28801",
     "near": "Biltmore Avenue Garage",
     "lat": 35.59251,

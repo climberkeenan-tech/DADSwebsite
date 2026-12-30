@@ -325,7 +325,7 @@
    "name": "Bear's Smokehouse BBQ",
    "kind": "Kansas City barbecue with a courtyard",
    "area": "South Slope, Asheville",
-   "hook": "Meatballs wrapped in bacon, a patio for 24, and nobody charges you rent.",
+   "hook": "Meatballs wrapped in bacon, fire pits in the courtyard, and yard games until the burnt ends come.",
    "story": [
     "The Super Spud needs its own chair. Picture a baked potato buried under mac and cheese, bacon, more cheese, red onion, sour cream and the meat you choose. Choose burnt ends. You eat it in a courtyard with its own bar, fire pits and yard games, and you will still be on your first rib when the kids are off and running. The dog can come. On weekends there is live music, and in football season the games go up on big projectors.",
     "In the fall of 2024 these smokers fed a different crowd. Helene had knocked out the power and most of the clean water, and co-owner Jamie McDonald knew the job. With World Central Kitchen he had already cooked for refugees from Ukraine and earthquake survivors in Turkey and Morocco. The crew burned wood, ran generators and filled giant paella pans. On a single Tuesday 2,000 to 2,500 people walked up for a free meal. USA TODAY put the place among its 39 Restaurants of the Year for 2026."
@@ -347,14 +347,13 @@
    ],
    "tip": "Send every car to 135 Coxe Avenue, because Asheville has a second Bear's at Sweeten Creek Brewing. Then skip the 19 separate orders. The Family Deal, 2 pounds of meat and 3 pints of sides for $85, feeds four. Kids eat for $10 with the Cub Meal.",
    "best_for": [
-    "Whole house",
     "Kids",
     "Dogs",
     "Outdoor seating"
    ],
    "whole_house": {
-    "answer": "Yes",
-    "how": "Reserve the side patio for up to 24 seated, no rental fee, cancel by 1 pm the day before. In cold weather ask for the front dining room with 32 seats."
+    "answer": "Call first",
+    "how": "Call (828) 505-7088 and ask for the side patio. An older page on the restaurant's site offers it for up to 24 seated, with no rental fee. In cold weather ask for the front dining room with 32 seats."
    },
    "facts": {
     "price": "Half a pound of pulled pork $12, brisket $18. Plates with 2 sides $18 to $28. Cub Meal for kids $10.",
@@ -368,8 +367,8 @@
    "phone": "(828) 505-7088",
    "url": "https://bearsbbq.com/asheville",
    "book": {
-    "label": "Reserve the patio",
-    "url": "https://bearsbbq.com/in-house-reservations-avl"
+    "label": "Ask about the patio",
+    "url": "https://bearsbbq.com/asheville"
    },
    "parking": {
     "name": "Sears Alley deck, 11 Sears Alley",
@@ -544,7 +543,6 @@
    "tip": "Too tired to go out? The catering line, (828) 778-4748, packs pulled pork, slaw, baked beans, mac and cheese and sweet tea for $14.99 a head, 20 people minimum. For 15 of you that is about $300, and tomorrow's lunch is done.",
    "best_for": [
     "Close to the house",
-    "Whole house",
     "Kids",
     "Cheap eats"
    ],
@@ -923,7 +921,6 @@
    ],
    "tip": "Vinnie's also travels. Party trays feed 16 to 20 from one pan, $178 for chicken parm, $126 for baked ziti. Give them 48 hours and pick up between 1 and 4 pm. The order page suggests occasions, among them \"Uncle Sal's 90th.\"",
    "best_for": [
-    "Whole house",
     "Kids",
     "Celebration",
     "Last night"
@@ -933,7 +930,7 @@
     "how": "Phone (828) 253-1077 and ask for the private dining room, listed for up to 36, and the large party menu. Regular tables cannot be reserved."
    },
    "facts": {
-    "price": "Pasta $16 to $26, platters for 3 from $39 to $72, kids plates $6 to $10. A 3% kitchen fee is added.",
+    "price": "Pasta $16 to $26, platters for 3 from $39 to $72, kids plates $6 to $10. A 3% kitchen fee is added. Large parties may pay a 20% service fee too, so ask.",
     "hours": "Every evening from 4:30 pm. January to May until 9 pm, 9:30 pm Friday and Saturday. June to December 30 minutes later.",
     "booking": "Show up and wait for a regular table. A travel guide says parties of 5 or more can phone before 5 pm to join a call-ahead list.",
     "best_time": "Right at 4:30 pm. One guest waited 35 to 40 minutes on a Saturday night in June 2026.",
@@ -1015,7 +1012,7 @@
  "qa": [
   {
    "q": "Where can a group of 15 to 20 people eat together near Asheville without dressing up?",
-   "a": "Bear's Smokehouse BBQ in South Slope reserves a side patio for up to 24 seated with no rental fee. Foothills Grange in Black Mountain books picnic tables for six to eight each and a pavilion for 24 to 32, with table service. Chai Pani rents out a mezzanine for up to 34, and Vinnie's on Merrimon Avenue lists a private dining room for 36. Contact all of them first."
+   "a": "Bear's Smokehouse BBQ in South Slope has a big courtyard, and an older page on its site offers a side patio for up to 24 seated with no rental fee. Foothills Grange in Black Mountain books picnic tables for six to eight each and a pavilion for 24 to 32, with table service. Chai Pani rents out a mezzanine for up to 34, and Vinnie's on Merrimon Avenue lists a private dining room for 36. Contact all of them first."
   },
   {
    "q": "Which restaurants near Swannanoa and Black Mountain are best with young kids?",

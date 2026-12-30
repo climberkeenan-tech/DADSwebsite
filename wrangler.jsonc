@@ -1,6 +1,7 @@
 // Read by the host (Cloudflare Workers) when it publishes the site. It is not part of the public site.
 // The build line makes dist/ from the files in this repository, and only dist/ goes online.
-// With this file here, connecting the repository in the Cloudflare dashboard needs no other settings.
+// With this file here, connecting the repository in the Cloudflare dashboard needs no other settings, once the photos and
+// the film of the house (assets/img/photos/, assets/video/) are in the repository too. Without them the build stops.
 {
   "name": "dadswebsite",
   "compatibility_date": "2026-12-01",

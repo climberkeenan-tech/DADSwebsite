@@ -85,7 +85,7 @@ if [ "$SITE" = "https://www.ashevilleviews.com" ]; then
 fi
 loc=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 "$SITE/facts")
 case "$loc" in 30?" $SITE/facts/") ok "/facts redirects to /facts/";; *) bad "/facts answered: $loc";; esac
-c=$(code "$SITE/assets/img/photos/front-twilight-1600.jpg"); [ "$c" = "200" ] && ok "the share image loads" || bad "the share image answered $c"
+c=$(code "$SITE/assets/img/photos/share-home.jpg"); [ "$c" = "200" ] && ok "the share image loads" || bad "the share image answered $c"
 c=$(code "$SITE/sitemap.xml");                               [ "$c" = "200" ] && ok "sitemap.xml loads" || bad "sitemap.xml answered $c"
 
 echo "   The opening film, whole and in pieces for iPhones, iPads and Macs"

@@ -6,7 +6,8 @@
  "description": "Thirteen Top 10 lists for a stay near Asheville, NC: restaurants, breakfast, hikes in three levels, breweries, family fun, rainy days and more, with maps, parking and booking for every place.",
  "photo": "parkway-sunset",
  "intro": [
-  "Where should 19 people eat tonight? Which hike ends at a waterfall? What do you do when it pours? Pick a list. Every place gets a full write-up: why it is worth the drive, what to order or see, where to park, how to book, and whether the whole house can come."
+  "Where should 19 people eat tonight? Which hike ends at a waterfall? What do you do when it pours? Pick a list. Every place gets a full write-up: why it is worth the drive, what to order or see, where to park, how to book, and whether the whole house can come.",
+  "Made for guests of Swannanoa Sanctuary at Hope Views, a seven-bedroom vacation rental house in Swannanoa that sleeps up to 19."
  ],
  "teaser": "Where to eat, hike, drink and play, picked for excitement and not for being close. Every place gets a full write-up with a map to the parking.",
  "how": [
@@ -20,9 +21,9 @@
  "drive_note": "Drive times start at the house, without traffic, rounded to 5 minutes.",
  "house_extra_minutes": 5,
  "checked": {
-  "date": "2026-12-28",
-  "time": "2026-12-28T01:40:00+00:00",
-  "shown": "December 28, 2026"
+  "date": "2026-12-30",
+  "time": "2026-12-30T19:05:00+00:00",
+  "shown": "December 30, 2026"
  },
  "house": {
   "photo": "exterior-twilight-1",
@@ -37,7 +38,9 @@
  },
  "drive_set": {
   "girls-weekend/blue-ghost-firefly-night-tour": 60,
-  "must-do/biltmore-house-titanic": 30
+  "must-do/biltmore-house-titanic": 30,
+  "hikes-hard/lane-pinnacle": 35,
+  "breweries-wineries/stone-ashe-vineyards": 55
  },
  "parkway": [
   "hikes-easy/craggy-pinnacle",
@@ -47,7 +50,6 @@
   "hikes-medium/black-balsam-tennent",
   "hikes-medium/crabtree-falls",
   "hikes-hard/mount-craig-big-tom",
-  "hikes-hard/lane-pinnacle",
   "must-do/blue-ridge-parkway-craggy-gardens",
   "must-do/mount-mitchell-summit"
  ],
@@ -249,7 +251,7 @@
    "photo": "grove-arcade",
    "house": {
     "photo": "main-level-living-area-1",
-    "title": "Unpack the bags by the fire",
+    "title": "Unpack the bags here",
     "text": "The great room has a stone fireplace and a wall of windows.",
     "alt": "The great room with a stone fireplace, built-in shelves, a round iron chandelier and a navy vaulted ceiling."
    }
@@ -265,7 +267,7 @@
    "house": {
     "photo": "exterior-twilight-5",
     "title": "Then the hours after",
-    "text": "String lights on the deck, and an 8-person hot tub under it.",
+    "text": "String lights over the covered lower deck, and an 8-person hot tub on it.",
     "alt": "The back of the house at dusk: three levels with red and gray siding, white railings on two decks and every window lit, set among trees."
    }
   },
@@ -318,8 +320,8 @@
  "status": {
   "title": "Roads in winter, and after Hurricane Helene",
   "as_of": {
-   "date": "2026-12-28",
-   "shown": "December 28, 2026"
+   "date": "2026-12-30",
+   "shown": "December 30, 2026"
   },
   "items": [
    {
@@ -334,7 +336,7 @@
    },
    {
     "topic": "Blue Ridge Parkway",
-    "text": "The National Park Service reopened the last section closed by the hurricane on November 21, 2026. Ice and snow still close the high sections in winter. The park's list of December 20, 2026 showed the roads to Craggy Gardens, Mount Mitchell and Mount Pisgah all closed, most of them for weather. Look at the list on the morning you go.",
+    "text": "The National Park Service reopened the last section closed by the hurricane on November 21, 2026. Ice and snow still close the high sections in winter. The park's list of December 30, 2026 showed the roads to Craggy Gardens, Mount Mitchell, Mount Pisgah and Graveyard Fields all closed for winter weather, while the low stretch between US 70 and NC 191 in Asheville was open. Repairs can close a section on a sunny day too, so look at the list on the morning you go.",
     "sources": [
      {
       "label": "National Park Service road status",

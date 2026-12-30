@@ -43,7 +43,7 @@
     "hours": "Daily in season. Full day goes out in the morning, half day in the morning and afternoon. Be there 30 minutes early. Check exact times on the booking page.",
     "booking": "Online, or by phone at (800) 570-7238 from 8 am to 5 pm. Early June to mid-August fills first. Cancel 72 hours ahead for a refund minus 6 percent.",
     "limits": "Age 8 and up. You do not need to know how to swim, but you do need to be able to paddle.",
-    "season": "March through October. Their own pages end it anywhere from October 29 to November 1. The first 2027 date was not posted in late December.",
+    "season": "March through October. Their own pages end it anywhere from October 29 to November 1. Call (800) 570-7238 for the first date of 2027.",
     "weather": "Goes rain or shine. Lightning, flash floods and high wind cancel it.",
     "wear": "Shoes that stay on your feet, no Crocs, no flip-flops, no cotton. Wetsuits and splash jackets are free in spring and fall.",
     "time_needed": "5 to 6 hours for the full day, 3 to 4 for the half.",
@@ -531,18 +531,17 @@
    ],
    "tip": "Name one sober driver per car at breakfast, because all three stops pour beer. Or book the beer bus from this list and let nobody drive. Share racks and half pounds instead of ordering plates, or you will not make it to stop 3.",
    "best_for": [
-    "Whole house",
     "Full day",
     "Winter"
    ],
    "whole_house": {
     "answer": "Call first",
-    "how": "Phone 12 Bones ahead at (828) 687-1395 and press 1. Bear's side patio seats up to 24 with no rental fee. At Iron and Oak you share picnic tables outside."
+    "how": "Phone 12 Bones ahead at (828) 687-1395 and press 1. Call Bear's at (828) 505-7088 about the side patio. An older page on the restaurant's site offers it for up to 24. At Iron and Oak you share picnic tables outside."
    },
    "facts": {
-    "price": "12 Bones: full rack $30, or $36 with 2 sides. Bear's: burnt ends $19 a half pound. Iron and Oak posts no prices online.",
+    "price": "12 Bones: full rack $30, or $36 with 2 sides. Bear's: burnt ends $19 a half pound. Iron and Oak: plates $15 to $20, on a menu without a date.",
     "hours": "Saturday: 12 Bones 11 am to 8 pm, Iron and Oak noon to 7 pm, Bear's 11 am to 10 pm. Check with Iron and Oak first, (828) 216-5707.",
-    "booking": "Walk in and order at all 3. Only Bear's small side patio takes a reservation, free to cancel until 1 pm the day before.",
+    "booking": "Walk in and order at 12 Bones and at Bear's. For Iron and Oak call the brewery it shares a lot with, (828) 575-2370, and ask them to hold tables.",
     "time_needed": "11 am to about 7 pm with a long break. The loop from Swannanoa is 42 miles, about 1 hour 10 minutes of driving.",
     "food": "For vegetarians: smoked portobello sandwich at 12 Bones, Impossible barbecue at Iron and Oak, Impossible meatloaf at Bear's.",
     "dogs": "Iron and Oak is pet-friendly. 12 Bones lets dogs into the taproom, not the restaurant.",
@@ -553,8 +552,8 @@
    "phone": "(828) 687-1395",
    "url": "https://12bones.com/",
    "book": {
-    "label": "Reserve Bear's side patio",
-    "url": "https://bearsbbq.com/in-house-reservations-avl"
+    "label": "Ask Bear's about a group",
+    "url": "https://bearsbbq.com/asheville"
    },
    "parking": {
     "name": "12 Bones lot, 2350 Hendersonville Road, Arden",
@@ -867,7 +866,7 @@
     "hours": "By reservation only. Your start time comes in the confirmation. Check dates online, and call if none show.",
     "booking": "Online or at (800) 570-7238. Refunds need 72 hours notice and lose a 6 percent fee.",
     "limits": "Age 12 and up. No weight limit, but the harness fits waists from 18 to 45 inches. You must handle 3 miles on foot and a ladder. Nobody goes after drinking.",
-    "season": "March through October by their FAQ. Other pages run as late as November 30. Not in winter. The first 2027 date was not posted in late December.",
+    "season": "March through October by their FAQ. Other pages run as late as November 30. Not in winter. Call (800) 570-7238 for the first date of 2027.",
     "wear": "Loose, thin layers, nothing cotton. They lend you the shoes, you bring the socks.",
     "time_needed": "5 to 6 hours in all, 3 to 4 of them in the canyon.",
     "food": "Bring your own lunch. They hand out 1 bottle of water."

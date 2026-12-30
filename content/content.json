@@ -33,7 +33,8 @@
       "email": "The same brief ('Contact') and the footer of the owner's previous site. The manager's own pages show a different guest address and a phone number. Open question for the owner: which inbox should guest questions go to.",
       "sauna_and_dining": "The same brief lists a 'cedar sauna' and 'dining for 10'. The listings say only 'custom sauna'. Ten place settings are in the 2023 dining room photo, and a guest review from October 2026 describes a group of ten eating there together.",
       "bathrooms": "Four in total on both listings and the previous site. Where they are: the floor plan labels on the owner's previous site (read 2026-11-28) show a full bathroom and a private en-suite bath on the main level, the same on the lower level, and none on the upper level. The previous site's text says two suites have private bathrooms and there are two more full bathrooms.",
-      "bathrobes": "Not promised. Two guest reviews from 2025 mention bathrobes and a 2023 photo shows them, but no host text lists them. Open question for the owner."
+      "bathrobes": "Not promised. Two guest reviews from 2025 mention bathrobes and a 2023 photo shows them, but no host text lists them. Open question for the owner.",
+      "seats": "The breakfast nook (a round table with six chairs), the stools at the counter in the lower kitchen and the round card table with green chairs are in the tour film and in the photos of the lower level."
     },
     "official": {
       "sentence": "This is the official website of Swannanoa Sanctuary at Hope Views.",
@@ -92,7 +93,7 @@
       "8-person hot tub on the covered lower deck",
       "Mountain views from the great room",
       "Indoor stone fireplace",
-      "String-lit deck seating"
+      "String-lit seating on the covered lower deck"
     ],
     "gather": [
       "Two fully stocked kitchens",
@@ -106,7 +107,7 @@
       "Fiber internet and Wi-Fi, with places to work",
       "Air conditioning and heating",
       "Two washers and two dryers",
-      "Free parking for 4 cars",
+      "Free parking for 4 to 6 cars",
       "Pet friendly",
       "Towels and linens provided"
     ]
@@ -120,7 +121,8 @@
     "No gas grill, BBQ or outdoor cooking. Every photo and the film show the grill on the closed upper deck, and the owner has not confirmed guests can use it.",
     "No 'sunset' in captions or alt text. The valley side faces the sunrise. Say 'at dusk', 'at twilight', or leave the time of day out.",
     "No map coordinates and no upload date for the film: neither is verified yet.",
-    "No discount code and no price match claim. The 5 Seasons page advertises both, but the owner has not confirmed them."
+    "No discount code and no price match claim. The 5 Seasons page advertises both, but the owner has not confirmed them.",
+    "The fireplace: say that it is there, not that guests light it. A guest review of 2026-12-17 asks 'No fireplace use during the holidays?' and the owner has not answered whether guests may use it this winter."
   ],
   "drive_times": [
     {
@@ -147,13 +149,13 @@
     },
     {
       "topic": "Minimum stay",
-      "text": "The minimum stay depends on the dates. It ranges from two to five nights and is usually three or four.",
-      "source": "5 Seasons Homestays calendar for the house (the data page behind links.quote, snapshot retrieved 2026-12-12): on the 289 days that could be booked, the minimum was 2 nights on 25, 3 on 155, 4 on 100 and 5 on 9."
+      "text": "The minimum stay depends on the dates. It ranges from two to five nights. Three or four is usual, and two is common from Sunday to Wednesday in late winter.",
+      "source": "5 Seasons Homestays calendar for the house (the data page behind links.quote, snapshot retrieved 2026-12-30): on the 298 days that could be booked, the minimum was 2 nights on 37, 3 on 154, 4 on 88 and 5 on 19. The 2-night days: 12 of 14 open days in February 2027, 16 of 26 in March, 9 of 27 in April, all from Sunday to Wednesday, and none from May on."
     },
     {
       "topic": "Parking and driveway",
-      "text": "There is free parking for 4 cars. The driveway is steep, and four-wheel or all-wheel drive may be needed in snow or ice.",
-      "source": "listings"
+      "text": "There is free parking for 4 to 6 cars, depending on their size and how you park. The driveway is very steep, and four-wheel or all-wheel drive may be needed in snow or ice. Ask 5 Seasons Homestays before you bring more than 4 cars.",
+      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read on 2026-12-30: 'Driveway is steep and may require 4WD during snow or icy weather. Parking has room for 4 - 6 cars depending on size and how they are parked.' Its short list says 4 cars. 'Very steep' is what guests write in their reviews."
     },
     {
       "topic": "Getting around",
@@ -172,18 +174,18 @@
     },
     {
       "topic": "Smoking",
-      "text": "No smoking inside the house.",
-      "source": "Listings. They disagree on smoking outdoors: the description on Airbnb and on the 5 Seasons Homestays website says 'This is a smoke-free property', while Airbnb's additional rules say 'feel free to smoke outside on the patio/deck'. 'No smoking inside the house' is true under both. Owner question: is smoking allowed outdoors?"
+      "text": "No smoking inside the house. A fee applies for smoking inside, plus the cost of any damage it causes.",
+      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read on 2026-12-30: 'This is a smoke-free home. Smoking inside brings a $300 fee, plus the cost of any damage it causes.' The amount is left out on purpose, because it can change. Listings. They disagree on smoking outdoors: the description on Airbnb and on the 5 Seasons Homestays website says 'This is a smoke-free property', while Airbnb's additional rules say 'feel free to smoke outside on the patio/deck'. 'No smoking inside the house' is true under both. Smoking outdoors is left open here."
     },
     {
       "topic": "Quiet hours",
       "text": "Quiet hours are from 10:00 pm to 6:00 am, out of respect for the neighbors.",
-      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12: 'As part of our commitment to being good neighbors, we request guests to respect quite hours from 10PM - 6AM for this residential property.' The description on Airbnb says the same. Airbnb's additional rules say '4) QUIET HOURS: 11PM to 6AM' (read 2026-11-28). The earlier time is used here, because a guest who follows it keeps both. Owner question: which is right?"
+      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12: 'As part of our commitment to being good neighbors, we request guests to respect quite hours from 10PM - 6AM for this residential property.' The description on Airbnb says the same. Airbnb's additional rules say '4) QUIET HOURS: 11PM to 6AM' (read 2026-11-28). The earlier time is used here, because a guest who follows it keeps both."
     },
     {
       "topic": "Events",
-      "text": "Parties and events need approval in advance, and an additional fee applies.",
-      "source": "listings"
+      "text": "Parties and events need approval in advance, and an additional fee applies. 5 Seasons Homestays counts it as an event when you invite people who are not on your booking, for example to a family reunion, a baby shower, a graduation party or a bachelorette party. An event without approval is shut down, and a fine applies.",
+      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read on 2026-12-30: 'Events or parties are not allowed without prior approval and an additional fee. Contact us for more details. Any unauthorized parties or events will be shut down and a fine will be assessed. Booking a stay with 6 people but inviting additional guests to host a family reunion, baby shower, graduation party, bachelor/bachelorette party, wedding shower, etc. is considered an event.'"
     },
     {
       "topic": "Wildlife",
@@ -192,13 +194,13 @@
     },
     {
       "topic": "Decks",
-      "text": "The upper deck is temporarily unavailable to guests. The lower deck with the hot tub is open.",
-      "source": "Airbnb and 5 Seasons listings, read 2026-11-28"
+      "text": "The large upper deck outside the great room is closed to guests for now. The covered lower deck with the hot tub is open.",
+      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read on 2026-12-30: 'Please note that the upper deck is currently temporarily unavailable for guest use. The lower deck, including the hot tub, remains open and available for guests to enjoy.' A guest review of 2026-12-17 says it was closed for wood rot. No reopening date is known."
     },
     {
       "topic": "Cancelling",
-      "text": "For a direct booking, 5 Seasons Homestays shows the cancellation terms next to the price for your dates. In December 2026 the terms were a full refund less a processing fee if you cancel at least 30 days before the stay, a half refund less the fee if you cancel at least 14 days before, and no refund after that. 5 Seasons Homestays gives no refunds for weather, natural disasters, power outages or other events outside its control.",
-      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12, same words on three test quotes: 'Bookings cancelled at least 30 days before the start of stay will receive 100% refund minus processing fees (4%) Bookings cancelled at least 14 days before the start of stay will receive a 50% refund minus processing fees (4%). No refund for bookings cancelled within 14 days of check-in date.' and 'There are NO REFUNDS allowed for Weather, Natural Disasters, Power Outages, and other circumstances that are beyond our control.' Bookings made on Airbnb or Vrbo follow the terms shown there, which were not read."
+      "text": "For a direct booking, 5 Seasons Homestays shows the cancellation terms with the price for your dates. On December 30, 2026 they were these. Cancel at least 30 days before check-in for a full refund. Cancel 7 to 29 days before for half of the nightly rent, plus the cleaning fee and the damage waiver. There is no refund in the last 7 days. You also get a full refund if you cancel within 48 hours of booking and at least 14 days before check-in. 5 Seasons Homestays gives no refunds for weather, natural disasters, power outages or other events outside its control. The terms you see when you book are the ones that count. North Carolina law adds refund rights of its own, for example when officials order a mandatory evacuation.",
+      "source": "5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read on 2026-12-30, in a browser with test dates March 8 to 11, 2027, right under the price: '30 or more days before check-in: full refund. 7 to 29 days before check-in: refund of 50% of the nightly rent for all nights, plus the cleaning fee and damage waiver. Less than 7 days before check-in: no refund. Full refund if you cancel within 48 hours of booking and at least 14 days before check-in. If you change your dates, the cancellation terms of your original check-in date still apply.' The description on the same page still says 'There are NO REFUNDS allowed for Weather, Natural Disasters, Power Outages, and other circumstances that are beyond our control.' On 2026-12-12 the page showed other terms (30 days: all but a 4% fee, 14 days: half, then nothing), so these change: read the page again on launch day. Bookings made on Airbnb or Vrbo follow the terms shown there, which were not read. The refund rights under state law: North Carolina General Statutes 42A-36 (mandatory evacuation, unless the guest bought or refused insurance that was offered) and 42A-17(b) (house not fit to live in at the start of the stay), read at ncleg.gov on 2026-12-30."
     }
   ],
   "check_in_out": {
@@ -207,12 +209,12 @@
     "source": "Airbnb and 5 Seasons listings"
   },
   "rating": {
-    "score": "4.94",
-    "count": 49,
-    "text": "Rated 4.94 out of 5 from 49 reviews on Airbnb, where it is a Guest favorite.",
-    "as_of": "December 2026",
+    "score": "4.9",
+    "count": 50,
+    "text": "Rated 4.9 out of 5 from 50 reviews on Airbnb.",
+    "as_of": "December 30, 2026",
     "link": "https://www.airbnb.com/rooms/1359742922987854130",
-    "source": "Airbnb listing page, read in a browser on 2026-12-13 UTC (the evening of December 12 in North Carolina): 'Rated 4.94 out of 5 from 49 reviews.' and 'Guest favorite. This home is a guest favorite based on ratings, reviews, and reliability'. It was 48 reviews on 2026-11-28. The sentences on the pages are built from score and count. Recheck the listing before changing them, and change as_of with them."
+    "source": "Airbnb listing page, read on 2026-12-30: average 4.9, 50 reviews, not marked as a Guest favorite any more (it was on 2026-12-13, at 4.94 from 49 reviews). The manager's page for the house shows the same: 'Airbnb: 4.9 (50 reviews)'. A three-star review dated 2026-12-17 made the difference: 245 stars from 50 reviews is 4.90, and 242 from 49 was 4.94. The sentences on the pages are built from score, count and as_of. Look at the listing on launch day and before changing them. The badge is not mentioned on the pages. Put it back only while the listing shows it."
   },
   "reviews_verified": {
     "how_to_show": "Ten real guest reviews from the Airbnb listing, read 2026-11-28, chosen 2026-12-12 as the strongest five-star ones. Show each one in full exactly as written (do not shorten, correct or re-punctuate), with the first name, the date as Airbnb shows it and the words Airbnb guest. New reviews are added here by hand. Place the rating line and a link to all the reviews on Airbnb with them.",
@@ -342,7 +344,7 @@
       "order_of_rooms": "front hall, great room, upper deck and view, main kitchen, breakfast nook, movie theater, two main-level bedrooms, stairs up, upstairs bedroom, play tent nook, arcade, dining room, king suite and bath, bedroom, bath, game room with pool table, record-wall lounge, lower kitchen, poker nook, hot tub deck, bath, sauna, two lower-level bedrooms",
       "tablet_810x1080": "assets/video/tour-tablet.mp4",
       "files_note": "Five files, each under the host's 25 MiB per-file limit: tour-1080-av1.mp4 and tour-1080-hevc.mp4 (1920x1080, large landscape screens; js/site.js asks the browser which of the two it plays well and uses tour-720.mp4 when it plays neither), tour-720.mp4 (1280x720, H.264, small landscape screens and slow connections), tour-portrait.mp4 (608x1080, upright phones), tour-tablet.mp4 (810x1080, upright tablets). Every file is the same uncut tour with the same timing. A 1080p H.264 file (about 45 MB) is no longer used, changed 2026-12-12.",
-      "text_equivalent": "The tour film runs about two minutes with no sound. It comes in through the front hall to the great room and steps out to the mountain view, then passes the main kitchen and breakfast nook, the movie theater, two main-level bedrooms, the upstairs bedroom and the arcade, the dining room, the game room with the pool table, the lower kitchen, the hot tub deck and the sauna, and ends in two lower-level bedrooms.",
+      "text_equivalent": "The tour film runs about two minutes with no sound. It comes in through the front hall to the great room and steps out to the mountain view on the upper deck, which is closed to guests for now. Then it passes the main kitchen and breakfast nook, the movie theater, two main-level bedrooms, the upstairs bedroom and the arcade, the dining room, the game room with the pool table, the lower kitchen, the hot tub deck and the sauna, and ends in two lower-level bedrooms.",
       "text_equivalent_note": "Put this in the HTML once, either visible near the top of the page or visually hidden and tied to the film controls with aria-describedby. Also give visitors without JavaScript a plain link to tour-720.mp4 (noscript)."
     },
     "poster": {
@@ -395,7 +397,7 @@
       },
       {
         "q": "How do I book Swannanoa Sanctuary at Hope Views?",
-        "a": "Book direct with 5 Seasons Homestays, the company that manages the house. You get a quote for your dates first. The house is also listed on Airbnb and Vrbo.",
+        "a": "Book direct with 5 Seasons Homestays, the company that manages the house, at properties.5seasonshomestays.com/29hopeview. You get a quote for your dates first. The house is also listed on Airbnb and Vrbo.",
         "link": {
           "text": "Book direct",
           "to": "book_direct"
@@ -403,11 +405,11 @@
       },
       {
         "q": "Is there a minimum stay?",
-        "a": "Yes. The minimum stay at Swannanoa Sanctuary at Hope Views depends on the dates. It ranges from two to five nights and is usually three or four."
+        "a": "Yes. The minimum stay at Swannanoa Sanctuary at Hope Views depends on the dates. It ranges from two to five nights. Three or four is usual, and two is common from Sunday to Wednesday in late winter."
       },
       {
         "q": "What is the cancellation policy?",
-        "a": "For a direct booking, 5 Seasons Homestays shows the cancellation terms next to the price for your dates. In December 2026 the terms were a full refund less a processing fee if you cancel at least 30 days before the stay, a half refund less the fee if you cancel at least 14 days before, and no refund after that. 5 Seasons Homestays gives no refunds for weather, natural disasters, power outages or other events outside its control."
+        "a": "For a direct booking, 5 Seasons Homestays shows the cancellation terms with the price for your dates. On December 30, 2026 they were these. Cancel at least 30 days before check-in for a full refund. Cancel 7 to 29 days before for half of the nightly rent, plus the cleaning fee and the damage waiver. There is no refund in the last 7 days. You also get a full refund if you cancel within 48 hours of booking and at least 14 days before check-in. 5 Seasons Homestays gives no refunds for weather, natural disasters, power outages or other events outside its control. The terms you see when you book are the ones that count. North Carolina law adds refund rights of its own, for example when officials order a mandatory evacuation."
       },
       {
         "q": "How many guests can stay?",
@@ -423,11 +425,11 @@
       },
       {
         "q": "Do we get the whole house?",
-        "a": "Yes. You rent the whole house, all three levels. The upper deck is temporarily unavailable to guests, and the lower deck with the hot tub is open."
+        "a": "Yes. You rent the whole house, all three levels, except for the owner's closet and the utility rooms. The large upper deck outside the great room is closed to guests for now. The covered lower deck with the hot tub is open."
       },
       {
         "q": "Is the house a good fit for a large group?",
-        "a": "Yes. The house sleeps up to 19 guests in seven bedrooms, with two full kitchens, a dining room that seats ten and a great room. In their Airbnb reviews, guests describe a large family gathering, a girls' weekend for ten, a team-building weekend with coworkers and a stay for three families of four."
+        "a": "Yes. The house sleeps up to 19 guests in seven bedrooms, with two full kitchens, a dining room that seats ten and a great room. There are more seats at the breakfast nook, at the counter in the lower kitchen and at the card table on the lower level. In their Airbnb reviews, guests describe a large family gathering, a girls' weekend for ten, a team-building weekend with coworkers and a stay for three families of four."
       },
       {
         "q": "Is there a movie theater?",
@@ -467,7 +469,7 @@
       },
       {
         "q": "Is there parking?",
-        "a": "Yes. Swannanoa Sanctuary at Hope Views has free parking for 4 cars. The driveway is steep, and four-wheel or all-wheel drive may be needed in snow or ice."
+        "a": "Yes. Swannanoa Sanctuary at Hope Views has free parking for 4 to 6 cars, depending on their size and how you park. The driveway is very steep, and four-wheel or all-wheel drive may be needed in snow or ice. Ask 5 Seasons Homestays before you bring more than 4 cars."
       },
       {
         "q": "Are pets welcome?",
@@ -482,8 +484,8 @@
         "a": "Check-in at Swannanoa Sanctuary at Hope Views is after 4:00 pm and check-out is by 10:00 am."
       },
       {
-        "q": "Can we hold a party or an event?",
-        "a": "Parties and events need approval in advance, and an additional fee applies. Ask 5 Seasons Homestays before you book."
+        "q": "Can we hold a family reunion, a bachelorette party or another event?",
+        "a": "Parties and events need approval in advance, and an additional fee applies. 5 Seasons Homestays counts it as an event when you invite people who are not on your booking, for example to a family reunion, a baby shower, a graduation party or a bachelorette party. An event without approval is shut down, and a fine applies. Ask 5 Seasons Homestays before you book."
       },
       {
         "q": "Are there quiet hours?",
@@ -491,7 +493,7 @@
       },
       {
         "q": "Is smoking allowed?",
-        "a": "No. There is no smoking inside the house."
+        "a": "No. There is no smoking inside the house. A fee applies for smoking inside, plus the cost of any damage it causes."
       },
       {
         "q": "Are there stairs?",
@@ -500,9 +502,9 @@
     ]
   },
   "updated": {
-    "date": "2026-12-28",
-    "time": "2026-12-28T00:32:00+00:00",
-    "shown": "December 28, 2026",
+    "date": "2026-12-30",
+    "time": "2026-12-30T19:05:00+00:00",
+    "shown": "December 30, 2026",
     "note": "When the text of the pages last changed. 'date' and 'shown' feed the 'Last updated' lines. 'time' is the same moment with the time of day in UTC (the time of the commit that changed the pages) and feeds the sitemap and dateModified, because Bing asks for a date and time there. Change all three together, and only when a page's text changes, never for a rebuild that changes nothing."
   },
   "summary": {
@@ -516,8 +518,8 @@
   "pricing": {
     "text": "The house uses flexible pricing. There is no fixed nightly rate, because the price changes with demand. To see the price for your stay, get a quote for your dates from 5 Seasons Homestays. On its website you enter your dates and the number of guests, and it shows the total for the stay before taxes.",
     "short": "Flexible pricing with no fixed nightly rate. The price changes with demand, so get a quote for your dates. The 5 Seasons Homestays website shows the total for the dates you enter, before taxes.",
-    "source": "The owner, relayed on 2026-12-12 by the family member who is building the site: 'We use flex pricing because of demand for pricing; you need to get a quote as well.' How the quote works: 5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12.",
-    "wording_note": "The quote step was watched on the manager's own website (links.quote), not on the booking engine behind the Book direct page, which does not load in the build environment. So the quote sentence links to links.quote. The manager's page also shows an 'Original price', a lower 'Discounted price' and 'Saving ... compared to Airbnb' (three of three test quotes on 2026-12-12). The same three stays were then priced on the Airbnb listing (2026-12-13 UTC, same dates and guests, Airbnb's price with all fees before taxes): the manager's total before taxes was lower each time, by about 5, 9 and 13 percent. The manager's own 'Saving' figure is larger than that gap, because it compares with its 'Original price', not with what Airbnb showed. Not checked: whether the manager adds a fee at checkout. This site still carries no savings line: the user chose that on 2026-12-12 until the owner confirms it. This is the evidence for that decision.",
+    "source": "The owner, on 2026-12-12: 'We use flex pricing because of demand for pricing; you need to get a quote as well.' How the quote works: 5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12.",
+    "wording_note": "The quote step was watched on the manager's own website (links.quote), not on the booking engine behind the Book direct page, which does not load in the build environment. So the quote sentence links to links.quote. This site carries no savings line.",
     "rules": "State how pricing works, never an amount. No figure, range, 'from', season hint, 'best rate' or saving. No priceRange, offers or price in structured data.",
     "link": {
       "text": "get a quote for your dates",
@@ -551,5 +553,11 @@
   "_changes_1228": [
     "The four local guides were replaced by 13 Top 10 lists (content/guides/index.json: lists) at the owner's request. Two answers in the questions were changed to match: 'What is there to do near the house?' now names the lists, and the answer on Hurricane Helene points to the road notes on the page with all the lists (guides/#status).",
     "When a list is added or removed, change the first of these two answers to match."
+  ],
+  "_changes_1230": [
+    "Corrected before launch, from the manager's page for the house and the Airbnb listing, both read on 2026-12-30: the rating (4.9 from 50 reviews, no Guest favorite badge), the cancellation terms, the minimum stay in late winter, parking for 4 to 6 cars, what counts as an event and that there is a fine, the smoking fee, the rooms that stay locked.",
+    "The closed upper deck is now described the same way everywhere it could be mistaken: the film text, the house rules, the answer on renting the whole house, the deck seating and the happy hours list.",
+    "The booking answer prints the address of the booking page, because assistants quote the text and not the link behind it.",
+    "The cancellation answer now also says that North Carolina law adds refund rights of its own (General Statutes 42A-36 and 42A-17). The manager's sentence on weather stands next to it as the manager's own terms."
   ]
 }

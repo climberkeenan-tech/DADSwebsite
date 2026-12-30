@@ -134,7 +134,6 @@
    "best_for": [
     "Rainy day",
     "Kids",
-    "Whole house",
     "Close to the house"
    ],
    "whole_house": {
@@ -936,7 +935,6 @@
    ],
    "tip": "For an extra fee she teaches off-site too. If you want the wine, or nobody wants to drive in the rain, ask your host whether a class in the rental kitchen is all right, then phone her with the date.",
    "best_for": [
-    "Whole house",
     "Hands-on",
     "Rainy day",
     "Celebration"
@@ -1036,15 +1034,15 @@
   },
   {
    "q": "Which indoor activities near Asheville are open on a Monday or Tuesday?",
-   "a": "Both days you can take a French Broad Chocolate factory tour, see the Titanic exhibition at Biltmore, play at Breakout Games or Well Played Board Game Café, climb at Cultivate on Foundy Street, or watch a movie at Asheville Pizza & Brewing. The Asheville Pinball Museum is open Monday and closed Tuesday. Blue Ridge Putt-Way opens Wednesday to Saturday."
+   "a": "Both days you can take a French Broad Chocolate factory tour, see the Titanic exhibition at Biltmore, play at Breakout Games or Well Played Board Game Café, climb at Cultivate on Foundy Street, or watch a movie at Asheville Pizza & Brewing. The Asheville Pinball Museum is open Monday and closed Tuesday. Blue Ridge Putt-Way opens Wednesday to Saturday, with a break from January 10 to February 2, 2027."
   },
   {
    "q": "What is a good rainy day activity for kids near Swannanoa, NC?",
-   "a": "Blue Ridge Putt-Way in East Asheville is about 7 miles from Swannanoa, with nine holes of indoor mini golf for $10 a player, Wednesday to Saturday. The French Broad Chocolate factory tour is free for kids 6 and under and $8 for ages 7 to 12. Cultivate Climbing on Foundy Street takes climbers from age 3, with an adult watching."
+   "a": "The French Broad Chocolate factory tour in Asheville is free for kids 6 and under and $8 for ages 7 to 12. Blue Ridge Putt-Way in East Asheville is about 7 miles from Swannanoa, with nine holes of indoor mini golf for $10 a player, Wednesday to Saturday. It is closed January 10 to February 2, 2027. Cultivate Climbing on Foundy Street takes climbers from age 3, with an adult watching."
   },
   {
    "q": "What can you do indoors near Asheville for less than $20 a person?",
-   "a": "A first-run movie at Asheville Pizza & Brewing costs $9 and a round at Blue Ridge Putt-Way $10. An all-day pass at Well Played Board Game Café is $7 on weekdays and $10 on weekends. The French Broad Chocolate factory tour is $12 for adults, Linville Caverns $15, and unlimited play at the Asheville Pinball Museum $17."
+   "a": "A first-run movie at Asheville Pizza & Brewing costs $9 and a round at Blue Ridge Putt-Way $10, though it is closed January 10 to February 2, 2027. An all-day pass at Well Played Board Game Café is $7 on weekdays and $10 on weekends. The French Broad Chocolate factory tour is $12 for adults, and unlimited play at the Asheville Pinball Museum $17. Linville Caverns is $15, and until March 1 it opens only on Saturdays and Sundays."
   }
  ]
 }
