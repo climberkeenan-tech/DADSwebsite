@@ -15,6 +15,7 @@ It prints every photo or film the pages ask for that is in neither place.
 """
 import hashlib
 import json
+import os
 import re
 import shutil
 import sys
@@ -82,6 +83,7 @@ for page in pages:
     raw = re.sub(r'(<html\b[^>]*)>', lambda m: f'{m.group(1)} data-ed-page="{page}">', raw, count=1)
     raw = re.sub(r'(<a\b[^>]*?\bhref=")([^"]*)"', folder_link, raw)
     raw = raw.replace('</body>', f'<script src="{up}preview/editor.js"></script>\n</body>', 1)
+    raw = re.sub(r'[^",\s]+-1200\.webp 1200w, ', '', raw)      # an artifact holds at most 512 files, so the middle size of the list photos stays out
     raw = raw.replace(' data-pieces>', '>')      # the preview holds the film as whole files only, not in pieces for Apple devices
     if 'preview/editor.js' not in raw or 'data-ed-page' not in raw:
         sys.exit(f'{page}: the edit layer could not be added')
@@ -91,8 +93,8 @@ for page in pages:
 
     # which photos and films the page asks for
     base = Path(page).parent
-    # a <picture> with an AVIF version never asks for the JPEG in its <img>, so that one is not counted
-    shown = re.sub(r'<picture\b.*?</picture>', lambda m: re.sub(r'<img\b[^>]*>', '', m.group(0)) if 'image/avif' in m.group(0) else m.group(0), raw, flags=re.S)
+    # a <picture> with an AVIF version never asks for its JPEGs, so those are not counted
+    shown = re.sub(r'<picture\b.*?</picture>', lambda m: re.sub(r'<img\b[^>]*>|<source\b(?![^>]*image/avif)[^>]*>', '', m.group(0)) if 'image/avif' in m.group(0) else m.group(0), raw, flags=re.S)
     refs = set(re.findall(r'\b(?:src|poster)="([^"]+)"', shown))
     for srcset in re.findall(r'<(?:source|img)\b[^>]*?\bsrcset="([^"]+)"', shown):
         refs |= {part.strip().split(' ')[0] for part in srcset.split(',')}
@@ -101,7 +103,7 @@ for page in pages:
     for ref in refs:
         if re.match(r'(https?:|data:)', ref):
             continue
-        full = (REPO / base / ref).resolve()
+        full = Path(os.path.normpath(REPO / base / ref))      # not resolve(): the photo folder may be a link to another place
         rel = str(full.relative_to(REPO))
         if rel.startswith('assets/'):
             wanted.add(rel)
@@ -148,6 +150,8 @@ if published is not None:
     (OUT.parent / 'publish.json').write_text(json.dumps({'files': [{'as': k, 'path': v} for k, v in send.items()], 'remove': gone}, indent=1))
     total = sum(Path(v).stat().st_size for v in send.values())
     print(f'to send: {len(send)} files, {total / 1e6:.1f} MB; to remove: {gone}')
+    held = len((set(published) | set(send)) - set(gone))
+    print(f'the artifact will hold {held} files' + (', MORE THAN THE 512 IT MAY HOLD' if held > 512 else ''))
 for line in broken:
     print('BROKEN LINK', line)
 for rel in missing:

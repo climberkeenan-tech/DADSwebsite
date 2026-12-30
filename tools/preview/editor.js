@@ -388,6 +388,13 @@
     '.foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; border-top: 1px solid #e3e8ef; padding-top: 12px; }',
     '.foot .hint { flex: 1 1 220px; }',
     '.toast { padding: 10px 16px; border-radius: 999px; background: #0b1626; color: #fff; font-size: 14px; box-shadow: 0 10px 34px rgba(4, 10, 22, .42); max-width: 100%; text-align: center; }',
+    // Not editing: a small tab on the right edge, so that it never covers a button of the page or the arrows of the photo viewer
+    '.dock:not(:has(.on, .panel:not([hidden]), .toast:not([hidden]), .say.warn:not(:empty))) { left: auto; right: 0; top: 64%; bottom: auto; transform: translateY(-50%); }',
+    '.dock:not(:has(.on, .panel:not([hidden]), .toast:not([hidden]), .say.warn:not(:empty))) .bar { flex-direction: column; gap: 0; padding: 4px 2px 4px 4px; border-radius: 16px 0 0 16px; }',
+    '.dock:not(:has(.on, .panel:not([hidden]), .toast:not([hidden]), .say.warn:not(:empty))) .main { flex-direction: column; gap: 5px; padding: 9px 8px; border-radius: 12px; font-size: 12px; line-height: 1.1; }',
+    '.dock:not(:has(.on, .panel:not([hidden]), .toast:not([hidden]), .say.warn:not(:empty))) .main span { width: min-content; text-align: center; }',
+    '.dock:not(:has(.on, .panel:not([hidden]), .toast:not([hidden]), .say.warn:not(:empty))) .list { padding: 7px 6px 9px; font-size: 12px; line-height: 1.15; width: min-content; white-space: normal; }',
+    '.dock:not(:has(.on, .panel:not([hidden]), .toast:not([hidden]), .say.warn:not(:empty))) .say { display: none; }',
     '.chip { position: fixed; z-index: 2147483000; padding: 7px 13px; font-size: 13px; font-weight: 600; background: #0b1626; color: #f2c572; box-shadow: 0 6px 18px rgba(4, 10, 22, .35); }',
     '[hidden] { display: none !important; }',
     '@media (max-width: 520px) { .say { display: none; } .on .say.warn { display: block; white-space: normal; } }',
