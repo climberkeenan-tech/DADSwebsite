@@ -167,11 +167,12 @@
   });
 
   /* ---------- The rest of the facts, on phones ---------- */
-  all('.facts__more').forEach(function (b) {
+  if (root.classList.contains('tj')) all('.facts__more').forEach(function (b) {
     b.hidden = false;
-    b.setAttribute('aria-expanded', 'false');
     on(b, 'click', function () {
+      var first = b.parentNode.querySelector('.more');
       b.parentNode.classList.add('is-open');
+      if (first) { first.tabIndex = -1; first.focus({ preventScroll: true }); }      // the button goes, so the place on the page moves to the first new fact
       b.hidden = true;
     });
   });

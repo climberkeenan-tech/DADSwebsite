@@ -13,11 +13,18 @@ https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
 
 # Browsers may keep photos and the film for a day, and the fonts for a year, before asking again.
-# Pages, styles and scripts are always checked, so a change to them shows at once.
+# Styles and scripts may stay for a year too: tools/build_dist.py puts a number made from their content behind their names,
+# so a changed file has a new address. Pages are always checked, so a change to them shows at once.
 /assets/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
 /fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/css/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/js/*
   Cache-Control: public, max-age=31536000, immutable
 
 /*

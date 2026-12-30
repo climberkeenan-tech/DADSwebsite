@@ -83,7 +83,7 @@ for page in pages:
     raw = re.sub(r'(<html\b[^>]*)>', lambda m: f'{m.group(1)} data-ed-page="{page}">', raw, count=1)
     raw = re.sub(r'(<a\b[^>]*?\bhref=")([^"]*)"', folder_link, raw)
     raw = raw.replace('</body>', f'<script src="{up}preview/editor.js"></script>\n</body>', 1)
-    raw = re.sub(r'[^",\s]+-1200\.webp 1200w, ', '', raw)      # an artifact holds at most 512 files, so the middle size of the list photos stays out
+    raw = re.sub(r'[^",\s]+-1200\.(?:webp|avif) 1200w, ', '', raw)      # an artifact holds at most 512 files, so the middle size of the photos stays out
     raw = raw.replace(' data-pieces>', '>')      # the preview holds the film as whole files only, not in pieces for Apple devices
     if 'preview/editor.js' not in raw or 'data-ed-page' not in raw:
         sys.exit(f'{page}: the edit layer could not be added')

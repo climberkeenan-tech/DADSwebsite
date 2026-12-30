@@ -105,7 +105,7 @@ for page in pages:
     for item in kit['faq']['items']:
         check(on(page, item['q']), f'{page}: question missing: {item["q"]}')
         check(on(page, item['a']), f'{page}: answer missing: {item["q"]}')
-    check(on(page, kit['pricing']['text']), f'{page}: the pricing explanation is missing')
+    check(on(page, kit['pricing']['text']), f'{page}: the line on where to see the price is missing')
     check(on(page, kit['summary']['text']), f'{page}: the summary sentence is missing')
     check(on(page, kit['summary']['who_sentence']), f'{page}: the who-stays sentence is missing')
     for group in kit['amenities'].values():
@@ -145,6 +145,11 @@ for page in list(pages) + ['404.html']:
                      ('lowest', 'a lowest price claim'), ('price match', 'a price match claim'), ('[', 'a placeholder')):
         check(bad.lower() not in t.lower(), f'{page}: the text, a text attribute or the structured data has {why}')
     check(not re.search(r'per night|\ba night\b|from \$|\d dollars', t, re.I), f'{page}: the text, a text attribute or the structured data hints at an amount')
+
+# How the rent is worked out is nobody's business but the owner's (taken out on 2026-12-30): the site only says where to get a quote
+for page, raw in every_page.items():
+    found = re.search(r'flex(?:ible|ed)? (?:pric|rent|rate)|nightly rate|(?:changes?|varies|vary|rises?|depends?) with (?:the )?demand|dynamic pric|how pricing works|price changes', spoken(raw), re.I)
+    check(not found, f'{page}: says how the rent is worked out: {found and found[0]!r}')
 
 # The script's own words (labels it shows or speaks) follow the same rules
 js_words = norm(' '.join(m.group(2) for m in re.finditer(r"""(['"])((?:\\.|(?!\1)[^\\\n])*)\1""", (REPO / 'js' / 'site.js').read_text(encoding='utf-8'))))
@@ -526,6 +531,12 @@ if gindex:
                 if level:
                     h = p['hike']
                     check(h['alltrails_url'].startswith('https://www.alltrails.com/') and h['alltrails_label'] in LEVEL[level], f'{where}: AllTrails calls it {h["alltrails_label"]}, and it is on the {level} list')
+                    # An honest time: never faster than the pace Shenandoah National Park gives its visitors, or 2 mph plus an hour per 1,000 feet
+                    slow = max(h['miles'] / {'easy': 1.5, 'medium': 1.3, 'hard': 1.2}[level], h['miles'] / 2 + h['gain_ft'] / 1000)
+                    hours = [float(n) / (60 if (u or h['time'].split()[-1]).startswith('min') else 1) for n, u in re.findall(r'([\d.]+)(?: (hr|min))?', h['time'])]
+                    check(hours and min(hours) >= .85 * slow and max(hours) >= slow, f'{where}: {h["time"]} for {h["miles"]} miles and {h["gain_ft"]} feet is faster than an ordinary walker, who needs {slow:.1f} hours')
+                    row = re.search(r'<a class="row" href="#' + re.escape(p['id']) + r'".*?</a>', raw, re.S)[0]
+                    check(h['time'][1:] + ' on foot<' in row and '<span class="row__by">drive</span>' in row, f'{where}: the list does not say which time is the walk and which is the drive')
                     check(f'{h["miles"]:g} mi' in norm(re.sub(r'<[^>]+>', '', block)) and f'{h["gain_ft"]:,} ft' in block, f'{where}: miles or climb missing')
                     check('google.com/maps/dir/' in block and 'class="trail"' in block and len(p.get('steps', [])) >= 2, f'{where}: directions, trail map or steps missing')
                 if key_ in gindex['parkway']:

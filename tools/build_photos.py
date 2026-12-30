@@ -9,6 +9,7 @@ Last it cuts share-home.jpg, the picture for shared links.
 Usage:
     python3 tools/build_photos.py [--only name1,name2] [--widths 800,1600,2400]
     python3 tools/build_photos.py --jpeg-from-avif      # originals not here: make the missing JPEG copies from the AVIF ones
+    python3 tools/build_photos.py --middle              # the 1200 px AVIF copy that sharp phones load, from the widest AVIF copy
 
 Source media is not kept in the repository.
 """
@@ -79,19 +80,35 @@ def share_picture():
     print("share-home.jpg:", os.path.getsize(out) // 1024, "KB at quality", quality)
 
 
+def middle(job):
+    """A phone with a 3x screen shows a full-width photo with about 1,150 pixels: 800 is too few for it, 1600 is a third too heavy."""
+    name, widths = job
+    out = os.path.join(OUT, f"{name}-1200.avif")
+    if os.path.exists(out) or not {800, 1600} <= set(widths):
+        return 0
+    im = Image.open(os.path.join(OUT, f"{name}-{max(widths)}.avif")).convert("RGB")
+    im.resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS).save(out, quality=55, speed=6)
+    return 1
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", default="")
     ap.add_argument("--widths", default="800,1600,2400")
     ap.add_argument("--jpeg-from-avif", action="store_true")
+    ap.add_argument("--middle", action="store_true")
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
-    if a.jpeg_from_avif:
+    if a.jpeg_from_avif or a.middle:
         found = {}
         for f in os.listdir(OUT):
             m = re.fullmatch(r"(.+)-(\d+)\.avif", f)
             if m:
                 found.setdefault(m[1], []).append(int(m[2]))
+        if a.middle:
+            with ProcessPoolExecutor(max_workers=3) as ex:
+                print(sum(ex.map(middle, sorted(found.items()))), "copies of 1200 px made from", len(found), "photos")
+            return
         with ProcessPoolExecutor(max_workers=3) as ex:
             print(sum(ex.map(jpeg_from_avif, sorted(found.items()))), "JPEG copies made from", len(found), "photos")
         share_picture()

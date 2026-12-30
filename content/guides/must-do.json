@@ -113,7 +113,7 @@
    "area": "Northeast of Asheville, milepost 382 to 361",
    "hook": "Drive up until you can look down on the valley you are sleeping in.",
    "story": [
-    "Pull over at Lane Pinnacle, milepost 372.1, and find your beds. That is the Swannanoa Valley down there, with more than 35 miles of open view across it. Drive eight more miles and the trees turn gnarled and twisted, fog often blows over the road, and a third tunnel lets you out at Craggy Dome. Climb 20 minutes from the lot to a low stone wall at the top. The road you just drove winds below you, Mount Mitchell stands to the north, and to the west the ridges run on into Tennessee.",
+    "Pull over at Lane Pinnacle, milepost 372.1, and find your beds. That is the Swannanoa Valley down there, with more than 35 miles of open view across it. Drive eight more miles and the trees turn gnarled and twisted, fog often blows over the road, and a third tunnel lets you out at Craggy Dome. Climb half an hour from the lot to a low stone wall at the top. The road you just drove winds below you, Mount Mitchell stands to the north, and to the west the ridges run on into Tennessee.",
     "Crews had to fix more than 60 landslides on the Parkway after Hurricane Helene. The last 11 miles reopened on November 21, 2026, so for the first time since September 2024 you can keep going past Mount Mitchell. The climb from US 70 is 18 miles at 45 mph or less. Give it an hour with stops, and be in the Craggy Dome lot an hour before the sun goes down, so you are on top when it does. Bring a jacket for everybody. It can be 20 degrees colder up here than in town."
    ],
    "picks_label": "See this",
@@ -145,7 +145,7 @@
    "facts": {
     "price": "Free. The Parkway has no entrance fee.",
     "hours": "No opening hours, but winter weather closes the gates often. Check the road status page at nps.gov/blri on the morning you go.",
-    "season": "The visitor center's season, mid April to mid November, is the safe bet. In winter this stretch is closed much of the time. The rhododendron peaks in June, somewhere between the first and the third week.",
+    "season": "The visitor center's season, mid April to mid November, is the safe bet. In winter this stretch is closed much of the time. The rhododendron peaks in the first three weeks of June.",
     "winter": "A gate closed only for snow or ice still lets you in on foot or with a sled. Park clear of the gate. Closed for road work, stay off.",
     "time_needed": "18 miles up from US 70 and 18 back. Allow 2 hours plus the sunset, more if you go on to Mount Mitchell.",
     "toilets": "Portable toilets at Craggy and no water. The visitor center is closed until April 15, 2027, then opens 10 am to 5 pm.",
@@ -237,7 +237,7 @@
    ],
    "whole_house": {
     "answer": "Yes",
-    "how": "Rent the whole bus, up to 40 people: $858 to $1,365 for Hey Asheville in December 2026, depending on the date. Half is due up front. Ask whether tax and a 20% tip come on top, and what pickup at your rental adds."
+    "how": "Rent the whole bus for up to 40 people: $858 to $1,365 for Hey Asheville in December 2026, half due up front. Ask about tax, the tip and pickup at your rental."
    },
    "facts": {
     "price": "Hey Asheville from $52, Ghosted from $44, Lil Boogers from $29, Fender Bender from $57. Bring cash to tip the guides.",
@@ -259,7 +259,7 @@
    },
    "parking": {
     "name": "Biltmore Avenue Garage (city garage)",
-    "text": "The LaZoom Room has no parking. Use the city garage at 61 South Lexington Avenue, about a block away. It costs $2 an hour, $15 a day at most, or a flat $10 on event nights. Clearance is 7 feet. Repairs start here in early 2027 and can close it at times. Then use the county deck at 11 Sears Alley. Street meters stop at 2 hours, but are free after 6 pm and on Sunday.",
+    "text": "The LaZoom Room has no parking. Use the city garage at 61 South Lexington Avenue, a block away: $2 an hour, $15 a day at most, or a flat $10 for events, 7 feet of clearance. Repairs from early 2027 can close it. Then use 11 Sears Alley. Street meters are free after 6 pm and on Sunday.",
     "address": "61 South Lexington Avenue, Asheville, NC 28801",
     "near": "Biltmore Avenue Parking Garage"
    },
@@ -978,7 +978,7 @@
     "best_time": "Weekdays, before 9 am or after 4 pm. Most people come between 10 am and 2 pm, and July, August and October are the fullest months.",
     "time_needed": "About 3 miles for all 3 falls. Make it an afternoon. The drive is 40 miles from Asheville, a little under an hour.",
     "limits": "Somebody cannot walk far? A free permit, asked for online 48 hours ahead, lets you drive to High Falls. Weekends in February and March, Tuesday to Thursday from April, none in January.",
-    "safety": "No climbing, jumping or sliding on the falls, and no wading within 300 feet above them. From mid-September through January hunters with permits are out Thursday to Saturday, so wear bright orange or come Sunday to Wednesday. Phones get little signal here.",
+    "safety": "No climbing, jumping or sliding on the falls, and no wading within 300 feet above them. From mid-September through January wear bright orange Thursday to Saturday, when hunters are out. Little phone signal.",
     "dogs": "On a leash, and out of the waterfalls.",
     "food": "Nothing for sale. Bring lunch and water. Grills, fires and alcohol are against the law here.",
     "toilets": "At the Hooker Falls lot and at the High Falls lot by the visitor center, open all year."
@@ -1055,7 +1055,7 @@
   {
    "name": "Open jams at Pisgah Brewing",
    "area": "Black Mountain",
-   "why": "Free jam every Sunday at 6:30 pm in January. The weekly list also has a Tuesday bluegrass jam, unplugged, all levels. Call (828) 669-0190 for its dates.",
+   "why": "Free jam every Sunday at 6:30 pm in January. Call (828) 669-0190 for the dates of the Tuesday bluegrass jam, open to all.",
    "url": "https://pisgahbrewing.com/events/"
   },
   {
@@ -1072,11 +1072,11 @@
   },
   {
    "q": "What is there to do around Asheville in winter when ice closes the Blue Ridge Parkway?",
-   "a": "Biltmore House opens every day of the year and shows Titanic: The Human Story until January 9, 2028. LaZoom's heated comedy bus goes out about 13 days in January, mostly Fridays and weekends. Day visitors can sit by the giant fireplaces in the Omni Grove Park Inn's Great Hall, though parking there was $35 to $40 in the holiday season. On Thursdays, Jack of the Wood has a bluegrass jam from 7 pm."
+   "a": "Biltmore House opens every day of the year and shows Titanic: The Human Story until January 9, 2028. LaZoom's heated comedy bus goes out about 13 days in January, mostly Fridays and weekends. Day visitors can sit by the giant fireplaces in the Omni Grove Park Inn's Great Hall, though holiday parking there was $35 to $40. On Thursdays, Jack of the Wood has a bluegrass jam from 7 pm."
   },
   {
    "q": "How much do the big attractions near Asheville cost for a family?",
-   "a": "Biltmore House and grounds start at $110 through January 10, 2027 and at $70 after that, or $105 with the Titanic exhibition. Children 9 and under are free on daytime house tickets but only discounted on the Titanic ticket. Chimney Rock was $17 in December 2026, or $8 for ages 5 to 15. Grandfather Mountain, with the Mile High Swinging Bridge, is $25 to $35, $13 for ages 3 to 12. Mount Mitchell, the Parkway and the DuPont waterfalls are free."
+   "a": "Biltmore House and grounds start at $110 through January 10, 2027, then at $70, or $105 with the Titanic exhibition. Children 9 and under are free by day, but not on the Titanic ticket. Chimney Rock was $17 in December 2026, $8 for ages 5 to 15. Grandfather Mountain is $25 to $35, $13 for ages 3 to 12. Mount Mitchell, the Parkway and the DuPont waterfalls are free."
   },
   {
    "q": "Can you see Mount Mitchell and Craggy Gardens in one day from Swannanoa or Black Mountain?",

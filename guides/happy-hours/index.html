@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="../../css/site.css">
   <link rel="stylesheet" href="../../css/guides.css">
   <script>!function(r,t){r.add(t);setTimeout(function(){r.contains(t+"-ready")||r.remove(t)},8000)}(document.documentElement.classList,"tj")</script>
-  <script src="../../js/guides.js" defer></script>
+  <script src="../../js/guides.js" defer onerror="document.documentElement.classList.remove('tj')"></script>
 
 </head>
 <body class="tt-page">
@@ -71,18 +71,18 @@
         <div class="board__list">
           <h2 class="board__title" id="happy-hours-board">The ten at a glance</h2>
           <ol class="rows">
-            <li><a class="row" href="#tall-johns" data-for="tall-johns"><span class="row__num" data-ed-fixed>1</span> <span class="row__name">Tall John’s</span> <span class="row__kind">Restaurant with a half-price food hour</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#antidote-at-chemist-spirits" data-for="antidote-at-chemist-spirits"><span class="row__num" data-ed-fixed>2</span> <span class="row__name">Antidote</span> <span class="row__kind">Distillery cocktail lounge and rooftop</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#the-montford-rooftop-bar" data-for="the-montford-rooftop-bar"><span class="row__num" data-ed-fixed>3</span> <span class="row__name">The Montford Rooftop Bar</span> <span class="row__kind">West-facing hotel rooftop</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#little-jumbo" data-for="little-jumbo"><span class="row__num" data-ed-fixed>4</span> <span class="row__name">Little Jumbo</span> <span class="row__kind">Neighborhood cocktail bar with jazz</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#capella-on-9" data-for="capella-on-9"><span class="row__num" data-ed-fixed>5</span> <span class="row__name">Capella on 9</span> <span class="row__kind">Hotel rooftop with tapas</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#hell-or-high-water" data-for="hell-or-high-water"><span class="row__num" data-ed-fixed>6</span> <span class="row__name">Hell or High Water</span> <span class="row__kind">Rooftop bar in an ice house</span> <span class="row__min">15 min</span></a></li>
-            <li><a class="row" href="#leos-house-of-thirst" data-for="leos-house-of-thirst"><span class="row__num" data-ed-fixed>7</span> <span class="row__name">Leo’s House of Thirst</span> <span class="row__kind">Natural wine bar and bistro</span> <span class="row__min">25 min</span></a></li>
-            <li><a class="row" href="#wildwood-still" data-for="wildwood-still"><span class="row__num" data-ed-fixed>8</span> <span class="row__name">Wildwood Still</span> <span class="row__kind">Rooftop whiskey bar and grill</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#character-study" data-for="character-study"><span class="row__num" data-ed-fixed>9</span> <span class="row__name">Character Study</span> <span class="row__kind">Literary cocktail bar</span> <span class="row__min">25 min</span></a></li>
-            <li><a class="row" href="#bears-smokehouse-bbq" data-for="bears-smokehouse-bbq"><span class="row__num" data-ed-fixed>10</span> <span class="row__name">Bear’s Smokehouse BBQ</span> <span class="row__kind">Barbecue yard with fire pits</span> <span class="row__min">20 min</span></a></li>
+            <li><a class="row" href="#tall-johns" data-for="tall-johns"><span class="row__num" data-ed-fixed>1</span> <span class="row__name">Tall John’s</span> <span class="row__kind">Restaurant with a half-price food hour</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#antidote-at-chemist-spirits" data-for="antidote-at-chemist-spirits"><span class="row__num" data-ed-fixed>2</span> <span class="row__name">Antidote</span> <span class="row__kind">Distillery cocktail lounge and rooftop</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#the-montford-rooftop-bar" data-for="the-montford-rooftop-bar"><span class="row__num" data-ed-fixed>3</span> <span class="row__name">The Montford Rooftop Bar</span> <span class="row__kind">West-facing hotel rooftop</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#little-jumbo" data-for="little-jumbo"><span class="row__num" data-ed-fixed>4</span> <span class="row__name">Little Jumbo</span> <span class="row__kind">Neighborhood cocktail bar with jazz</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#capella-on-9" data-for="capella-on-9"><span class="row__num" data-ed-fixed>5</span> <span class="row__name">Capella on 9</span> <span class="row__kind">Hotel rooftop with tapas</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#hell-or-high-water" data-for="hell-or-high-water"><span class="row__num" data-ed-fixed>6</span> <span class="row__name">Hell or High Water</span> <span class="row__kind">Rooftop bar in an ice house</span> <span class="row__min">15 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#leos-house-of-thirst" data-for="leos-house-of-thirst"><span class="row__num" data-ed-fixed>7</span> <span class="row__name">Leo’s House of Thirst</span> <span class="row__kind">Natural wine bar and bistro</span> <span class="row__min">25 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#wildwood-still" data-for="wildwood-still"><span class="row__num" data-ed-fixed>8</span> <span class="row__name">Wildwood Still</span> <span class="row__kind">Rooftop whiskey bar and grill</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#character-study" data-for="character-study"><span class="row__num" data-ed-fixed>9</span> <span class="row__name">Character Study</span> <span class="row__kind">Literary cocktail bar</span> <span class="row__min">25 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#bears-smokehouse-bbq" data-for="bears-smokehouse-bbq"><span class="row__num" data-ed-fixed>10</span> <span class="row__name">Bear’s Smokehouse BBQ</span> <span class="row__kind">Barbecue yard with fire pits</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
           </ol>
-          <p class="board__note">Minutes are the drive from the house, Swannanoa Sanctuary at Hope Views.</p>
+          <p class="board__note">Drive times start at the house, Swannanoa Sanctuary at Hope Views.</p>
         </div>
         <p class="board__osm" data-ed-ignore><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" aria-describedby="new-tab">&copy; OpenStreetMap</a></p>
       </section>
@@ -104,14 +104,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>1</span>
             <h2 class="entry__name" id="tall-johns-name">Tall John’s</h2>
-            <div class="entry__meta"><p class="entry__kind">Restaurant with a half-price food hour</p>
+            <div class="entry__line"><p class="entry__kind">Restaurant with a half-price food hour</p>
 <p class="entry__where"><span>Montford, Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">At 4 pm, grilled octopus and steak tartare drop to half price in an old church.</p>
           <div class="entry__story"><p>For exactly 1 hour a day, a MICHELIN Recommended kitchen sells its whole Medium list at half price. Steak tartare with saltines falls from $23 to $11.50, and so does the grilled octopus with white beans and aioli. Be greedy. All seven plates, clams and pumpkin gnocchi included, come to $79.50, which is $13.25 a head for a table of six before tax and tip. The freezer-cold martini beside them stays at $15, because state rules let a restaurant discount the octopus by the hour but never the gin.</p>
 <p>The old church sits on a high point of Montford Avenue, and its tall roof gave the restaurant half its name. The other half is John Payne, the Asheville artist whose son cooks here. Trevor Payne spent 13 years in Portland, Oregon, working up from line cook to head chef, then moved home and opened in October 2022, down the street from the house where his wife grew up. Part of his cookbook collection is shelved above the kitchen bar, and those counter seats are kept for walk-ins.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Grilled octopus</b> <span>White beans, aioli and fried herbs. $23 on the menu, $11.50 if you order it before 5.</span></li>
 <li><b>Pumpkin gnocchi</b> <span>Sage, pecans and brown butter. It costs $28 at dinner and $14 in the first hour, a dollar less than the martini.</span></li>
 <li><b>Classic Freezer-Cold Martini</b> <span>Gin and vodka in the same glass, Italian and French vermouth, and your choice of a twist, an olive or a blue cheese olive.</span></li></ul></div>
@@ -154,14 +154,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>2</span>
             <h2 class="entry__name" id="antidote-at-chemist-spirits-name">Antidote at Chemist Spirits</h2>
-            <div class="entry__meta"><p class="entry__kind">Distillery cocktail lounge and rooftop</p>
+            <div class="entry__line"><p class="entry__kind">Distillery cocktail lounge and rooftop</p>
 <p class="entry__where"><span>South Slope, Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">There is frankincense and myrrh in the cocktail. The voters supplied the gold.</p>
           <div class="entry__story"><p>The Confessional starts with barrel-rested gin, tequila and mezcal, picks up rose water and palo santo on the way, and is finished with frankincense and myrrh. It shares the list with a hot chocolate full of single malt and mezcal, and with a martini called Sesame Street, made with garlic, toasted sesame and dill oil. You drink it on three floors dressed as an old apothecary, which a local tour company calls “part Hogwarts,” or you carry your glass up the stairs to the roof.</p>
 <p>The chemist is real. Her name is Danielle, and her mother, Debbie Word, founded the distillery after the two of them had spent many hours moonshining on a family still. Most cocktails here are built on its gin, vodka or whiskey, and in 2026 the public voted them gold. In November and December a band played for free nearly every Friday and every Sunday, with vinyl on Mondays. For a second act, the distillery runs Penny Black, a speakeasy with a secret door, inside Biltmore Village’s original post office.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Drink this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Drink this</h3>
 <ul><li><b>The Confessional</b> <span>Smoky and aromatic, with sweet vermouth and sherry under the incense. Buy one for $16 and pass it around before everybody commits.</span></li>
 <li><b>Winter Warmth</b> <span>$16. Hot chocolate for people with a driver: single malt, mezcal, cinnamon, ginger and allspice under whipped cream and fresh nutmeg.</span></li>
 <li><b>Mountain Berry Blast</b> <span>$8 and zero-proof, so it belongs to the driver. Berry shrub with maple, sage and rosemary, finished with club soda.</span></li></ul></div>
@@ -208,14 +208,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>3</span>
             <h2 class="entry__name" id="the-montford-rooftop-bar-name">The Montford Rooftop Bar</h2>
-            <div class="entry__meta"><p class="entry__kind">West-facing hotel rooftop</p>
+            <div class="entry__line"><p class="entry__kind">West-facing hotel rooftop</p>
 <p class="entry__where"><span>Downtown Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Point your chair west, order the short rib pie, and let the sun do the rest.</p>
           <div class="entry__story"><p>Sunset keeps a timetable: about 5:25 pm in the last week of December, 8:50 in the last week of June. This 8th-floor terrace faces west, straight at the Blue Ridge, so you get all of it. Too cold? Sit inside. The glass runs from floor to ceiling, which leaves you the same show, and there is a short rib fry pie to go with it: smoked beef, caramelized mushrooms, cheddar fondue and a sunny side up egg.</p>
 <p>In 2026 it won twice: Bar With a View from Mountain Xpress readers, a title the bar says it has held eight years running, and Rooftop Bar from the Best of Asheville voters. Much of the menu has a local address, with pretzel baguettes from West End Bakery, country ham from Goodnight Brothers and chorizo from Hickory Nut Gap Farm. The way up to floor 8 is a private elevator at the hotel entrance.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Smoked Short Rib &amp; Cheddar Fry Pie</b> <span>$19. Smoked beef, Yukon Gold potato, pale ale cheddar, with an egg on top. Send for two and give everybody a fork.</span></li>
 <li><b>Pretzel Baguette</b> <span>West End Bakery bread with Lusty Monk mustard and pale ale cheddar fondue, $10. Tear it up while you wait for the pie.</span></li>
 <li><b>Brown Butter Old Fashioned</b> <span>$15 buys bourbon washed in brown butter and sweetened with a syrup made from Highland Brewing’s oatmeal porter.</span></li></ul></div>
@@ -256,14 +256,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>4</span>
             <h2 class="entry__name" id="little-jumbo-name">Little Jumbo</h2>
-            <div class="entry__meta"><p class="entry__kind">Neighborhood cocktail bar with jazz</p>
+            <div class="entry__line"><p class="entry__kind">Neighborhood cocktail bar with jazz</p>
 <p class="entry__where"><span>Five Points, Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">The corner grocery now sells old fashioneds, and on Mondays it gives away the jazz.</p>
           <div class="entry__story"><p>At 7 pm on Mondays and Tuesdays a jazz band starts up in what used to be the neighborhood grocery, and nobody asks you for money. No cover. No drink minimum. The room is small and lit like a parlor, with pressed tin overhead and the name Jenkins still spelled out in the entry tile. Order the Manhattan Service for Two, $26, and it comes out on a silver platter with its own bowl of cherries.</p>
 <p>Architect T.E. Davis drew the store in the 1920s. After the grocer it was a punk venue, then an office, says Chowhound. In 2017 the bar moved in and took its name from the New York saloon of Harry Johnson, who wrote a Bartenders’ Manual in 1882. A homemade program called Ophelia’s Cocktail Companion holds nearly 1,000 recipes, so start with the Spicy Dead Lady, smoky with mezcal and habanero bitters, then ask for something that is not on the menu. Every February the whole room turns into a tiki club.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Drink this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Drink this</h3>
 <ul><li><b>1870’s Old Fashioned</b> <span>Bourbon, Demerara and two kinds of bitters for $11. The menu says old fashioneds outsell everything else here.</span></li>
 <li><b>Hello Friday</b> <span>$10 for bourbon and spicy ginger brew, low in alcohol. The version with none at all is called Hello Monday.</span></li>
 <li><b>Hot Tea Toddy Service for Two</b> <span>Bourbon, amaro, honey and the house tea blend, poured hot for two cold people to share. $24.</span></li></ul></div>
@@ -309,14 +309,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>5</span>
             <h2 class="entry__name" id="capella-on-9-name">Capella on 9</h2>
-            <div class="entry__meta"><p class="entry__kind">Hotel rooftop with tapas</p>
+            <div class="entry__line"><p class="entry__kind">Hotel rooftop with tapas</p>
 <p class="entry__where"><span>Downtown Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">$10 martinis on Monday, nine floors up, with the Blue Ridge where the wall should be.</p>
           <div class="entry__story"><p>Choose the night by the drink: $10 martinis on Monday, $10 margaritas on Tuesday, a $12 glass of wine on Wednesday, a $12 spritz on Thursday. By law those prices hold all day, so the only clock to beat is the sun. Carry your glass out to the big terrace and find City Hall, the Jackson Building and the Grove Park Inn with the mountains behind them. Sunday is industry night, $15 for a burger and a beer when the burger alone is normally $22. Ask by phone if that one is for everybody.</p>
 <p>Bring a jacket. A Citizen-Times writer warned in 2019 that it is windy up there even with the fire pits going. If the wind wins, the lounge inside has the same sunset in its windows. Chef Rakim Gaines is from Asheville and cooks plates made for passing: patatas bravas, tuna poke over jalapeño squash, shrimp agua chile. The driver gets the best name on the drinks list: the Appalachian Squatch, alcohol-free house root beer from the tap for $12. On Friday and Saturday a DJ usually plays from 8 to 11 pm.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Cheese and charcuterie board</b> <span>Made for four to five people, $38. Order three and you have covered a table of 14.</span></li>
 <li><b>Fried green tomato</b> <span>A Southern standard in Italian company, with burrata and basil pesto next to the Creole sauce. $17.</span></li>
 <li><b>An Old Flame</b> <span>$16. Rum, chocolate liqueur, chicory and marshmallow foam, for the person who wanted dessert anyway.</span></li></ul></div>
@@ -357,14 +357,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>6</span>
             <h2 class="entry__name" id="hell-or-high-water-name">Hell or High Water</h2>
-            <div class="entry__meta"><p class="entry__kind">Rooftop bar in an ice house</p>
+            <div class="entry__line"><p class="entry__kind">Rooftop bar in an ice house</p>
 <p class="entry__where"><span>Downtown Black Mountain</span> <span>About 15 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Here the tater tots come as a waffle, on the roof of a 1930s ice house.</p>
           <div class="entry__story"><p>Crisp potato in the shape of a waffle, with ham, cheddar and charred jalapeño crema on top. The tater-tot waffle costs $14, and you eat it on a rooftop terrace that looks straight at the mountains. It is about 15 minutes from the middle of Swannanoa, the easiest night on this list for your driver. This winter the glass next to the waffle holds bourbon, spiced pear and hot apple cider. When the wind picks up, the upstairs bar is right behind you, all exposed brick and oak trim.</p>
 <p>Cyril Huffman lost both hands working for a railroad. In the 1930s he and his wife Ginnie opened the Black Mountain Ice &amp; Coal Company in this building, and nearly the whole town came through for cold and for heat. It stood empty from 2017 until Casey and Amanda McKissick of Foothills Meats bought it in 2023. Then Hurricane Helene damaged their own farm and home. They opened anyway, two months after the storm, with a $35 comfort food supper, and gave the restaurant a name to match.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Scotch Olives</b> <span>Olives stuffed with sausage and taleggio, then breaded and fried. A $10 plate holds three, so 14 people need five plates.</span></li>
 <li><b>Smoked Trout Dip</b> <span>Dill, pickled mustard seeds and saltines fried in tallow, $14. You can tell the owners are butchers.</span></li>
 <li><b>Butcher Cut Steaks card</b> <span>The cuts change daily with what the owners’ whole-animal butcher shop has. Ask for it as soon as you sit down.</span></li></ul></div>
@@ -407,14 +407,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>7</span>
             <h2 class="entry__name" id="leos-house-of-thirst-name">Leo’s House of Thirst</h2>
-            <div class="entry__meta"><p class="entry__kind">Natural wine bar and bistro</p>
+            <div class="entry__line"><p class="entry__kind">Natural wine bar and bistro</p>
 <p class="entry__where"><span>Haywood Road, West Asheville</span> <span>About 25 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">The grilled cheese costs $15, or $95 if you say yes to the caviar.</p>
           <div class="entry__story"><p>You can add bacon jam to the grilled cheese for $4, kimchi for another $4, or caviar for $80. The menu prints them on the same line, as if that were normal. Smoked honey goes on the deviled eggs, and the beets come with wasabi yogurt. Fridays start at noon. If it is warm, carry a glass of Slovenian orange wine out to the courtyard and forget the afternoon plan. On weekends you can do that from 10 am.</p>
 <p>Drew Wallace, who also started The Bull and Beggar and The Admiral, spent years eyeing a 900-square-foot cinderblock box behind a giant tree. Gutting and rebuilding it took two more. Now most evenings have a job: red sauce Italian on Monday, wine on tap on Tuesday, 25% off bottles on Wednesday, mussels on Thursday, a $35 pasta dinner on Sunday. MICHELIN recommends it, and in 2025 the wine program was a James Beard semifinalist. The owners go further and call it a supernatural wine bar.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Deviled eggs</b> <span>Smoked honey, bacon and chives, $12 a plate. The Infatuation counts them among the hits in its 2026 guide to the city.</span></li>
 <li><b>Spaghetti and meatballs, Monday only</b> <span>$22 on the sample menu. Monday is Leoni’s night here, all red sauce, until Leoni’s gets its own address, planned for 2027.</span></li>
 <li><b>A half bottle of tap wine</b> <span>Red, white or orange from France or California, $22. The right size for two people and one plate.</span></li></ul></div>
@@ -457,14 +457,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>8</span>
             <h2 class="entry__name" id="wildwood-still-name">Wildwood Still</h2>
-            <div class="entry__meta"><p class="entry__kind">Rooftop whiskey bar and grill</p>
+            <div class="entry__line"><p class="entry__kind">Rooftop whiskey bar and grill</p>
 <p class="entry__where"><span>Downtown Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">A s’mores martini on tap, and a real fire pit to drink it next to.</p>
           <div class="entry__story"><p>Vanilla vodka, chocolate, graham cracker syrup and cold brew go into the S’Mores Tini, and it comes off a nitro tap like a stout. Take it to a fire pit on top of the Moxy hotel, with the city lights below and the Blue Ridge behind them. Better still, do it on a Monday. That whole evening, $20 buys a Wagyu burger with changing toppings and a glass of house wine or a beer. The bar calls it Industry Night but welcomes everybody. On any other night the house burger alone is $28.</p>
 <p>A big bonsai stands in the middle of the dining room, a giant two-sided fireplace keeps it warm, and in good weather the walls open on three sides toward the Blue Ridge. More than 150 whiskeys and bourbons stand behind the bar. If that sounds like homework, tell the bartender what you like and hand over the decision. Chef Austin Tisdale has cooked in Asheville since 1996 and once spent five summers guiding rafts. He trained the French way, but the menu leans toward Asia: duck confit in bao buns, gyoza in firecracker sauce.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Duck Bao Buns</b> <span>Five-spice duck confit, napa cabbage slaw and Chinese mustard aioli, $14. Eat them with your hands.</span></li>
 <li><b>Chargrilled Oysters</b> <span>They come off the robata grill with scallion butter, herbed breadcrumbs and bits of bacon. $18 for the plate.</span></li>
 <li><b>Smoked old fashioned</b> <span>The most expensive cocktail on the list, $22. Barrel-picked bourbon, barrel-aged maple syrup, allspice and black walnut bitters.</span></li></ul></div>
@@ -473,7 +473,7 @@
           <div class="entry__map"><div class="tile" aria-hidden="true" data-ed-ignore><img src="../../assets/img/guides/happy-hours--wildwood-still.webp" width="960" height="720" alt="" loading="lazy" decoding="async"><svg class="tile__walk" viewBox="0 0 960 720" focusable="false"><mask id="w-wildwood-still" maskUnits="userSpaceOnUse" x="0" y="0" width="960" height="720"><path class="draw" pathLength="1" d="M483 311L433 363L442 409L527 388L522 370"/></mask><g mask="url(#w-wildwood-still)"><path class="under" d="M483 311L433 363L442 409L527 388L522 370"/><path class="dots" d="M483 311L433 363L442 409L527 388L522 370"/></g></svg><span class="tile__p" style="--x:50.31%;--y:43.19%">P</span><span class="tile__pin" style="--x:54.38%;--y:51.39%"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-brandy"/></svg></span></div></div>
           
           <div class="park"><h3 class="park__title"><span class="label">Where to park</span> <span class="park__name">Biltmore Avenue Garage</span></h3>
-<p>Set the map to 61 South Lexington Avenue, the address the city gives for this garage. From there the Moxy is about 2 minutes on foot. You pay $2 an hour up to $15 a day, or $10 flat when the city calls a special event. With 7 feet of clearance, the tall van stays home. Repairs start here in early 2027 and can close it at times. Then use the county deck at 11 Sears Alley.</p>
+<p>Set the map to 61 South Lexington Avenue, the city’s address for this garage, about 2 minutes on foot. $2 an hour, $15 a day at most, or a flat $10 on some event nights. With 7 feet of clearance, the tall van stays home. Repairs from early 2027 can close it. Then use 11 Sears Alley.</p>
 <p class="park__go"><a class="btn btn--gold btn--sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=35.59277,-82.55163" target="_blank" rel="noopener" aria-describedby="new-tab"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-navigation-arrow"/></svg>Directions to the parking</a></p></div>
           <div class="tip"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-lightbulb-filament"/></svg><p>The kitchen closes an hour before the bar, so on a Monday the last burger leaves at 9 pm. In December and January book 4 or 4:30. You get mountains in daylight with the first drink, the sunset with dinner and the city lights with dessert.</p></div>
           <div class="group group--call"><h3 class="group__q"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-users-three"/></svg>Can all 19 of you come? <strong>Call first</strong></h3>
@@ -504,14 +504,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>9</span>
             <h2 class="entry__name" id="character-study-name">Character Study</h2>
-            <div class="entry__meta"><p class="entry__kind">Literary cocktail bar</p>
+            <div class="entry__line"><p class="entry__kind">Literary cocktail bar</p>
 <p class="entry__where"><span>Haywood Road, West Asheville</span> <span>About 25 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">The daily $9 cocktail costs a dollar more than any book on the shelves.</p>
           <div class="entry__story"><p>Read the menu out loud. Every cocktail here has a mood and a character. The Blood Meridian is for “warding off marauders” and the Tale of 75 Lions is a “whiskey-eyed, sharp-tongued French 75.” Then ask what day it is. A different classic costs $9 from open to close: old fashioned on Sunday, Manhattan on Monday, daiquiri on Tuesday, Negroni on Wednesday, French 75 on Thursday, a spritz on Friday, a martini on Saturday.</p>
 <p>Every book in the place costs $8. They are shelved in no order at all, on purpose, so you find things you were not looking for. Bagatelle Books, the neighborhood bookseller, helps choose them with Chall Gray, who also runs Little Jumbo and opened this bar in 2024. The room has marbled walls, emerald barstools, caramel leather booths and something the owners list only as “a secret forest.” The website offers the parlor to your Huey Lewis fan club.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Drink this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Drink this</h3>
 <ul><li><b>Le Guin &amp; Tonic</b> <span>Plymouth gin, elderflower tonic and grapefruit, $12. You may also order it as The Ursula.</span></li>
 <li><b>Bukowski’s Dinner</b> <span>A Hamm’s beer and an Old Overholt rye for $9, printed as Ham(m’s) on Rye. Somebody at your table will get it.</span></li>
 <li><b>Sneaky Gardener</b> <span>Blueberry, ginger, mint and lemon with no alcohol, $8. Hand it to whoever has the car keys.</span></li></ul></div>
@@ -555,14 +555,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>10</span>
             <h2 class="entry__name" id="bears-smokehouse-bbq-name">Bear’s Smokehouse BBQ</h2>
-            <div class="entry__meta"><p class="entry__kind">Barbecue yard with fire pits</p>
+            <div class="entry__line"><p class="entry__kind">Barbecue yard with fire pits</p>
 <p class="entry__where"><span>South Slope, Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">The wings are a dollar each, if you can get 14 people out the door by 3.</p>
           <div class="entry__story"><p>Put 50 wings in the middle of the table and you have spent $50. The regular menu wants $12 for 6, so that is half price, and it lasts from 3 to 6 pm, Monday to Friday, with barbecue bites at $5 on the side. The beer costs what it always costs, because this is North Carolina. Let the food do the saving. Outside there are fire pits, yard games and room for a crowd, and the dog can come along.</p>
 <p>Thursday is the day to pick. Eat until 6, then stay put, because at 7 pm the Back Alley Bar starts its Jeopardy Bar League, with prizes for whoever has been shouting answers at the TV for years. In fall the same bar shows college and NFL games on big screens. After Hurricane Helene in 2024 the restaurant became a field kitchen for World Central Kitchen. USA TODAY made it one of its 39 Restaurants of the Year for 2026, for the barbecue, the courtyard and the way it looks after people.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>Wings before 6 pm</b> <span>The menu has them plain, Buffalo, sweet chili BBQ or garlic parm. At $1 each you can order all four kinds and vote.</span></li>
 <li><b>Jeopardy Bar League</b> <span>Thursdays at 7 pm in the Back Alley Bar, listed through February 4, 2027. Split the house into teams and settle some old arguments.</span></li>
 <li><b>Yard games by the fire pit</b> <span>The restless half of the group plays, the other half holds the warm seats. Both can still reach the wings.</span></li></ul></div>
@@ -624,7 +624,7 @@
       </section>
     </div>
     <aside class="home-panel on-dark" aria-labelledby="home-panel-title">
-      <picture><source type="image/avif" srcset="../../assets/img/photos/exterior-twilight-5-800.avif 800w, ../../assets/img/photos/exterior-twilight-5-1600.avif 1600w" sizes="(min-width: 62em) 40rem, 100vw"><img src="../../assets/img/photos/exterior-twilight-5-800.jpg" srcset="../../assets/img/photos/exterior-twilight-5-800.jpg 800w, ../../assets/img/photos/exterior-twilight-5-1600.jpg 1600w" sizes="(min-width: 62em) 40rem, 100vw" width="1600" height="1067" alt="The back of the house at dusk: three levels with red and gray siding, white railings on two decks and every window lit, set among trees." loading="lazy" decoding="async"></picture>
+      <picture><source type="image/avif" srcset="../../assets/img/photos/exterior-twilight-5-800.avif 800w, ../../assets/img/photos/exterior-twilight-5-1200.avif 1200w, ../../assets/img/photos/exterior-twilight-5-1600.avif 1600w" sizes="(min-width: 62em) 40rem, 100vw"><img src="../../assets/img/photos/exterior-twilight-5-800.jpg" srcset="../../assets/img/photos/exterior-twilight-5-800.jpg 800w, ../../assets/img/photos/exterior-twilight-5-1600.jpg 1600w" sizes="(min-width: 62em) 40rem, 100vw" width="1600" height="1067" alt="The back of the house at dusk: three levels with red and gray siding, white railings on two decks and every window lit, set among trees." loading="lazy" decoding="async"></picture>
       <div class="home-panel__text">
         <p class="eyebrow">Back at the house</p>
         <h2 class="h2" id="home-panel-title">Then the hours after</h2>

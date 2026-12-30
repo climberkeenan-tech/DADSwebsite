@@ -16,6 +16,7 @@
  ],
  "how_hikes": [
   "The numbers come from AllTrails: difficulty, length, climb, rating and reviews. The trail maps are drawn from OpenStreetMap, so they can be a few tenths of a mile apart. The parking comes from the parks and the Forest Service, and each lot is on the map.",
+  "The hiking times are slower than the ones on AllTrails, on purpose. They cover the whole trip for somebody who does not hike much, with breaks. We start from the pace Shenandoah National Park gives its own visitors, 1.5 miles an hour on easy trails down to 1.2 on the steepest, and round up.",
   "Trails and roads close for storms and winter. Open the AllTrails page on the morning you go and read the newest reviews."
  ],
  "drive_note": "Drive times start at the house, without traffic, rounded to 5 minutes.",
@@ -150,7 +151,7 @@
    "title": "Best Hikes near Asheville, NC: Top 10 Easy, Medium and Hard",
    "description": "Thirty hikes near Asheville in three levels, with AllTrails ratings, a map of each trail, the exact parking lot, what you see on the way and a tip for each one.",
    "intro": [
-    "Pick how hard, then pick a hike. Every one has a trail map, the climb drawn out, the exact parking lot, what you see on the way and a tip. The ratings and numbers come from AllTrails."
+    "Pick how hard, then pick a hike. Every one has a trail map, the climb drawn out, the exact parking lot, what you see on the way and a tip. The ratings and numbers come from AllTrails. The times are for an ordinary walker who takes breaks."
    ],
    "icon": "mountains",
    "photo": "looking-glass-rock",
@@ -385,5 +386,6 @@
     ]
    }
   ]
- }
+ },
+ "_hike_times": "hike.time is ours, not AllTrails. It is the whole trip for a slightly slower than average walker with breaks (asked for on 2026-12-30). Base: https://www.nps.gov/shen/planyourvisit/how-to-determine-hiking-difficulty.htm (1.5, 1.4, 1.3 and 1.2 mph, rest not included), checked against 2 mph plus 1 hour per 1,000 feet, then rounded up. Where a park names a longer time, that time counts."
 }

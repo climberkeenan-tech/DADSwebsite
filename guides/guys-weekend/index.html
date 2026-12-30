@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="../../css/site.css">
   <link rel="stylesheet" href="../../css/guides.css">
   <script>!function(r,t){r.add(t);setTimeout(function(){r.contains(t+"-ready")||r.remove(t)},8000)}(document.documentElement.classList,"tj")</script>
-  <script src="../../js/guides.js" defer></script>
+  <script src="../../js/guides.js" defer onerror="document.documentElement.classList.remove('tj')"></script>
 
 </head>
 <body class="tt-page">
@@ -71,18 +71,18 @@
         <div class="board__list">
           <h2 class="board__title" id="guys-weekend-board">The ten at a glance</h2>
           <ol class="rows">
-            <li><a class="row" href="#french-broad-adventures-rafting" data-for="french-broad-adventures-rafting"><span class="row__num" data-ed-fixed>1</span> <span class="row__name">Whitewater rafting</span> <span class="row__kind">Guided whitewater rafting</span> <span class="row__min">50 min</span></a></li>
-            <li><a class="row" href="#adventure-mountain-off-road-tours" data-for="adventure-mountain-off-road-tours"><span class="row__num" data-ed-fixed>2</span> <span class="row__name">Adventure Mountain Off-Road Tours</span> <span class="row__kind">Drive-it-yourself off-road tour</span> <span class="row__min">45 min</span></a></li>
-            <li><a class="row" href="#the-gorge-zipline" data-for="the-gorge-zipline"><span class="row__num" data-ed-fixed>3</span> <span class="row__name">The Gorge Zipline</span> <span class="row__kind">Steep canopy zipline tour</span> <span class="row__min">50 min</span></a></li>
-            <li><a class="row" href="#bmw-performance-driving-school" data-for="bmw-performance-driving-school"><span class="row__num" data-ed-fixed>4</span> <span class="row__name">BMW Driving School</span> <span class="row__kind">Track and off-road driving</span> <span class="row__min">1 hr 35 min</span></a></li>
+            <li><a class="row" href="#french-broad-adventures-rafting" data-for="french-broad-adventures-rafting"><span class="row__num" data-ed-fixed>1</span> <span class="row__name">Whitewater rafting</span> <span class="row__kind">Guided whitewater rafting</span> <span class="row__min">50 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#adventure-mountain-off-road-tours" data-for="adventure-mountain-off-road-tours"><span class="row__num" data-ed-fixed>2</span> <span class="row__name">Adventure Mountain Off-Road Tours</span> <span class="row__kind">Drive-it-yourself off-road tour</span> <span class="row__min">45 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#the-gorge-zipline" data-for="the-gorge-zipline"><span class="row__num" data-ed-fixed>3</span> <span class="row__name">The Gorge Zipline</span> <span class="row__kind">Steep canopy zipline tour</span> <span class="row__min">50 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#bmw-performance-driving-school" data-for="bmw-performance-driving-school"><span class="row__num" data-ed-fixed>4</span> <span class="row__name">BMW Driving School</span> <span class="row__kind">Track and off-road driving</span> <span class="row__min">1 hr 35 min <span class="row__by">drive</span></span></a></li>
             <li><a class="row" href="#southern-appalachian-anglers" data-for="southern-appalachian-anglers"><span class="row__num" data-ed-fixed>5</span> <span class="row__name">Southern Appalachian Anglers</span> <span class="row__kind">Guided fly fishing by drift boat</span> <span class="row__min row__min--none">Your guide picks the river</span></a></li>
-            <li><a class="row" href="#asheville-barbecue-crawl" data-for="asheville-barbecue-crawl"><span class="row__num" data-ed-fixed>6</span> <span class="row__name">Asheville barbecue crawl</span> <span class="row__kind">Self-made 3-stop barbecue crawl</span> <span class="row__min">30 min</span></a></li>
-            <li><a class="row" href="#ride-kanuga-bike-park" data-for="ride-kanuga-bike-park"><span class="row__num" data-ed-fixed>7</span> <span class="row__name">Ride Kanuga Bike Park</span> <span class="row__kind">Downhill mountain bike park</span> <span class="row__min">55 min</span></a></li>
-            <li><a class="row" href="#black-mountain-golf-course" data-for="black-mountain-golf-course"><span class="row__num" data-ed-fixed>8</span> <span class="row__name">Black Mountain Golf Course</span> <span class="row__kind">Town golf course with a par 6</span> <span class="row__min">15 min</span></a></li>
-            <li><a class="row" href="#french-broad-adventures-canyoneering" data-for="french-broad-adventures-canyoneering"><span class="row__num" data-ed-fixed>9</span> <span class="row__name">Canyoneering</span> <span class="row__kind">Waterfall rappelling expedition</span> <span class="row__min">25 min</span></a></li>
+            <li><a class="row" href="#asheville-barbecue-crawl" data-for="asheville-barbecue-crawl"><span class="row__num" data-ed-fixed>6</span> <span class="row__name">Asheville barbecue crawl</span> <span class="row__kind">Self-made 3-stop barbecue crawl</span> <span class="row__min">30 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#ride-kanuga-bike-park" data-for="ride-kanuga-bike-park"><span class="row__num" data-ed-fixed>7</span> <span class="row__name">Ride Kanuga Bike Park</span> <span class="row__kind">Downhill mountain bike park</span> <span class="row__min">55 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#black-mountain-golf-course" data-for="black-mountain-golf-course"><span class="row__num" data-ed-fixed>8</span> <span class="row__name">Black Mountain Golf Course</span> <span class="row__kind">Town golf course with a par 6</span> <span class="row__min">15 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#french-broad-adventures-canyoneering" data-for="french-broad-adventures-canyoneering"><span class="row__num" data-ed-fixed>9</span> <span class="row__name">Canyoneering</span> <span class="row__kind">Waterfall rappelling expedition</span> <span class="row__min">25 min <span class="row__by">drive</span></span></a></li>
             <li><a class="row" href="#damn-good-beer-bus" data-for="damn-good-beer-bus"><span class="row__num" data-ed-fixed>10</span> <span class="row__name">Damn Good Beer Bus</span> <span class="row__kind">Private bus for brewery hopping</span> <span class="row__min row__min--none">The bus picks you up</span></a></li>
           </ol>
-          <p class="board__note">Minutes are the drive from the house, Swannanoa Sanctuary at Hope Views.</p>
+          <p class="board__note">Drive times start at the house, Swannanoa Sanctuary at Hope Views.</p>
         </div>
         <p class="board__osm" data-ed-ignore><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" aria-describedby="new-tab">&copy; OpenStreetMap</a></p>
       </section>
@@ -104,14 +104,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>1</span>
             <h2 class="entry__name" id="french-broad-adventures-rafting-name">Whitewater rafting with French Broad Adventures</h2>
-            <div class="entry__meta"><p class="entry__kind">Guided whitewater rafting</p>
+            <div class="entry__line"><p class="entry__kind">Guided whitewater rafting</p>
 <p class="entry__where"><span>Marshall to Hot Springs</span> <span>About 50 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">9 miles of French Broad whitewater, and the one Class IV waits until the very end.</p>
           <div class="entry__story"><p>Most trips pull over early at Jump Rock, where the leap looks small from the raft and a lot bigger once you have climbed up there. Then the Class IIIs start. Big Pillow throws waves off a boulder, and lunch comes out on the riverbank. After a mile and a half of quiet water through national forest you meet Frank Bell’s, the only Class IV that guided trips run on this river. It is one big drop into one big calm pool, and the take-out in Hot Springs is less than a mile on.</p>
 <p>Twin brothers Mitch and Michael Hampton run the place with Mitch’s wife, Korey. They opened in 2002, lost the whole outpost to a fire in 2006, down to the paddles, and rebuilt. When Helene pushed the river past 111,000 cubic feet a second, from a normal 2,000 for September, the same crew launched boats to rescue people and then to search for the missing. Guests were back by March 2025. Pick the full day. The half day stops miles before Frank Bell’s, and nobody wants to hear about that one secondhand.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>Full day with lunch</b> <span>9 miles in 5 to 6 hours, Class II to IV, lunch by the river. $109.99 each, mornings only.</span></li>
 <li><b>Half day</b> <span>5 miles of Class II and III for $74.99, with an afternoon departure for anybody who stayed up too late.</span></li>
 <li><b>Your own duckie</b> <span>An inflatable kayak instead of a seat in the raft. Ask when you reserve. They promise nothing, because the river level decides.</span></li></ul></div>
@@ -163,14 +163,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>2</span>
             <h2 class="entry__name" id="adventure-mountain-off-road-tours-name">Adventure Mountain Off-Road Tours</h2>
-            <div class="entry__meta"><p class="entry__kind">Drive-it-yourself off-road tour</p>
+            <div class="entry__line"><p class="entry__kind">Drive-it-yourself off-road tour</p>
 <p class="entry__where"><span>Barnardsville</span> <span>About 45 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">You drive the turbo Can-Am. The mountain supplies the rocks, the logs and the creeks.</p>
           <div class="entry__story"><p>Halfway through, the guide stops the line of machines on the summit and sends you over a rope bridge to a deck built into a tree. Mount Mitchell is out there in front of you. You earned it. The way up is 1,400 feet of climbing in a turbocharged four-seater, over rocks and logs, through creeks and around tight switchbacks, with the guide talking you onto the right line. One rider in the lead machine called it “one long roller coaster ride.”</p>
 <p>These 220 acres used to be homesteads, farms and timber land, and the guides know the stories. This is no racetrack. You start in a training area, learn what the machine can do, and only then point it uphill. The FAQ warns that your ride may still be muddy from the last group. One reviewer says to go right after a good rain. They run all year, so book this when the river is closed. In winter, dress for the FAQ, which says open-air machines, and hope for the tour page, which promises enclosed ones.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>Drive your own machine</b> <span>$359 for a 4-seater in 2027, about $90 a head when it is full. Two of you can share the wheel.</span></li>
 <li><b>Ride with the guide</b> <span>$79 a seat, three seats only, right at the front of the line. All of the view and none of the responsibility.</span></li>
 <li><b>The tree deck</b> <span>Your stop at the top, around 4,200 feet up. Phones are allowed on this tour. Take the group photo here.</span></li></ul></div>
@@ -219,14 +219,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>3</span>
             <h2 class="entry__name" id="the-gorge-zipline-name">The Gorge Zipline</h2>
-            <div class="entry__meta"><p class="entry__kind">Steep canopy zipline tour</p>
+            <div class="entry__line"><p class="entry__kind">Steep canopy zipline tour</p>
 <p class="entry__where"><span>Saluda</span> <span>About 50 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">The finish is 1,100 feet below the start, and you get no brake.</p>
           <div class="entry__story"><p>You lift your feet at the edge of the Green River Gorge and the cable runs steeply down through the trees. Stopping is not your job. A guide on the far platform does it for you. Reviewers call the stops abrupt, and some say you get used to them after a few lines. You have 11 lines to practice, with a sky bridge and three free-fall rappels in between. Friends who stay behind can stand on the deck and watch your face on the first one.</p>
 <p>The Gorge opened in 2013, and USA TODAY’s reader vote put it among the country’s 10 best aerial parks in 2023 and again in 2024. Its real advantage is the calendar. It flies all winter, Friday to Sunday in January and February, and says very few ziplines in the region do that. The outpost sells hand warmers and glove liners. There is no bathroom on the course and phones are banned, so the only photos are the ones the guides take and sell. At the bottom a van hauls you back up.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>The full course</b> <span>All 11 lines over 1.25 miles in 3 to 3.5 hours. $139 to $175 depending on the date, taxes and fees included.</span></li>
 <li><b>The three rappels</b> <span>You step over the edge and ride a rope down, three times. Watch who suddenly needs to retie a shoe.</span></li>
 <li><b>Quick Flight</b> <span>The first three lines and a short hike back in about 90 minutes. From $79 each for eight or more, winter weekdays included.</span></li></ul></div>
@@ -274,14 +274,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>4</span>
             <h2 class="entry__name" id="bmw-performance-driving-school-name">BMW Performance Driving School, South Carolina</h2>
-            <div class="entry__meta"><p class="entry__kind">Track and off-road driving</p>
+            <div class="entry__line"><p class="entry__kind">Track and off-road driving</p>
 <p class="entry__where"><span>Greer, South Carolina</span> <span>About 1 hour 35 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">They hand you a BMW, soak the track and tell you to switch off traction control.</p>
           <div class="entry__story"><p>The Rat Race puts two BMWs on opposite sides of an oval. The sprinklers come on, the stability control goes off, and you chase each other until somebody gets caught or spins out. It is one part of the Track Meet, a half day that also has a timed autocross, where every cone you hit costs you, and a lunch cooked by a chef. At the end an instructor takes the wheel for a hot lap and shows you how slow you were.</p>
 <p>This is BMW’s own track, 2.3 miles long and open since 1999, across the road from the company’s only U.S. factory. Every instructor has raced for a living, and they coach you over the radio while a friend sits beside you and judges. One catch. The Track Meet runs on Mondays at noon, about twice a month, and the shorter classes go Monday to Friday. The 2027 calendar shows no weekend dates for them. So stay Sunday night, drive the 77 miles in the morning, and see BMW’s free museum across the road before lunch.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>BMW Track Meet</b> <span>$700 for the half day with Rat Race, autocross, lunch and hot lap. Mondays at noon, two of you to a car.</span></li>
 <li><b>The Performance Challenge</b> <span>$500 for 1.5 hours: timed runs against each other, the off-road course, then a hot lap. Tuesday to Friday at 10 am.</span></li>
 <li><b>The off-road course</b> <span>Rock climbs, deep water, hills that lift a wheel, and at the top a view of the factory that builds many X models.</span></li></ul></div>
@@ -331,14 +331,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>5</span>
             <h2 class="entry__name" id="southern-appalachian-anglers-name">Southern Appalachian Anglers</h2>
-            <div class="entry__meta"><p class="entry__kind">Guided fly fishing by drift boat</p>
+            <div class="entry__line"><p class="entry__kind">Guided fly fishing by drift boat</p>
 <p class="entry__where"><span>Asheville streams and East Tennessee rivers</span> <span>Your guide picks the river</span></p></div>
           </header>
           <p class="entry__hook">Two guys to a boat, a guide at the oars, and money on the biggest trout.</p>
           <div class="entry__story"><p>Split into boats, shake on the bet, and push off. The guide rows, ties on the fly and tells you where to drop it. You and one friend try to look like you have done this before. On the Watauga and the South Holston, just over the Tennessee line, dams send cold water downstream all year. Explore Asheville says the Holston tailwaters top 10,000 fish a mile in places, and the trout keep biting in months when the rafting outfitters are closed. December is for big browns, or for musky on the French Broad.</p>
 <p>Mitch Carter grew up on the creeks around Bakersville and started guiding under this name in 2012. On TripAdvisor one guest says he coached a group of novices to more than 30 trout in half a day. Everything goes back in the water, so a photo is the only proof you get. In November 2026 that photo showed a bachelor party of 8 in waders. If 1 hour 40 minutes to the Watauga sounds like a lot of van, wade closer in. The Davidson near Brevard is under an hour from Swannanoa.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>Trout float</b> <span>A drift boat on the Watauga or the South Holston. $475 for 4 hours or $575 for 8, for one or two of you.</span></li>
 <li><b>Wade trip</b> <span>On foot in the Davidson, South Toe or Tuckasegee. $425 covers three of you for 4 hours, waders and boots included.</span></li>
 <li><b>Musky on the French Broad</b> <span>October to May. Their own site calls this fish notoriously elusive. Book it only if the casting is fun by itself.</span></li></ul></div>
@@ -388,14 +388,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>6</span>
             <h2 class="entry__name" id="asheville-barbecue-crawl-name">Asheville barbecue crawl</h2>
-            <div class="entry__meta"><p class="entry__kind">Self-made 3-stop barbecue crawl</p>
+            <div class="entry__line"><p class="entry__kind">Self-made 3-stop barbecue crawl</p>
 <p class="entry__where"><span>Arden, Woodfin and South Slope, Asheville</span> <span>About 30 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Ribs at 11, brisket at 1, burnt ends at 6, and then everybody votes.</p>
           <div class="entry__story"><p>Bring a Texan. In October 2025 USA TODAY readers put Iron and Oak, an outdoor shack beside a Woodfin brewery, at No. 1 for Texas-style barbecue in the country, ahead of well-known joints in Texas. Friends Nate Whiting and Ryan Brower started it in 2021. The brisket gets salt, pepper and about 14 hours of hickory and white oak smoke, and you eat it off a paper tray at a picnic table. They slice it Thursday to Saturday only, and it can sell out early. That makes one small shack the boss of your schedule.</p>
 <p>Saturday works best. Start at 12 Bones in Arden when the doors open at 11 am, with racks of ribs to share. It fed Barack Obama twice at an older address, and says the Secret Service fetched takeout for Air Force One in 2013. Be in Woodfin by 1 pm for the brisket. Walk it off around town, then finish with burnt ends at Bear’s in South Slope, a World Central Kitchen field kitchen after Helene and one of USA TODAY’s 39 Restaurants of the Year for 2026.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Blueberry chipotle ribs, 12 Bones</b> <span>A full rack is $30 without sides, enough for six people to try two bones. Pineapple habanero is the dare.</span></li>
 <li><b>Sliced brisket, Iron and Oak</b> <span>USDA Prime. A reviewer who missed the slices still got queso and chips loaded with brisket.</span></li>
 <li><b>Burnt ends, Bear’s</b> <span>$19 a half pound, passed around the table. Explore Asheville calls them the thing to order here.</span></li></ul></div>
@@ -408,7 +408,7 @@
 <p class="park__go"><a class="btn btn--gold btn--sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=35.46609,-82.51633" target="_blank" rel="noopener" aria-describedby="new-tab"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-navigation-arrow"/></svg>Directions to the parking</a></p></div>
           <div class="tip"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-lightbulb-filament"/></svg><p>Name one sober driver per car at breakfast, because all three stops pour beer. Or book the beer bus from this list and let nobody drive. Share racks and half pounds instead of ordering plates, or you will not make it to stop 3.</p></div>
           <div class="group group--call"><h3 class="group__q"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-users-three"/></svg>Can all 19 of you come? <strong>Call first</strong></h3>
-<p>Phone 12 Bones ahead at <a class="tel" href="tel:+18286871395">(828) 687-1395</a> and press 1. Call Bear’s at <a class="tel" href="tel:+18285057088">(828) 505-7088</a> about the side patio. An older page on the restaurant’s site offers it for up to 24. At Iron and Oak you share picnic tables outside.</p></div>
+<p>Phone 12 Bones ahead at <a class="tel" href="tel:+18286871395">(828) 687-1395</a> and press 1. Call Bear’s at <a class="tel" href="tel:+18285057088">(828) 505-7088</a> about the side patio. At Iron and Oak you share picnic tables outside.</p></div>
           </div>
           <div class="facts"><dl><div><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg>Hours</dt>
 <dd>Saturday: 12 Bones 11 am to 8 pm, Iron and Oak noon to 7 pm, Bear’s 11 am to 10 pm. Check with Iron and Oak first, <a class="tel" href="tel:+18282165707">(828) 216-5707</a>.</dd></div>
@@ -444,14 +444,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>7</span>
             <h2 class="entry__name" id="ride-kanuga-bike-park-name">Ride Kanuga Bike Park</h2>
-            <div class="entry__meta"><p class="entry__kind">Downhill mountain bike park</p>
+            <div class="entry__line"><p class="entry__kind">Downhill mountain bike park</p>
 <p class="entry__where"><span>Hendersonville</span> <span>About 55 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Ride up on a motor, come down through more than 30 banked turns, repeat.</p>
           <div class="entry__story"><p>On a rented e-bike you get 7 to 12 runs out of one battery, and each run starts with the same argument at the top: which of 12 trails to take down. Evergreen is smooth and built for beginners. Rhodo Ruckus is a string of tight banked corners with nothing to jump. Hemlock Epoch adds gaps and drops to its berms, and The Loam Wolf’s reviewer put it in an all-time top five. The same reviewer says the only line you will find here is the one to pet the shop cats.</p>
 <p>There is no lift, only a 2-mile climbing trail or a shorter service road, hence the motor. Rent a tow rope for $10 and your e-bike can pull a friend who brought a regular bike. The trails are Neko Mulally’s work. At the 2014 World Championships his chain snapped, he raced the whole course without it, and still came 4th. The park opened in July 2020 on the land of a church retreat from 1928. Never ridden off pavement? A private lesson costs $140 for 2 hours and drops the day pass to $20.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>Evergreen, then Rhodo Ruckus</b> <span>The park’s own order for learning: the easiest way down first, then banked corners with no features in them.</span></li>
 <li><b>Hemlock Epoch</b> <span>More than 30 berms and marked ways around the biggest jumps, but some features are mandatory. The park says advanced riders only. Earn it.</span></li>
 <li><b>The three jump lines</b> <span>Beginner, intermediate and advanced, all near the base. Learn to leave the ground here, not on Hemlock Epoch.</span></li></ul></div>
@@ -503,14 +503,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>8</span>
             <h2 class="entry__name" id="black-mountain-golf-course-name">Black Mountain Golf Course</h2>
-            <div class="entry__meta"><p class="entry__kind">Town golf course with a par 6</p>
+            <div class="entry__line"><p class="entry__kind">Town golf course with a par 6</p>
 <p class="entry__where"><span>Black Mountain</span> <span>About 15 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">You have probably never played a par 6. This one runs 747 yards.</p>
           <div class="entry__story"><p>From the back tee at 17 the card reads par 6, 747 yards. The town billed it as the longest hole in the world in 1964, and the local paper says it kept the title until 1993. Aim right, over the trees, and the bank rolls your drive back to the fairway. Push it too far and you may be hitting three off the tee. The club calls six a great score. WNC Magazine counted three double eagles by 2009. That is a par 6 in three shots. Put the dinner bill on this hole.</p>
 <p>Blame Billy Graham, at least a little. He played here up to three times a week when home in Montreat, helped work out the land deal, and held the shovel when the back nine broke ground in 1962. A 1963 Golfdom story counted up to 4,000 ministers and church people a summer, under the headline Watch Your Language If You Play Black Mountain. Helene took the mowers, the irrigation and several bridges in 2024. All 18 holes came back in September 2026. Golfers that fall praised the staff and grumbled about the tee boxes.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Play this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Play this</h3>
 <ul><li><b>Hole 17, the par 6</b> <span>747 yards from the blue tees, 692 from the white. Your second shot has to fit through a gap in the trees.</span></li>
 <li><b>Hole 13, closest to the pin</b> <span>113 yards at most, downhill and over a pond. With the pin in the middle you get a few yards to land on.</span></li>
 <li><b>Hole 7, go for it</b> <span>A 288-yard par 4. Driver at the green is the aggressive play, an iron is the grown-up one.</span></li></ul></div>
@@ -557,14 +557,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>9</span>
             <h2 class="entry__name" id="french-broad-adventures-canyoneering-name">Canyoneering with French Broad Adventures</h2>
-            <div class="entry__meta"><p class="entry__kind">Waterfall rappelling expedition</p>
+            <div class="entry__line"><p class="entry__kind">Waterfall rappelling expedition</p>
 <p class="entry__where"><span>West Asheville to Pisgah National Forest</span> <span>About 25 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Walk backward off a waterfall, on purpose, in a canyon they refuse to name.</p>
           <div class="entry__story"><p>All they will tell you is Pisgah National Forest, near Brevard. The guides pick the canyon of the day from the weather and the river gauges, and they keep the spot secret so nobody tries it without them. You hike in, hop boulders and get a lesson on the ropes. Then you lean back over the lip of a waterfall and walk down it, close enough to the falls to get soaked. When the water is right there are rock slides to ride and pools to jump into.</p>
 <p>Gordon Hayward played 14 seasons in the NBA, and his first try at this was a 150-foot waterfall. The video is on the company blog. You need no experience either, but you do need legs, because it is 3 to 4 hours on steep, slick rock. The outfitter does not sugarcoat it. Ask if you should come with a terror of heights and the answer in their FAQ is no. Give that friend the job of finding everybody a big table for tonight.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>The waterfall rappels</b> <span>A lesson and a safety talk first, then ropes down through the falls or right beside them, in the spray.</span></li>
 <li><b>Slides and plunges</b> <span>Depending on the river level, a lazy natural slide or a proper jump. You find out that day.</span></li>
 <li><b>The 2-day combo</b> <span>Full-day rafting with lunch plus the canyon for $245.68 a person, $27 less than buying them separately.</span></li></ul></div>
@@ -613,14 +613,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>10</span>
             <h2 class="entry__name" id="damn-good-beer-bus-name">Damn Good Beer Bus</h2>
-            <div class="entry__meta"><p class="entry__kind">Private bus for brewery hopping</p>
+            <div class="entry__line"><p class="entry__kind">Private bus for brewery hopping</p>
 <p class="entry__where"><span>Asheville, with pickup at the house</span> <span>The bus picks you up</span></p></div>
           </header>
           <p class="entry__hook">The bus pulls up at your door, cooler iced, and none of you is driving.</p>
           <div class="entry__story"><p>Load your own cans into the cooler, put your playlist on the Bluetooth and hand somebody the Polaroid camera. You get eight shots, keep six and leave two for the wall of the bus. Damn Good Beer Bus has two vehicles with 14 seats each and no fixed route. Breweries, bars, a winery, all three barbecue joints from this list: they say no place is off limits, and they charge by the hour, not the mile. They fetch you at the house and bring everybody home. Nobody draws the short straw.</p>
 <p>It began in 2016, when Jonathan came home to Florida from an Atlanta internship with a serious crush on a brewery, and bought a bus. The company moved to Asheville in 2022. In December 2026 a guest still names him as the guide who explained the beer at every stop. The other name in the reviews is Jonas, who took 11 people on one day’s notice. Plan one stop fewer than the hours you book, so 5 hours means four breweries. They rarely suggest downtown ones, because you can walk to those another day.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>Sierra Nevada, Mills River</b> <span>Fire pits, a full kitchen and a free self-guided look over the brewhouse. Guided tours need a booking of their own.</span></li>
 <li><b>Burial’s Forestry Camp</b> <span>A former Civilian Conservation Corps site with 24 taps and a kitchen. Saturday tours with samples cost $35 and need a reservation.</span></li>
 <li><b>Highland Brewing, last</b> <span>The city’s original brewery, from 1994. Disc golf, beach volleyball and food trucks, 12 minutes east of downtown and on your way home.</span></li></ul></div>
@@ -685,7 +685,7 @@
       </section>
     </div>
     <aside class="home-panel on-dark" aria-labelledby="home-panel-title">
-      <picture><source type="image/avif" srcset="../../assets/img/photos/downstairs-game-room-13-800.avif 800w, ../../assets/img/photos/downstairs-game-room-13-1600.avif 1600w" sizes="(min-width: 62em) 40rem, 100vw"><img src="../../assets/img/photos/downstairs-game-room-13-800.jpg" srcset="../../assets/img/photos/downstairs-game-room-13-800.jpg 800w, ../../assets/img/photos/downstairs-game-room-13-1600.jpg 1600w" sizes="(min-width: 62em) 40rem, 100vw" width="1600" height="1067" alt="The pool table with the balls racked on red felt, with the lounge and the lower-level kitchen behind." loading="lazy" decoding="async"></picture>
+      <picture><source type="image/avif" srcset="../../assets/img/photos/downstairs-game-room-13-800.avif 800w, ../../assets/img/photos/downstairs-game-room-13-1200.avif 1200w, ../../assets/img/photos/downstairs-game-room-13-1600.avif 1600w" sizes="(min-width: 62em) 40rem, 100vw"><img src="../../assets/img/photos/downstairs-game-room-13-800.jpg" srcset="../../assets/img/photos/downstairs-game-room-13-800.jpg 800w, ../../assets/img/photos/downstairs-game-room-13-1600.jpg 1600w" sizes="(min-width: 62em) 40rem, 100vw" width="1600" height="1067" alt="The pool table with the balls racked on red felt, with the lounge and the lower-level kitchen behind." loading="lazy" decoding="async"></picture>
       <div class="home-panel__text">
         <p class="eyebrow">Back at the house</p>
         <h2 class="h2" id="home-panel-title">Rack them up</h2>

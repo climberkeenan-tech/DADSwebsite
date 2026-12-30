@@ -81,7 +81,7 @@ def host_path(url):
     return esc(re.sub(r'^https?://(www\.)?', '', url).rstrip('/'))
 
 
-# The pricing explanation, with its link to the page where the quote is shown
+# Where to see the price, with its link to the page where the quote is shown
 price_html = answer({'a': kit['pricing']['text'], 'link': kit['pricing']['link']})
 
 
@@ -199,7 +199,7 @@ home = home_path.read_text(encoding='utf-8')
 home = fill(home, 'jsonld', '\n' + '\n'.join([ld(rental), ld(site_ld), ld(faq_ld)]) + '\n  ')
 home = fill(home, 'faq', '\n' + faq_rows + '\n          ')
 home = fill(home, 'updated', f'<p>Last updated <time datetime="{UPDATED}">{esc(UPDATED_SHOWN)}</time></p>')
-# House rules, the pricing explanation and the listing-title sentence: the same words as the fact file, never typed twice
+# House rules, the price line and the listing-title sentence: the same words as the fact file, never typed twice
 know_rows = '\n'.join(
     '          <div>\n'
     f"            <dt>{text(g['topic']).replace('check-out', NOWRAP_CHECKOUT)}</dt>\n"
@@ -545,8 +545,8 @@ if gdir.exists():     # everything in guides/ is written by this script, so a li
     shutil.rmtree(gdir)
 gdir.mkdir()
 shared = dict(crumbs=crumbs, prop=prop, summ=summ, links=links, new_tab=NEW_TAB)
-# 'tj' hides what guides.js will show with a movement (map pins, trail lines, extra facts on phones). If that script does not arrive within 8 seconds, all of it is shown without the script.
-GUIDE_FILES = '  <link rel="stylesheet" href="{up}css/guides.css">\n  <script>!function(r,t){{r.add(t);setTimeout(function(){{r.contains(t+"-ready")||r.remove(t)}},8000)}}(document.documentElement.classList,"tj")</script>\n  <script src="{up}js/guides.js" defer></script>\n'
+# 'tj' hides what guides.js will show with a movement (map pins, trail lines, extra facts on phones). If that script fails, or does not arrive within 8 seconds, all of it is shown without the script.
+GUIDE_FILES = '  <link rel="stylesheet" href="{up}css/guides.css">\n  <script>!function(r,t){{r.add(t);setTimeout(function(){{r.contains(t+"-ready")||r.remove(t)}},8000)}}(document.documentElement.classList,"tj")</script>\n  <script src="{up}js/guides.js" defer onerror="document.documentElement.classList.remove(\'tj\')"></script>\n'
 
 
 # a new line between two blocks of text, for readers that take the tags out and would join the words

@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="../../css/site.css">
   <link rel="stylesheet" href="../../css/guides.css">
   <script>!function(r,t){r.add(t);setTimeout(function(){r.contains(t+"-ready")||r.remove(t)},8000)}(document.documentElement.classList,"tj")</script>
-  <script src="../../js/guides.js" defer></script>
+  <script src="../../js/guides.js" defer onerror="document.documentElement.classList.remove('tj')"></script>
 
 </head>
 <body class="tt-page">
@@ -71,18 +71,18 @@
         <div class="board__list">
           <h2 class="board__title" id="fine-dining-board">The ten at a glance</h2>
           <ol class="rows">
-            <li><a class="row" href="#montgomery-sky-farm" data-for="montgomery-sky-farm"><span class="row__num" data-ed-fixed>1</span> <span class="row__name">Montgomery Sky Farm</span> <span class="row__kind">Chef’s dinner on a working farm</span> <span class="row__min">45 min</span></a></li>
-            <li><a class="row" href="#curate-bar-de-tapas" data-for="curate-bar-de-tapas"><span class="row__num" data-ed-fixed>2</span> <span class="row__name">Cúrate</span> <span class="row__kind">Spanish tapas with an open kitchen</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#luminosa" data-for="luminosa"><span class="row__num" data-ed-fixed>3</span> <span class="row__name">Luminosa</span> <span class="row__kind">Wood-fired Italian with mountain ingredients</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#the-bull-and-beggar" data-for="the-bull-and-beggar"><span class="row__num" data-ed-fixed>4</span> <span class="row__name">The Bull and Beggar</span> <span class="row__kind">French-style steaks and seafood</span> <span class="row__min">25 min</span></a></li>
-            <li><a class="row" href="#bevs-steak" data-for="bevs-steak"><span class="row__num" data-ed-fixed>5</span> <span class="row__name">Bev’s Steak</span> <span class="row__kind">Basement steakhouse with a Japanese streak</span> <span class="row__min">15 min</span></a></li>
-            <li><a class="row" href="#ember" data-for="ember"><span class="row__num" data-ed-fixed>6</span> <span class="row__name">Ember</span> <span class="row__kind">Candlelit dinner over live fire</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#neng-jrs" data-for="neng-jrs"><span class="row__num" data-ed-fixed>7</span> <span class="row__name">Neng Jr.’s</span> <span class="row__kind">Filipino cooking in an 18-seat room</span> <span class="row__min">25 min</span></a></li>
-            <li><a class="row" href="#ukiah-japanese-smokehouse" data-for="ukiah-japanese-smokehouse"><span class="row__num" data-ed-fixed>8</span> <span class="row__name">Ukiah Japanese Smokehouse</span> <span class="row__kind">Japanese small plates and Southern smoke</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#the-dining-room-inn-on-biltmore" data-for="the-dining-room-inn-on-biltmore"><span class="row__num" data-ed-fixed>9</span> <span class="row__name">The Dining Room at The Inn</span> <span class="row__kind">White-linen dinner on the Biltmore Estate</span> <span class="row__min">30 min</span></a></li>
-            <li><a class="row" href="#golden-hour" data-for="golden-hour"><span class="row__num" data-ed-fixed>10</span> <span class="row__name">Golden Hour</span> <span class="row__kind">Wood-fired chophouse in a hotel basement</span> <span class="row__min">25 min</span></a></li>
+            <li><a class="row" href="#montgomery-sky-farm" data-for="montgomery-sky-farm"><span class="row__num" data-ed-fixed>1</span> <span class="row__name">Montgomery Sky Farm</span> <span class="row__kind">Chef’s dinner on a working farm</span> <span class="row__min">45 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#curate-bar-de-tapas" data-for="curate-bar-de-tapas"><span class="row__num" data-ed-fixed>2</span> <span class="row__name">Cúrate</span> <span class="row__kind">Spanish tapas with an open kitchen</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#luminosa" data-for="luminosa"><span class="row__num" data-ed-fixed>3</span> <span class="row__name">Luminosa</span> <span class="row__kind">Wood-fired Italian with mountain ingredients</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#the-bull-and-beggar" data-for="the-bull-and-beggar"><span class="row__num" data-ed-fixed>4</span> <span class="row__name">The Bull and Beggar</span> <span class="row__kind">French-style steaks and seafood</span> <span class="row__min">25 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#bevs-steak" data-for="bevs-steak"><span class="row__num" data-ed-fixed>5</span> <span class="row__name">Bev’s Steak</span> <span class="row__kind">Basement steakhouse with a Japanese streak</span> <span class="row__min">15 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#ember" data-for="ember"><span class="row__num" data-ed-fixed>6</span> <span class="row__name">Ember</span> <span class="row__kind">Candlelit dinner over live fire</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#neng-jrs" data-for="neng-jrs"><span class="row__num" data-ed-fixed>7</span> <span class="row__name">Neng Jr.’s</span> <span class="row__kind">Filipino cooking in an 18-seat room</span> <span class="row__min">25 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#ukiah-japanese-smokehouse" data-for="ukiah-japanese-smokehouse"><span class="row__num" data-ed-fixed>8</span> <span class="row__name">Ukiah Japanese Smokehouse</span> <span class="row__kind">Japanese small plates and Southern smoke</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#the-dining-room-inn-on-biltmore" data-for="the-dining-room-inn-on-biltmore"><span class="row__num" data-ed-fixed>9</span> <span class="row__name">The Dining Room at The Inn</span> <span class="row__kind">White-linen dinner on the Biltmore Estate</span> <span class="row__min">30 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#golden-hour" data-for="golden-hour"><span class="row__num" data-ed-fixed>10</span> <span class="row__name">Golden Hour</span> <span class="row__kind">Wood-fired chophouse in a hotel basement</span> <span class="row__min">25 min <span class="row__by">drive</span></span></a></li>
           </ol>
-          <p class="board__note">Minutes are the drive from the house, Swannanoa Sanctuary at Hope Views.</p>
+          <p class="board__note">Drive times start at the house, Swannanoa Sanctuary at Hope Views.</p>
         </div>
         <p class="board__osm" data-ed-ignore><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" aria-describedby="new-tab">&copy; OpenStreetMap</a></p>
       </section>
@@ -104,14 +104,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>1</span>
             <h2 class="entry__name" id="montgomery-sky-farm-name">Montgomery Sky Farm</h2>
-            <div class="entry__meta"><p class="entry__kind">Chef’s dinner on a working farm</p>
+            <div class="entry__line"><p class="entry__kind">Chef’s dinner on a working farm</p>
 <p class="entry__where"><span>Leicester, northwest of Asheville</span> <span>About 45 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">One barn, five courses, one James Beard winner, and nobody there but your group.</p>
           <div class="entry__story"><p>Taylor Montgomery once ran through his house with a stockpot and a flake of hay. Boiled, the hay turned floral and sweet, so he built a broth on it with roasted duck and served the two with turnip greens and yams. That is the chef behind your dinner. The table stands in an open barn on his 50-acre farm in the Turkey Creek valley, the menu follows what the fields gave up that week, and guests go home with seeds to plant. Two rescued capybaras, Cornbread and Crouton, live here too.</p>
 <p>When Helene hit in 2024, he and his wife, Fran, had left restaurant work two months before. They served an estimated 15,000 relief meals. In June 2026 he stood on a stage in Chicago, called the place “just a small farm in Leicester,” and went home with the James Beard Award for Best Chef: Southeast. The rest of the year sold out. Buy seats at a public harvest dinner and you share long tables with strangers. Reserve the barn and the night belongs to your group, with wine and tip already in the price.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>Reserve the barn</b> <span>Five courses for your group alone, $450 a guest with drink pairings and gratuity in the price, up to 20 people.</span></li>
 <li><b>Join a harvest dinner</b> <span>Five courses at communal tables of eight, April to October, $295 a seat with drinks paired and gratuity extra.</span></li>
 <li><b>Try an Unbound Gardens Sunday</b> <span>Only 14 seats, small plates to share and no set menu, because the garden decides. $195, drinks extra.</span></li></ul></div>
@@ -166,14 +166,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>2</span>
             <h2 class="entry__name" id="curate-bar-de-tapas-name">Cúrate Bar de Tapas</h2>
-            <div class="entry__meta"><p class="entry__kind">Spanish tapas with an open kitchen</p>
+            <div class="entry__line"><p class="entry__kind">Spanish tapas with an open kitchen</p>
 <p class="entry__where"><span>Downtown Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Fried eggplant with honey sounds wrong until the plate comes back empty.</p>
           <div class="entry__story"><p>Learn one word before you go: sobremesa, the long talk around the table after the food is gone. It has its own section on the drinks menu here. Until then the table fills with small things to pass around: octopus over Yukon Gold purée, jamón Ibérico, anchovies with olives, thin noodles cooked like paella. The room was a bus depot in the 1920s. Now it has a marble bar and an open kitchen where you can watch your eggplant get fried. Order three plates, see which one starts a fight, and order again.</p>
 <p>The name means cure yourself. Katie Button, who holds a master’s in biomedical engineering, opened it in 2011 with Félix Meana, who had run the front of the house at elBulli, Ferran Adrià’s restaurant in Spain. It shows: in 2022 the James Beard Foundation gave Cúrate its national award for Outstanding Hospitality. Days after Helene it was handing out free meals by the thousand. Button still laughs about the vanilla martini on the first cocktail menu. The private Wine Cellar holds your whole house. Plan nothing for afterwards. The talking is part of dinner.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Berenjenas con miel</b> <span>Fried eggplant with local honey and rosemary. Order one plate for every four of you, or learn to guard your fork.</span></li>
 <li><b>Gambas al ajillo</b> <span>Shrimp in sherry broth with garlic and árbol chili. Get pan con tomate too, for bread to drag through it.</span></li>
 <li><b>Macarrones del cardenal</b> <span>Spanish mac and cheese from the wood oven, with chorizo sofrito and ibérico pork. Point the kids at this one.</span></li></ul></div>
@@ -221,14 +221,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>3</span>
             <h2 class="entry__name" id="luminosa-name">Luminosa</h2>
-            <div class="entry__meta"><p class="entry__kind">Wood-fired Italian with mountain ingredients</p>
+            <div class="entry__line"><p class="entry__kind">Wood-fired Italian with mountain ingredients</p>
 <p class="entry__where"><span>The Flat Iron Hotel, downtown Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Tater tots with bone marrow, in a dining room shaped like the tip of an iron.</p>
           <div class="entry__story"><p>Follow the dining room to its far end and it narrows to a point, because the building does. This is a nine-story wedge from 1926, and one table for six sits in the thinnest part of it, among dark wood, leather, brass and old terrazzo. Then the food loosens its tie. The tots wear horseradish aioli and pickled red onion, the half chicken has a sauce made from caramelized chicken skin, and a lion’s mane mushroom comes off the wood fire in brown butter.</p>
 <p>At 15, Graham House washed dishes at a barbecue joint to save for a car, and hated it. Now his kitchen butchers whole cows, makes its pasta by hand and can print a new menu every day. One dish is safe: The Local Palate promises the tots will never leave. In 2025 MICHELIN gave Luminosa one of only three Green Stars in the South, for sustainability, and in 2026 a second straight Bib Gourmand, for good food at a fair price. If you are six, call and ask for the table in the point.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Lemon pizza</b> <span>Smoked mozzarella, ricotta, fennel and arugula, $22 at dinner and $18 at Sunday brunch. A crowd favorite, according to The Infatuation.</span></li>
 <li><b>32-ounce bone-in ribeye</b> <span>$150 with whipped herbed tallow. Divide it, then fill the table with pasta at about $30 a plate.</span></li>
 <li><b>Sweet potato rice pudding</b> <span>Murasaki sweet potato, brown butter and toasted sorghum meringue, $17, for the person who always says no to dessert.</span></li></ul></div>
@@ -273,14 +273,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>4</span>
             <h2 class="entry__name" id="the-bull-and-beggar-name">The Bull and Beggar</h2>
-            <div class="entry__meta"><p class="entry__kind">French-style steaks and seafood</p>
+            <div class="entry__line"><p class="entry__kind">French-style steaks and seafood</p>
 <p class="entry__where"><span>River Arts District, Asheville</span> <span>About 25 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Helene put nearly 2 feet of river in this dining room. The 30-ounce ribeye is back.</p>
           <div class="entry__story"><p>Snails come in their shells, raclette melts over potato, anchovy toasts get truffle butter, and nobody has mentioned the steak yet. Then somebody mentions the steak: 30 ounces of bone-in ribeye, dry aged for 45 days, with roast potatoes and gorgonzola, $180 for the table to divide. The whole show hides on the dock side of Wedge Studios, a farmers’ co-op building from 1916 that it shares with a brewery and dozens of working artists.</p>
 <p>Swannanoa, where you are sleeping, is also where chef Matt Dawes was living when Helene hit. He was stuck in his neighborhood for days. At the restaurant he found nine staff and partners “already mopping mud.” They reopened in January 2025, and a year later he was a James Beard semifinalist for Best Chef: Southeast. Co-owner Drew Wallace called the address a “strange makeshift road under a bridge,” so let your phone lead you in. Bring seven or more and everyone eats four courses for $85, less than half the price of that ribeye.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Steak and cheddar pie</b> <span>Stout gravy and celeriac mash, $49. This is what a cold day on a trail is for.</span></li>
 <li><b>Cassoulet</b> <span>Tarbais beans, ham hock, pork belly and duck confit in one dish, $50. Do your hiking before dinner, not after.</span></li>
 <li><b>Steak haché frites</b> <span>The $28 way to eat steak here: 8 ounces, chopped, with fries and pepper sauce.</span></li></ul></div>
@@ -324,14 +324,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>5</span>
             <h2 class="entry__name" id="bevs-steak-name">Bev’s Steak</h2>
-            <div class="entry__meta"><p class="entry__kind">Basement steakhouse with a Japanese streak</p>
+            <div class="entry__line"><p class="entry__kind">Basement steakhouse with a Japanese streak</p>
 <p class="entry__where"><span>Downtown Black Mountain</span> <span>About 15 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Take the stairs under Cherry Street to a steakhouse named for the chef’s grandmother.</p>
           <div class="entry__story"><p>Down here the tartare has yuzu kosho and a 64-degree egg, the dumplings are wagyu in coconut curry, there is gochujang in the creamed kale, and one of the steaks is elk. The room is a 1920s basement of exposed brick, leather and dark wood, and the steakhouse in it refuses to act like one. Order the rolls for the bone marrow butter. Some cuts soak in koji first, which chef Jake Whitman says gives them a flavor close to dry aging.</p>
 <p>Bev was Beverly, Jake’s late grandmother. He was homeschooled, so cooking lunch with her counted as class, and between menus the two of them watched the original Iron Chef from Japan. Now read that menu again. He went on to help run The Admiral and Zambra in Asheville, met his wife, Ali, in a restaurant, and opened this one with her on December 2, 2025. Wednesday is ramen until it runs out. Friday is prime rib. From a house in Swannanoa, this is the big night out with the short drive home.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Okonomiyaki</b> <span>A pancake of blue corn flour with pork belly, bonito, chow chow and popped sorghum, $17. Japan meets the county fair.</span></li>
 <li><b>16-ounce Brasstown ribeye</b> <span>Grass-fed North Carolina beef with compound butter, $75. Sauces are $2 each, and creamy horseradish is one of them.</span></li>
 <li><b>Sweet potato aligot</b> <span>Murasaki sweet potato with comté cheese and chives, $8. Put one at each end of the table.</span></li></ul></div>
@@ -375,14 +375,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>6</span>
             <h2 class="entry__name" id="ember-name">Ember</h2>
-            <div class="entry__meta"><p class="entry__kind">Candlelit dinner over live fire</p>
+            <div class="entry__line"><p class="entry__kind">Candlelit dinner over live fire</p>
 <p class="entry__where"><span>Downtown Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">The bread comes with a lit candle. Then you eat the candle.</p>
           <div class="entry__story"><p>The candle is beef tallow and brown butter, sweetened with maple, and you drag soft milk rolls through the pool while it melts. Dinner at Ember opens this way. Oysters follow off the grill, six to an order, with garlic butter and barbecue sauce. Cauliflower is cut like a steak and roasted until the edges caramelize. The burger is American Wagyu with burnt onion jam. At the end, somebody pours warm chocolate over the Campfire, a dark shell with toasted marshmallow hiding inside.</p>
 <p>You will be early to this one. Ember opened on December 3, 2026, in the 48-seat room where its owners serve brunch by day as BRÜ. At night the candles come out. Layla Neuroth came to this stove from the bar, after 30 years in food and drink, and she says plainly that she is not “a classically trained chef.” The bar still shows on the drinks list, where every cocktail names the dish it goes with. No awards yet, only early write-ups, and walk-ins are welcome. The owners’ cocktail lounge, Färməsē, is downstairs.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Ember Clouds</b> <span>The rolls and the candle, lit at your table and finished with ember salt, $9. Have the phones ready for the match.</span></li>
 <li><b>Smoke &amp; Yolk</b> <span>Eggs stained ruby in beet juice and filled with chorizo yolk, $13. Think deviled eggs that went to art school.</span></li>
 <li><b>Coal &amp; Sea</b> <span>Miso-glazed black cod over wasabi avocado purée, with coconut black rice, $39. Order it if this list has fed you enough steak.</span></li></ul></div>
@@ -426,14 +426,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>7</span>
             <h2 class="entry__name" id="neng-jrs-name">Neng Jr.’s</h2>
-            <div class="entry__meta"><p class="entry__kind">Filipino cooking in an 18-seat room</p>
+            <div class="entry__line"><p class="entry__kind">Filipino cooking in an 18-seat room</p>
 <p class="entry__where"><span>West Asheville</span> <span>About 25 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Find the mural, follow the alley, climb the red stairs, and eat an oyster dressed like adobo.</p>
           <div class="entry__story"><p>The address says Haywood Road, but the door is in the alley behind it. Look for The Fabulous Neng Jr.’s painted on Jarrett Street and let the mural lead you there. What waits upstairs is a former arcade with 18 seats, an open kitchen, emerald tile, a red counter and a large painting of the chef’s mother. Then the adobo oyster lands, “briny, silky” in the words of Edible Asheville, with a cured quail egg yolk sitting in the shell.</p>
 <p>Silver Iocovozzi enrolled at A-B Tech to become an architect. A dishwashing job in a tiny Japanese restaurant ended that plan. He worked at The Admiral and The Bull and Beggar, also on this list. In July 2022 he opened this room with his husband, Cherry, a month after they married. His mother is Filipino, his father was American, and adobo duck has shared the menu with Brunswick stew. A year later it was the only North Carolina restaurant among The New York Times’ 50 best in the country. Parties stop at 4. Draw straws.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Adobo oyster</b> <span>Adobo mignonette, sea grapes and that cured yolk in one shell. Order one each. Oysters do not split.</span></li>
 <li><b>Pork lumpia</b> <span>It was on the first menu in 2022 and never left, while most of the plates around it have come and gone.</span></li>
 <li><b>Queso ice cream</b> <span>Funky, says The Infatuation, which counts it among the staples. Get one bowl and four spoons, and watch the faces.</span></li></ul></div>
@@ -482,14 +482,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>8</span>
             <h2 class="entry__name" id="ukiah-japanese-smokehouse-name">Ukiah Japanese Smokehouse</h2>
-            <div class="entry__meta"><p class="entry__kind">Japanese small plates and Southern smoke</p>
+            <div class="entry__line"><p class="entry__kind">Japanese small plates and Southern smoke</p>
 <p class="entry__where"><span>Downtown Asheville, across from The Orange Peel</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">16 of you, one table, and nobody has to open a menu.</p>
           <div class="entry__story"><p>Every big group has one person who needs 20 minutes with a menu. Here that person gets none. At 10 people or more the kitchen takes over and sends 8 to 10 dishes to the middle of the table. The version on its website runs from crispy rice with salmon and wagyu skewers with wasabi to smoked Carolina pork shoulder. Everything off the smoker comes with toasted rye, fire-roasted kimchi and yuzu pickles, so your pork stops in New York, Korea and Japan on its way to you.</p>
 <p>Michael Lewis left Baltimore for New York at 13, ran a kitchen for Jean-Georges by 25, and later looked after Zuma restaurants from Hong Kong to Istanbul. In 2021 he and a few friends opened this one in Asheville and pointed all that training at a smoker. The name is haiku spelled backwards. The brisket gets a pastrami brine, the baby back ribs come crispy, and after all those famous dining rooms, dessert is a coconut cake from his mom’s recipe.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Smoked bone-in short rib</b> <span>$65 with rye, kimchi and yuzu pickles. Lizzy Maynes, one of the founding friends, puts it on her own short list of favorites.</span></li>
 <li><b>Crispy shrimp</b> <span>Chili butter and gorgonzola, $17. Shrimp and blue cheese have no business on one plate, which is the reason to order it.</span></li>
 <li><b>Japanese sweet potato</b> <span>Miso butter, brown sugar, parmesan and umami salt, $12. A side dish that thinks it is dessert.</span></li></ul></div>
@@ -507,7 +507,7 @@
           <div class="facts"><dl><div><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg>Hours</dt>
 <dd>Sunday to Thursday 5 to 9 pm, Friday and Saturday 5 to 9:30 pm. Last seating is 30 minutes before closing.</dd></div>
 <div><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-currency-dollar"/></svg>Price</dt>
-<dd>Tasting menu $85 a person on the dinner menu and $65 on another page of its site, so ask. Whole table only. Small plates $6 to $28, smoked meats $30 to $65, ramen $18 and $21. A 3% kitchen fee goes on every check.</dd></div>
+<dd>Tasting menu for the whole table $85 a person, or $65 on another page, so ask. Small plates $6 to $28, smoked meats $30 to $65. A 3% kitchen fee is added.</dd></div>
 <div><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-calendar-check"/></svg>Booking</dt>
 <dd>OpenTable on its site for small tables. For 8 or more, call <a class="tel" href="tel:+18284707480">(828) 470-7480</a>. For 10 or more, send the group form.</dd></div>
 <div class="more"><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-baby"/></svg>Kids</dt>
@@ -536,14 +536,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>9</span>
             <h2 class="entry__name" id="the-dining-room-inn-on-biltmore-name">The Dining Room at The Inn on Biltmore Estate</h2>
-            <div class="entry__meta"><p class="entry__kind">White-linen dinner on the Biltmore Estate</p>
+            <div class="entry__line"><p class="entry__kind">White-linen dinner on the Biltmore Estate</p>
 <p class="entry__where"><span>Biltmore Estate, Asheville</span> <span>About 30 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">White linen, crystal, a view of the Vanderbilt estate, and a written ban on bathrobes.</p>
           <div class="entry__story"><p>Everyone in this dining room has a ticket to the estate, a pass, or a bed on it. The rule turns dinner into the last stop of a very good day. You tour the house in the afternoon, change your shirt, and sit down beside oversized windows that look over the grounds. The kitchen dresses up too. It sends out rabbit roulade with apple farro and squab with raspberry jus, and for $25 more it adds a poached lobster tail to your filet.</p>
 <p>Forbes Travel Guide has given the room Four Stars nine years in a row. Now the bill. Mains run from $36 to $82, an Old Fashioned smoked with hickory is $40, and the ticket page has no dining-only option, which puts estate admission on top. The fix is simple: never make this a separate trip. Put it on the day you see Biltmore House, when your ticket already covers you. And watch the calendar. Unless you sleep at The Inn or its Cottages, you can book only three days out.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>She crab soup</b> <span>Crab toast, piquillo jam, sherry gel and truffle powder, $18. It is one of the gentlest prices on the dinner menu.</span></li>
 <li><b>Cioppino</b> <span>Mussels, lobster and tiger prawns in saffron and fennel broth, $76, for whoever came here to be spoiled.</span></li>
 <li><b>Dessert sampler</b> <span>Three desserts on one $22 plate, chocolate peppermint gateau among them. Ordered one by one they would cost $54.</span></li></ul></div>
@@ -591,14 +591,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>10</span>
             <h2 class="entry__name" id="golden-hour-name">Golden Hour</h2>
-            <div class="entry__meta"><p class="entry__kind">Wood-fired chophouse in a hotel basement</p>
+            <div class="entry__line"><p class="entry__kind">Wood-fired chophouse in a hotel basement</p>
 <p class="entry__where"><span>River Arts District, Asheville</span> <span>About 25 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Pappy’s cornbread goes in the oven when you order it, not a minute before.</p>
           <div class="entry__story"><p>While the cornbread bakes, look around. This building made cereal in the 1920s and was Asheville’s fallout shelter in the Cold War, and you are in its basement. Now it is The Radical, a hotel of exposed brick and street-art murals, with cooks working a wood fire in the open. Time Out calls the room “buzzy and often crowded, but still soulful.” Until the bread comes, pass polenta fries under lots of cheese, beets roasted in ash, and broccoli with boiled and fried peanuts. The cornbread costs $12, and you should have ordered it first.</p>
 <p>Chef Jacob Sessoms opened Golden Hour in October 2023. Eleven months later Helene left the hotel’s machinery underwater. His team cooked for about 1,000 people a day until World Central Kitchen arrived, while this kitchen stayed dark for three months. The fire is lit again, and MICHELIN has recommended the place two years running. Start at the top of the building and finish at the bottom: a drink on the roof while the sun goes down over the French Broad River, then dinner by the fire.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>NC crab beignets</b> <span>Crab fritters with house Old Bay mayo, $18. Take yours before you pass the plate.</span></li>
 <li><b>Western NC steak</b> <span>The splurge, $81 with cowboy butter. The $43 hanger steak frites with bordelaise is the same idea at about half the price.</span></li>
 <li><b>RAD Burger &amp; Fries</b> <span>The $23 order that lets a teenager sit down to dinner next to your $81 steak.</span></li></ul></div>
@@ -664,7 +664,7 @@
       </section>
     </div>
     <aside class="home-panel on-dark" aria-labelledby="home-panel-title">
-      <picture><source type="image/avif" srcset="../../assets/img/photos/main-level-dining-room-4-800.avif 800w, ../../assets/img/photos/main-level-dining-room-4-1600.avif 1600w" sizes="(min-width: 62em) 40rem, 100vw"><img src="../../assets/img/photos/main-level-dining-room-4-800.jpg" srcset="../../assets/img/photos/main-level-dining-room-4-800.jpg 800w, ../../assets/img/photos/main-level-dining-room-4-1600.jpg 1600w" sizes="(min-width: 62em) 40rem, 100vw" width="1600" height="1067" alt="The dining table set for a meal in front of a hand-painted mural of evergreen trees above navy paneling." loading="lazy" decoding="async"></picture>
+      <picture><source type="image/avif" srcset="../../assets/img/photos/main-level-dining-room-4-800.avif 800w, ../../assets/img/photos/main-level-dining-room-4-1200.avif 1200w, ../../assets/img/photos/main-level-dining-room-4-1600.avif 1600w" sizes="(min-width: 62em) 40rem, 100vw"><img src="../../assets/img/photos/main-level-dining-room-4-800.jpg" srcset="../../assets/img/photos/main-level-dining-room-4-800.jpg 800w, ../../assets/img/photos/main-level-dining-room-4-1600.jpg 1600w" sizes="(min-width: 62em) 40rem, 100vw" width="1600" height="1067" alt="The dining table set for a meal in front of a hand-painted mural of evergreen trees above navy paneling." loading="lazy" decoding="async"></picture>
       <div class="home-panel__text">
         <p class="eyebrow">Back at the house</p>
         <h2 class="h2" id="home-panel-title">Dress up at home for one night</h2>

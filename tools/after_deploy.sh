@@ -45,7 +45,7 @@ echo "2. The facts are in the raw HTML (no script needed)"
 home=$(curl -s --max-time 30 "$SITE/")
 facts=$(curl -s --max-time 30 "$SITE/facts/")
 rating="$(fact rating.score) out of 5 from $(fact rating.count) reviews"      # from the fact file, so it never falls behind the page
-for words in "sleeps up to 19 guests" "flexible pricing" "get a quote" "$rating" "properties.5seasonshomestays.com/29hopeview" "official website of Swannanoa Sanctuary at Hope Views"; do
+for words in "sleeps up to 19 guests" "get a quote" "$rating" "properties.5seasonshomestays.com/29hopeview" "official website of Swannanoa Sanctuary at Hope Views"; do
   printf '%s' "$home" | grep -q "$words" && ok "homepage says: $words" || bad "homepage does not say: $words"
 done
 # Cloudflare hides email addresses by default: the address becomes a code that only script can read

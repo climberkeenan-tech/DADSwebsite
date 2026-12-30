@@ -57,7 +57,7 @@
    },
    "parking": {
     "name": "Rankin Avenue Garage",
-    "text": "The address above is an office. The guide sends the real meeting spot that morning, always downtown. Rankin Avenue Garage is $2 an hour, $15 a day at most, $12 flat on arena event nights. It gets tight on holiday weekends. Harrah's garage up the street is bigger. Live counts: wheresparking.ashevillenc.gov.",
+    "text": "The address above is an office. The guide sends the real meeting spot that morning, always downtown. Rankin Avenue Garage is $2 an hour, $15 a day at most, $12 flat on arena event nights. It gets tight on holiday weekends. Harrah's garage up the street is bigger, but repairs start there in early 2027. Live counts: wheresparking.ashevillenc.gov.",
     "address": "12 Rankin Avenue, Asheville, NC 28801",
     "near": "Rankin Avenue Garage",
     "lat": 35.59574,
@@ -243,7 +243,7 @@
     "how": "Book the private bus: one flat rate for up to 40 people. Or buy Fender Bender seats together a few weeks ahead and board early to sit in one block."
    },
    "facts": {
-    "price": "Fender Bender from $57, Ghosted from $44. The site's banner offers 11% off Monday to Thursday rides with code GETONTHEBUS. The private bus was $858 to $1,365 for the Hey Asheville show in December 2026. Ask whether tax and a 20% tip come on top.",
+    "price": "Fender Bender from $57, Ghosted from $44, 11% off Monday to Thursday with code GETONTHEBUS, says the site. A private bus was $858 to $1,365 in December 2026. Ask about tax and tip.",
     "hours": "On the tourism board's calendar, both run Fridays and Saturdays through March, Fender Bender between 4 and 8 pm, Ghosted between 7 and 9. From April 1 Ghosted is nightly. Check LaZoom's booking calendar.",
     "booking": "Online or by phone at (828) 225-6932. Full refund until 48 hours before a public tour. With fewer than 9 riders, Fender Bender may be canceled about 2 hours ahead.",
     "time_needed": "Fender Bender takes 3 hours, Ghosted 1. Be downtown 30 minutes early. Come late and they may sell your seat.",
@@ -261,7 +261,7 @@
    },
    "parking": {
     "name": "Biltmore Avenue Garage",
-    "text": "Every bus leaves from the LaZoom Room, which has no parking. Use the city's Biltmore Avenue Garage, 1 block up at 61 South Lexington: 351 spaces, $2 an hour, $15 a day at most. Leave the car overnight if nobody is fit to drive. Repairs start here in early 2027 and can close it at times. Then use the county deck at 11 Sears Alley. The garage at 26 Biltmore Avenue is not the city's.",
+    "text": "The LaZoom Room has no parking. Use the city's Biltmore Avenue Garage at 61 South Lexington, not the one at 26 Biltmore Avenue: $2 an hour, $15 a day at most. Leave the car overnight if nobody is fit to drive. Repairs from early 2027 can close it. Then use the county deck at 11 Sears Alley.",
     "address": "61 South Lexington Avenue, Asheville, NC 28801",
     "near": "Biltmore Avenue Garage",
     "lat": 35.59251,
@@ -965,7 +965,7 @@
    },
    "parking": {
     "name": "Rankin Avenue Garage",
-    "text": "The Rankin Avenue Garage is 2 minutes from the door on foot and charges $2 an hour, never more than $15 a day. The Harrah's garage at 68 Rankin Avenue is nearly as close, but it clears only 6 feet 5 inches, so keep a tall van out of it. The studio faces Zambra, the restaurant across the street.",
+    "text": "The Rankin Avenue Garage is 2 minutes from the door on foot and charges $2 an hour, never more than $15 a day. The Harrah's garage at 68 Rankin Avenue is nearly as close, but it clears only 6 feet 5 inches, and repairs start there in early 2027. The studio faces Zambra, the restaurant across the street.",
     "address": "12 Rankin Avenue, Asheville, NC 28801",
     "near": "Rankin Avenue Garage",
     "lat": 35.59574,

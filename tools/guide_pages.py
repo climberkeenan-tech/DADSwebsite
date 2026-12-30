@@ -173,6 +173,10 @@ def arc(a, b):
     return f'M{a[0]:.0f} {a[1]:.0f}Q{mx:.0f} {my:.0f} {b[0]:.0f} {b[1]:.0f}'
 
 
+HOME_SIDE = {'hikes-hard': ('r', 'r'), 'hikes-medium': ('r', 'r'), 'casual-family-dining': (None, 'l'), 'breweries-wineries': (None, 't'),
+             'girls-weekend': (None, 'b'), 'shopping': (None, 'b')}      # (wide map, narrow map), set by eye: the sum in home_side() does not know where the town names are
+
+
 def home_side(home, pins, scale, width, pin):
     """Which side of the blue dot the word Swannanoa goes on: inside the map, and not under a bubble. Sizes in pixels on the smallest screen that shows this map."""
     x, y = home[0] * scale, home[1] * scale; best = None
@@ -198,11 +202,11 @@ def board_map(part, up, ic):
         pins.append(f'<a class="pin" href="#{p["id"]}" tabindex="-1" data-for="{p["id"]}" style="{style}">{f"<strong>{n}</strong>" if part["level"] else f"{ic(icon_of(part, p))}<b>{n}</b>"}</a>')
     layer = ''.join(f'<svg class="board__lines board__lines--{k}" viewBox="0 0 {W[k][0]} {W[k][1]}" focusable="false">{"".join(lines[k])}</svg>' for k in lines)
     h = f'--wx:{pct(r["wide"]["home"][0], 2000)};--wy:{pct(r["wide"]["home"][1], 1200)};--nx:{pct(r["narrow"]["home"][0], 900)};--ny:{pct(r["narrow"]["home"][1], 1000)}'
-    m = f'{up}assets/img/guides/map-{part["key"]}'
+    m = f'{up}assets/img/guides/map-{part["key"]}'; sides = HOME_SIDE.get(part['key'], (None, None))
     return f'''<div class="board__map" aria-hidden="true" data-ed-ignore>
           <picture><source media="(min-width: 78em)" srcset="{m}-wide.webp" width="2000" height="1200"><img src="{m}-narrow.webp" width="900" height="1000" alt="" loading="lazy" decoding="async"></picture>
           {layer}
-          <span class="home home--w{home_side(r["wide"]["home"], r["wide"]["pins"], 1120 / 2000, 1120, 42)} home--n{home_side(r["narrow"]["home"], r["narrow"]["pins"], 280 / 900, 280, 26)}" style="{h}"><i></i><b>Swannanoa</b></span>
+          <span class="home home--w{sides[0] or home_side(r["wide"]["home"], r["wide"]["pins"], 1120 / 2000, 1120, 42)} home--n{sides[1] or home_side(r["narrow"]["home"], r["narrow"]["pins"], 280 / 900, 280, 26)}" style="{h}"><i></i><b>Swannanoa</b></span>
           {''.join(pins)}
         </div>'''
 
@@ -225,9 +229,10 @@ def where_from(key):
 def board(part, up, ic, title, intro=''):
     rows = []
     for n, p in enumerate(part['places'], 1):
-        key = f'{part["key"]}/{p["id"]}'; m = minutes(key); drive = f'<span class="row__min">{short(m)}</span>' if m else f'<span class="row__min row__min--none">{esc(X["no_map"][key])}</span>'
+        key = f'{part["key"]}/{p["id"]}'; m = minutes(key); drive = f'<span class="row__min">{short(m)} <span class="row__by">drive</span></span>' if m else f'<span class="row__min row__min--none">{esc(X["no_map"][key])}</span>'
         if part['level']:
-            h = p['hike']; mid = f'<span class="row__kind">{h["miles"]:g} mi, {h["gain_ft"]:,} ft up</span>'; pic = spark(MAPS['hikes'][key]['ft'])
+            h = p['hike']; t = h['time'][0].lower() + h['time'][1:]
+            mid = f'<span class="row__kind"><span class="row__walk">{t} on foot</span> <span class="nowrap">{h["miles"]:g} mi, {h["gain_ft"]:,} ft up</span></span>'; pic = spark(MAPS['hikes'][key]['ft'])
         else:
             mid = f'<span class="row__kind">{esc(p["kind"])}</span>'; pic = ''
         rows.append(f'<li><a class="row" href="#{p["id"]}" data-for="{p["id"]}"><span class="row__num" data-ed-fixed>{n}</span> <span class="row__name">{esc(short_name(p))}</span> {mid}{pic} {drive}</a></li>')
@@ -238,7 +243,7 @@ def board(part, up, ic, title, intro=''):
 {intro}          <ol class="rows">
             {(chr(10) + '            ').join(rows)}
           </ol>
-          <p class="board__note">Minutes are the drive from the house, {NAME}.</p>
+          <p class="board__note">{"Time on foot is the whole hike for an ordinary walker, breaks included. " if part['level'] else ""}Drive times start at the house, {NAME}.</p>
         </div>
         <p class="board__osm" data-ed-ignore>{out(OSM, '&copy; OpenStreetMap')}</p>
       </section>'''
@@ -328,7 +333,7 @@ def entry(part, p, n, up, ic):
     head = f'''<header class="entry__head">
             <span class="entry__num" data-ed-fixed>{n}</span>
             <h{3 if level else 2} class="entry__name" id="{pid}-name">{esc(p['name'])}</h{3 if level else 2}>
-            <div class="entry__meta"><p class="entry__kind">{esc(p['kind'])}</p><p class="entry__where"><span>{esc(p['area'])}</span> <span>{esc(drive)}</span></p></div>
+            <div class="entry__line"><p class="entry__kind">{esc(p['kind'])}</p><p class="entry__where"><span>{esc(p['area'])}</span> <span>{esc(drive)}</span></p></div>
           </header>
           <p class="entry__hook">{esc(p['hook'])}</p>'''
     stats = ''; park = '' if key not in X['parkway'] else f'<p class="warn">{ic("snowflake")}<span>This one needs the Blue Ridge Parkway, which closes in snow and ice. {out(PARKWAY, "Check the road first")}.</span></p>'
@@ -338,7 +343,7 @@ def entry(part, p, n, up, ic):
           <ul class="stats">
             <li>{ic('ruler')}<b>{hike['miles']:g} mi</b> <span>{esc(hike['route'])}</span></li>
             <li>{ic('trend-up')}<b>{hike['gain_ft']:,} ft</b> <span>Climb</span></li>
-            <li>{ic('clock')}<b>{esc(hike['time'])}</b> <span>Time</span></li>
+            <li>{ic('clock')}<b>{esc(hike['time'])}</b> <span>On foot, with breaks</span></li>
             <li>{peaks({'Easy': 1, 'Moderate': 2, 'Hard': 3}[hike['alltrails_label']])}<b>{esc(hike['alltrails_label'])}</b> <span>AllTrails says</span></li>
           </ul>
           <p class="at">{out(hike['alltrails_url'], f'<span class="at__say"><b>Open on AllTrails</b> {rate}</span>{ic("arrow-up-right")}', 'at__link')}</p>{park}'''
@@ -360,7 +365,7 @@ def entry(part, p, n, up, ic):
           {head}{stats}
           <div class="entry__story">{story}</div>{'' if hike else park}
           {steps if photo else ''}</div>
-          <div class="menu"><h{H} class="label">{ic(PICKS_ICON.get(p['picks_label'], 'star'))}{esc(p['picks_label'])}</h{H}><ul>{picks}</ul></div>
+          <div class="picks"><h{H} class="label">{ic(PICKS_ICON.get(p['picks_label'], 'star'))}{esc(p['picks_label'])}</h{H}><ul>{picks}</ul></div>
           </div>
           <div class="entry__b">
           <div class="entry__map">{trail(part, p, up) if hike else tile(part, p, up, ic)}</div>
@@ -425,7 +430,7 @@ def big_title(name, where):
 def house(li, up, prop, summ, links, new_tab):
     h = li['house']; base = f'{up}assets/img/photos/{h["photo"]}-'
     return f'''    <aside class="home-panel on-dark" aria-labelledby="home-panel-title">
-      <picture><source type="image/avif" srcset="{base}800.avif 800w, {base}1600.avif 1600w" sizes="(min-width: 62em) 40rem, 100vw"><img src="{base}800.jpg" srcset="{base}800.jpg 800w, {base}1600.jpg 1600w" sizes="(min-width: 62em) 40rem, 100vw" width="1600" height="1067" alt="{esc(h['alt'])}" loading="lazy" decoding="async"></picture>
+      <picture><source type="image/avif" srcset="{base}800.avif 800w, {base}1200.avif 1200w, {base}1600.avif 1600w" sizes="(min-width: 62em) 40rem, 100vw"><img src="{base}800.jpg" srcset="{base}800.jpg 800w, {base}1600.jpg 1600w" sizes="(min-width: 62em) 40rem, 100vw" width="1600" height="1067" alt="{esc(h['alt'])}" loading="lazy" decoding="async"></picture>
       <div class="home-panel__text">
         <p class="eyebrow">Back at the house</p>
         <h2 class="h2" id="home-panel-title">{esc(h['title'])}</h2>

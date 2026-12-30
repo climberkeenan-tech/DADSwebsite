@@ -8,6 +8,7 @@ dist/ is the folder to publish (the host's "build output directory").
 
 Usage: python3 tools/build_dist.py       (run tools/build_site.py first)
 """
+import hashlib
 import json
 import posixpath
 import re
@@ -86,6 +87,17 @@ for rel in sorted(want):
     if size > LIMIT:
         big.append((rel, size))
 
+# Styles and scripts stay on the visitor's phone for a year (see _headers), so each page asks for them by their content:
+# css/site.css?v=1a2b3c4d. A changed file gets a new number, and with it everybody gets the new file at once.
+number = {f: hashlib.sha256((DIST / f).read_bytes()).hexdigest()[:8] for f in FIXED if re.fullmatch(r'(css|js)/[\w-]+\.(css|js)', f) and (DIST / f).is_file()}
+unnumbered = []
+for page in PAGES:
+    if not (DIST / page).is_file():
+        continue
+    raw = re.sub(r'((?:href|src)="[^"]*?)((?:css|js)/[\w-]+\.(?:css|js))"', lambda m: f'{m[1]}{m[2]}?v={number[m[2]]}"' if m[2] in number else m[0], (DIST / page).read_text(encoding='utf-8'))
+    unnumbered += [f'{page} asks for {ref} without its number' for ref in re.findall(r'(?:href|src)="([^"]*\.(?:css|js))"', raw) if not ref.startswith('http')]
+    (DIST / page).write_text(raw, encoding='utf-8')
+
 # robots.txt for the public folder: the working folders are not there, so no Disallow lines are needed
 robots = (REPO / 'robots.txt').read_text(encoding='utf-8')
 (DIST / 'robots.txt').write_text('\n'.join(line for line in robots.split('\n') if not line.startswith('Disallow:')) + ('' if robots.endswith('\n') else '\n'), encoding='utf-8')
@@ -120,4 +132,6 @@ for rel, size in big:
     print(f'  TOO BIG for the host (over 25 MiB): {rel} is {size / 1048576:.1f} MiB')
 for line in broken:
     print('  NOT IN dist/:', line)
-sys.exit(1 if missing or big or broken else 0)
+for line in unnumbered:
+    print('  OLD COPY RISK:', line)
+sys.exit(1 if missing or big or broken or unnumbered else 0)

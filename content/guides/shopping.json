@@ -869,7 +869,7 @@
    "book": null,
    "parking": {
     "name": "Free spots behind the store, then Biltmore Avenue Garage",
-    "text": "Drive around the back first: Mast has limited free parking off South Lexington Avenue, though that door has stairs. If it is full, the city's Biltmore Avenue Garage at 61 South Lexington Avenue is 3 minutes away on foot: free for under an hour, $2 for every hour if you stay longer. Mind the low roof, 7 feet. Repairs start there in early 2027 and can close it at times.",
+    "text": "Drive around the back first: Mast has limited free parking off South Lexington Avenue, though that door has stairs. Full? The city's Biltmore Avenue Garage, 61 South Lexington Avenue, is 3 minutes away on foot: free if you leave within the hour, otherwise $2 for every hour. Mind the low roof, 7 feet. Repairs from early 2027 can close it.",
     "address": "61 South Lexington Avenue, Asheville, NC 28801",
     "near": "Biltmore Avenue Garage"
    },
@@ -1044,7 +1044,7 @@
   },
   {
    "q": "Where do you park for shopping in downtown Asheville, and what does it cost?",
-   "a": "Use a city garage. Wall Street Garage faces the Grove Arcade, Rankin Avenue Garage is closest to Woolworth Walk, Malaprop's and East Fork, and Biltmore Avenue Garage serves Mast General Store, though repairs from early 2027 can close it at times. Under an hour is free. A longer stay costs $2 for every hour, $15 a day at most. Street meters are $2.50 an hour, stop at 2 hours, and are free on Sunday and after 6 pm."
+   "a": "Use a city garage. Wall Street Garage faces the Grove Arcade, Rankin Avenue Garage is near Woolworth Walk, Malaprop's and East Fork, and Biltmore Avenue Garage serves Mast General Store, though repairs from early 2027 can close it. Under an hour is free. Longer is $2 for every hour, $15 at most. Street meters are $2.50 an hour, 2 hours at most, free on Sunday and after 6 pm."
   },
   {
    "q": "Are shops in Asheville and Black Mountain open on Sunday?",

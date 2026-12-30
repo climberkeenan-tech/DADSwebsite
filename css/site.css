@@ -78,7 +78,7 @@
   --s-10: 8rem;
 
   /* layout */
-  --gutter: clamp(1.25rem, 5vw, 4rem);
+  --gutter: max(clamp(1.25rem, 5vw, 4rem), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
   --max: 77.5rem;
   --gap: clamp(1rem, 2.2vw, 2rem);
   --section: clamp(4.5rem, 9vw, 8rem);
@@ -1902,8 +1902,10 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 }
 
 @media print {
-  .site-header, .film-btn, .hero__film, .lightbox { display: none !important; }
-  .hero { min-height: 0; padding-top: 12rem; }
+  .site-header, .film-btn, .hero__film, .lightbox, .hero__media, .hero__text::before, .hero__see { display: none !important; }
+  .hero { min-height: 0; padding-top: 2rem; }
+  .on-dark, .on-dark * { color: #16202E !important; text-shadow: none !important; }      /* also when the reader prints background colours */
+  .on-dark { background: #fff !important; }
   .reveal.is-waiting { opacity: 1; transform: none; }
 }
 
@@ -2289,7 +2291,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   margin-left: .5em;
 }
 
-/* Booking text: how pricing works sits under the first line */
+/* Booking text: where to see the price sits under the first line */
 .book__text > p + p { margin-top: var(--s-4); }
 
 /* ---------- Fact sheet extras ---------- */
@@ -2453,7 +2455,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
 .tt-card a:hover { box-shadow: 0 0 0 2px var(--gold), 0 24px 44px -26px rgba(8, 17, 32, .8); transform: translateY(-3px); }
 .tt-card a:hover img { transform: scale(1.06); }
 .tt-card a:hover .tt-card__icon { scale: 1.12; }
-.tt-card a:focus-visible { outline: 3px solid var(--gold-deep); outline-offset: 3px; }
+.tt-card a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 
 /* A row of cards that scrolls sideways and runs to the edge of the screen. It sits outside the .wrap and lines up with it */
 .tt-rail {
@@ -2469,11 +2471,11 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   list-style: none;
 }
 .tt-rail::-webkit-scrollbar { display: none; }
-.tt-rail:focus-visible { outline: 2px solid var(--gold-deep); outline-offset: -2px; }
+.tt-rail:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .tt-home { margin-top: clamp(3.5rem, 8vw, 6rem); }
 .tt-home__head { display: grid; gap: .75rem var(--gap); align-items: end; margin-bottom: 1.5rem; }
 .tt-home__title { color: var(--ink); font-family: var(--serif); font-size: var(--fs-h2); font-weight: 400; line-height: 1.05; }
-.tt-home__ten { color: var(--gold-deep); }
+.tt-home__ten { color: var(--bronze); }
 .tt-home__lead { max-width: 38em; }
 .tt-arrows { display: none; }
 .tt-home__all { margin-top: .25rem; }
@@ -2521,4 +2523,14 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   margin-top: var(--s-2);
   color: var(--ink-soft);
   font-size: var(--fs-small);
+}
+
+/* ---------- Enlarged text on a phone (150 to 200 percent) ---------- */
+@media (max-width: 47.99em) {      /* the name of a room grows the card in place of being cut off */
+  .room__cover { display: grid; overflow: clip; max-height: none; text-decoration: none; }
+  .gcard { position: relative; align-self: end; }
+}
+@media (max-width: 18em) {
+  :root { --gutter: .75rem; }
+  main .btn { white-space: normal; flex-wrap: wrap; max-width: 100%; padding: .5rem .75rem; letter-spacing: .04em; line-height: 1.2; }
 }

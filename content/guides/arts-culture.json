@@ -473,7 +473,7 @@
    },
    "parking": {
     "name": "Biltmore Avenue Garage, 61 South Lexington Avenue",
-    "text": "The club has no lot, and the neighbors tow. Use this city garage 1 block north: 351 spaces, 7 feet of clearance, $2 an hour and $15 at most, or a flat $10 on some event nights. Repairs start here in early 2027 and can close it at times. Then use the county deck at 11 Sears Alley. Street meters are free after 6 pm. For Hellbender, park free at Asheville Mall by the old JCPenney and ride the shuttle.",
+    "text": "The club has no lot, and the neighbors tow. Use this city garage 1 block north: 7 feet of clearance, $2 an hour, $15 at most, sometimes a flat $10 for events. Repairs from early 2027 can close it. Backup: 11 Sears Alley. For Hellbender, park free at Asheville Mall by the old JCPenney and ride the shuttle.",
     "address": "61 South Lexington Avenue, Asheville, NC 28801",
     "near": "Biltmore Avenue Garage",
     "lat": 35.59251,
@@ -678,7 +678,7 @@
    },
    "parking": {
     "name": "Biltmore Avenue Garage, 61 South Lexington Avenue",
-    "text": "The museum has no parking of its own. This city garage is a few minutes south on foot: $2 an hour, $15 at most, 7 feet of clearance. Repairs start here in early 2027 and can close it at times. Then use the Rankin Avenue Garage. On weekends the city lot at 17 Marjorie Street is closer and free all day. 2 accessible street spaces sit on Pack Square, 2 more just south on Biltmore Avenue.",
+    "text": "The museum has none. This city garage is a few minutes south on foot: $2 an hour, $15 at most, 7 feet of clearance. Repairs from early 2027 can close it. Then use the Rankin Avenue Garage, or on weekends the free lot at 17 Marjorie Street. Accessible street spaces: 2 on Pack Square, 2 just south of it.",
     "address": "61 South Lexington Avenue, Asheville, NC 28801",
     "near": "Biltmore Avenue Garage",
     "lat": 35.59251,
@@ -983,7 +983,7 @@
    },
    "parking": {
     "name": "Harrah's Cherokee Center Garage, 68 Rankin Avenue",
-    "text": "The museum calls this the closest parking, under its old name, the Civic Center. $2 an hour, $15 at most, or a flat $12 when the arena has an event. The ceiling is only 6 feet 5 inches. With a taller van, use the Rankin Avenue Garage at 12 Rankin Avenue, which clears 7 feet 4 inches.",
+    "text": "The closest garage: $2 an hour, $15 at most, or a flat $12 when the arena has an event. The ceiling is only 6 feet 5 inches. Repairs start here in early 2027 and can close it at times. Then, or with a taller van, use the Rankin Avenue Garage at 12 Rankin Avenue, which clears 7 feet 4 inches.",
     "address": "68 Rankin Avenue, Asheville, NC 28801",
     "near": "Harrah's Cherokee Center",
     "lat": 35.5967,

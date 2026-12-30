@@ -129,7 +129,7 @@ for name in sys.argv[1:]:
         ph = p.get('phone')
         if ph is not None and not re.fullmatch(r'\(\d{3}\) \d{3}-\d{4}', ph):
             say(w, f'phone must look like (828) 555-0100, not {ph}')
-        link(f'{w} url', p.get('url'))
+        link(f'{w} url', p.get('url'), need=not p.get('phone'))      # a place whose only page is dead is reached by phone
         b = p.get('book')
         if b is not None:
             text(f'{w} book', b.get('label'), 1, 6)

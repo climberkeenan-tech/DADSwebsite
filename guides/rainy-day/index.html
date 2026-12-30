@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="../../css/site.css">
   <link rel="stylesheet" href="../../css/guides.css">
   <script>!function(r,t){r.add(t);setTimeout(function(){r.contains(t+"-ready")||r.remove(t)},8000)}(document.documentElement.classList,"tj")</script>
-  <script src="../../js/guides.js" defer></script>
+  <script src="../../js/guides.js" defer onerror="document.documentElement.classList.remove('tj')"></script>
 
 </head>
 <body class="tt-page">
@@ -71,18 +71,18 @@
         <div class="board__list">
           <h2 class="board__title" id="rainy-day-board">The ten at a glance</h2>
           <ol class="rows">
-            <li><a class="row" href="#asheville-pinball-museum" data-for="asheville-pinball-museum"><span class="row__num" data-ed-fixed>1</span> <span class="row__name">Asheville Pinball Museum</span> <span class="row__kind">Play-all-day arcade museum</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#blue-ridge-putt-way" data-for="blue-ridge-putt-way"><span class="row__num" data-ed-fixed>2</span> <span class="row__name">Blue Ridge Putt-Way</span> <span class="row__kind">Blacklight indoor mini golf</span> <span class="row__min">15 min</span></a></li>
-            <li><a class="row" href="#french-broad-chocolate-factory-tour" data-for="french-broad-chocolate-factory-tour"><span class="row__num" data-ed-fixed>3</span> <span class="row__name">French Broad Chocolate Factory</span> <span class="row__kind">Bean-to-bar factory tour</span> <span class="row__min">25 min</span></a></li>
-            <li><a class="row" href="#titanic-the-human-story" data-for="titanic-the-human-story"><span class="row__num" data-ed-fixed>4</span> <span class="row__name">Titanic at Biltmore</span> <span class="row__kind">Titanic exhibition with real artifacts</span> <span class="row__min">30 min</span></a></li>
-            <li><a class="row" href="#linville-caverns" data-for="linville-caverns"><span class="row__num" data-ed-fixed>5</span> <span class="row__name">Linville Caverns</span> <span class="row__kind">Guided cave tour</span> <span class="row__min">1 hr</span></a></li>
-            <li><a class="row" href="#breakout-games-asheville" data-for="breakout-games-asheville"><span class="row__num" data-ed-fixed>6</span> <span class="row__name">Breakout Games</span> <span class="row__kind">60-minute escape rooms</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#well-played-board-game-cafe" data-for="well-played-board-game-cafe"><span class="row__num" data-ed-fixed>7</span> <span class="row__name">Well Played Board Game Café</span> <span class="row__kind">Board game cafe and bar</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#cultivate-climbing-foundy-street" data-for="cultivate-climbing-foundy-street"><span class="row__num" data-ed-fixed>8</span> <span class="row__name">Cultivate Climbing</span> <span class="row__kind">Bouldering gym, no ropes</span> <span class="row__min">25 min</span></a></li>
-            <li><a class="row" href="#asheville-pizza-brewing-movie-theater" data-for="asheville-pizza-brewing-movie-theater"><span class="row__num" data-ed-fixed>9</span> <span class="row__name">Asheville Pizza &amp; Brewing</span> <span class="row__kind">Dine-in movie theater and brewpub</span> <span class="row__min">25 min</span></a></li>
-            <li><a class="row" href="#asheville-mountain-kitchen" data-for="asheville-mountain-kitchen"><span class="row__num" data-ed-fixed>10</span> <span class="row__name">Asheville Mountain Kitchen</span> <span class="row__kind">Private group cooking class</span> <span class="row__min">20 min</span></a></li>
+            <li><a class="row" href="#asheville-pinball-museum" data-for="asheville-pinball-museum"><span class="row__num" data-ed-fixed>1</span> <span class="row__name">Asheville Pinball Museum</span> <span class="row__kind">Play-all-day arcade museum</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#blue-ridge-putt-way" data-for="blue-ridge-putt-way"><span class="row__num" data-ed-fixed>2</span> <span class="row__name">Blue Ridge Putt-Way</span> <span class="row__kind">Blacklight indoor mini golf</span> <span class="row__min">15 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#french-broad-chocolate-factory-tour" data-for="french-broad-chocolate-factory-tour"><span class="row__num" data-ed-fixed>3</span> <span class="row__name">French Broad Chocolate Factory</span> <span class="row__kind">Bean-to-bar factory tour</span> <span class="row__min">25 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#titanic-the-human-story" data-for="titanic-the-human-story"><span class="row__num" data-ed-fixed>4</span> <span class="row__name">Titanic at Biltmore</span> <span class="row__kind">Titanic exhibition with real artifacts</span> <span class="row__min">30 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#linville-caverns" data-for="linville-caverns"><span class="row__num" data-ed-fixed>5</span> <span class="row__name">Linville Caverns</span> <span class="row__kind">Guided cave tour</span> <span class="row__min">1 hr <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#breakout-games-asheville" data-for="breakout-games-asheville"><span class="row__num" data-ed-fixed>6</span> <span class="row__name">Breakout Games</span> <span class="row__kind">60-minute escape rooms</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#well-played-board-game-cafe" data-for="well-played-board-game-cafe"><span class="row__num" data-ed-fixed>7</span> <span class="row__name">Well Played Board Game Café</span> <span class="row__kind">Board game cafe and bar</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#cultivate-climbing-foundy-street" data-for="cultivate-climbing-foundy-street"><span class="row__num" data-ed-fixed>8</span> <span class="row__name">Cultivate Climbing</span> <span class="row__kind">Bouldering gym, no ropes</span> <span class="row__min">25 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#asheville-pizza-brewing-movie-theater" data-for="asheville-pizza-brewing-movie-theater"><span class="row__num" data-ed-fixed>9</span> <span class="row__name">Asheville Pizza &amp; Brewing</span> <span class="row__kind">Dine-in movie theater and brewpub</span> <span class="row__min">25 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#asheville-mountain-kitchen" data-for="asheville-mountain-kitchen"><span class="row__num" data-ed-fixed>10</span> <span class="row__name">Asheville Mountain Kitchen</span> <span class="row__kind">Private group cooking class</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
           </ol>
-          <p class="board__note">Minutes are the drive from the house, Swannanoa Sanctuary at Hope Views.</p>
+          <p class="board__note">Drive times start at the house, Swannanoa Sanctuary at Hope Views.</p>
         </div>
         <p class="board__osm" data-ed-ignore><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" aria-describedby="new-tab">&copy; OpenStreetMap</a></p>
       </section>
@@ -104,14 +104,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>1</span>
             <h2 class="entry__name" id="asheville-pinball-museum-name">Asheville Pinball Museum</h2>
-            <div class="entry__meta"><p class="entry__kind">Play-all-day arcade museum</p>
+            <div class="entry__line"><p class="entry__kind">Play-all-day arcade museum</p>
 <p class="entry__where"><span>Downtown Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Pay $17 at the door, then play 80 machines until they lock it.</p>
           <div class="entry__story"><p>Two of you stand at opposite ends of one machine, with eight flippers, one ball and a playfield that tips one way or the other depending on who served. It’s called Challenger. Gottlieb built about 110 of them in 1971, and you can’t play it alone. It’s one of 40 pinball machines in here, with a 1975 Captain Fantastic and a 2021 Godzilla among the rest, and 40 classic video games beep away in the back room. Once you’ve paid, nearly everything is on free play, so no kid comes back asking for quarters.</p>
 <p>A middle school teacher had two machines in his basement, until a friend passed on a link to Seattle’s pinball museum. T.C. Di Bella opened here in 2013 with 27 machines, $20,000 for the lot, and for a while the school day ended at 3:30 and the pinball day began at 4. Is it really a museum? It’s technology and art, he told The Washington Post. “So what if you get to play it?” He says grown men have raised their arms to machines they hadn’t met in 30 years.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Play this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Play this</h3>
 <ul><li><b>Challenger, 1971</b> <span>Head-to-head pinball that plays like a soccer match. Ask at the door if it’s switched on today, then run a house tournament.</span></li>
 <li><b>Black Hole, 1981</b> <span>A second playfield hides under the first. You see it through a window, and down there the ball rolls away from you.</span></li>
 <li><b>Medieval Madness</b> <span>Hammer the castle until the drawbridge drops, then keep hitting until the gate lifts. Two trolls hide under the floor and pop up.</span></li></ul></div>
@@ -157,14 +157,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>2</span>
             <h2 class="entry__name" id="blue-ridge-putt-way-name">Blue Ridge Putt-Way</h2>
-            <div class="entry__meta"><p class="entry__kind">Blacklight indoor mini golf</p>
+            <div class="entry__line"><p class="entry__kind">Blacklight indoor mini golf</p>
 <p class="entry__where"><span>River Ridge, East Asheville</span> <span>About 15 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Mini golf that goes dark at hole 4, with a giant moth waiting inside.</p>
           <div class="entry__story"><p>Hole 3 is bright. Hole 4 is not. You putt into Craggy Tunnel and come out in the Blue Ridge at night, under blacklight, with a glowing moon, painted forest on every wall and a luna moth bigger than you’d like. Sensors catch you walking past and answer with sounds and lights. The course copies stops on the Blue Ridge Parkway, so you bank a shot up onto the Linn Cove Viaduct, climb stairs to putt from the top of Mount Mitchell, and time a ball past a water wheel that really turns.</p>
 <p>COVID had emptied Black Bear BBQ, in this same building, when co-owner Autmn Pittman told AJ Gregson it was time to “turn our dining room into indoor mini golf.” The idea went on a shelf. In the second week after Helene they took it down again, because the mountains they love had just been battered and they wanted to show them off. Gavin Gerundo painted the murals, and the two founders of Space Cadets Lighting wired the tricks. Opening day was December 2, 2026. There’s no windmill and no pirate ship, on purpose.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Play this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Play this</h3>
 <ul><li><b>Hole 2, Linn Cove Viaduct</b> <span>The bank is steep. Hit it right and your ball climbs between the pillars and rolls along the bridge to the hole.</span></li>
 <li><b>Hole 8, The Waterwheel</b> <span>A working mill wheel turns between you and the cup. Watch it go around twice before you putt.</span></li>
 <li><b>Hole 9, Grandfather Clock Mountain</b> <span>Bottom tunnel, four strokes. Pendulum, two. Hit the button and it counts as a hole-in-one.</span></li></ul></div>
@@ -213,14 +213,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>3</span>
             <h2 class="entry__name" id="french-broad-chocolate-factory-tour-name">French Broad Chocolate Factory Tour</h2>
-            <div class="entry__meta"><p class="entry__kind">Bean-to-bar factory tour</p>
+            <div class="entry__line"><p class="entry__kind">Bean-to-bar factory tour</p>
 <p class="entry__where"><span>Riverside Drive, Asheville</span> <span>About 25 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">A chocolate factory that feeds you first, then shows you the machines.</p>
           <div class="entry__story"><p>Before you see a single machine, you’re eating. First comes a guided tasting, bean-to-bar chocolate and then a handmade bonbon, and only after that do you go in to see how it’s done. This is where cacao gets roasted, cracked and freed of its papery husk, then ground smooth by thousands of steel balls the size of peas. Caramels ride a small conveyor through a curtain of liquid chocolate and come out wearing it. Ask your guide which machines are running today.</p>
 <p>It began at a wedding in 2003, where Dan Rattigan met Jael Skeffington. They quit graduate school and drove to Costa Rica in a 40-foot school bus that ran on vegetable oil. Asheville got them next, and their first shop was so packed that the Fire Marshal kept scolding them. When Helene came in 2024, the water stood 39 inches up this factory’s front door. Sandbags held it to 8 inches inside, enough to wreck the cafe but not the machines. A month later they were making chocolate with water trucked in from South Carolina.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>Liquid Truffle</b> <span>4 ounces of warm melted chocolate, $5, thick enough that the menu calls it velvety. Sip it in the cafe after the tour.</span></li>
 <li><b>Affogato with Liquid Truffle</b> <span>Most places pour espresso over the ice cream. Here you can have that same melted chocolate instead, for $6.75.</span></li>
 <li><b>Mocha Stout Cake Cup</b> <span>Cake baked with Burial Beer’s stout, stacked with coffee buttercream, topped with the factory’s own dark chocolate. $8.</span></li></ul></div>
@@ -267,14 +267,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>4</span>
             <h2 class="entry__name" id="titanic-the-human-story-name">Titanic: The Human Story at Biltmore</h2>
-            <div class="entry__meta"><p class="entry__kind">Titanic exhibition with real artifacts</p>
+            <div class="entry__line"><p class="entry__kind">Titanic exhibition with real artifacts</p>
 <p class="entry__where"><span>Biltmore Estate, Asheville</span> <span>About 30 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">The Vanderbilts switched ships days before the Titanic sailed. Their footman didn’t.</p>
           <div class="entry__story"><p>You walk down a first-class corridor, built at full size, and look into a suite. A few steps on you’re standing in a third-class cabin, and you see what the cheaper ticket bought. There’s a watertight door as big as the real one, and an iceberg you can lay your hand on. About 200 of the objects are originals. The letters, photographs and keepsakes belonged to passengers and crew, and in your ear the audio guide plays the words of people who were on board.</p>
 <p>Early in 1912 George Vanderbilt, who built the big house on this estate, wrote from Paris that he had “practically decided” to take the Titanic’s first trip home. Days before, he moved his wife and their 11-year-old daughter to the Olympic instead. The reason is still a mystery. Edwin Wheeler had come to Europe as his footman, an orphan who’d spent part of his childhood in a Bath workhouse. He sailed on the Titanic in second class and died. The exhibition opened here on December 26, 2026 and stays until January 9, 2028.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>See this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>See this</h3>
 <ul><li><b>The iceberg</b> <span>Biltmore put it there to be touched, so the kids get to do what museums usually forbid.</span></li>
 <li><b>The movie costumes</b> <span>Two originals from the 1997 film, the one with 11 Academy Awards. Somebody in your group knows every scene, so let them narrate.</span></li>
 <li><b>The Vanderbilts at Home and Abroad</b> <span>A second exhibit, in Antler Hill Village, shows how the family missed the ship. It’s open daily and your ticket covers it.</span></li></ul></div>
@@ -319,14 +319,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>5</span>
             <h2 class="entry__name" id="linville-caverns-name">Linville Caverns</h2>
-            <div class="entry__meta"><p class="entry__kind">Guided cave tour</p>
+            <div class="entry__line"><p class="entry__kind">Guided cave tour</p>
 <p class="entry__where"><span>US 221, north of Marion</span> <span>About 1 hour from the house</span></p></div>
           </header>
           <p class="entry__hook">The guide puts out the last lantern, and you can’t see your own hand.</p>
           <div class="entry__story"><p>Near the end of the walk the guide switches off every light but a small lantern and tells you about two teenage boys. In 1915 they came in here with one lantern, and the one carrying it tripped. Then the guide puts yours out too. It’s so black that a writer for the Smoky Mountain News couldn’t see his hand 6 inches from his face. The boys found the stream and crawled out along it on hands and knees. The story says those 800 feet took them two days.</p>
 <p>Trout gave the cave away. In 1822 anglers saw them swim in and out of the mountain, looked closer and found a gap. Deserters hid in here during the Civil War, until smoke from their fire leaked out of the mountaintop and gave them away too, or so the story goes. High-water marks on the walls date from the 1940s and 2004. Helene shut the place in 2024, the Army Corps of Engineers helped clear the debris, and tours came back in 2025. Inside it’s 52 degrees in January and 52 degrees in July.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>See this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>See this</h3>
 <ul><li><b>The Bottomless Pool</b> <span>You squeeze onto a metal grate, and lights come on in the water below. Explorers who went down got about 15 feet.</span></li>
 <li><b>The deserters’ fire pit</b> <span>Look up at the ceiling their smoke damaged. Leather tools turned up too, so they may have mended shoes for food.</span></li>
 <li><b>Sleeping bats</b> <span>In winter a few may be asleep on the ceiling. If there’s a mat by the exit, wipe your soles. It protects them.</span></li></ul></div>
@@ -381,14 +381,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>6</span>
             <h2 class="entry__name" id="breakout-games-asheville-name">Breakout Games Asheville</h2>
-            <div class="entry__meta"><p class="entry__kind">60-minute escape rooms</p>
+            <div class="entry__line"><p class="entry__kind">60-minute escape rooms</p>
 <p class="entry__where"><span>Downtown Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Split the house in two, lock up both halves, and see who escapes faster.</p>
           <div class="entry__story"><p>Your friends are handcuffed in the Outhouse Kid’s saloon. You have until dusk, which is 60 minutes, to get in, free them and steal your gold back. Meanwhile the other half of the house sits blindfolded in Kidnapping 2. When a light finally comes on it stays dim, and they make out padded walls, ink-blot posters and pill bottles. Nobody you don’t know gets added to a room. If somebody screams, it’s in front of people who already have stories about them.</p>
 <p>There are 11 rooms behind the door at 60 Patton Avenue. In CLUE, licensed by Hasbro, you work out who’s planning a murder, with what and in which room. MONOPOLY sends you directly to jail and leaves you there to find the way out. Hints are unlimited. Breakout is a chain with rooms from Boston to South Africa, and Asheville still voted this one Gold for Escape Room in 2026. It also keeps late hours: Monday to Saturday the last game goes off at 11:50 pm, when every museum in town is dark.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Play this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Play this</h3>
 <ul><li><b>Kidnapping 2: Afraid of the Dark</b> <span>The scary one. You start blindfolded, and part of the room has to be solved without using your eyes.</span></li>
 <li><b>Museum Heist</b> <span>You’re former art thieves breaking into another thief’s house. Breakout calls it an all-ages room, so give this one to the kids.</span></li>
 <li><b>CLUE</b> <span>Who, with what, and in which room. It’s the only game here that takes 10 players. The rest stop at 8.</span></li></ul></div>
@@ -433,14 +433,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>7</span>
             <h2 class="entry__name" id="well-played-board-game-cafe-name">Well Played Board Game Café</h2>
-            <div class="entry__meta"><p class="entry__kind">Board game cafe and bar</p>
+            <div class="entry__line"><p class="entry__kind">Board game cafe and bar</p>
 <p class="entry__where"><span>South Slope, Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">700 board games, and a bar that prints your face on a Guinness.</p>
           <div class="entry__story"><p>Scan the code on the drinks menu, pick the worst photo you have of your brother, and it arrives printed on his Guinness. A cappuccino or a London Fog works too. Now the hard part, one game out of 700. The easy ones start at the left end of the shelves, and the further right you go, the deeper you’re in. A green mark on the box means quick to learn. Red means difficult rules and a long night. The staff go by Gamemasters, and they’ll match a game to your group and teach it.</p>
 <p>Everything on the food menu is designed for one hand, because the other one is holding cards. That covers Dino Nuggets, listed under Kids of All Ages, and a grilled cheese with white cheddar mac melted inside. Look closely at the menu itself. Somebody rebuilt downtown Asheville out of game pieces there, with the Jackson Building as a chessboard and a red dragon on the basilica. Your pass is good all day, so leave for dinner, come back and finish the war. The cafe calls itself North Carolina’s first of its kind.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Play this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Play this</h3>
 <ul><li><b>Codenames</b> <span>Two teams, one-word clues and an assassin to avoid. The cafe suggests it for a house full of teens and adults.</span></li>
 <li><b>Just One</b> <span>Everybody writes a clue for one guesser. If two of you write the same word, both clues are out.</span></li>
 <li><b>King of Tokyo</b> <span>Everybody is a giant monster, and the dice decide who gets smashed. If your kids know Yahtzee, they’ll catch on fast.</span></li></ul></div>
@@ -485,14 +485,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>8</span>
             <h2 class="entry__name" id="cultivate-climbing-foundy-street-name">Cultivate Climbing, Foundy Street</h2>
-            <div class="entry__meta"><p class="entry__kind">Bouldering gym, no ropes</p>
+            <div class="entry__line"><p class="entry__kind">Bouldering gym, no ropes</p>
 <p class="entry__where"><span>River Arts District, Asheville</span> <span>About 25 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">These climbing walls missed the flood because they were stuck on a ship at sea.</p>
           <div class="entry__story"><p>No ropes, no harness, no partner to find. You rent shoes, do a free safety briefing, and go straight at a wall 16 feet high inside an old indoor skate park. The 13,000 square foot gym takes after the boulders outdoors in Western North Carolina, with routes for people who have never climbed and routes that will humble your brother-in-law. Expect the 9-year-old to beat him to the top. Anybody who’d rather not can hold down the coffee bar.</p>
 <p>In September 2024 a port strike had the new walls stuck on a ship, and co-owner Devin deHoll was “beyond frustrated.” Then Helene hit. The river put 21 feet of water in his old gym and wrecked this building too, so far from the bank that you can’t see the water. The walls sat dry at sea. A crowd turned up with gloves to dig out mud, in a city with no running water to wash it off. Both owners took other jobs so the staff could be paid. This place opened November 8, 2025.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>The 16-foot walls</b> <span>Start on the easy routes. The staff give every newcomer an orientation first, and it costs nothing.</span></li>
 <li><b>The coffee bar</b> <span>Base camp for grandparents and jacket holders. Cups stay there, since no food or drink goes near the walls.</span></li>
 <li><b>Marquee, next door</b> <span>A hall of art and antiques at 36 Foundy Street, open 11 am to 6 pm daily. Send the bad knees there.</span></li></ul></div>
@@ -539,14 +539,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>9</span>
             <h2 class="entry__name" id="asheville-pizza-brewing-movie-theater-name">Asheville Pizza &amp; Brewing Co.</h2>
-            <div class="entry__meta"><p class="entry__kind">Dine-in movie theater and brewpub</p>
+            <div class="entry__line"><p class="entry__kind">Dine-in movie theater and brewpub</p>
 <p class="entry__where"><span>Merrimon Avenue, North Asheville</span> <span>About 25 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Dinner and a first-run movie at the same table, and the ticket is $9.</p>
           <div class="entry__story"><p>The lights go down and the King Kong Wings are already in front of you. Every one of the 150 seats has a table, and the full bar is inside the theater, which means nobody misses the car chase for a refill. New films play here from the day they come out. What you don’t get is a quarter hour of trailers. A 7 pm show starts right at 7:07. Tell the slow one in your house that it’s 6:30.</p>
 <p>Pizza joint, movie house and brewpub, all at once: that was the plan in 1995, when this became Asheville’s third brewery. The cooks never got over the movies. They serve a Royale with Cheese, Revenge of the Curds, Napoleon Dynamite Stix, and Cinna-minions for dessert. The far side of the building is an arcade and party room hung with 1980s memorabilia. Kids’ movies play there for free, and the games stay on for the child who lasts 12 minutes. On Sundays at 7:30 pm the mystery movie is free too.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-fork-knife"/></svg>Order this</h3>
 <ul><li><b>King Kong Wings</b> <span>Jumbo wings, 10 for $18.99, in six sauces that climb from BBQ to Mango Habanero to one called Blowtorch.</span></li>
 <li><b>Magnum P.I.E.</b> <span>Ham, bacon and pineapple on a coconut crust. Don’t leave the edge on the plate. That’s the sweet part.</span></li>
 <li><b>Ninja Porter</b> <span>The dark house beer, World Beer Cup gold in 2014. At Christmas it becomes Ninjabread Man, with cinnamon and ginger. Pick a driver.</span></li></ul></div>
@@ -592,14 +592,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>10</span>
             <h2 class="entry__name" id="asheville-mountain-kitchen-name">Asheville Mountain Kitchen</h2>
-            <div class="entry__meta"><p class="entry__kind">Private group cooking class</p>
+            <div class="entry__line"><p class="entry__kind">Private group cooking class</p>
 <p class="entry__where"><span>Haw Creek, East Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">The teacher has a Harvard degree in urban design, and the homework is your dinner.</p>
           <div class="entry__story"><p>Somebody folds gyoza, somebody else minds the Korean chicken, and the cousin who never cooks is suddenly in charge of the pad thai. This kitchen has no stations. Everybody works on every dish, three to six of them, until the table is full and you all sit down to eat the lot. If your house is the competitive kind, ask for the cook-off. Two teams make a full meal against each other, against the clock, and the judges get picked from your own group.</p>
 <p>Class is in the teacher’s own house in Haw Creek, 3,000 square feet with a deck and a mountain view. Ofri Gilan left Harvard with a master’s degree in urban design and spent 10 years in design and architecture before the kitchen won. She picked up cooking secrets on the road in India, Thailand and China, and she has made potstickers on local TV. She also takes groups on short notice, which is what you want to hear when the forecast turns. “Good cooks always have friends,” she writes.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>The cook-off</b> <span>Timed, and scored on taste, looks and teamwork. Afterward you eat the evidence.</span></li>
 <li><b>The Pan Asian menu</b> <span>Fresh spring rolls, gyoza, Korean crispy chicken, pad thai, mango sticky rice. Plenty of rolling and folding for idle hands.</span></li>
 <li><b>One dish in 90 minutes</b> <span>Fresh pasta and sauce, for example. $40 a person on the price sheet, for 15 people or more.</span></li></ul></div>
@@ -658,13 +658,13 @@
 <div><h3>Which indoor activities near Asheville are open on a Monday or Tuesday?</h3>
 <p>Both days you can take a French Broad Chocolate factory tour, see the Titanic exhibition at Biltmore, play at Breakout Games or Well Played Board Game Café, climb at Cultivate on Foundy Street, or watch a movie at Asheville Pizza &amp; Brewing. The Asheville Pinball Museum is open Monday and closed Tuesday. Blue Ridge Putt-Way opens Wednesday to Saturday, with a break from January 10 to February 2, 2027.</p></div>
 <div><h3>What is a good rainy day activity for kids near Swannanoa, NC?</h3>
-<p>The French Broad Chocolate factory tour in Asheville is free for kids 6 and under and $8 for ages 7 to 12. Blue Ridge Putt-Way in East Asheville is about 7 miles from Swannanoa, with nine holes of indoor mini golf for $10 a player, Wednesday to Saturday. It is closed January 10 to February 2, 2027. Cultivate Climbing on Foundy Street takes climbers from age 3, with an adult watching.</p></div>
+<p>The French Broad Chocolate factory tour in Asheville is free for kids 6 and under and $8 for ages 7 to 12. Blue Ridge Putt-Way in East Asheville is about 7 miles from Swannanoa, with nine holes of indoor mini golf for $10 a player, Wednesday to Saturday. It is closed January 10 to February 2, 2027. Cultivate Climbing on Foundy Street takes climbers from age 3, with an adult.</p></div>
 <div><h3>What can you do indoors near Asheville for less than $20 a person?</h3>
-<p>A first-run movie at Asheville Pizza &amp; Brewing costs $9 and a round at Blue Ridge Putt-Way $10, though it is closed January 10 to February 2, 2027. An all-day pass at Well Played Board Game Café is $7 on weekdays and $10 on weekends. The French Broad Chocolate factory tour is $12 for adults, and unlimited play at the Asheville Pinball Museum $17. Linville Caverns is $15, and until March 1 it opens only on Saturdays and Sundays.</p></div></div>
+<p>A first-run movie at Asheville Pizza &amp; Brewing costs $9 and a round at Blue Ridge Putt-Way $10, though it is closed January 10 to February 2, 2027. An all-day pass at Well Played Board Game Café is $7 on weekdays, $10 on weekends. French Broad Chocolate’s factory tour is $12, unlimited play at the Asheville Pinball Museum $17, and Linville Caverns $15, open only on weekends until March 1.</p></div></div>
       </section>
     </div>
     <aside class="home-panel on-dark" aria-labelledby="home-panel-title">
-      <picture><source type="image/avif" srcset="../../assets/img/photos/main-level-movie-theater-1-800.avif 800w, ../../assets/img/photos/main-level-movie-theater-1-1600.avif 1600w" sizes="(min-width: 62em) 40rem, 100vw"><img src="../../assets/img/photos/main-level-movie-theater-1-800.jpg" srcset="../../assets/img/photos/main-level-movie-theater-1-800.jpg 800w, ../../assets/img/photos/main-level-movie-theater-1-1600.jpg 1600w" sizes="(min-width: 62em) 40rem, 100vw" width="1600" height="1067" alt="The movie theater: tiered rows of red reclining seats facing the screen, lit movie posters on dark walls, a shuffleboard table on one side and an air hockey table on the other." loading="lazy" decoding="async"></picture>
+      <picture><source type="image/avif" srcset="../../assets/img/photos/main-level-movie-theater-1-800.avif 800w, ../../assets/img/photos/main-level-movie-theater-1-1200.avif 1200w, ../../assets/img/photos/main-level-movie-theater-1-1600.avif 1600w" sizes="(min-width: 62em) 40rem, 100vw"><img src="../../assets/img/photos/main-level-movie-theater-1-800.jpg" srcset="../../assets/img/photos/main-level-movie-theater-1-800.jpg 800w, ../../assets/img/photos/main-level-movie-theater-1-1600.jpg 1600w" sizes="(min-width: 62em) 40rem, 100vw" width="1600" height="1067" alt="The movie theater: tiered rows of red reclining seats facing the screen, lit movie posters on dark walls, a shuffleboard table on one side and an air hockey table on the other." loading="lazy" decoding="async"></picture>
       <div class="home-panel__text">
         <p class="eyebrow">Back at the house</p>
         <h2 class="h2" id="home-panel-title">Or let it rain</h2>
@@ -929,7 +929,7 @@
             "name": "What is a good rainy day activity for kids near Swannanoa, NC?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The French Broad Chocolate factory tour in Asheville is free for kids 6 and under and $8 for ages 7 to 12. Blue Ridge Putt-Way in East Asheville is about 7 miles from Swannanoa, with nine holes of indoor mini golf for $10 a player, Wednesday to Saturday. It is closed January 10 to February 2, 2027. Cultivate Climbing on Foundy Street takes climbers from age 3, with an adult watching."
+              "text": "The French Broad Chocolate factory tour in Asheville is free for kids 6 and under and $8 for ages 7 to 12. Blue Ridge Putt-Way in East Asheville is about 7 miles from Swannanoa, with nine holes of indoor mini golf for $10 a player, Wednesday to Saturday. It is closed January 10 to February 2, 2027. Cultivate Climbing on Foundy Street takes climbers from age 3, with an adult."
             }
           },
           {
@@ -937,7 +937,7 @@
             "name": "What can you do indoors near Asheville for less than $20 a person?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A first-run movie at Asheville Pizza & Brewing costs $9 and a round at Blue Ridge Putt-Way $10, though it is closed January 10 to February 2, 2027. An all-day pass at Well Played Board Game Café is $7 on weekdays and $10 on weekends. The French Broad Chocolate factory tour is $12 for adults, and unlimited play at the Asheville Pinball Museum $17. Linville Caverns is $15, and until March 1 it opens only on Saturdays and Sundays."
+              "text": "A first-run movie at Asheville Pizza & Brewing costs $9 and a round at Blue Ridge Putt-Way $10, though it is closed January 10 to February 2, 2027. An all-day pass at Well Played Board Game Café is $7 on weekdays, $10 on weekends. French Broad Chocolate's factory tour is $12, unlimited play at the Asheville Pinball Museum $17, and Linville Caverns $15, open only on weekends until March 1."
             }
           }
         ]

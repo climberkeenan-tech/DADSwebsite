@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="../../css/site.css">
   <link rel="stylesheet" href="../../css/guides.css">
   <script>!function(r,t){r.add(t);setTimeout(function(){r.contains(t+"-ready")||r.remove(t)},8000)}(document.documentElement.classList,"tj")</script>
-  <script src="../../js/guides.js" defer></script>
+  <script src="../../js/guides.js" defer onerror="document.documentElement.classList.remove('tj')"></script>
 
 </head>
 <body class="tt-page">
@@ -71,18 +71,18 @@
         <div class="board__list">
           <h2 class="board__title" id="must-do-board">The ten at a glance</h2>
           <ol class="rows">
-            <li><a class="row" href="#biltmore-house-titanic" data-for="biltmore-house-titanic"><span class="row__num" data-ed-fixed>1</span> <span class="row__name">Biltmore House</span> <span class="row__kind">Vanderbilt mansion and Titanic exhibition</span> <span class="row__min">30 min</span></a></li>
-            <li><a class="row" href="#blue-ridge-parkway-craggy-gardens" data-for="blue-ridge-parkway-craggy-gardens"><span class="row__num" data-ed-fixed>2</span> <span class="row__name">Blue Ridge Parkway</span> <span class="row__kind">Ridge-top drive for sunset</span> <span class="row__min">45 min</span></a></li>
-            <li><a class="row" href="#lazoom-comedy-bus" data-for="lazoom-comedy-bus"><span class="row__num" data-ed-fixed>3</span> <span class="row__name">LaZoom Tours</span> <span class="row__kind">Comedy sightseeing bus</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#mount-mitchell-summit" data-for="mount-mitchell-summit"><span class="row__num" data-ed-fixed>4</span> <span class="row__name">Mount Mitchell</span> <span class="row__kind">Highest peak in the East</span> <span class="row__min">1 hr 10 min</span></a></li>
-            <li><a class="row" href="#chimney-rock-hickory-nut-falls" data-for="chimney-rock-hickory-nut-falls"><span class="row__num" data-ed-fixed>5</span> <span class="row__name">Chimney Rock</span> <span class="row__kind">Cliff-top view and waterfall</span> <span class="row__min">1 hr 15 min</span></a></li>
-            <li><a class="row" href="#river-arts-district" data-for="river-arts-district"><span class="row__num" data-ed-fixed>6</span> <span class="row__name">River Arts District</span> <span class="row__kind">Working studios and hot glass</span> <span class="row__min">25 min</span></a></li>
-            <li><a class="row" href="#omni-grove-park-inn-sunset" data-for="omni-grove-park-inn-sunset"><span class="row__num" data-ed-fixed>7</span> <span class="row__name">The Omni Grove Park Inn</span> <span class="row__kind">Grand stone lodge at sunset</span> <span class="row__min">25 min</span></a></li>
-            <li><a class="row" href="#mile-high-swinging-bridge" data-for="mile-high-swinging-bridge"><span class="row__num" data-ed-fixed>8</span> <span class="row__name">Mile High Swinging Bridge</span> <span class="row__kind">Suspension bridge and wildlife park</span> <span class="row__min">1 hr 40 min</span></a></li>
-            <li><a class="row" href="#asheville-drum-circle" data-for="asheville-drum-circle"><span class="row__num" data-ed-fixed>9</span> <span class="row__name">Asheville Drum Circle</span> <span class="row__kind">Free street drumming and dancing</span> <span class="row__min">20 min</span></a></li>
-            <li><a class="row" href="#dupont-forest-waterfalls" data-for="dupont-forest-waterfalls"><span class="row__num" data-ed-fixed>10</span> <span class="row__name">DuPont Forest waterfalls</span> <span class="row__kind">3 waterfalls, one afternoon</span> <span class="row__min">1 hr 5 min</span></a></li>
+            <li><a class="row" href="#biltmore-house-titanic" data-for="biltmore-house-titanic"><span class="row__num" data-ed-fixed>1</span> <span class="row__name">Biltmore House</span> <span class="row__kind">Vanderbilt mansion and Titanic exhibition</span> <span class="row__min">30 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#blue-ridge-parkway-craggy-gardens" data-for="blue-ridge-parkway-craggy-gardens"><span class="row__num" data-ed-fixed>2</span> <span class="row__name">Blue Ridge Parkway</span> <span class="row__kind">Ridge-top drive for sunset</span> <span class="row__min">45 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#lazoom-comedy-bus" data-for="lazoom-comedy-bus"><span class="row__num" data-ed-fixed>3</span> <span class="row__name">LaZoom Tours</span> <span class="row__kind">Comedy sightseeing bus</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#mount-mitchell-summit" data-for="mount-mitchell-summit"><span class="row__num" data-ed-fixed>4</span> <span class="row__name">Mount Mitchell</span> <span class="row__kind">Highest peak in the East</span> <span class="row__min">1 hr 10 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#chimney-rock-hickory-nut-falls" data-for="chimney-rock-hickory-nut-falls"><span class="row__num" data-ed-fixed>5</span> <span class="row__name">Chimney Rock</span> <span class="row__kind">Cliff-top view and waterfall</span> <span class="row__min">1 hr 15 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#river-arts-district" data-for="river-arts-district"><span class="row__num" data-ed-fixed>6</span> <span class="row__name">River Arts District</span> <span class="row__kind">Working studios and hot glass</span> <span class="row__min">25 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#omni-grove-park-inn-sunset" data-for="omni-grove-park-inn-sunset"><span class="row__num" data-ed-fixed>7</span> <span class="row__name">The Omni Grove Park Inn</span> <span class="row__kind">Grand stone lodge at sunset</span> <span class="row__min">25 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#mile-high-swinging-bridge" data-for="mile-high-swinging-bridge"><span class="row__num" data-ed-fixed>8</span> <span class="row__name">Mile High Swinging Bridge</span> <span class="row__kind">Suspension bridge and wildlife park</span> <span class="row__min">1 hr 40 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#asheville-drum-circle" data-for="asheville-drum-circle"><span class="row__num" data-ed-fixed>9</span> <span class="row__name">Asheville Drum Circle</span> <span class="row__kind">Free street drumming and dancing</span> <span class="row__min">20 min <span class="row__by">drive</span></span></a></li>
+            <li><a class="row" href="#dupont-forest-waterfalls" data-for="dupont-forest-waterfalls"><span class="row__num" data-ed-fixed>10</span> <span class="row__name">DuPont Forest waterfalls</span> <span class="row__kind">3 waterfalls, one afternoon</span> <span class="row__min">1 hr 5 min <span class="row__by">drive</span></span></a></li>
           </ol>
-          <p class="board__note">Minutes are the drive from the house, Swannanoa Sanctuary at Hope Views.</p>
+          <p class="board__note">Drive times start at the house, Swannanoa Sanctuary at Hope Views.</p>
         </div>
         <p class="board__osm" data-ed-ignore><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" aria-describedby="new-tab">&copy; OpenStreetMap</a></p>
       </section>
@@ -104,14 +104,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>1</span>
             <h2 class="entry__name" id="biltmore-house-titanic-name">Biltmore House and Titanic: The Human Story</h2>
-            <div class="entry__meta"><p class="entry__kind">Vanderbilt mansion and Titanic exhibition</p>
+            <div class="entry__line"><p class="entry__kind">Vanderbilt mansion and Titanic exhibition</p>
 <p class="entry__where"><span>Biltmore Estate, Asheville</span> <span>About 30 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Days before the Titanic sailed, the Vanderbilts switched ships. The footman from their trip did not.</p>
           <div class="entry__story"><p>Count the Renoirs in the Breakfast Room. There are two, and just below Child with an Orange there is a doorknob. The wall is a door, hidden so servants could bring in hot plates as if from nowhere. Now you hunt for the rest: the one that let gentlemen slip from the billiard table to the Smoking Room, the pair at the top of the Library. George Vanderbilt opened this house on Christmas Eve 1895 with 250 rooms, and for rainy days he had a bowling alley and a 70,000-gallon indoor pool.</p>
 <p>Early in 1912 George wrote from Paris that he had “practically decided” to cross on the Titanic. Days before she sailed, he and his wife, Edith, changed to the Olympic. Why is still unclear. Edwin Wheeler, who had come to Europe with them as George’s footman, boarded the Titanic in second class and died. The exhibition holds nearly 200 things that belonged to passengers and crew, plus a rebuilt first-class suite and a third-class cabin, and it stays until January 9, 2028. See the house first, then drive over to Amherst for the ship.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>See this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>See this</h3>
 <ul><li><b>Louise Kink’s boots</b> <span>She was four, in third class, and wore them into Lifeboat 2 with her mother. Her father jumped in. All three lived.</span></li>
 <li><b>Gerda Lindell’s wedding ring</b> <span>A liner found it nearly a month later on the floor of a drifting lifeboat, engraved with her name and her husband’s.</span></li>
 <li><b>Cedric’s audio guide</b> <span>The family’s Saint Bernard walks children through the house in 50 minutes. Every ticket includes it.</span></li></ul></div>
@@ -162,15 +162,15 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>2</span>
             <h2 class="entry__name" id="blue-ridge-parkway-craggy-gardens-name">Blue Ridge Parkway to Craggy Gardens</h2>
-            <div class="entry__meta"><p class="entry__kind">Ridge-top drive for sunset</p>
+            <div class="entry__line"><p class="entry__kind">Ridge-top drive for sunset</p>
 <p class="entry__where"><span>Northeast of Asheville, milepost 382 to 361</span> <span>About 45 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Drive up until you can look down on the valley you are sleeping in.</p>
-          <div class="entry__story"><p>Pull over at Lane Pinnacle, milepost 372.1, and find your beds. That is the Swannanoa Valley down there, with more than 35 miles of open view across it. Drive eight more miles and the trees turn gnarled and twisted, fog often blows over the road, and a third tunnel lets you out at Craggy Dome. Climb 20 minutes from the lot to a low stone wall at the top. The road you just drove winds below you, Mount Mitchell stands to the north, and to the west the ridges run on into Tennessee.</p>
+          <div class="entry__story"><p>Pull over at Lane Pinnacle, milepost 372.1, and find your beds. That is the Swannanoa Valley down there, with more than 35 miles of open view across it. Drive eight more miles and the trees turn gnarled and twisted, fog often blows over the road, and a third tunnel lets you out at Craggy Dome. Climb half an hour from the lot to a low stone wall at the top. The road you just drove winds below you, Mount Mitchell stands to the north, and to the west the ridges run on into Tennessee.</p>
 <p>Crews had to fix more than 60 landslides on the Parkway after Hurricane Helene. The last 11 miles reopened on November 21, 2026, so for the first time since September 2024 you can keep going past Mount Mitchell. The climb from US 70 is 18 miles at 45 mph or less. Give it an hour with stops, and be in the Craggy Dome lot an hour before the sun goes down, so you are on top when it does. Bring a jacket for everybody. It can be 20 degrees colder up here than in town.</p></div>
 <p class="warn"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-snowflake"/></svg><span>This one needs the Blue Ridge Parkway, which closes in snow and ice. <a href="https://www.nps.gov/blri/planyourvisit/roadclosures.htm" target="_blank" rel="noopener" aria-describedby="new-tab">Check the road first</a>.</span></p>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>See this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>See this</h3>
 <ul><li><b>Lane Pinnacle, milepost 372.1</b> <span>3,890 feet up, right above the Swannanoa Valley. Take the group photo here on the way up.</span></li>
 <li><b>Craggy Dome, milepost 364.1</b> <span>The sunset stop. Stay inside the stone wall on top. The plants outside are ice age leftovers, and a boot kills them.</span></li>
 <li><b>Glassmine Falls, milepost 361.2</b> <span>A tall, skinny waterfall across the valley that only runs after rain. Bring binoculars the day after a storm.</span></li></ul></div>
@@ -192,7 +192,7 @@
 <div><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-hourglass-medium"/></svg>Time needed</dt>
 <dd>18 miles up from US 70 and 18 back. Allow 2 hours plus the sunset, more if you go on to Mount Mitchell.</dd></div>
 <div class="more"><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-calendar-dots"/></svg>Season</dt>
-<dd>The visitor center’s season, mid April to mid November, is the safe bet. In winter this stretch is closed much of the time. The rhododendron peaks in June, somewhere between the first and the third week.</dd></div>
+<dd>The visitor center’s season, mid April to mid November, is the safe bet. In winter this stretch is closed much of the time. The rhododendron peaks in the first three weeks of June.</dd></div>
 <div class="more"><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-dog"/></svg>Dogs</dt>
 <dd>Welcome on a 6-foot leash.</dd></div>
 <div class="more"><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-cloud-sun"/></svg>If it rains</dt>
@@ -221,14 +221,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>3</span>
             <h2 class="entry__name" id="lazoom-comedy-bus-name">LaZoom Tours</h2>
-            <div class="entry__meta"><p class="entry__kind">Comedy sightseeing bus</p>
+            <div class="entry__line"><p class="entry__kind">Comedy sightseeing bus</p>
 <p class="entry__where"><span>Downtown Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">The guide is an actor, the bus is purple, and halfway through it stops for beer.</p>
           <div class="entry__story"><p>Somebody in costume will interrupt your history lesson. That is the plan. Hey Asheville is 90 minutes of scripted comedy on a big purple bus, with trained actors as guides and surprise characters along the route through downtown, Montford, the South Slope and the River Arts District. Halfway through, everybody climbs off at Green Man Brewery for a quick beer and a bathroom. When it is 60 degrees or warmer the bus rides open, so the sidewalk gets to hear you laugh.</p>
 <p>Jimmy and Jen Lauzon fell in love as street performers in New Orleans. They started this in 2007 with one purple bus. Now there are five, the couple still runs the place, and the company jokes about how many nuns it keeps on hand. Sort your group by age before you book, because the doors are strict. Hey Asheville is 13 and up. Ghosted, the haunted ride, is 17 and up. Fender Bender puts a live band on board between three breweries and is 21 and up. Lil Boogers is for the kids.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>Hey Asheville</b> <span>90 minutes, ages 13 and up, from $52. The one to book if your group rides only once.</span></li>
 <li><b>Ghosted</b> <span>60 minutes in the evening, ages 17 and up, from $44. Real Asheville scandals and murders, told for laughs.</span></li>
 <li><b>Lil Boogers</b> <span>60 minutes, made for ages 5 to 12, from $29. Bring one adult for every four kids.</span></li></ul></div>
@@ -237,11 +237,11 @@
           <div class="entry__map"><div class="tile" aria-hidden="true" data-ed-ignore><img src="../../assets/img/guides/must-do--lazoom-comedy-bus.webp" width="960" height="720" alt="" loading="lazy" decoding="async"><svg class="tile__walk" viewBox="0 0 960 720" focusable="false"><mask id="w-lazoom-comedy-bus" maskUnits="userSpaceOnUse" x="0" y="0" width="960" height="720"><path class="draw" pathLength="1" d="M386 309L462 291L481 373L501 369L515 429L556 419L558 428L574 424"/></mask><g mask="url(#w-lazoom-comedy-bus)"><path class="under" d="M386 309L462 291L481 373L501 369L515 429L556 419L558 428L574 424"/><path class="dots" d="M386 309L462 291L481 373L501 369L515 429L556 419L558 428L574 424"/></g></svg><span class="tile__p" style="--x:40.21%;--y:42.92%">P</span><span class="tile__pin" style="--x:59.79%;--y:58.89%"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-bus"/></svg></span></div></div>
           
           <div class="park"><h3 class="park__title"><span class="label">Where to park</span> <span class="park__name">Biltmore Avenue Garage (city garage)</span></h3>
-<p>The LaZoom Room has no parking. Use the city garage at 61 South Lexington Avenue, about a block away. It costs $2 an hour, $15 a day at most, or a flat $10 on event nights. Clearance is 7 feet. Repairs start here in early 2027 and can close it at times. Then use the county deck at 11 Sears Alley. Street meters stop at 2 hours, but are free after 6 pm and on Sunday.</p>
+<p>The LaZoom Room has no parking. Use the city garage at 61 South Lexington Avenue, a block away: $2 an hour, $15 a day at most, or a flat $10 for events, 7 feet of clearance. Repairs from early 2027 can close it. Then use 11 Sears Alley. Street meters are free after 6 pm and on Sunday.</p>
 <p class="park__go"><a class="btn btn--gold btn--sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=35.59277,-82.55163" target="_blank" rel="noopener" aria-describedby="new-tab"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-navigation-arrow"/></svg>Directions to the parking</a></p></div>
           <div class="tip"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-lightbulb-filament"/></svg><p>In January and February the bus goes out only some days, mostly Friday at 4 pm and Saturday afternoon, so book before you plan the rest. From March there are weekday rides again. Try the code GETONTHEBUS for 11% off Monday to Thursday.</p></div>
           <div class="group group--yes"><h3 class="group__q"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-users-three"/></svg>Can all 19 of you come? <strong>Yes</strong></h3>
-<p>Rent the whole bus, up to 40 people: $858 to $1,365 for Hey Asheville in December 2026, depending on the date. Half is due up front. Ask whether tax and a 20% tip come on top, and what pickup at your rental adds.</p></div>
+<p>Rent the whole bus for up to 40 people: $858 to $1,365 for Hey Asheville in December 2026, half due up front. Ask about tax, the tip and pickup at your rental.</p></div>
           </div>
           <div class="facts"><dl><div><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg>Hours</dt>
 <dd>Daily from April to October, most days in March and November. In January and February mostly Friday at 4 pm, Saturday afternoon and some Sundays. Check the calendar at lazoomtours.com.</dd></div>
@@ -280,7 +280,7 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>4</span>
             <h2 class="entry__name" id="mount-mitchell-summit-name">Mount Mitchell State Park</h2>
-            <div class="entry__meta"><p class="entry__kind">Highest peak in the East</p>
+            <div class="entry__line"><p class="entry__kind">Highest peak in the East</p>
 <p class="entry__where"><span>Off the Parkway, 35 miles from Asheville</span> <span>About 1 hour 10 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">The man who died proving this mountain’s height is buried at the top of it.</p>
@@ -288,7 +288,7 @@
 <p>You get to do it by car. The road quits just under the top, and a steep paved path finishes the job in about 10 minutes. Now nothing east of the Mississippi stands higher than you, and on a clear day you see up to 85 miles. The catch is the cloud, which sits on the summit about 8 days out of 10. So go the first morning the sky over Asheville is blue. Pack lunch, because the restaurant and the shop stay shut until May 2027.</p></div>
 <p class="warn"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-snowflake"/></svg><span>This one needs the Blue Ridge Parkway, which closes in snow and ice. <a href="https://www.nps.gov/blri/planyourvisit/roadclosures.htm" target="_blank" rel="noopener" aria-describedby="new-tab">Check the road first</a>.</span></p>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>See this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>See this</h3>
 <ul><li><b>The deck at 6,684 feet</b> <span>Six of the 10 tallest peaks in the East stand within 15 miles. Go straight here while the sky is clear.</span></li>
 <li><b>Mitchell’s grave</b> <span>A stone tomb behind an iron fence, next to the deck. The 12-foot bronze marker before it apparently lost to the wind.</span></li>
 <li><b>Lunch at the north end</b> <span>40 picnic tables, stone grills and two shelters with fireplaces, right by the summit lot. The highest picnic area in the East.</span></li></ul></div>
@@ -338,14 +338,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>5</span>
             <h2 class="entry__name" id="chimney-rock-hickory-nut-falls-name">Chimney Rock at Chimney Rock State Park</h2>
-            <div class="entry__meta"><p class="entry__kind">Cliff-top view and waterfall</p>
+            <div class="entry__line"><p class="entry__kind">Cliff-top view and waterfall</p>
 <p class="entry__where"><span>Chimney Rock, about 40 miles by road from Asheville</span> <span>About 1 hour 15 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">Ride 26 stories up inside a cliff, then walk out onto a rock above Lake Lure.</p>
           <div class="entry__story"><p>Blasting this elevator into the granite took 18 months and eight tons of dynamite. You walk down a 198-foot tunnel, the doors close, and 30 seconds later you come out high above Lake Lure. Cross the bridge, climb 40 more stairs, and you are on top of the Chimney, a 315-foot tower of rock with a flag on it and 75 miles of view. Let the show-offs take the 499 steps from the parking lot. They get there about 25 minutes later.</p>
 <p>Around 1890 a man named Rome Freeman bought this rock and 400 acres around it for $25. In 1902 he sold 64 of those acres for $5,000 to Lucius Morse, a doctor with tuberculosis who had once paid 25 cents to ride up by donkey. From 1956 to 1995 sports cars raced up the park road, the fastest in 110 seconds. Hollywood shot the last 17 minutes of The Last of the Mohicans here. Save an hour for Hickory Nut Falls, 404 feet high, which can freeze from top to bottom in a cold snap.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>Hickory Nut Falls Trail</b> <span>Go here first, because the trail shuts an hour before the park. 1.4 miles round trip, and small children can manage it.</span></li>
 <li><b>The elevator</b> <span>258 feet straight up through solid rock. It also gets grandparents to the view, all but the last 40 stairs.</span></li>
 <li><b>Exclamation Point</b> <span>330 more steps above the Chimney. At 2,480 feet the lake, the gorge and the flag are all below you.</span></li></ul></div>
@@ -401,14 +401,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>6</span>
             <h2 class="entry__name" id="river-arts-district-name">River Arts District</h2>
-            <div class="entry__meta"><p class="entry__kind">Working studios and hot glass</p>
+            <div class="entry__line"><p class="entry__kind">Working studios and hot glass</p>
 <p class="entry__where"><span>French Broad River, Asheville</span> <span>About 25 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">A flood damaged 80% of this district. More than 500 artists work here anyway.</p>
           <div class="entry__story"><p>Walk in off Roberts Street and watch somebody turn a glowing blob into a cup. More than 60 artists share the North Carolina Glass Center, and an instructor there will help you make a paperweight, an ornament or a cup of your own. Then go door to door. These old warehouses are full of painters, potters, jewelers and woodworkers in the middle of something, and you are supposed to go in and ask what it is. Buy a bowl and you are paying the person who made it.</p>
 <p>The river came through in September 2024. 17 months later USA TODAY readers voted this the best arts district in the country. Parts are still being rebuilt, so stay on Roberts Street. The brick warehouse at 111 to 129 went up in 1916 for a farmers’ co-op, shaped like a wedge so a flood would do less harm. A sculptor named John Payne later filled it with giant metalwork and let other artists in, and dozens still work there. At the bottom, beside the railroad tracks, Wedge Brewing has poured beer since 2008.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>Make your own glass</b> <span>30 minutes at the furnace on Saturday or Sunday, two people at a time. Collect it after 3 pm the next day.</span></li>
 <li><b>Roberts Street, door to door</b> <span>Start at 109, the Phil Mechanic Building, then Wedge Studios at 111 to 129. Dozens of artists without moving the car.</span></li>
 <li><b>Beer at the original Wedge</b> <span>37 Paynes Way, Wednesday to Sunday, with food trucks. Dogs and small children are welcome. So are dinosaurs, says the FAQ, if well behaved.</span></li></ul></div>
@@ -455,14 +455,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>7</span>
             <h2 class="entry__name" id="omni-grove-park-inn-sunset-name">The Omni Grove Park Inn</h2>
-            <div class="entry__meta"><p class="entry__kind">Grand stone lodge at sunset</p>
+            <div class="entry__line"><p class="entry__kind">Grand stone lodge at sunset</p>
 <p class="entry__where"><span>North Asheville</span> <span>About 25 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">If the Cold War had gone wrong, the Supreme Court was moving in here.</p>
           <div class="entry__story"><p>You do not need a room key. Walk into the Great Hall, claim a rocking chair, and let the fire do the work. The room is 120 feet long, and its two giant stone fireplaces, built to take 12-foot logs, have been warming strangers for more than a century. From spring to fall the show moves outside. The Sunset Terrace sits just off the hall, and you eat steak while the sun drops behind the western mountains with downtown spread out below.</p>
 <p>E.W. Grove got rich on a malaria tonic that outsold Coca-Cola, and he wanted a hotel to match. 400 men hauled the granite up the mountain with mules and wagons, and the doors opened on July 12, 1913, about a year after the first shovel. Then history checked in. William Howard Taft resigned as Chief Justice in this very hall. F. Scott Fitzgerald moved in to be near Zelda. And in April 1956 the inn signed a letter that hands the place to the Supreme Court after an enemy attack. It still counts.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>A rocker by the fire</b> <span>The Great Hall in the cooler months. Bring a book or a deck of cards, and order a cocktail if you want one.</span></li>
 <li><b>The Supreme Court letter</b> <span>It hangs framed in the hotel, so ask where. The inn says it “remains happily bound to welcome the Court.”</span></li>
 <li><b>Dinner with the sunset</b> <span>Sunset Terrace from spring to fall, steaks and seafood outdoors. In winter, small plates at EDISON on a sofa by the fire.</span></li></ul></div>
@@ -512,14 +512,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>8</span>
             <h2 class="entry__name" id="mile-high-swinging-bridge-name">Mile High Swinging Bridge, Grandfather Mountain</h2>
-            <div class="entry__meta"><p class="entry__kind">Suspension bridge and wildlife park</p>
+            <div class="entry__line"><p class="entry__kind">Suspension bridge and wildlife park</p>
 <p class="entry__where"><span>Linville</span> <span>About 1 hour 40 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">A mile up, this bridge sings in the wind. Mildred the bear did not like it.</p>
           <div class="entry__story"><p>The steel hums like a harmonica when the wind gets into it. You are 5,280 feet up on a footbridge 228 feet long, with an 80-foot drop under the deck and, on a clear day, Charlotte on the horizon 90 miles away. The trees beside the path all grow in one direction, and the wind gauge up here once read 124 miles an hour. The bridge itself barely swings. The first one did, and Mildred, a black bear with the run of the mountain, disliked it on the spot.</p>
 <p>When Hugh Morton inherited this mountain in 1952, nobody wanted it, the park’s president says. Six months later it had a road to the top and a bridge. Mildred came in 1968, to be set free in the woods. Instead she followed visitors down the mountain and scared the golfers, so she stayed for 25 years, with her own bathtub and a taste for Fig Newtons and grape soda. The grill is named after her. Halfway down the road live the ones that came later: otters, cougars, elk, eagles and more bears.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>See this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-star"/></svg>See this</h3>
 <ul><li><b>Linville Peak, across the bridge</b> <span>Big open rocks with the view all the way around. Wear rubber soles and keep small children close.</span></li>
 <li><b>Otters, above and below the water</b> <span>A window lets you watch them swim. From March 20 to November 7, 2027 keepers talk at 11:30 am and 3:30 pm.</span></li>
 <li><b>Forrest Gump Curve</b> <span>The bend in the park road where Forrest runs in the 1994 movie. Let a passenger take the photo.</span></li></ul></div>
@@ -575,14 +575,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>9</span>
             <h2 class="entry__name" id="asheville-drum-circle-name">Asheville Drum Circle, Pritchard Park</h2>
-            <div class="entry__meta"><p class="entry__kind">Free street drumming and dancing</p>
+            <div class="entry__line"><p class="entry__kind">Free street drumming and dancing</p>
 <p class="entry__where"><span>Downtown Asheville</span> <span>About 20 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">On warm Fridays at 6, a pocket-size park fills with drums, and nobody is in charge.</p>
           <div class="entry__story"><p>Follow the noise. The beat runs down the streets on a Friday evening and leads you to a small triangle of brick, with drummers in the middle and people packed up the concrete steps around them. Hand drums, cowbells, triangles, somebody in a hula hoop, kids and grandparents dancing in the same few square feet. There is no leader and no set list. The rhythm goes wherever the crowd takes it until about 9:45 pm.</p>
 <p>This corner was a bog full of bullfrogs, then a mud bath for passing hogs, then the main post office and for 60 years the bus station. On July 6, 2001 it reopened as a brick park with seats like a theater, and the drummers moved in the same year. Now they draw hundreds. Bring a hand drum, listen to the others, and sit in. Turn up with a drum kit and the organizers promise “the hairy eyeball and a talking to.” No drum? Dance, or do as the listing says and “just stare.”</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>Bring a hand drum</b> <span>New to it? Play softly and match the tempo around you. Extra drums sometimes make the rounds, but do not count on one.</span></li>
 <li><b>Dance before you feel ready</b> <span>Cowbells, triangles and hula hoops are standard equipment. Bring the children and the grandparents, they fit right in.</span></li>
 <li><b>Claim the concrete steps</b> <span>They climb up around the drummers. Come a little before 6 pm if all of you want to sit.</span></li></ul></div>
@@ -628,14 +628,14 @@
           <header class="entry__head">
             <span class="entry__num" data-ed-fixed>10</span>
             <h2 class="entry__name" id="dupont-forest-waterfalls-name">DuPont State Recreational Forest</h2>
-            <div class="entry__meta"><p class="entry__kind">3 waterfalls, one afternoon</p>
+            <div class="entry__line"><p class="entry__kind">3 waterfalls, one afternoon</p>
 <p class="entry__where"><span>Cedar Mountain, near Brevard</span> <span>About 1 hour 5 minutes from the house</span></p></div>
           </header>
           <p class="entry__hook">See where Katniss finds Peeta, then swim below the next waterfall.</p>
           <div class="entry__story"><p>Ask the teenagers what they recognize. Triple Falls comes down 120 feet in three steps, and in The Hunger Games this is where Katniss finds Peeta camouflaged in the rocks. Half a mile upstream is High Falls, 120 to 150 feet tall depending on who measured it, with a side path to the bottom so you can look straight up it. An easy quarter-mile path from the parking lot goes the other way to Hooker Falls, only 12 feet high but wide, and in summer the pool under it belongs to swimmers.</p>
 <p>All this was nearly somebody’s front yard. A developer bought the middle of the forest in 1999, waterfalls included, and drew up a gated community around them. He was already building a covered bridge above High Falls when the governor and his council voted in October 2000 to take the land. The bill came to about $24.5 million. Eight weeks after the vote, on an icy December day, hundreds of people walked in to see what they now owned. The bridge is still there. Getting in still costs nothing.</p></div>
           </div>
-          <div class="menu"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
+          <div class="picks"><h3 class="label"><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-flag"/></svg>Do this</h3>
 <ul><li><b>Triple Falls from the trail</b> <span>All three drops in one look. The picnic shelter just off the path faces the falls too, so stop there for lunch.</span></li>
 <li><b>The foot of High Falls</b> <span>Follow the sign for Base of Falls, about a third of a mile. High water or ice? Enjoy it from the overlook instead.</span></li>
 <li><b>A swim at Hooker Falls</b> <span>Wade in below the falls, never above, and hold on to small children. The current is strong, and floods leave debris in the pool.</span></li></ul></div>
@@ -665,7 +665,7 @@
 <div class="more"><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-info"/></svg>Limits</dt>
 <dd>Somebody cannot walk far? A free permit, asked for online 48 hours ahead, lets you drive to High Falls. Weekends in February and March, Tuesday to Thursday from April, none in January.</dd></div>
 <div class="more"><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-warning"/></svg>Safety</dt>
-<dd>No climbing, jumping or sliding on the falls, and no wading within 300 feet above them. From mid-September through January hunters with permits are out Thursday to Saturday, so wear bright orange or come Sunday to Wednesday. Phones get little signal here.</dd></div>
+<dd>No climbing, jumping or sliding on the falls, and no wading within 300 feet above them. From mid-September through January wear bright orange Thursday to Saturday, when hunters are out. Little phone signal.</dd></div>
 <div class="more"><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-toilet"/></svg>Toilets</dt>
 <dd>At the Hooker Falls lot and at the High Falls lot by the visitor center, open all year.</dd></div>
 <div class="more"><dt><svg class="i" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg>Address</dt>
@@ -688,7 +688,7 @@
 <p>Drew Matulich hosts from 7 pm, and at 9:30 pm the jam opens to anybody with an instrument.</p></li>
 <li><h3 class="bench__name"><a href="https://pisgahbrewing.com/events/" target="_blank" rel="noopener" aria-describedby="new-tab">Open jams at Pisgah Brewing</a></h3>
 <p class="bench__area">Black Mountain</p>
-<p>Free jam every Sunday at 6:30 pm in January. The weekly list also has a Tuesday bluegrass jam, unplugged, all levels. Call <a class="tel" href="tel:+18286690190">(828) 669-0190</a> for its dates.</p></li>
+<p>Free jam every Sunday at 6:30 pm in January. Call <a class="tel" href="tel:+18286690190">(828) 669-0190</a> for the dates of the Tuesday bluegrass jam, open to all.</p></li>
 <li><h3 class="bench__name"><a href="https://www.exploreasheville.com/asheville/listing/food-drink/french-broad-chocolate-factory-and-cafe" target="_blank" rel="noopener" aria-describedby="new-tab">French Broad Chocolate factory tour</a></h3>
 <p class="bench__area">Riverside Drive, Asheville</p>
 <p>See cacao beans become chocolate bars, then taste. Reserve ahead, because tours fill up, and go to the factory, not the downtown lounge.</p></li></ul>
@@ -700,15 +700,15 @@
 <div><h3>What can a group of 15 do together near Asheville without booking anything?</h3>
 <p>From mid April to mid November, drive the Blue Ridge Parkway to Craggy Dome Overlook, milepost 364.1, for the sunset. Walk the studios on Roberts Street in the River Arts District, best on Friday or Saturday. On Fridays from April to October, join the drummers in Pritchard Park from about 6 pm. DuPont State Recreational Forest has three waterfalls on one walk of about 3 miles. All four are free.</p></div>
 <div><h3>What is there to do around Asheville in winter when ice closes the Blue Ridge Parkway?</h3>
-<p>Biltmore House opens every day of the year and shows Titanic: The Human Story until January 9, 2028. LaZoom’s heated comedy bus goes out about 13 days in January, mostly Fridays and weekends. Day visitors can sit by the giant fireplaces in the Omni Grove Park Inn’s Great Hall, though parking there was $35 to $40 in the holiday season. On Thursdays, Jack of the Wood has a bluegrass jam from 7 pm.</p></div>
+<p>Biltmore House opens every day of the year and shows Titanic: The Human Story until January 9, 2028. LaZoom’s heated comedy bus goes out about 13 days in January, mostly Fridays and weekends. Day visitors can sit by the giant fireplaces in the Omni Grove Park Inn’s Great Hall, though holiday parking there was $35 to $40. On Thursdays, Jack of the Wood has a bluegrass jam from 7 pm.</p></div>
 <div><h3>How much do the big attractions near Asheville cost for a family?</h3>
-<p>Biltmore House and grounds start at $110 through January 10, 2027 and at $70 after that, or $105 with the Titanic exhibition. Children 9 and under are free on daytime house tickets but only discounted on the Titanic ticket. Chimney Rock was $17 in December 2026, or $8 for ages 5 to 15. Grandfather Mountain, with the Mile High Swinging Bridge, is $25 to $35, $13 for ages 3 to 12. Mount Mitchell, the Parkway and the DuPont waterfalls are free.</p></div>
+<p>Biltmore House and grounds start at $110 through January 10, 2027, then at $70, or $105 with the Titanic exhibition. Children 9 and under are free by day, but not on the Titanic ticket. Chimney Rock was $17 in December 2026, $8 for ages 5 to 15. Grandfather Mountain is $25 to $35, $13 for ages 3 to 12. Mount Mitchell, the Parkway and the DuPont waterfalls are free.</p></div>
 <div><h3>Can you see Mount Mitchell and Craggy Gardens in one day from Swannanoa or Black Mountain?</h3>
 <p>Yes, when the Blue Ridge Parkway is open. Take it to milepost 355.4, then NC 128 for 4.5 miles to the summit of Mount Mitchell, 6,684 feet. Bring lunch, because the restaurant is closed until May 2027. On the way back, stop at Craggy Dome Overlook, milepost 364.1, for the sunset. Both are free. Ice and road work close parts of this road in winter, so check nps.gov/blri first.</p></div></div>
       </section>
     </div>
     <aside class="home-panel on-dark" aria-labelledby="home-panel-title">
-      <picture><source type="image/avif" srcset="../../assets/img/photos/exterior-twilight-1-800.avif 800w, ../../assets/img/photos/exterior-twilight-1-1600.avif 1600w" sizes="(min-width: 62em) 40rem, 100vw"><img src="../../assets/img/photos/exterior-twilight-1-800.jpg" srcset="../../assets/img/photos/exterior-twilight-1-800.jpg 800w, ../../assets/img/photos/exterior-twilight-1-1600.jpg 1600w" sizes="(min-width: 62em) 40rem, 100vw" width="1600" height="1067" alt="The back of the house lit up at night under a starry sky, with both decks glowing." loading="lazy" decoding="async"></picture>
+      <picture><source type="image/avif" srcset="../../assets/img/photos/exterior-twilight-1-800.avif 800w, ../../assets/img/photos/exterior-twilight-1-1200.avif 1200w, ../../assets/img/photos/exterior-twilight-1-1600.avif 1600w" sizes="(min-width: 62em) 40rem, 100vw"><img src="../../assets/img/photos/exterior-twilight-1-800.jpg" srcset="../../assets/img/photos/exterior-twilight-1-800.jpg 800w, ../../assets/img/photos/exterior-twilight-1-1600.jpg 1600w" sizes="(min-width: 62em) 40rem, 100vw" width="1600" height="1067" alt="The back of the house lit up at night under a starry sky, with both decks glowing." loading="lazy" decoding="async"></picture>
       <div class="home-panel__text">
         <p class="eyebrow">Back at the house</p>
         <h2 class="h2" id="home-panel-title">And one night to do nothing</h2>
@@ -962,7 +962,7 @@
             "name": "What is there to do around Asheville in winter when ice closes the Blue Ridge Parkway?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Biltmore House opens every day of the year and shows Titanic: The Human Story until January 9, 2028. LaZoom's heated comedy bus goes out about 13 days in January, mostly Fridays and weekends. Day visitors can sit by the giant fireplaces in the Omni Grove Park Inn's Great Hall, though parking there was $35 to $40 in the holiday season. On Thursdays, Jack of the Wood has a bluegrass jam from 7 pm."
+              "text": "Biltmore House opens every day of the year and shows Titanic: The Human Story until January 9, 2028. LaZoom's heated comedy bus goes out about 13 days in January, mostly Fridays and weekends. Day visitors can sit by the giant fireplaces in the Omni Grove Park Inn's Great Hall, though holiday parking there was $35 to $40. On Thursdays, Jack of the Wood has a bluegrass jam from 7 pm."
             }
           },
           {
@@ -970,7 +970,7 @@
             "name": "How much do the big attractions near Asheville cost for a family?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Biltmore House and grounds start at $110 through January 10, 2027 and at $70 after that, or $105 with the Titanic exhibition. Children 9 and under are free on daytime house tickets but only discounted on the Titanic ticket. Chimney Rock was $17 in December 2026, or $8 for ages 5 to 15. Grandfather Mountain, with the Mile High Swinging Bridge, is $25 to $35, $13 for ages 3 to 12. Mount Mitchell, the Parkway and the DuPont waterfalls are free."
+              "text": "Biltmore House and grounds start at $110 through January 10, 2027, then at $70, or $105 with the Titanic exhibition. Children 9 and under are free by day, but not on the Titanic ticket. Chimney Rock was $17 in December 2026, $8 for ages 5 to 15. Grandfather Mountain is $25 to $35, $13 for ages 3 to 12. Mount Mitchell, the Parkway and the DuPont waterfalls are free."
             }
           },
           {

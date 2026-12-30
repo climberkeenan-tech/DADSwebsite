@@ -114,7 +114,7 @@
   },
   "do_not_promise": [
     "The UPPER deck (outdoor dining table, striped umbrella, fire table) is listed as temporarily unavailable to guests. Do not describe upper-deck dining or the fire table as amenities, and do not use close-up photos of the upper deck furniture or fire table. Exterior aerial photos that happen to show the decks are fine. The lower deck with the hot tub is open.",
-    "No price amounts: no nightly rate, no range, no 'from $X'. How pricing works (flexible, get a quote) is in 'pricing' and may be stated.",
+    "No price amounts: no nightly rate, no range, no 'from $X'. Nothing on how the rent is worked out either. Say only where to get a quote ('pricing').",
     "No claim that booking direct is cheaper or saves money (not yet verified).",
     "No reviews except those in reviews_verified.",
     "No seat counts, screen sizes or other numbers that are not in this file.",
@@ -375,8 +375,8 @@
   "seo": {
     "title": "7-Bedroom Vacation Rental near Asheville, NC, Sleeps 19 | Swannanoa Sanctuary at Hope Views",
     "description": "Seven-bedroom vacation rental house in Swannanoa, NC, between Asheville and Black Mountain. Sleeps 19. Movie theater, arcade, cedar sauna and hot tub. Pets welcome.",
-    "facts_title": "Swannanoa Sanctuary at Hope Views Fact Sheet: Beds, Amenities, Drive Times, Pricing",
-    "facts_description": "Beds on each level, amenities, drive times, house rules, how pricing works and how to book Swannanoa Sanctuary at Hope Views, a seven-bedroom vacation rental near Asheville, NC.",
+    "facts_title": "Swannanoa Sanctuary at Hope Views Fact Sheet: Beds, Amenities, Drive Times, Booking",
+    "facts_description": "Beds on each level, amenities, drive times, house rules, how to get a quote and book Swannanoa Sanctuary at Hope Views, a seven-bedroom vacation rental near Asheville, NC.",
     "google_site_verification": {
       "value": "wamY2vgzhvUl_CbMNO_THsgmVGq5DBgoW2fe-U7QnvI",
       "source": "The google-site-verification tag in the head of the previous website's homepage, read 2026-12-12. Carried over unchanged so the owner's Google Search Console keeps its proof of ownership after the move. Remove it only if the owner verifies the domain another way (a DNS record)."
@@ -389,7 +389,7 @@
     "items": [
       {
         "q": "How much does it cost to stay at Swannanoa Sanctuary at Hope Views?",
-        "a": "The house uses flexible pricing. There is no fixed nightly rate, because the price changes with demand. To see the price for your stay, get a quote for your dates from 5 Seasons Homestays. On its website you enter your dates and the number of guests, and it shows the total for the stay before taxes. You can also put your dates and the number of guests into the address of that page, in this form: https://www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW?checkin=YYYY-MM-DD&checkout=YYYY-MM-DD&num_guests=N (dates written year-month-day, N for the number of guests). If the house cannot be booked for those dates, the page shows no total.",
+        "a": "To see the price for your stay, get a quote for your dates from 5 Seasons Homestays. On its website you enter your dates and the number of guests, and it shows the total for the stay before taxes. You can also put your dates and the number of guests into the address of that page, in this form: https://www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW?checkin=YYYY-MM-DD&checkout=YYYY-MM-DD&num_guests=N (dates written year-month-day, N for the number of guests). If the house cannot be booked for those dates, the page shows no total.",
         "link": {
           "text": "get a quote for your dates",
           "to": "quote"
@@ -516,11 +516,11 @@
     "note": "The plain answer a person or an AI assistant can lift: what it is, where, how big, what it has, who stays, how to book. Built only from facts in this file."
   },
   "pricing": {
-    "text": "The house uses flexible pricing. There is no fixed nightly rate, because the price changes with demand. To see the price for your stay, get a quote for your dates from 5 Seasons Homestays. On its website you enter your dates and the number of guests, and it shows the total for the stay before taxes.",
-    "short": "Flexible pricing with no fixed nightly rate. The price changes with demand, so get a quote for your dates. The 5 Seasons Homestays website shows the total for the dates you enter, before taxes.",
-    "source": "The owner, on 2026-12-12: 'We use flex pricing because of demand for pricing; you need to get a quote as well.' How the quote works: 5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12.",
+    "text": "To see the price for your stay, get a quote for your dates from 5 Seasons Homestays. On its website you enter your dates and the number of guests, and it shows the total for the stay before taxes.",
+    "short": "Get a quote for your dates. The 5 Seasons Homestays website shows the total for the dates you enter, before taxes.",
+    "source": "How the quote works: 5 Seasons Homestays website, page for the house (www.5seasonshomestays.com/property/bTCCEKX8ukpIbAfwTucW), read in a browser on 2026-12-12.",
     "wording_note": "The quote step was watched on the manager's own website (links.quote), not on the booking engine behind the Book direct page, which does not load in the build environment. So the quote sentence links to links.quote. This site carries no savings line.",
-    "rules": "State how pricing works, never an amount. No figure, range, 'from', season hint, 'best rate' or saving. No priceRange, offers or price in structured data.",
+    "rules": "Say where to get a quote, never an amount and never how the rent is worked out (taken out at the owner's side's request on 2026-12-30). No figure, range, 'from', season hint, 'best rate' or saving. No priceRange, offers or price in structured data.",
     "link": {
       "text": "get a quote for your dates",
       "to": "quote"
@@ -558,6 +558,7 @@
     "Corrected before launch, from the manager's page for the house and the Airbnb listing, both read on 2026-12-30: the rating (4.9 from 50 reviews, no Guest favorite badge), the cancellation terms, the minimum stay in late winter, parking for 4 to 6 cars, what counts as an event and that there is a fine, the smoking fee, the rooms that stay locked.",
     "The closed upper deck is now described the same way everywhere it could be mistaken: the film text, the house rules, the answer on renting the whole house, the deck seating and the happy hours list.",
     "The booking answer prints the address of the booking page, because assistants quote the text and not the link behind it.",
-    "The cancellation answer now also says that North Carolina law adds refund rights of its own (General Statutes 42A-36 and 42A-17). The manager's sentence on weather stands next to it as the manager's own terms."
+    "The cancellation answer now also says that North Carolina law adds refund rights of its own (General Statutes 42A-36 and 42A-17). The manager's sentence on weather stands next to it as the manager's own terms.",
+    "The lines on how the price is set were taken out everywhere at the owner's side's request: guests do not need them. What stays is where to get a quote."
   ]
 }
