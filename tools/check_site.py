@@ -454,7 +454,7 @@ if gindex:
         for word in ('—', '['):
             check(word not in visible(raw), f'{f}: the page has "{word}"')
         for href in re.findall(r'href="(http[^"]*)"', raw):
-            check(href.startswith(('https://', 'http://www.loc.gov', 'http://www.elijahmountain.com')), f'{f}: a link that is not https: {href[:90]}')
+            check(href.startswith(('https://', 'http://www.loc.gov')), f'{f}: a link that is not https: {href[:90]}')
 
     if gi:
         head_of('guides/index.html', gi, SITE + 'guides/', gindex['title'], gindex['description'], 'index')

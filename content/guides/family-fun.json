@@ -381,7 +381,7 @@
    },
    "address": "2120 Brevard Road, Hendersonville, NC 28739",
    "phone": "(828) 692-6560",
-   "url": "http://www.elijahmountain.com/",
+   "url": null,
    "book": null,
    "parking": {
     "name": "On the mine's own grounds, 2120 Brevard Road (US 64)",
@@ -426,7 +426,8 @@
     "The county tourism office still lists a taproom and a food truck on the grounds. The mine's own site mentions neither, so they were left out. Ask on the same call.",
     "No source describes the parking lot itself. Its address, side of the road and exit come from its own directions.",
     "ZIP code: its site says 28739, Google says 28791.",
-    "Its website has no secure version, so phones may show a warning before they open it."
+    "Its website has no secure version, so phones may show a warning before they open it.",
+    "Its website has no working secure version (checked December 30, 2026): https://www.elijahmountain.com shows a certificate error, and browsers warn before they open the plain http address. So the entry has the phone number and no link to the site. Put the link back when https works."
    ]
   },
   {

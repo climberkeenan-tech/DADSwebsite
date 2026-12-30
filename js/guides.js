@@ -90,17 +90,16 @@
     movers.forEach(start);
   }
 
-  /* ---------- The 10 on the cover counts up once ---------- */
+  /* ---------- The 10 on the cover counts up once ----------
+     Only the drawing counts (data-n, see guides.css). The text stays "10" all the time, for search engines and screen readers. */
   var ten = doc.querySelector('[data-count]');
   if (ten && !calm.matches && !location.hash) {
     var n = 1;
-    ten.setAttribute('aria-label', '10');
-    var width = ten.getBoundingClientRect().width;
-    ten.style.minWidth = width + 'px';
     (function tick() {
-      ten.textContent = n;
-      if (n++ < 10) setTimeout(tick, 45 + n * 9);
-      else { ten.style.minWidth = ''; ten.removeAttribute('aria-label'); }
+      if (n === 10) return ten.removeAttribute('data-n');
+      ten.dataset.n = n;
+      n += 1;
+      setTimeout(tick, 45 + n * 9);
     }());
   }
 

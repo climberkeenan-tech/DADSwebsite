@@ -88,13 +88,26 @@ html:root { scroll-padding-top: calc(var(--header-h) + .75rem); }      /* these 
 .ten__num {
   filter: drop-shadow(0 .15rem .9rem rgba(8, 17, 32, .6));
   margin: .02em 0 .04em -.045em;
-  background: linear-gradient(178deg, #FBEFCF 8%, #E3C98F 38%, #C8A45C 62%, #9C7A35 96%);
+  --gild: linear-gradient(178deg, #FBEFCF 8%, #E3C98F 38%, #C8A45C 62%, #9C7A35 96%);
+  background: var(--gild);
   background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
   font-size: clamp(9.5rem, 46vw, 13rem);
   line-height: .8;
   letter-spacing: -.035em;
+}
+/* While it counts up, the number that is drawn is data-n. The "10" keeps its place, unseen. */
+.ten__num[data-n] { position: relative; background: none; }
+.ten__num[data-n]::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: var(--gild);
+  background-clip: text;
+  -webkit-background-clip: text;
+  content: attr(data-n);
+  content: attr(data-n) / "";
 }
 .ten__name {
   max-width: 11em;
@@ -1055,7 +1068,9 @@ html:not(.tj) .level + .level { margin-top: 4rem; }
   .board__lines .arc { stroke-dasharray: 1; }
   .tj .board:not(.is-in) .arc { stroke-dashoffset: 1; }
   .board.is-in .arc { transition: stroke-dashoffset .7s ease-out calc(var(--n) * 70ms); }
-  .home i { animation: ping 2.6s ease-out infinite; }
+  /* The pulse grows a disc behind the dot with transform and opacity only. A growing shadow looks the same, but keeps a phone's processor busy even when the map is off screen. */
+  .home i { box-shadow: 0 2px 8px rgba(0, 0, 0, .6); }
+  .home i::after { position: absolute; inset: -3px; z-index: -1; border-radius: 50%; background: rgba(110, 170, 235, .55); content: ""; animation: ping 2.6s ease-out infinite; }
   .tj .tile:not(.is-in) .draw { stroke-dashoffset: 1; }
   .tile.is-in .draw { transition: stroke-dashoffset 1.5s ease-in-out .35s; }
   .tj .tile:not(.is-in) .tile__pin { transform: translate(-50%, -50%) scale(0); }
@@ -1070,9 +1085,19 @@ html:not(.tj) .level + .level { margin-top: 4rem; }
 @keyframes drift { from { transform: scale(1.09); } to { transform: none; } }
 @keyframes rise { from { opacity: 0; transform: translateY(1.25rem); } }
 @keyframes ping {
-  0% { box-shadow: 0 0 0 0 rgba(110, 170, 235, .55), 0 2px 8px rgba(0, 0, 0, .6); }
-  70%, 100% { box-shadow: 0 0 0 1.3rem rgba(110, 170, 235, 0), 0 2px 8px rgba(0, 0, 0, .6); }
+  from { transform: none; opacity: 1; }
+  70%, to { transform: scale(3.6); opacity: 0; }
 }
+/* On paper: everything that waits for a scroll or a tap is shown, and light text on dark panels turns dark, because printers leave the dark panels out */
 @media print {
   .dock, .switch, .act__row .chip--share { display: none !important; }
+  .tt * { transition: none !important; }
+  .tj .board .pin { scale: 1 !important; }
+  .tj .board .arc, .tj .tile .draw, .tj .trail .line { stroke-dashoffset: 0 !important; }
+  .tj .tile .tile__pin { transform: translate(-50%, -50%) !important; }
+  .tj .trail .mark { opacity: 1 !important; }
+  .tj .facts .more { display: block !important; }
+  .entry__num, .ten__num { background: none !important; color: #16202E !important; filter: none !important; }
+  .ten__num::before { content: none !important; }
+  .cover, .board, .entry--first, .park, .home-panel { --ivory: #16202E; --mist: #4B5563; --gold-light: #7A5B1E; --c-ink: #16202E; --c-text: #283344; --c-soft: #4B5563; color: #16202E; }
 }

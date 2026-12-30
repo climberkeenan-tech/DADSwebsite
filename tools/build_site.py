@@ -545,7 +545,8 @@ if gdir.exists():     # everything in guides/ is written by this script, so a li
     shutil.rmtree(gdir)
 gdir.mkdir()
 shared = dict(crumbs=crumbs, prop=prop, summ=summ, links=links, new_tab=NEW_TAB)
-GUIDE_FILES = '  <link rel="stylesheet" href="{up}css/guides.css">\n  <script>document.documentElement.classList.add("tj")</script>\n  <script src="{up}js/guides.js" defer></script>\n'
+# 'tj' hides what guides.js will show with a movement (map pins, trail lines, extra facts on phones). If that script does not arrive within 8 seconds, all of it is shown without the script.
+GUIDE_FILES = '  <link rel="stylesheet" href="{up}css/guides.css">\n  <script>!function(r,t){{r.add(t);setTimeout(function(){{r.contains(t+"-ready")||r.remove(t)}},8000)}}(document.documentElement.classList,"tj")</script>\n  <script src="{up}js/guides.js" defer></script>\n'
 
 
 # a new line between two blocks of text, for readers that take the tags out and would join the words

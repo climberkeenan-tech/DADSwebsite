@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""The photos on the Top 10 pages: crop, save as WebP at 800 and 1600 pixels (2400 for the two page covers), and write content/guides/photos.json.
+"""The photos on the Top 10 pages: crop, save as WebP at 800, 1200 and 1600 pixels (2400 for the two page covers), and write content/guides/photos.json.
 
 Every photo is free to use and is credited on the page:
   loc-…   Carol M. Highsmith Archive, Library of Congress ("No known restrictions on publication")
   nps     National Park Service photo gallery, public domain
   wm      Wikimedia Commons, with the licence named in the credit
 
-Usage: python3 tools/guides/photos.py <folder with the full-size originals>      (names as in 'src' below, ending in .jpg)"""
+Usage: python3 tools/guides/photos.py <folder with the full-size originals>      (names as in 'src' below, ending in .jpg)
+       python3 tools/guides/photos.py --middle      makes only the missing 1200 pixel versions, from the largest version of each photo
+
+The 1200 pixel version is for sharp phones: a phone screen is about 1170 pixels wide, and 1600 pixels weigh about twice as much."""
 import json, os, sys
 from PIL import Image, ImageOps
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -111,18 +114,30 @@ PLACES = {'hikes-easy/craggy-pinnacle': 'craggy-pinnacle', 'hikes-easy/linville-
  'arts-culture/white-horse-black-mountain': 'white-horse', 'arts-culture/the-orange-peel': 'orange-peel', 'fine-dining/curate-bar-de-tapas': 'curate', 'shopping/mast-general-store': 'mast', 'shopping/malaprops': 'malaprops', 'breweries-wineries/biltmore-winery': 'winery-barrels', 'rainy-day/asheville-pinball-museum': 'pinball-museum', 'arts-culture/moogseum': 'moogseum', 'breweries-wineries/wicked-weed-funkatorium': 'funkatorium', 'hikes-medium/rainbow-turtleback-falls': 'rainbow-falls', 'arts-culture/river-arts-district': 'pink-dog', 'must-do/river-arts-district': 'wedge', 'rainy-day/french-broad-chocolate-factory-tour': 'cake-case', 'shopping/downtown-black-mountain': 'state-street', 'hikes-medium/lookout-trail-montreat': 'montreat-lookout', 'shopping/marquee-asheville': 'marquee', 'breweries-wineries/highland-brewing-oscars-pizza': 'highland-sign',
  'must-do/chimney-rock-hickory-nut-falls': 'chimney-rock', 'must-do/omni-grove-park-inn-sunset': 'grove-park-inn', 'must-do/mount-mitchell-summit': 'mount-mitchell-top', 'must-do/dupont-forest-waterfalls': 'hooker-falls-side'}
 
+MIDDLE = 1200
+
+def middle():
+    d = json.load(open(DATA, encoding='utf-8')); before = after = 0
+    for name, p in d['photos'].items():
+        if MIDDLE in p['sizes'] or p['sizes'][-1] < 1400: continue
+        big = [x for x in p['sizes'] if x >= 1400]; im = Image.open(f'{OUT}photo-{name}-{big[0]}.webp').convert('RGB'); f = f'{OUT}photo-{name}-{MIDDLE}.webp'
+        im.resize((MIDDLE, round(im.height * MIDDLE / im.width)), Image.LANCZOS).save(f, quality=74, method=6)
+        if os.path.getsize(f) > .85 * os.path.getsize(f'{OUT}photo-{name}-{big[0]}.webp'): os.remove(f); continue      # too little gained
+        p['sizes'] = sorted(p['sizes'] + [MIDDLE]); before += os.path.getsize(f'{OUT}photo-{name}-{big[0]}.webp'); after += os.path.getsize(f)
+    json.dump(d, open(DATA, 'w', encoding='utf-8'), indent=1, ensure_ascii=False); print(sum(MIDDLE in p['sizes'] for p in d['photos'].values()), 'photos have the middle version,', before // 1024, 'KB at the next larger size,', after // 1024, 'KB at', MIDDLE)
+
 def main(folder):
     data = {}
     for name, p in P.items():
         im = ImageOps.exif_transpose(Image.open(f'{folder}/{p["src"]}.jpg')).convert('RGB'); w, h = im.size; c = p.get('crop', (0, 0, 1, 1))
         im = im.crop((round(c[0] * w), round(c[1] * h), round(c[2] * w), round(c[3] * h))); w, h = im.size; sizes = []
-        for want in (800, 1600) + ((2400,) if p.get('wide') else ()):
+        for want in (800, MIDDLE, 1600) + ((2400,) if p.get('wide') else ()):
             if want > w * 1.02: want = w
-            if want in sizes: continue
-            small = im.resize((want, round(h * want / w)), Image.LANCZOS); q = 76 if want < 2000 else 70; f = f'{OUT}photo-{name}-{want}.webp'; small.save(f, quality=q, method=6); sizes.append(want)
+            if want in sizes or (want == MIDDLE and w < 1400): continue
+            small = im.resize((want, round(h * want / w)), Image.LANCZOS); q = 74 if want == MIDDLE else 76 if want < 2000 else 70; f = f'{OUT}photo-{name}-{want}.webp'; small.save(f, quality=q, method=6); sizes.append(want)
             while os.path.getsize(f) > want * 280 and q > 58: q -= 6; small.save(f, quality=q, method=6)      # leaves and gravel weigh a lot: a little less detail, a much faster page
         r, g, b = im.resize((1, 1), Image.BOX).getpixel((0, 0))
         data[name] = dict(sizes=sizes, w=sizes[-1], h=round(h * sizes[-1] / w), color=f'#{r:02x}{g:02x}{b:02x}', focus=p['focus'], alt=p['alt'], caption=p['caption'], credit=p['credit'], url=p['url'], **({'license': p['license'], 'license_url': p['license_url']} if p.get('license_url') else {}))
         print(name, sizes, [os.path.getsize(f'{OUT}photo-{name}-{s}.webp') // 1024 for s in sizes], 'KB', flush=True)
     json.dump(dict(_about='Written by tools/guides/photos.py. Every photo is free to use and is credited on the page that shows it.', photos=data, places=PLACES), open(DATA, 'w'), indent=1, ensure_ascii=False)
-if __name__ == '__main__': main(sys.argv[1])
+if __name__ == '__main__': middle() if sys.argv[1] == '--middle' else main(sys.argv[1])
