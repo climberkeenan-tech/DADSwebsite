@@ -1,0 +1,13 @@
+// Read by the host (Cloudflare Workers) when it publishes the site. It is not part of the public site.
+// The build line makes dist/ from the files in this repository, and only dist/ goes online.
+// With this file here, connecting the repository in the Cloudflare dashboard needs no other settings.
+{
+  "name": "dadswebsite",
+  "compatibility_date": "2026-12-01",
+  "build": { "command": "python3 tools/build_dist.py" },
+  "assets": {
+    "directory": "./dist/",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

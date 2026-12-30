@@ -39,6 +39,11 @@
       { file: 'tour-1080-av1.mp4', type: 'video/mp4; codecs="av01.0.08M.08"' },
       { file: 'tour-1080-hevc.mp4', type: 'video/mp4; codecs="hvc1.1.6.L120.90"' }
     ];
+    // Safari, and every browser on an iPhone or iPad, only plays an .mp4 from a server that hands it out in byte
+    // ranges. Many hosts send the whole file instead, and there the film would never start. Beside each .mp4 lies the
+    // same film as a playlist of short pieces (HLS), which Apple devices play from any server. Others get the .mp4.
+    var pieces = video.hasAttribute('data-pieces') && /^Apple/.test(navigator.vendor || '') &&
+      !!video.canPlayType('application/vnd.apple.mpegurl');
     var FADE = 0.6; // each file fades in from night blue over its first 0.6 s
     // The same two questions the poster's <source media> rules ask, so the film and the photo always match
     var upright = window.matchMedia('(orientation: portrait)');
@@ -124,7 +129,8 @@
       video.defaultMuted = true;
       video.loop = true;
       video.playsInline = true;
-      video.src = base + (which === '1080' ? hd : files[which]);
+      var file = which === '1080' ? hd : files[which];
+      video.src = base + (pieces ? file.replace('.mp4', '.m3u8') : file);
       started = true;
     }
     on(video, 'loadedmetadata', function () {
@@ -212,6 +218,7 @@
         }
       });
       Promise.all(asked).then(function (info) {
+        if (pieces) info[0] = null; // the AV1 film is not cut into pieces: Apple devices all play the HEVC one
         function good(i, efficient) {
           return !!info[i] && info[i].supported && info[i].smooth && (!efficient || info[i].powerEfficient);
         }
@@ -243,17 +250,28 @@
 
     on(video, 'timeupdate', watchForReveal);
     on(video, 'playing', function () { setState('playing'); watchForReveal(); });
+    on(video, 'ended', function () {
+      // "loop" normally prevents this. A player that stops at the end of the pieces is started again
+      if (!started || userPaused) return;
+      video.currentTime = 0;
+      sync();
+    });
     on(video, 'pause', function () {
-      if (!started) return;
+      if (!started || video.ended) return;
       // Paused by the browser itself while on screen (to save power, say): offer the button
       if (!userPaused && inView && !doc.hidden) userPaused = true;
       if (userPaused) setState(live ? 'paused' : 'waiting');
     });
     on(video, 'seeked', function () { if (userPaused && started && video.readyState >= 2) reveal(); });
     on(video, 'error', function () {
-      // If a file cannot be played, fall back to the 720 file, then to the poster alone
+      // If the pieces cannot be played, try whole files. If a file cannot be played, fall back to the 720 file,
+      // then to the poster alone
       if (!started) return;
-      if (!tried['720']) {
+      if (pieces) {
+        pieces = false;
+        load(current, 0);
+        if (!userPaused) play();
+      } else if (!tried['720']) {
         load('720', 0);
         if (!userPaused) play();
       } else {

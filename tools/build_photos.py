@@ -7,12 +7,14 @@ assets/img/photos/manifest.json listing what exists and each photo's shape.
 
 Usage:
     python3 tools/build_photos.py [--only name1,name2] [--widths 800,1600,2400]
+    python3 tools/build_photos.py --jpeg-from-avif      # originals not here: make the missing JPEG copies from the AVIF ones
 
 Source media is not kept in the repository.
 """
 import argparse
 import json
 import os
+import re
 from concurrent.futures import ProcessPoolExecutor
 
 from PIL import Image
@@ -40,12 +42,39 @@ def convert(job):
     return name, {"width": iw, "height": ih, "ratio": round(iw / ih, 4), "widths": made}
 
 
+def jpeg_from_avif(job):
+    """Make name-width.jpg from the widest AVIF copy of the same photo."""
+    name, widths = job
+    im = Image.open(os.path.join(OUT, f"{name}-{max(widths)}.avif")).convert("RGB")
+    made = 0
+    for w in widths:
+        out = os.path.join(OUT, f"{name}-{w}.jpg")
+        if os.path.exists(out):
+            continue
+        with Image.open(os.path.join(OUT, f"{name}-{w}.avif")) as same:
+            size = same.size            # the exact height the original run gave this width
+        fr = im if size == im.size else im.resize(size, Image.LANCZOS)
+        fr.save(out, quality=84, optimize=True, progressive=True)
+        made += 1
+    return made
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", default="")
     ap.add_argument("--widths", default="800,1600,2400")
+    ap.add_argument("--jpeg-from-avif", action="store_true")
     a = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
+    if a.jpeg_from_avif:
+        found = {}
+        for f in os.listdir(OUT):
+            m = re.fullmatch(r"(.+)-(\d+)\.avif", f)
+            if m:
+                found.setdefault(m[1], []).append(int(m[2]))
+        with ProcessPoolExecutor(max_workers=3) as ex:
+            print(sum(ex.map(jpeg_from_avif, sorted(found.items()))), "JPEG copies made from", len(found), "photos")
+        return
     widths = [int(w) for w in a.widths.split(",")]
     only = set(filter(None, a.only.split(",")))
     jobs = []

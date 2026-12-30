@@ -3,7 +3,7 @@
 #
 #   bash tools/after_deploy.sh           checks the live site the way search and AI crawlers reach it
 #   bash tools/after_deploy.sh --ping    the same, then tells IndexNow (Bing and others) that the pages changed
-#   PAGES_DEV=name.pages.dev bash tools/after_deploy.sh     also checks the host's free address is kept out of search
+#   FREE=name.account.workers.dev bash tools/after_deploy.sh     also checks the host's free address is kept out of search
 #
 # Needs: curl, python3 (to read the fact file), and dist/ built by tools/build_dist.py (for the robots.txt comparison).
 set -u
@@ -88,6 +88,18 @@ case "$loc" in 30?" $SITE/facts/") ok "/facts redirects to /facts/";; *) bad "/f
 c=$(code "$SITE/assets/img/photos/front-twilight-1600.jpg"); [ "$c" = "200" ] && ok "the share image loads" || bad "the share image answered $c"
 c=$(code "$SITE/sitemap.xml");                               [ "$c" = "200" ] && ok "sitemap.xml loads" || bad "sitemap.xml answered $c"
 
+echo "   The opening film, whole and in pieces for iPhones, iPads and Macs"
+for film in tour-portrait tour-tablet tour-720 tour-1080-hevc tour-1080-av1; do
+  c=$(curl -s -I -o /dev/null -w '%{http_code} %{content_type}' --max-time 30 "$SITE/assets/video/$film.mp4")
+  case "$c" in "200 video/mp4"*) ok "$film.mp4 loads";; *) bad "$film.mp4 answered: $c";; esac
+  [ "$film" = "tour-1080-av1" ] && continue
+  list=$(curl -s --max-time 30 "$SITE/assets/video/$film.m3u8")
+  parts=$(printf '%s\n' "$list" | sed -n -e 's/^\([^#].*\.m4s\)$/\1/p' -e 's/.*URI="\([^"]*\)".*/\1/p')
+  lost=0; n=0
+  for part in $parts; do n=$((n+1)); [ "$(code -I "$SITE/assets/video/$part")" = "200" ] || lost=$((lost+1)); done
+  [ "$n" -gt 10 ] && [ "$lost" = "0" ] && ok "$film.m3u8 and its $n pieces load" || bad "$film.m3u8: $n pieces listed, $lost do not load"
+done
+
 echo "6. Addresses of the previous website are forwarded (the list is in _redirects)"
 while read -r old new status; do
   case "$old" in ''|'#'*) continue;; esac
@@ -96,10 +108,10 @@ while read -r old new status; do
   [ "$loc" = "301 $SITE$new" ] && ok "$old goes to $new" || bad "$old answered: $loc (should be 301 to $SITE$new)"
 done < _redirects
 
-if [ -n "${PAGES_DEV:-}" ]; then
+if [ -n "${FREE:-}" ]; then
   echo "7. The host's free address is a copy, so it must tell search engines not to index it"
-  head=$(curl -s -I --max-time 30 "https://$PAGES_DEV/")
-  printf '%s' "$head" | grep -qi "^x-robots-tag:.*noindex" && ok "$PAGES_DEV sends noindex" || bad "$PAGES_DEV does not send noindex (is _headers in the published folder?)"
+  head=$(curl -s -I --max-time 30 "https://$FREE/")
+  printf '%s' "$head" | grep -qi "^x-robots-tag:.*noindex" && ok "$FREE sends noindex" || bad "$FREE does not send noindex (is _headers in the published folder?)"
 fi
 
 echo "8. The 5 Seasons Homestays website still gives a quote at a dated address (warnings only: it is not our site)"

@@ -293,6 +293,26 @@ for page, raw in every_page.items():
             where = str(target.relative_to(REPO))
             check(frag in ids.get(where, ()), f'{page}: the link {ref} leads to a section that does not exist')
 
+# The film: every whole file the page may ask for is there, and the ones Apple devices may get are also there in pieces
+site_js = (REPO / 'js/site.js').read_text(encoding='utf-8')
+films = sorted(set(re.findall(r"'(tour-[\w-]+)\.mp4'", site_js)))
+video_dir = REPO / re.search(r'data-base="([^"]+)"', (REPO / 'index.html').read_text(encoding='utf-8')).group(1)
+check(len(films) == 5, 'the page script names the five films')
+lengths = []
+for stem in films:
+    check((video_dir / f'{stem}.mp4').is_file(), f'film {stem}.mp4 is there')
+    if stem.endswith('-av1'):
+        continue
+    playlist = video_dir / f'{stem}.m3u8'
+    check(playlist.is_file(), f'film {stem} is there in pieces for Apple devices')
+    if playlist.is_file():
+        listing = playlist.read_text(encoding='utf-8')
+        parts = re.findall(r'^([\w-]+\.m4s)$|URI="([^"]+)"', listing, re.M)
+        check(len(parts) > 10 and all((video_dir / (a or b)).is_file() for a, b in parts), f'film {stem}: every piece in its playlist is there')
+        check(listing.rstrip().endswith('#EXT-X-ENDLIST'), f'film {stem}: the playlist has an end')
+        lengths.append(sum(float(x) for x in re.findall(r'#EXTINF:([\d.]+)', listing)))
+check(not lengths or max(lengths) - min(lengths) < 0.5, 'the films in pieces are all the same length')
+
 # ---- 7. The two files the host reads
 real = {'/': 'index.html', '/facts/': 'facts/index.html', **{'/' + f[:-len('index.html')]: f for f in guide_files}}
 rules = [line.split() for line in (REPO / '_redirects').read_text(encoding='utf-8').splitlines()

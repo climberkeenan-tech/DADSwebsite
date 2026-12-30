@@ -59,7 +59,18 @@ for page in PAGES:
 # the film files are named in the script
 script = (REPO / 'js' / 'site.js').read_text(encoding='utf-8')
 base_dir = re.search(r'data-base="([^"]+)"', (REPO / 'index.html').read_text(encoding='utf-8')).group(1)
-want |= {base_dir + name for name in set(re.findall(r"'(tour-[\w-]+\.mp4)'", script))}
+films = {base_dir + name for name in set(re.findall(r"'(tour-[\w-]+\.mp4)'", script))}
+want |= films
+# Apple devices get the same films in pieces: a playlist beside each film and every file the playlist names.
+# There is none for the AV1 film, which the page never gives them.
+for film in films:
+    if film.endswith('-av1.mp4'):
+        continue
+    playlist = film[:-len('.mp4')] + '.m3u8'
+    want.add(playlist)
+    if (REPO / playlist).is_file():
+        listing = (REPO / playlist).read_text(encoding='utf-8')
+        want |= {base_dir + (piece or first) for piece, first in re.findall(r'^([\w-]+\.m4s)$|URI="([^"]+)"', listing, re.M)}
 
 total, big = 0, []
 for rel in sorted(want):

@@ -14,17 +14,24 @@ Five files are written, each under the 25 MiB per-file limit of the host:
     assets/video/tour-portrait.mp4   upright phones (9:16 crop that follows each room)
     assets/video/tour-tablet.mp4     upright tablets (3:4 crop that follows each room)
 
+Each file an Apple device may be given is also cut into pieces a few seconds long (a .m3u8
+playlist, one -init.mp4 and numbered .m4s files), without another encode. Safari plays those from
+any server, while it only plays an .mp4 from a server that answers byte-range requests, which the
+free static hosts of Cloudflare do not (their docs, read 2026-12-30).
+
 js/site.js asks the browser which 1080p file it can play. A 1080p H.264 file would
 play everywhere but is about 45 MB, so the page does not use one (--only 1080 still
 makes it, as tour-1080.mp4, for a host without a size limit).
 
 Usage:
-    python3 tools/build_tour.py --video source/Swananoa.mp4 [--only portrait,tablet,720,av1,hevc]
+    python3 tools/build_tour.py --video source/Swananoa.mp4 [--only portrait,tablet,720,av1,hevc,pieces]
+    python3 tools/build_tour.py --only pieces        # cut the finished files again, the original is not needed
 
 Source media is not kept in the repository.
 """
 import argparse
 import os
+import re
 import subprocess
 
 HEAD = 6.8            # seconds trimmed from the start of the source (front door)
@@ -68,6 +75,8 @@ PAN = [
     (117.5, 0.50),
 ]
 RAMP = 0.5   # seconds to glide from one value to the next
+# the files Apple devices may be given, so the ones that are also cut into pieces (Safari gets HEVC, never AV1)
+PIECES = ["tour-portrait.mp4", "tour-tablet.mp4", "tour-720.mp4", "tour-1080-hevc.mp4"]
 
 
 def pan_expr(crop_w, frame_w=1920, head=HEAD):
@@ -120,17 +129,45 @@ def encode_small(src, out, vf, codec, bitrate, head=HEAD, limit=()):
     print(os.path.basename(out), f"{os.path.getsize(out) / 1e6:.1f} MB", flush=True)
 
 
+def pieces(mp4):
+    """Cut a finished file into short pieces (HLS) beside it, without re-encoding.
+
+    Safari, and every browser on an iPhone or iPad, only plays an .mp4 from a server that hands it out in
+    byte ranges. Many free hosts always send the whole file, so there the film would never start. The same
+    film as a playlist of short files plays on Apple devices from any server.
+    """
+    folder, name = os.path.split(mp4)
+    stem = os.path.splitext(name)[0]
+    for old in os.listdir(folder):
+        if re.fullmatch(re.escape(stem) + r"(-init\.mp4|-\d{3}\.m4s|\.m3u8)", old):
+            os.remove(os.path.join(folder, old))
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", name, "-c", "copy", "-an",
+                    *(["-tag:v", "hvc1"] if "hevc" in stem else []),
+                    "-f", "hls", "-hls_time", "3", "-hls_playlist_type", "vod", "-hls_segment_type", "fmp4",
+                    "-hls_flags", "independent_segments", "-hls_fmp4_init_filename", f"{stem}-init.mp4",
+                    "-hls_segment_filename", f"{stem}-%03d.m4s", f"{stem}.m3u8"], check=True, cwd=folder)
+    made = [f for f in os.listdir(folder) if re.fullmatch(re.escape(stem) + r"-\d{3}\.m4s", f)]
+    print(f"{stem}.m3u8", len(made), "pieces", flush=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--video", required=True)
+    ap.add_argument("--video", default="", help="the original film (not needed for --only pieces)")
     ap.add_argument("--out", default="assets/video")
-    ap.add_argument("--only", default="portrait,tablet,720,av1,hevc")
+    ap.add_argument("--only", default="portrait,tablet,720,av1,hevc,pieces")
     ap.add_argument("--small-rate", default="1650k", help="average bitrate of the two 1080p files (lower it for size-limited previews)")
     ap.add_argument("--preset", default="slow")
     ap.add_argument("--head", type=float, default=HEAD)
     ap.add_argument("--seconds", type=float, default=0, help="only encode this many seconds (for size-limited previews)")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
+    want = set(a.only.split(","))
+    if want == {"pieces"}:
+        for name in PIECES:
+            pieces(os.path.join(a.out, name))
+        return
+    if not a.video:
+        ap.error("--video is needed to encode the film")
     total = duration(a.video) - a.head
     limit = []
     if a.seconds and a.seconds < total:
@@ -138,7 +175,6 @@ def main():
         limit = ["-t", f"{total:.3f}"]
     fades = (f"fade=t=in:st=0:d={FADE}:color={NIGHT},"
              f"fade=t=out:st={total - FADE - 0.05:.3f}:d={FADE}:color={NIGHT}")
-    want = set(a.only.split(","))
     if "portrait" in want:
         vf = f"{GRADE},crop=608:1080:'{pan_expr(608, head=a.head)}':0,{fades}"
         encode(a.video, os.path.join(a.out, "tour-portrait.mp4"), vf, 27, "1500k", a.preset, a.head, limit)
@@ -156,6 +192,9 @@ def main():
         encode_small(a.video, os.path.join(a.out, "tour-1080-av1.mp4"), f"{GRADE},{fades}", "av1", a.small_rate, a.head, limit)
     if "hevc" in want:
         encode_small(a.video, os.path.join(a.out, "tour-1080-hevc.mp4"), f"{GRADE},{fades}", "hevc", a.small_rate, a.head, limit)
+    if "pieces" in want:
+        for name in PIECES:
+            pieces(os.path.join(a.out, name))
 
 
 if __name__ == "__main__":
